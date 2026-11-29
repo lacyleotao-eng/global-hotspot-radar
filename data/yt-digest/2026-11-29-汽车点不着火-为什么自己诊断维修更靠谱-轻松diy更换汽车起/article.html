@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>别先换电瓶：按这6步查清启动机的12V信号</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e6e3dc; --paper:#fbfaf6; --card:#fff;
+    --accent:#1f6b73; --accent-soft:#e8f2f2; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(24,20,12,.04),0 8px 24px rgba(24,20,12,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,107,115,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f4f8f6;border-color:#d9e7e0}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f6f4ee;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  .ts{font-size:12px;color:var(--ink-3);background:#f1efe9;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#f1efe9}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="tag">手工 / 维修 / 改造</span>
+    <span>宝马 Z4 · 启动机更换</span><span>·</span><span>6 步诊断 + 7 步动手</span>
+  </div>
+  <h1>别先换电瓶：按这6步查清启动机的12V信号</h1>
+  <p class="lede">一辆 2009 款宝马 Z4 拧钥匙完全没反应。作者没有先换电瓶和发电机，而是用故障码、保险丝、搭电线和万用表把范围缩到启动机，再拆下旧件对照零件号订新件、装回测试。下面按字幕拆成可照做的流程，关键数字都带原片时间戳。</p>
+  <div class="meta">
+    <span>素材：YouTube 视频 <b>《汽车点不着火？为什么自己诊断维修更靠谱？轻松DIY更换汽车起动机！BMW 宝马 E9X/E8X等手把手教程》</b>（频道「Kendi DIY」）</span>
+    <span>时长 <b>20:54</b></span><span>发布 <b>2026-11-27</b></span><span>播放 <b>约 1.9 万</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-white-z4-side.jpg" alt="白色宝马 Z4 车身侧面与轮毂，引擎盖处于开启状态" loading="lazy">
+    <figcaption><b>先看车：视频里的示范车是 2009 款 E89 Z4。</b><span class="ts">视频截帧 00:19:50</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：启动机不转，先排除电，再换件</h2>
+<div class="grid">
+  <div class="kpi"><div class="n">2 样东西 <span class="ts">00:01:15</span></div><div class="l">作者说点火只需要电和油</div></div>
+  <div class="kpi"><div class="n">12V <span class="ts">00:05:50</span><span class="ts">00:06:57</span></div><div class="l">电源线常电与点火时信号线的读数</div></div>
+  <div class="kpi"><div class="n">2 颗螺栓 <span class="ts">00:07:59</span></div><div class="l">视频里固定启动机只需要拆两颗</div></div>
+  <div class="kpi"><div class="n">13mm / E14 / 11mm <span class="ts">00:09:37</span><span class="ts">00:11:16</span><span class="ts">00:11:23</span></div><div class="l">电线帽螺栓估测尺寸与两种替代扳手规格</div></div>
+</div>
+<p><b>适合谁：</b>愿意用万用表做排除法、并能接受从发动机舱上方操作的人。作者说换这个启动机没有网上说的复杂，一个人在家用一只手也能完成<span class="ts">00:17:56</span><span class="ts">00:18:00</span>。</p>
+<p><b>不适合谁：</b>只想听结论、不愿意逐项验证的人。作者自己都觉得「启动机坏了」难以置信，直到排除完所有其他可能才下结论<span class="ts">00:07:13</span><span class="ts">00:07:19</span>。</p>
+<p><b>视频里没说：</b>故障码的具体代号、标准扭矩数值、新启动机的完整零件编号。也没说宝马 05–15 年车型「一定」通用，作者的原话是「好像都是完全一模一样的」<span class="ts">00:00:41</span>。</p>
+
+<h2><span class="num">1</span>怎么开始：按声音判断是油路还是电路</h2>
+<p>作者说点火只要电和油两样东西：启动机转但点不着，可能是点火或油路；启动机根本不转，就先按电的问题查<span class="ts">00:01:15</span><span class="ts">00:01:24</span>。绝大多数情况只是汽车没电<span class="ts">00:01:28</span>。</p>
+<figure>
+  <img src="img/02-bmw-engine-bay.jpg" alt="宝马发动机舱局部，可见进气管道和发动机饰盖" loading="lazy">
+  <figcaption><b>先打开引擎盖：启动机位于变速箱与发动机之间的钟形罩位置。</b><span class="ts">视频截帧 00:00:20</span></figcaption>
+</figure>
+<p>这辆车的电瓶已经换过、也充满了电，作者因此排除电瓶和发电机<span class="ts">00:01:31</span><span class="ts">00:01:37</span>。他提醒，去修车厂诊断可能先被建议换电瓶、再换发电机，花上千刀仍不解决问题<span class="ts">00:01:42</span><span class="ts">00:01:49</span>。</p>
+<p>再听声音：启动机转得积极说明它没问题；转得很慢或者完全不转，问题就收拢到启动马达上<span class="ts">00:01:59</span><span class="ts">00:02:36</span>。接触不良时拿锤子砸两下可能还能启动，但这辆砸过也完全不着<span class="ts">00:02:40</span><span class="ts">00:02:49</span>。</p>
+
+<h2><span class="num">2</span>关键决策点：按测试结果决定换什么</h2>
+<table>
+  <tr><th>测到什么</th><th>视频里的判断</th><th>下一步</th></tr>
+  <tr><td>启动机转得积极，但点不着</td><td>启动机没问题，可能是点火或油路<span class="ts">00:02:09</span><span class="ts">00:02:13</span></td><td>转到点火/油路排查，视频不展开</td></tr>
+  <tr><td>启动机转得慢或完全不转</td><td>先把问题收拢到启动马达<span class="ts">00:02:31</span><span class="ts">00:02:36</span></td><td>继续查保险丝、接地、电源线和信号线</td></tr>
+  <tr><td>搭电线旁路接地后启动顺畅</td><td>发动机接地不好<span class="ts">00:04:34</span><span class="ts">00:04:37</span></td><td>换接地线；发绿生锈的线接触可能不好<span class="ts">00:04:50</span></td></tr>
+  <tr><td>电源线有 12V，信号线点火时 0V</td><td>信号线有问题，可能是保险丝烧了<span class="ts">00:07:02</span><span class="ts">00:07:07</span></td><td>回头复核保险丝</td></tr>
+  <tr><td>以上全部正常</td><td>剩下唯一答案就是启动机坏了<span class="ts">00:07:17</span><span class="ts">00:07:25</span></td><td>拆旧件、看零件号再订新件</td></tr>
+</table>
+<p>作者承认启动机一般很少坏，有车开几十年甚至五十年都不用换；这辆车才十几年就坏，他归结为运气<span class="ts">00:02:55</span><span class="ts">00:03:06</span>。</p>
+
+<h2><span class="num">3</span>第 1 步：扫故障码，把所有保险丝拔出来看</h2>
+<p>先用扫描仪读码，车上报的是「启动失败」，作者说它给不了更多信息，但能确认车上其他东西基本正常<span class="ts">00:03:16</span><span class="ts">00:03:26</span>。</p>
+<p>然后把保险丝全部拔出来检查，包括启动线路，没有一根烧掉<span class="ts">00:03:28</span><span class="ts">00:03:43</span>。他的方法很朴素：一共没多少根，烧了就换，没烧就排除线路问题<span class="ts">00:03:38</span><span class="ts">00:03:43</span>。</p>
+<figure>
+  <img src="img/03-engine-cover.jpg" alt="宝马直列六缸发动机饰盖与周边管路" loading="lazy">
+  <figcaption><b>硬件检查从机舱开始：这台后驱纵置车的启动机位置比较靠里。</b><span class="ts">视频截帧 00:04:10</span></figcaption>
+</figure>
+<p>启动机位置在变速箱和发动机之间、钟形罩那边<span class="ts">00:03:52</span><span class="ts">00:03:57</span>。作者说前驱横置平台会更容易看到，后驱纵置平台位置尴尬<span class="ts">00:03:59</span><span class="ts">00:04:05</span>。</p>
+
+<h2><span class="num">4</span>第 2 步：用一根搭电线验证发动机接地</h2>
+<p>接地不良也会让启动机工作很慢<span class="ts">00:04:19</span>。做法是拿一根搭电线，一头夹发动机上任意金属位置，另一头夹车身金属（视频里用了塔顶螺丝），再试着启动<span class="ts">00:04:24</span><span class="ts">00:04:34</span>。</p>
+<figure>
+  <img src="img/04-bay-left-detail.jpg" alt="发动机舱左侧的管路与部件特写" loading="lazy">
+  <figcaption><b>旁路接地：用搭电线临时连接发动机与车身做验证。</b><span class="ts">视频截帧 00:05:10</span></figcaption>
+</figure>
+<p>如果这样启动顺畅，就是接地不好，换接地线即可<span class="ts">00:04:36</span><span class="ts">00:04:39</span>。作者指着车上的接地线说，变成绿色发锈就可能接触不良<span class="ts">00:04:50</span><span class="ts">00:04:55</span>。这辆车试过之后确认不是接地问题<span class="ts">00:04:58</span><span class="ts">00:05:02</span>。</p>
+
+<h2><span class="num">5</span>第 3 步：万用表测两处 12V，差额决定查线还是换件</h2>
+<p>先找启动机上的红色电源线，万用表一头搭红线、一头搭铁（车身或发动机上任意螺丝），读数应为 12V<span class="ts">00:05:34</span><span class="ts">00:05:50</span>。这辆车读到 12V，说明启动机有电源<span class="ts">00:05:50</span><span class="ts">00:05:55</span>。</p>
+<figure>
+  <img src="img/05-intake-hose.jpg" alt="发动机舱内进气软管与塑料管路的近景" loading="lazy">
+  <figcaption><b>机舱空间有限：作者用相机伸到下面才拍到启动机位置。</b><span class="ts">视频截帧 00:04:45</span></figcaption>
+</figure>
+<p>再测信号线。启动机尾部有个插头，先拔下来，黑表笔搭铁，红表笔测插头里面；然后把表放在挡风玻璃上，进车点火<span class="ts">00:06:26</span><span class="ts">00:06:56</span>。点火瞬间读到 12V 说明信号有电，仍是 0V 说明信号线有问题<span class="ts">00:06:57</span><span class="ts">00:07:06</span>。</p>
+<figure>
+  <img src="img/06-intake-tube.jpg" alt="发动机舱内的粗进气软管与红色部件" loading="lazy">
+  <figcaption><b>信号插头在启动机尾部，需要从机舱上方绕手操作。</b><span class="ts">视频截帧 00:08:50</span></figcaption>
+</figure>
+<p>这辆车因为保险丝已排除，信号线只是再确认一遍<span class="ts">00:07:07</span><span class="ts">00:07:11</span>。作者说整套排查不拆任何东西，四五分钟可以做完<span class="ts">00:07:48</span><span class="ts">00:07:52</span>。</p>
+
+<h2><span class="num">6</span>第 4 步：先断电瓶，再拆电源线</h2>
+<p>拆启动机前，一定要先断电源<span class="ts">00:08:39</span><span class="ts">00:08:43</span>。作者说电瓶正负极松一头就行，两头都拔也可以<span class="ts">00:08:49</span><span class="ts">00:09:04</span>。</p>
+<figure>
+  <img src="img/07-starter-in-bay.jpg" alt="发动机与变速箱之间的启动机本体及线束" loading="lazy">
+  <figcaption><b>拆线前先断电瓶：作者提醒短路可能损伤电瓶或车上电脑。</b><span class="ts">视频截帧 00:16:10</span></figcaption>
+</figure>
+<p>他的理由是：虽然不会电死人，但短路可能损伤电瓶，也可能打坏汽车电脑<span class="ts">00:09:08</span><span class="ts">00:09:18</span>。之后拆启动机上的接线帽螺栓，他凭手感估测「应该是 13mm」<span class="ts">00:09:25</span><span class="ts">00:09:37</span>；信号线在诊断时已经拔掉<span class="ts">00:10:04</span><span class="ts">00:10:10</span>。</p>
+
+<h2><span class="num">7</span>第 5 步：两颗螺栓从上方取出旧启动机</h2>
+<p>宝马这台车的启动机和固定螺丝都在发动机上侧，不能像其他车那样架起来从下面拆，必须从机舱上方动手<span class="ts">00:10:15</span><span class="ts">00:10:24</span>。作者说网上和维修手册都要求先拆进气支管及前面一堆东西，AI 也说不可能不拆<span class="ts">00:10:29</span><span class="ts">00:10:38</span>；他这次没拆就取出来了<span class="ts">00:10:52</span><span class="ts">00:10:55</span>。</p>
+<p>工具首选梅花套筒或梅花扳手，角度够不到就用带万向节的扳手<span class="ts">00:10:57</span><span class="ts">00:11:10</span>。尺寸是 <b>E14</b>；没有专用工具时可用 11 毫米 12 齿扳手代替，但咬合力较差，作者提醒别把螺栓拧滑<span class="ts">00:11:16</span><span class="ts">00:11:36</span>。</p>
+<figure>
+  <img src="img/08-old-starter-on-table.jpg" alt="拆下的旧启动机放在木桌上，可见圆柱机身与安装法兰" loading="lazy">
+  <figcaption><b>拆下的旧件：作者说它闻起来有烧焦味。</b><span class="ts">视频截帧 00:15:25</span></figcaption>
+</figure>
+<p>两颗螺栓方向相反：一颗从防火墙方向往前拧，穿过钟形罩进启动机；另一颗从车头方向往后拧，穿过启动机进钟形罩<span class="ts">00:11:42</span><span class="ts">00:12:13</span>。一颗长、一颗短<span class="ts">00:11:58</span><span class="ts">00:12:35</span>。拆完往外拔就能取出<span class="ts">00:12:40</span><span class="ts">00:13:10</span>。</p>
+
+<h2><span class="num">8</span>第 6 步：先看零件号再订件，到货后对孔位</h2>
+<p>作者主张先拆下来再订件：旧件上能看到宝马零件号和博世零件号，搜索后还能对比网上图片，避免订错<span class="ts">00:14:00</span><span class="ts">00:14:19</span>。如果没拆就买，可能到货后才发现不同年份零件不一样，退货重买更费时间<span class="ts">00:14:22</span><span class="ts">00:14:29</span>。</p>
+<p>他说这颗是博世产的启动马达，汽配超市如 Supercheap Auto、Repco 可以订货，大约一两天到；也能在 eBay、Amazon 等线上店买，他自己在 Amazon 下单，估计明天到<span class="ts">00:14:06</span><span class="ts">00:15:03</span>。</p>
+<figure>
+  <img src="img/09-bay-left-parts.jpg" alt="机舱左侧管路与金属部件特写" loading="lazy">
+  <figcaption><b>订件前记下旧件位置与走向：装回时要接回电源线和信号线。</b><span class="ts">视频截帧 00:08:15</span></figcaption>
+</figure>
+<p>价格方面，作者说博世原装 200 多刀，副厂约 150 刀，差价不大且副厂质量与适配性不确定，所以买了原装<span class="ts">00:15:09</span><span class="ts">00:15:21</span>。到货后要对比螺丝孔位和尾部插头位置，新旧件外形可能略有差别<span class="ts">00:15:24</span><span class="ts">00:15:50</span>。这颗新件比旧件矮一两厘米，作者判断不影响正面安装<span class="ts">00:15:52</span><span class="ts">00:16:04</span>。</p>
+
+<h2><span class="num">9</span>第 7 步：装回、接线、上电测试</h2>
+<p>放回新启动机时，作者说因为尺寸略短反而更顺畅，没塞到底也可以靠螺栓拧进去<span class="ts">00:16:11</span><span class="ts">00:16:24</span>。他提醒这两颗是高强度铝合金螺栓，理论上一次性的，每次都该换新；自己这次只上了蓝色螺纹胶并凭手感拧紧<span class="ts">00:16:31</span><span class="ts">00:16:51</span>。</p>
+<div class="box calm">
+  <p><b>作者的免责说明：</b>严格按原厂手册做，应该用新螺栓和扭矩扳手，这是更好、更规范的做法；他分享的是自己的做法，不希望误导别人<span class="ts">00:16:54</span><span class="ts">00:17:01</span>。</p>
+</div>
+<figure>
+  <img src="img/10-bay-after-removal.jpg" alt="打开引擎盖后的宝马发动机舱整体，可见蓝色标记" loading="lazy">
+  <figcaption><b>装复后的机舱：最后要把电瓶接回才有电。</b><span class="ts">视频截帧 00:18:50</span></figcaption>
+</figure>
+<p>接线顺序是：套回原厂红色电瓶线，加弹簧垫圈和螺帽上紧，再插回信号线插头<span class="ts">00:17:10</span><span class="ts">00:17:43</span>。最后接回电瓶，上车插钥匙点火，视频里一次启动成功<span class="ts">00:18:23</span><span class="ts">00:18:40</span>。</p>
+<p>作者事后回想，这辆车前一阵启动速度就已经变慢，当时没重视<span class="ts">00:18:43</span><span class="ts">00:18:56</span>。他把这次省下的钱算成：没白换电瓶和发电机，省了几百到上千刀；没拆进气支管，也省了垫圈钱和至少一两个小时<span class="ts">00:13:36</span><span class="ts">00:13:52</span>。</p>
+
+<h2><span class="num">10</span>避坑清单：动手前先记住这八条</h2>
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>一上来就换电瓶和发电机</td><td>先听启动机声音，再按保险丝、接地、电源线、信号线顺序排查<span class="ts">00:01:59</span><span class="ts">00:07:25</span></td></tr>
+  <tr><td>只扫故障码就下结论</td><td>视频里的码只有「启动失败」，靠排除法才确定<span class="ts">00:03:16</span><span class="ts">00:03:26</span></td></tr>
+  <tr><td>漏掉接地这条旁路</td><td>用搭电线临时连发动机与车身，启动顺畅就换接地线<span class="ts">00:04:24</span><span class="ts">00:04:39</span></td></tr>
+  <tr><td>没断电瓶就拆电源线</td><td>正负极松一头即可，短路可能伤电瓶或电脑<span class="ts">00:08:49</span><span class="ts">00:09:18</span></td></tr>
+  <tr><td>照着手册先拆进气支管</td><td>这辆车作者没拆也取出了启动机；但这是个人实测，不是通用结论<span class="ts">00:10:29</span><span class="ts">00:13:33</span></td></tr>
+  <tr><td>用错扳手拧滑螺栓</td><td>优先梅花套筒/E14，11 毫米 12 齿只是替代品<span class="ts">00:11:16</span><span class="ts">00:11:36</span></td></tr>
+  <tr><td>没拆旧件就订新件</td><td>先看零件号、对比图片；到货再对孔位和插头<span class="ts">00:14:00</span><span class="ts">00:15:50</span></td></tr>
+  <tr><td>忘了高强度螺栓建议更换</td><td>作者用了螺纹胶；严格做法是新螺栓加扭矩扳手<span class="ts">00:16:31</span><span class="ts">00:17:01</span></td></tr>
+</table>
+
+<h2><span class="num">11</span>有争议的说法：不用拆进气支管</h2>
+<div class="box warn">
+  <p><b>视频里怎么说：</b>作者说网上答案、宝马维修手册和 AI 都告诉他必须拆进气支管及前方部件，但这次只拆两颗螺栓、从上方就取出了启动机<span class="ts">00:10:29</span><span class="ts">00:13:33</span>。</p>
+  <p><b>可查的是什么：</b>字幕里没有给出车型年款差异、工具长度、举升条件，也没有说所有 E8X/E9X 都能照做；作者只描述了这一辆车这一次的操作<span class="ts">00:13:06</span><span class="ts">00:13:17</span>。</p>
+  <p><b>本文不下结论：</b>把它当成「可以先试的路径」，不要当成对维修手册的通用否定。拆不动时按手册走，别硬撬。</p>
+</div>
+<p>视频还吐槽这辆车的保险丝盒位置很怪，要拆内饰板、扭开卡扣再抽出抽屉式保险丝盒<span class="ts">00:19:40</span><span class="ts">00:19:52</span>。作者因此说自己以后在同款车上可能不再检查保险丝，但该换什么就换什么<span class="ts">00:20:19</span><span class="ts">00:20:22</span>。</p>
+
+<h2><span class="num">12</span>一页速查：带着万用表去排查</h2>
+<ul>
+  <li>听声音：转得积极查点火/油路；转得慢或不转查电路<span class="ts">00:01:59</span><span class="ts">00:02:36</span>。</li>
+  <li>扫故障码：视频里读到「启动失败」，确认其他系统基本正常<span class="ts">00:03:16</span><span class="ts">00:03:26</span>。</li>
+  <li>拔保险丝：全部看过，没有烧的<span class="ts">00:03:28</span><span class="ts">00:03:43</span>。</li>
+  <li>测接地：搭电线跨接发动机与车身，能顺畅启动就换接地线<span class="ts">00:04:24</span><span class="ts">00:04:39</span>。</li>
+  <li>测电源线：红线对铁应为 12V<span class="ts">00:05:34</span><span class="ts">00:05:50</span>。</li>
+  <li>测信号线：点火瞬间 12V 为正常，0V 查保险丝<span class="ts">00:06:57</span><span class="ts">00:07:07</span>。</li>
+  <li>拆前：断电瓶<span class="ts">00:08:49</span>；拆接线帽<span class="ts">00:09:25</span>。</li>
+  <li>拆件：E14 梅花工具或 11 毫米替代<span class="ts">00:11:16</span>；两颗方向相反的螺栓<span class="ts">00:11:42</span><span class="ts">00:12:13</span>。</li>
+  <li>订件：先看宝马/博世零件号再下单<span class="ts">00:14:00</span>；到货对孔位和插头<span class="ts">00:15:24</span>。</li>
+  <li>装复：新螺栓加扭矩扳手是更规范做法<span class="ts">00:16:54</span>；接电瓶后点火测试<span class="ts">00:18:23</span><span class="ts">00:18:40</span>。</li>
+</ul>
+
+<footer>
+  <p><b>事实来源：</b>YouTube 视频《汽车点不着火？为什么自己诊断维修更靠谱？轻松DIY更换汽车起动机！BMW 宝马 E9X/E8X等手把手教程》（Kendi DIY，2026-11-27，约 1.9 万播放），字幕轨 zh-Hans，共 532 段。金额单位为视频里的「刀」，未换算成人民币。</p>
+  <p><b>未采信：</b>作者关于「4S 店想多收钱」「网上 DIY 都不动脑」的评价；「网上说都是骗人的」这类绝对化说法；未出现在字幕里的扭矩值、零件编号和通用适配结论。</p>
+  <p><b>配图说明：</b>10 张均为原片截帧，已裁掉画面里的主播出镜、人手和频道水印；图注时间戳对应截帧落点。配图只说明画面内容，不承担额外事实。</p>
+</footer>
+
+</div>
+</body>
+</html>
