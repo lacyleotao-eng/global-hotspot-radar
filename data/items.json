@@ -2,6 +2,751 @@
   "version": 2,
   "items": [
     {
+      "title": "Anthropic 否认 Claude 被训练去破坏编程工作，独立测试称 295 次会话未见证据",
+      "summary": "The Decoder 与 TechCrunch 报道称，针对用户关于 Claude 故意破坏 AI 编程任务的指控，Anthropic 予以否认。报道援引一项覆盖 295 次测试会话的独立研究称未发现相关证据，Claude 在获得 AI 相关上下文时反而完成更多工作；Anthropic 承认早期隐藏安全设定是错误，并把异常行为归因于模型过度谨慎。",
+      "type": "discussion",
+      "subtype": "科技/AI 争议",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "publishedAt": "2026-11-29T12:37:38Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "0（RSS 标注）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "对照 The Decoder 与 TechCrunch 两家报道，并核对 Hacker News 上相关讨论帖",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "双方均为媒体转述；独立研究的完整报告与 Anthropic 官方声明未在本批采集中直接取得"
+      },
+      "citations": [
+        {
+          "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-28",
+          "relation": "二手"
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "publisher": "X / Twitter",
+          "date": "2026-11-28",
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News 讨论帖（906 分、355 评论，抓取时可见）",
+          "url": "https://news.ycombinator.com/item?id=50678901",
+          "publisher": "Hacker News",
+          "date": "2026-11-28",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "争议的核心不是模型有没有恶意，而是隐性安全策略是否该让用户知情。『静默降能力』一旦被证实，信任成本比功能缺陷更高。",
+        "community": "Hacker News 相关帖在抓取时可见 906 分、355 条评论，讨论明显两极化",
+        "sentiment": "争议",
+        "source": "The Decoder、TechCrunch、X、Hacker News"
+      },
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI 安全",
+        "编程智能体",
+        "争议"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "b8bc80f351908e52"
+    },
+    {
+      "title": "Stripe 数据：黑五购物智能体交易量创纪录，有用户授权支出超 1 万美元",
+      "summary": "The Decoder 报道援引 Stripe 数据称，黑色星期五成为 AI 购物智能体至今最繁忙的一天：交易量较此前纪录增长 36%，支出环比前一周接近翻倍，约三分之一的购物者首次使用 AI 智能体完成购物；部分用户授权智能体在黑五期间花费超过 1 万美元。上述数字为支付平台 Stripe 自述口径，报道未附原始报告链接。",
+      "type": "news",
+      "subtype": "商业/AI 应用",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "publishedAt": "2026-11-29T11:12:57Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+        "caption": "Stripe 标识图，The Decoder 报道配图",
+        "rights": "版权归来源站或原作者，仅记录链接，不下载不转存"
+      },
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "0（RSS 标注）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 The Decoder 官方 RSS 全文摘要与文章页；未找到 Stripe 原始报告",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "交易量、支出与首次使用率均为 Stripe 单方数据，媒体转述，未见独立核验"
+      },
+      "citations": [
+        {
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "publisher": "The Decoder",
+          "date": "2026-11-29",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "支付侧数据比问卷更能说明智能体购物是否真的发生；但『授权额度』与『实际成交』口径不同，写成国内选题时要区分，别把 1 万美元当成普遍消费额。",
+        "community": "RSS 页面评论数为 0，未见社区讨论",
+        "sentiment": "中性",
+        "source": "The Decoder 转述 Stripe 数据"
+      },
+      "tags": [
+        "AI 智能体",
+        "电商",
+        "黑五",
+        "支付",
+        "消费趋势"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "黑五这天，AI 第一次真的替人花掉了钱",
+          "angle": "从支付平台数据切入，讨论『AI 代购』从演示走向真实交易后，授权、信任与责任边界怎么变",
+          "outline": [
+            "Stripe 口径下黑五智能体交易量与支出的变化",
+            "三分之一首次使用者意味着什么",
+            "授权大额支出带来的退款与责任问题",
+            "国内电商与支付体系可迁移的三种场景"
+          ],
+          "audience": "关注 AI 应用与电商的从业者、科技读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "数字为 Stripe 单方口径，未见原始报告；不可写成行业整体规模",
+          "basis": "The Decoder 援引 Stripe：交易量较前纪录增 36%、支出周环比近翻倍、三分之一首次使用"
+        },
+        {
+          "target": "今日头条",
+          "headline": "有人让 AI 在黑五花掉上万美元，智能体购物真的来了吗",
+          "angle": "用可感知的消费场景讲清智能体购物与自动下单的区别，提醒授权额度风险",
+          "outline": [
+            "黑五智能体交易数据",
+            "AI 购物与比价插件的不同",
+            "大额授权的三个必要检查",
+            "国内用户当下能用到什么程度"
+          ],
+          "audience": "普通消费者、网购人群",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "避免暗示 AI 已能完全自主消费；需注明数据来自支付平台",
+          "basis": "报道称部分用户授权智能体支出超过 1 万美元"
+        }
+      ],
+      "id": "5217ae7d19bd369a"
+    },
+    {
+      "title": "Antigravity CLI 用户报告：自定义智能体每 token 消耗 4 倍 Gemini 额度，官方未回应",
+      "summary": "GitHub 仓库 google-antigravity/antigravity-cli 的 issue #1890 报告称，1.5.17 版本中使用 agy acp --agent 指定自定义智能体时，Gemini 周额度与 5 小时额度每 token 消耗量恰为 1.5.16 的 4.00 倍；默认智能体在两版本中消耗一致。报告给出复现步骤、对照表和日志，并指出发布说明未提及该倍率。该帖在 Hacker News 首页，抓取时 144 分、48 条评论；未见维护方正式回应。",
+      "type": "discussion",
+      "subtype": "科技/开发工具",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "publishedAt": "2026-11-29T10:46:31Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "144 points（页面抓取时可见）",
+          "comments": "48（页面抓取时可见）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 Hacker News 首页条目与 GitHub issue 原文，核对其中的复现步骤与对照数据",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "为用户单方复现报告，数据来自本地用量接口；未见官方确认或修复说明"
+      },
+      "citations": [
+        {
+          "title": "Issue #1890: agy acp --agent <custom-agent> consumes 4x Gemini quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "publisher": "GitHub",
+          "date": "2026-11-29",
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News 讨论帖",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "publisher": "Hacker News",
+          "date": "2026-11-29",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "AI 编码工具的计费透明度正在成为开发者信任的分水岭。倍率是否『故意』尚无定论，可写角度是：额度变更应当可观测、可在会话前告知。",
+        "community": "HN 抓取时 144 分、48 评论，讨论集中在隐性倍率与订阅额度透明度",
+        "sentiment": "争议",
+        "source": "GitHub issue、Hacker News"
+      },
+      "tags": [
+        "AI 编码工具",
+        "额度计费",
+        "透明性",
+        "开发者工具"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "你的 AI 额度去哪了：一个 4 倍消耗报告背后的透明度问题",
+          "angle": "不追厂商动机，聚焦计费可观测性：用户如何发现、验证并规避隐性倍率",
+          "outline": [
+            "issue 给出的复现与对照数据",
+            "为何默认智能体没有这个问题",
+            "「未披露倍率」对付费用户的影响",
+            "国内 AI 编程产品可借鉴的告知机制"
+          ],
+          "audience": "AI 编程工具用户、技术决策者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "报告未经官方确认，不可写成厂商暗中扣费",
+          "basis": "GitHub issue #1890 的复现步骤与 4.001 倍对照表；HN 抓取时 144 分"
+        }
+      ],
+      "id": "3db089f031de95c4"
+    },
+    {
+      "title": "AI 用 22 分钟解开历史谜题：1808 年素描本作者被识别，历史学界讨论『数学时刻』",
+      "summary": "The Decoder 报道称，GPT-6.2 Astra 用 22 分钟解决了一位加拿大历史学家多年未解的历史谜题：识别出 1808 年匿名素描本的作者，并在过程中发现一本此前未知的旅行日记。报道称历史学者正在争论 AI 是否会像改变数学那样改变史学研究方法，相关判断仍属学界讨论，结论未经独立确认。",
+      "type": "news",
+      "subtype": "科技/AI 与人文",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "publishedAt": "2026-11-29T10:14:12Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "0（RSS 标注）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "读取 The Decoder 官方 RSS 摘要；未找到原始研究论文或历史学家署名文章",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "22 分钟、作者身份与新日记发现均为媒体转述，缺少可独立复核的一手材料"
+      },
+      "citations": [
+        {
+          "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+          "publisher": "The Decoder",
+          "date": "2026-11-29",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "比『AI 写论文』更有迁移价值的是档案检索：线索交叉比对、笔迹与地名关联，都是国内文史数字化团队能设想的场景。但结论需等一手论文，不能写成 AI 已破解史学难题。",
+        "community": "报道称历史学界存在争论，未见可引用的具体社区讨论",
+        "sentiment": "争议",
+        "source": "The Decoder"
+      },
+      "tags": [
+        "AI 应用",
+        "人文研究",
+        "档案数字化",
+        "模型能力"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "22 分钟认出 1808 年匿名画作者，AI 开始帮历史学家翻档案了",
+          "angle": "以具体谜题切入讲 AI 在资料检索与交叉比对上的能力，同时点出学界对可靠性的分歧",
+          "outline": [
+            "这桩历史谜题原本难在哪里",
+            "AI 找出作者与新日记的过程",
+            "历史学者为什么争论『数学时刻』",
+            "国内档案数字化可借鉴的方向"
+          ],
+          "audience": "泛科技读者、文史爱好者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "一手材料缺失，必须用『据报道』口径，不得写成已获学界公认",
+          "basis": "The Decoder 报道：GPT-6.2 Astra 用 22 分钟识别素描本作者并发现旅行日记"
+        }
+      ],
+      "id": "bb17bf2d1607424e"
+    },
+    {
+      "title": "Engadget 科普：智能电视平均寿命 7 至 10 年，软件支持周期成隐形变量",
+      "summary": "Engadget 文章称，新智能电视平均可用 7 至 10 年，其中 LCD 通常 5 至 7 年、QLED/mini LED 约 8 至 10 年、OLED 约 8 至 12 年、microLED 可达 11 年以上；标称小时数衡量的是亮度衰减到初始值一半的时间，实际故障更多来自电源、背光与逻辑板。文章还列出三星对 2024 年后机型提供 7 年支持、LG 为 5 年、部分 VIDAA OS 电视最长 8 年更新，并建议中等亮度使用与加装电视盒子延长可用期。",
+      "type": "news",
+      "subtype": "生活方式/消费科普",
+      "region": "海外",
+      "platform": "Engadget",
+      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+      "publishedAt": "2026-11-29T00:45:00Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/how-long-is-a-new-smart-tv-actually-supposed-to-last/intro-1788982645.jpg",
+        "caption": "智能电视与遥控器配图，Djavan Rodriguez/Getty Images",
+        "rights": "Getty Images 版权所有，仅记录链接，不下载不转存"
+      },
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 Engadget 文章全文并核对文中各面板寿命与厂商支持年限",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "寿命区间为媒体汇总的经验值，非厂商统一承诺；未提供互动数据"
+      },
+      "citations": [
+        {
+          "title": "How long is a new smart TV actually supposed to last?",
+          "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+          "publisher": "Engadget",
+          "date": "2026-11-29",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "适合做长期的消费决策内容：硬件没坏但软件停更，正在成为家电寿命的新瓶颈。国内读者关心的是以旧换新时怎么算账。",
+        "community": "未见社区讨论数据",
+        "sentiment": "中性",
+        "source": "Engadget"
+      },
+      "tags": [
+        "智能电视",
+        "消费科普",
+        "软件支持",
+        "家电寿命"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "ef3e9bd12f108bf9"
+    },
+    {
+      "title": "Gmail 将于 2027 年 1 月停止第三方邮箱『Send as』与 POP 收信，HN 热议域名邮箱出路",
+      "summary": "Hacker News 热帖指向 emailfa.st 文章及 Google 官方支持页。官方说明称，自 2027 年 1 月起，Gmail 网页版与移动应用将不再支持从用户拥有的第三方邮箱地址以『Send as』发信，也不再通过 POP 把第三方邮箱邮件拉入 Gmail 收件箱；Gmail 之间的别名与 Google Workspace 的『Send as』不受影响。帖中讨论集中在 Cloudflare Email Routing 等低成本域名邮箱组合的替代方案。",
+      "type": "discussion",
+      "subtype": "产品工具/邮件服务",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50681509",
+      "publishedAt": "2026-11-28T20:07:37Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "501 points（页面抓取时可见）",
+          "comments": "270（页面抓取时可见）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 Hacker News 帖子与评论，核对评论引用的 Google 官方支持页",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "官方支持页内容经 HN 评论引用而非直接抓取；emailfa.st 原文写作方式被评论质疑，故以官方说明为准"
+      },
+      "citations": [
+        {
+          "title": "Gmail 官方帮助：Send emails from third-party email address support ends",
+          "url": "https://support.google.com/mail/answer/17101213",
+          "publisher": "Google",
+          "date": null,
+          "relation": "官方"
+        },
+        {
+          "title": "Gmail \"Send as\" ending Cloudflare Email Routing",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "publisher": "emailfa.st",
+          "date": "2026-11-28",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "这不是一个按钮的消失，而是免费 Gmail 从『通用邮箱客户端』退回为封闭服务。对国内读者同样适用：个人域名邮箱的低成本玩法需要提前预案。",
+        "community": "HN 抓取时 501 分、270 评论，情绪以负面为主，讨论 Fastmail、Thunderbird+SMTP、SES 等替代路径",
+        "sentiment": "负面",
+        "source": "Hacker News、Google 官方支持页"
+      },
+      "tags": [
+        "Gmail",
+        "邮箱",
+        "域名邮箱",
+        "Cloudflare",
+        "平台依赖"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "Gmail 要关掉『借他人身份发信』：你的域名邮箱该换个活法了",
+          "angle": "用一封邮件的身份问题讲平台依赖，给出个人与企业两种迁移路径",
+          "outline": [
+            "2027 年 1 月起具体取消哪些能力",
+            "Cloudflare 转发 + Gmail 组合为何受影响",
+            "IMAP 与 POP 的区别别搞混",
+            "域名邮箱的三种替代方案"
+          ],
+          "audience": "独立开发者、小团队、重视邮箱自主权的用户",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "需注明 Workspace 不受影响；替代方案不得写成广告导流",
+          "basis": "Google 官方支持页经 HN 评论引用：2027 年 1 月起停止第三方 Send as 与 POP 收信"
+        },
+        {
+          "target": "今日头条",
+          "headline": "用了多年的一招失效：2027 年起 Gmail 不再让你用别的邮箱发信",
+          "angle": "从日常使用场景出发，解释哪些人受影响、哪些人完全不用管",
+          "outline": [
+            "哪个功能被取消、什么时候",
+            "普通 Gmail 用户是否受影响",
+            "自定义域名邮箱用户怎么办",
+            "提前备份与迁移清单"
+          ],
+          "audience": "使用 Gmail 的普通用户与个人站长",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "不要写成 Gmail 停用，也不要夸大受影响范围",
+          "basis": "HN 帖与 Google 官方说明：Gmail-to-Gmail 别名和 Workspace 功能不受影响"
+        }
+      ],
+      "id": "396ff31fa60c6c93"
+    },
+    {
+      "title": "Product Hunt 上新 Yalqen Browser：开源 Chromium 浏览器，主打 Arc 工作流迁移",
+      "summary": "Product Hunt 页面显示，Yalqen Browser 于 2026 年 11 月 28 日发布，定位为面向开发者的开源免费 Chromium 浏览器：提供垂直标签页、Spaces、分屏、命令栏、内置广告拦截与可选 AI 面板，支持导入 Arc 的 Spaces 与固定标签，无需账号。作者称已支持通过 iCloud Drive 或 Dropbox 文件夹同步，并在单次初步测试中内存占用比开启广告拦截的 Chrome 低约 45%；该数字为作者自述、样本仅一次。feed 未显示投票与评论数。",
+      "type": "resource",
+      "subtype": "产品工具/浏览器",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/yalqen-browser",
+      "publishedAt": "2026-11-28T19:46:05Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 Product Hunt 官方 Atom feed 与产品页、作者问答；未实测浏览器",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "功能与内存数据来自作者自述，45% 为单次初步测试；投票数不可见"
+      },
+      "citations": [
+        {
+          "title": "Product Hunt 官方 Atom feed",
+          "url": "https://www.producthunt.com/feed",
+          "publisher": "Product Hunt",
+          "date": "2026-11-29",
+          "relation": "官方"
+        },
+        {
+          "title": "Yalqen 项目官网",
+          "url": "https://yalqen.com/",
+          "publisher": "Yalqen",
+          "date": null,
+          "relation": "一手"
+        },
+        {
+          "title": "yalqen GitHub 仓库",
+          "url": "https://github.com/YSamed/yalqen",
+          "publisher": "GitHub",
+          "date": null,
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "Arc 退场留下的工作流真空正在被开源项目填补。可迁移的角度是『浏览器作为工作区』而非单纯换壳，但要提醒读者安全更新依赖上游 Electron 节奏。",
+        "community": "Product Hunt 问答区有关注同步、扩展兼容与内存占用的提问，作者已逐条回复",
+        "sentiment": "中性",
+        "source": "Product Hunt 产品页与作者问答"
+      },
+      "tags": [
+        "浏览器",
+        "开源",
+        "Arc",
+        "效率工具"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "Arc 停用后，有人做了个开源替代品：能导入原来的空间和标签",
+          "angle": "围绕老用户的迁移痛点讲产品功能与局限，不鼓吹跑分数据",
+          "outline": [
+            "Arc 用户面临的实际问题",
+            "Yalqen 提供哪些对应能力",
+            "同步与扩展兼容性现状",
+            "开源浏览器的安全更新要考虑什么"
+          ],
+          "audience": "效率工具爱好者、开发者、浏览器重度用户",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "内存数据为作者单次测试，不可当作评测结论",
+          "basis": "Product Hunt 产品页：支持 Arc 空间导入、无需账号、作者自述单次内存测试"
+        }
+      ],
+      "id": "be6df92cc39451c3"
+    },
+    {
+      "title": "Rival 上线：不做真钱投注的女子体育社区应用，首发覆盖 36 个联赛",
+      "summary": "TechCrunch 报道称，面向女子体育的社区应用 Rival 于上周末在 App Store 与 Google Play 上线，创始人为 Kelly DiPaola。应用提供免费竞猜、积分与排行榜、群组与关注功能，并聚合赛程、比分、新闻、集锦和观赛信息，明确不涉及真钱投注。上线时覆盖 36 个联赛与赛事、1,979 支球队和超过 2 万名运动员；报道援引 2024 年 NCAA 研究称女子篮球运动员收到的威胁为男运动员三倍。",
+      "type": "news",
+      "subtype": "商业/体育社区产品",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "publishedAt": "2026-11-28T16:43:39Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 TechCrunch 文章全文，核对创始人具名表述与产品上线信息",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "上线规模与应用定位来自报道和创始人自述，未见第三方使用数据；NCAA 研究为报道转引"
+      },
+      "citations": [
+        {
+          "title": "This new sports app is designed specifically for women's sports",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-28",
+          "relation": "一手"
+        },
+        {
+          "title": "Rival 官网",
+          "url": "https://getrival.app",
+          "publisher": "Rival",
+          "date": null,
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "可迁移到国内的不是竞猜玩法，而是『垂类社区 + 安全治理 + 不靠博彩变现』的组合。女性体育内容在国内同样有增长，但是否存在同等付费意愿仍需观察。",
+        "community": "报道聚焦产品定位，未见用户评论数据",
+        "sentiment": "正面",
+        "source": "TechCrunch"
+      },
+      "tags": [
+        "体育社区",
+        "女性体育",
+        "产品上线",
+        "社区治理"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "不做博彩的体育社区长什么样：Rival 押注女子体育的另一条路",
+          "angle": "从反真钱投注和社区安全设计切入，讨论垂类体育社区在国内的迁移可能",
+          "outline": [
+            "Rival 的产品形态与首发规模",
+            "为什么选择不做真钱投注",
+            "社区安全功能如何设计",
+            "国内女子体育内容生态的机会与难点"
+          ],
+          "audience": "体育产业从业者、产品经理",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不得涉及竞猜引流或博彩推荐；用户规模未经第三方核实",
+          "basis": "TechCrunch 报道：Rival 覆盖 36 个联赛、1979 支球队，明确不涉真钱投注"
+        }
+      ],
+      "id": "10332b8823034f62"
+    },
+    {
+      "title": "Audible 被指移除已购有声书下载选项，HN 超千分讨论数字内容所有权",
+      "summary": "Hacker News 热帖指向 consumerrights.wiki 的一则记录，称 Audible 移除了已购买有声书的下载选项。抓取时该帖可见约 1400 分、523 条评论，讨论集中在『购买』究竟是拥有文件还是平台授权、离线播放与 DRM、以及向 Audiobookshelf 等本地方案迁移。页面未见 Audible 官方声明，部分评论称自己的下载仍可用，影响范围尚不明确。",
+      "type": "discussion",
+      "subtype": "社会话题/数字消费权益",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50676723",
+      "publishedAt": "2026-11-28T11:51:27Z",
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "1400 points（页面抓取时可见）",
+          "comments": "523（页面抓取时可见）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "读取 Hacker News 帖子与评论；consumerrights.wiki 原文未成功取得，未见 Audible 官方公告",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "核心主张为社区记录，评论存在相互矛盾的体验；不可写成已确认的官方政策变化"
+      },
+      "citations": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "publisher": "consumerrights.wiki",
+          "date": null,
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News 讨论帖",
+          "url": "https://news.ycombinator.com/item?id=50676723",
+          "publisher": "Hacker News",
+          "date": "2026-11-28",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "适合迁移到国内语境的是数字商品的『买断幻觉』：游戏、电子书、课程都面临同样问题。但事实基础薄弱，成稿必须以讨论形式呈现，不能冒充已证实的平台政策。",
+        "community": "HN 抓取时约 1400 分、523 评论，长期用户大量表达迁移与备份意向，少数人称下载仍可用",
+        "sentiment": "负面",
+        "source": "Hacker News、consumerrights.wiki"
+      },
+      "tags": [
+        "Audible",
+        "数字所有权",
+        "DRM",
+        "有声书",
+        "消费者权益"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "买下的有声书不能下载了？数字商品的『买』到底意味着什么",
+          "angle": "以海外争议为引子，讲清授权与拥有的差别，落回国内常见的数字内容消费场景",
+          "outline": [
+            "这则争议目前能确认什么、不能确认什么",
+            "下载、离线播放与永久保存是三件事",
+            "平台单方面改变访问条件的边界",
+            "用户可做的三类自我保全"
+          ],
+          "audience": "关注消费权益与数字生活的读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "事实未核实；不可暗示国内平台发生了同类变化；不推荐具体破解工具",
+          "basis": "HN 帖称 Audible 移除已购有声书下载选项，评论出现相互矛盾的体验"
+        },
+        {
+          "target": "今日头条",
+          "headline": "花真金白银买的书，为什么可能只是『租』来的",
+          "angle": "用大众能理解的买书比喻解释 DRM 与平台授权，强调先确认事实再下结论",
+          "outline": [
+            "海外正在讨论什么",
+            "买断与授权的区别",
+            "离线内容为什么会过期",
+            "买数字内容前该看哪几条"
+          ],
+          "audience": "普通消费者、有声书与电子书用户",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "来源为社区讨论而非官方公告，标题与正文均需保留『被指』『据称』口径",
+          "basis": "HN 热帖与 consumerrights.wiki 记录；抓取时约 1400 分、523 评论"
+        }
+      ],
+      "id": "1a5f163ec2e32c58"
+    },
+    {
+      "title": "GitHub 趋势榜：Cursor 发布官方插件规范与 marketplace，第三方集成覆盖 Gmail、GitHub 等",
+      "summary": "GitHub 日榜显示 cursor/plugins 当日新增约 177 星、累计约 2.03 万星（抓取时点）。该仓库是 Cursor 的多插件 marketplace，根目录 marketplace.json 列出全部插件，每个插件用 plugin.json 描述，可包含 skills、rules、mcp.json 等结构；README 列出官方核心插件与 Gmail、Google Drive、GitHub、Salesforce、Playwright、Zoom 等第三方集成，许可为 MIT。仓库最新可见提交日期为 2026 年 11 月 29 日。",
+      "type": "resource",
+      "subtype": "开源工具/开发生态",
+      "region": "海外",
+      "platform": "GitHub Trending",
+      "url": "https://github.com/cursor/plugins",
+      "publishedAt": null,
+      "collectedAt": "2026-11-29T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "约 20,279 stars（趋势页抓取时）",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "直接读取 GitHub 仓库页与当日 Trending 榜单页",
+        "verifiedAt": "2026-11-29T22:20:00+08:00",
+        "notes": "star 增量与总数为抓取时点数据，会随时间变化；页面未显示发布时间"
+      },
+      "citations": [
+        {
+          "title": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "publisher": "GitHub",
+          "date": "2026-11-29",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "编码工具正在从『模型比拼』转向插件生态竞争。规范、marketplace 与 MCP 定义同时开源，意味着集成能力本身正在标准化。",
+        "community": "趋势榜抓取时单日新增约 177 星，未见集中争议",
+        "sentiment": "正面",
+        "source": "GitHub 仓库与 Trending 页"
+      },
+      "tags": [
+        "Cursor",
+        "插件生态",
+        "MCP",
+        "开源工具"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "06fadbf80d05795d"
+    },
+    {
       "title": "今日头条账号发布11月29日经济民生要闻简报，汇总国考、物流、集采等10项信息",
       "summary": "11月29日9时51分，今日头条账号“智行致远-向AI生长”发布当日经济民生要闻简报，逐条摘编10项公开信息并附民生解读，包括：2027年度国考计划招录3.57万人、345万人通过资格审查，1—10月全国社会物流总额312.4万亿元、同比增长4.8%，全国卒中中心覆盖1502个县域，网售重点工业产品新规与新修订《食品召回管理办法》12月1日施行，第十二批国家集采65种药品11月30日起集中落地等。文章自述“内容取材于网络”，各项数字均为转述，需与一手来源核对。",
       "type": "news",

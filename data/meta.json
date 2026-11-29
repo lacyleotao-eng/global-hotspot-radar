@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T21:04:12+08:00",
-  "total": 229,
+  "updatedAt": "2026-11-29T22:21:20+08:00",
+  "total": 239,
   "byType": {
-    "news": 80,
+    "discussion": 43,
+    "news": 84,
+    "resource": 45,
     "hotspot": 34,
     "idea": 18,
-    "resource": 43,
-    "discussion": 39,
     "demand": 15
   },
   "sources": [
@@ -21,6 +21,7 @@
     "CrowdStrike 官方公告",
     "DEV Community",
     "DEV Community（引 Reddit 社区规则）",
+    "Engadget",
     "GitHub",
     "GitHub Trending",
     "GitHub Trending（经榜单站整理）",
@@ -112,10 +113,10 @@
     "豆瓣小组",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 194,
+  "leadsTotal": 204,
   "byTarget": {
-    "公众号": 106,
-    "今日头条": 88
+    "公众号": 111,
+    "今日头条": 93
   },
-  "lastBatch": 12
+  "lastBatch": 10
 }
