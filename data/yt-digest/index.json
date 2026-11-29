@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T14:04:04",
- "total": 28,
+ "updatedAt": "2026-11-29T15:20:31",
+ "total": 30,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -85,6 +85,26 @@
    "digestAt": "2026-11-29"
   },
   {
+   "slug": "2026-11-29-how-to-make-hunan-small-fried",
+   "url": "data/yt-digest/2026-11-29-how-to-make-hunan-small-fried/article.html",
+   "title": "15元五花肉做湖南小炒肉：按这5步炒出虎皮青椒",
+   "dek": "从买肉到装盘8步：青椒与五花肉5:5、干锅焙椒两分钟、蒜与豆豉炒30秒、出锅前淋生抽。",
+   "category": "美食探店 / 做饭",
+   "categoryKey": "food",
+   "place": "家常湘菜 · 湖南小炒肉",
+   "source": "youtube",
+   "channel": "See the kitchen every day_Ajian",
+   "videoId": "U7Uuou8GYvU",
+   "videoUrl": "https://www.youtube.com/watch?v=U7Uuou8GYvU",
+   "duration": 489,
+   "views": 6237750,
+   "publishedAt": "20220917",
+   "steps": 11,
+   "images": 11,
+   "cover": "data/yt-digest/2026-11-29-how-to-make-hunan-small-fried/img/01-bowl-of-peppers.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
    "slug": "2026-11-29-how-to-buy-a-used-car-step-by",
    "url": "data/yt-digest/2026-11-29-how-to-buy-a-used-car-step-by/article.html",
    "title": "花1天挑二手车：按这8步查清保险、车况和贷款",
@@ -162,6 +182,26 @@
    "steps": 10,
    "images": 10,
    "cover": "data/yt-digest/2026-11-29-food-beptbm6t/img/01-tomato-paste-wok.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-engineer-explains-how-to-decid",
+   "url": "data/yt-digest/2026-11-29-engineer-explains-how-to-decid/article.html",
+   "title": "买车前先看这10个因素：工程师教你少花冤枉钱",
+   "dek": "按工程师的10个因素拆成8步：80/20法则、生命周期成本、可靠性年款、经销商距离、颜色与连续试驾。",
+   "category": "汽车 / 用车",
+   "categoryKey": "car",
+   "place": "购车决策 · 新车与二手车",
+   "source": "youtube",
+   "channel": "AutomotivePress",
+   "videoId": "e9IjCGB1WnQ",
+   "videoUrl": "https://www.youtube.com/watch?v=e9IjCGB1WnQ",
+   "duration": 1231,
+   "views": 655277,
+   "publishedAt": "20240921",
+   "steps": 13,
+   "images": 11,
+   "cover": "data/yt-digest/2026-11-29-engineer-explains-how-to-decid/img/01-red-suv-rocks.jpg",
    "digestAt": "2026-11-29"
   },
   {
