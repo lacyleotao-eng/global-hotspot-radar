@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T11:48:56",
- "total": 24,
+ "updatedAt": "2026-11-29T12:55:03",
+ "total": 26,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -22,6 +22,26 @@
    "steps": 13,
    "images": 10,
    "cover": "data/yt-digest/2026-11-29-汽车点不着火-为什么自己诊断维修更靠谱-轻松diy更换汽车起/img/01-white-z4-side.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-which-camera-should-i-buy-in-2",
+   "url": "data/yt-digest/2026-11-29-which-camera-should-i-buy-in-2/article.html",
+   "title": "按3类用途选相机：2026年别再只堆参数",
+   "dek": "按便携、生产力、创作三类用途拆开相机选购决策、品牌生态与胶片数码取舍。",
+   "category": "数码测评 / 选购",
+   "categoryKey": "gadget",
+   "place": "相机选购 · 三类用途",
+   "source": "youtube",
+   "channel": "Links TV",
+   "videoId": "ZIsi1bjnb10",
+   "videoUrl": "https://www.youtube.com/watch?v=ZIsi1bjnb10",
+   "duration": 1826,
+   "views": 513914,
+   "publishedAt": "20260610",
+   "steps": 10,
+   "images": 11,
+   "cover": "data/yt-digest/2026-11-29-which-camera-should-i-buy-in-2/img/01-ricoh-gr4-on-table.jpg",
    "digestAt": "2026-11-29"
   },
   {
@@ -82,6 +102,26 @@
    "steps": 9,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-four-quick-and-easy-home-style/img/01-braised-tofu-finished.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-food-beptbm6t",
+   "url": "data/yt-digest/2026-11-29-food-beptbm6t/article.html",
+   "title": "照着做4道家常快手菜：3个数字别记错",
+   "dek": "按字幕拆开西红柿炒鸡蛋、麻婆豆腐、烧茄子、青椒酿肉的火候、微波时间和调味顺序。",
+   "category": "美食探店 / 做饭",
+   "categoryKey": "food",
+   "place": "家常菜 · 四道快手菜",
+   "source": "youtube",
+   "channel": "老佳和老萌",
+   "videoId": "BepTbm6thzE",
+   "videoUrl": "https://www.youtube.com/watch?v=BepTbm6thzE",
+   "duration": 643,
+   "views": 10991,
+   "publishedAt": "20211004",
+   "steps": 10,
+   "images": 10,
+   "cover": "data/yt-digest/2026-11-29-food-beptbm6t/img/01-tomato-paste-wok.jpg",
    "digestAt": "2026-11-29"
   },
   {
