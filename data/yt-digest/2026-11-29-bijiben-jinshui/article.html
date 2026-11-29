@@ -183,8 +183,8 @@
 <p>诊断从最基础的一步开始：接上电源，看电流。结果只有 5V，换另一个接口，读数一模一样，「就是不升压」<span class="ts">00:03:18</span>。师傅给的解释是，不升压牵扯的东西特别多——接口芯片、升压芯片，任何一个有问题都会导致不升压<span class="ts">00:03:26</span>。</p>
 
 <figure>
-  <img src="img/04-board-tool.jpg" alt="主板上方一只金属热风枪嘴正对着一颗芯片，周围是贴片元件" loading="lazy">
-  <figcaption><b>换芯片的现场。</b>这一段的动作是「吹下来、换上去、再测」——视频里光这一颗芯片就反复换过，中间还烧过一次来判断好坏。<span class="ts">视频截帧 00:05:03</span></figcaption>
+  <img src="img/04-board-tool.jpg" alt="主板一角，一支金属工具正对着板上的一颗芯片，周围是贴片元件" loading="lazy">
+  <figcaption><b>换件的现场。</b>这一段的动作是「拆下来、换上去、再测」，视频里这颗芯片反复换过，中间还直接加电压「烧」过一回来判断好坏。<span class="ts">视频截帧 00:05:03</span></figcaption>
 </figure>
 
 <p>后面的过程按视频顺序是：先测三路电压（3.3V、1.8V、1.1V）<span class="ts">00:04:03</span>，发现 3.3V 那一路短路<span class="ts">00:05:23</span>；换完升压芯片，3.3V 出来了，但整机还是不升压<span class="ts">00:06:04</span>；接着查到 EC（视频里也管它叫 IO）反面有进水，把 EC 也处理了<span class="ts">00:06:22</span>；三次通电之后电流到 0.5–0.6A，算是上电了<span class="ts">00:06:56</span>。</p>
