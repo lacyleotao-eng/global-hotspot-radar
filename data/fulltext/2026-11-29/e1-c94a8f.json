@@ -1,0 +1,15 @@
+{
+ "slug": "e1-c94a8f",
+ "url": "https://neuralnetworksanddeeplearning.com/",
+ "ok": true,
+ "source": "WebFetch",
+ "cjk": 0,
+ "words": 160,
+ "paras": 6,
+ "subheads": 2,
+ "images": 0,
+ "mdChars": 1600,
+ "title": "Neural Networks and Deep Learning — 作者声明",
+ "note": "ego 抓 HN 讨论页失败（英文词 13），改用 WebFetch 抓作者一手主页与 HN 讨论页，正文见 .md",
+ "fetchedAt": "2026-11-29T05:48:00+08:00"
+}

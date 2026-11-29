@@ -1,189 +1,71 @@
 {
-  "updatedAt": "2026-11-27T20:49:47.626Z",
+  "updatedAt": "2026-11-28T20:49:06.965Z",
   "items": {
-    "90": [
+    "e1-c94a8f": [],
+    "e2-185a1e": [
       {
-        "file": "assets/source/90/raw-1.webp",
-        "bytes": 47252,
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268886_Keychron_G6_HE_gaming_mouse_ADiBenedetto_0008.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions"
-      }
-    ],
-    "nvidia-seasia-pause": [
-      {
-        "file": "assets/source/nvidia-seasia-pause/raw-1.jpeg",
-        "bytes": 108494,
-        "url": "https://images.wsj.net/im-68022991?width=700&size=1.501&pixel_ratio=3",
-        "w": 700,
-        "h": 466,
-        "alt": "Nvidia CEO Jensen Huang holds up a small GPU chip during a keynote address.",
+        "file": "assets/source/e2-185a1e/raw-1.png",
+        "bytes": 356954,
+        "url": "https://www.infohawk.com/_app/immutable/assets/hero.Bde-_Sb9.png",
+        "w": 1792,
+        "h": 710,
+        "alt": "Illustration: a Black Friday checkout order summary with a Place order button, and a dotted line from the button to a re",
         "from": "img",
-        "page": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
+        "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       },
       {
-        "file": "assets/source/nvidia-seasia-pause/raw-2.jpeg",
-        "bytes": 35812,
-        "url": "https://images.wsj.net/im-68022991/social",
+        "file": "assets/source/e2-185a1e/raw-2.png",
+        "bytes": 166832,
+        "url": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
-      },
+        "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+      }
+    ],
+    "openai-apple": [
       {
-        "file": "assets/source/nvidia-seasia-pause/raw-3.webp",
-        "bytes": 74762,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg",
-        "w": 1024,
-        "h": 683,
-        "alt": "",
+        "file": "assets/source/openai-apple/raw-1.webp",
+        "bytes": 55750,
+        "url": "https://ichef.bbci.co.uk/news/1536/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg.webp",
+        "w": 729,
+        "h": 410,
+        "alt": "Reuters A composite image showing the OpenAI logo - which spells out the name is black letters on a white background - n",
         "from": "img",
-        "page": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
       },
       {
-        "file": "assets/source/nvidia-seasia-pause/raw-4.webp",
-        "bytes": 79136,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
+        "file": "assets/source/openai-apple/raw-2.jpeg",
+        "bytes": 62218,
+        "url": "https://ichef.bbci.co.uk/news/1024/branded_news/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
       }
     ],
-    "e2-fa901a": [
+    "e4-88e326": [
       {
-        "file": "assets/source/e2-fa901a/raw-1.jpeg",
-        "bytes": 27662,
-        "url": "http://mmecoa.qpic.cn/mmecoa_jpg/Iticnl7d76lE6VEKvSN4NhNicJM4t0PuN9B4Kx9fAP5HdH1GErhnvTGAHJwB9AtdmiaxsIyeOv3x3OZNXHe4b85AxUvJvAkCTOlpOuza1ZkAHI/0?wx_fmt=jpeg",
+        "file": "assets/source/e4-88e326/raw-1.png",
+        "bytes": 180974,
+        "url": "https://hotflashnews.com/og-image.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "http://mp.weixin.qq.com/s?__biz=Mzk0MjQxMDY1Mg==&mid=2247506152&idx=1&sn=75dc0568e25dabef1fe5d0d868e6519c&chksm=c395e8e2334aec1245d5455d3918cb310753024defa57573bd7323305dd15770ace7696b6a4a#rd"
+        "page": "https://www.hotflashnews.com/trends"
       }
     ],
-    "1password-security-incident": [
-      {
-        "file": "assets/source/1password-security-incident/raw-1.webp",
-        "bytes": 28358,
-        "url": "https://images.ctfassets.net/3091ajzcmzlr/3yu0DTU3edoU7HK8MxkW54/c5e7801fb8c0d7d52295da96af7e8013/business_2x.webp",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://1password.com/blog/update-on-nov-2026-security-incident"
-      }
-    ],
-    "hdd-price-hike": [
-      {
-        "file": "assets/source/hdd-price-hike/raw-1.webp",
-        "bytes": 297148,
-        "url": "https://pub-430e0c9ecb66464fa6999cd23a749d13.r2.dev/content/images/2026/11/black-friday-hard-drive-prices-are-messed-up/row-of-easystore-drives-on-a-cluttered-workbench.webp",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/"
-      }
-    ],
-    "iphone": [
-      {
-        "file": "assets/source/iphone/raw-1.jpeg",
-        "bytes": 77554,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
-      }
-    ],
-    "gta-vi-anthropic": [
-      {
-        "file": "assets/source/gta-vi-anthropic/raw-1.jpeg",
-        "bytes": 124074,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?resize=1200,675",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-      }
-    ],
-    "android-create-my-widget": [
-      {
-        "file": "assets/source/android-create-my-widget/raw-1.webp",
-        "bytes": 34808,
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-      }
-    ],
-    "u17-8-0-21": [
-      {
-        "file": "assets/source/u17-8-0-21/raw-1.jpeg",
-        "bytes": 40609,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Mbia2x47rZMz7Nw6IexYUicfA93FYFfIUOXYVBzRxsP8B0x6q73BYENh7CfWiacOXPlribRnebet5q1zjaayqQ84ibFANw5s9DtK8bLGsRPpTKCY/0?wx_fmt=jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "http://mp.weixin.qq.com/s?__biz=MzY4NDQyNDU5NQ==&mid=2247492555&idx=1&sn=0b9ab34e2d96e05e30de97d9fb1ae6be&chksm=f27bb5d3ddf4a7b5322eecb088906497ca2309a9bd3f166816b3a6861651116bc8d53be494e2#rd"
-      }
-    ],
-    "indium-phosphide-squeeze": [
-      {
-        "file": "assets/source/indium-phosphide-squeeze/raw-1.jpeg",
-        "bytes": 312707,
-        "url": "https://cdn.mos.cms.futurecdn.net/QHDLcWSaWAmDdMePxyymwb-2560-80.jpg",
-        "w": 800,
-        "h": 450,
-        "alt": "Telecommunications using Fiber Optics handling multiple data",
-        "from": "img",
-        "page": "https://tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure"
-      },
-      {
-        "file": "assets/source/indium-phosphide-squeeze/raw-2.jpeg",
-        "bytes": 257810,
-        "url": "https://cdn.mos.cms.futurecdn.net/H9c8yy2A5KxKsr5o3HGqr4-1920-80.jpg",
-        "w": 800,
-        "h": 450,
-        "alt": "Quantum-X InfiniBand Photonics Switch",
-        "from": "img",
-        "page": "https://tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure"
-      },
-      {
-        "file": "assets/source/indium-phosphide-squeeze/raw-3.jpeg",
-        "bytes": 391666,
-        "url": "https://cdn.mos.cms.futurecdn.net/veeGtgCPJNgJzwffWHN9h5-2560-80.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure"
-      },
-      {
-        "file": "assets/source/indium-phosphide-squeeze/raw-4.jpeg",
-        "bytes": 129965,
-        "url": "https://cdn.mos.cms.futurecdn.net/veeGtgCPJNgJzwffWHN9h5-1200-80.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure"
-      }
-    ],
-    "e11-dc4504": [],
+    "e5-8edfdf": [],
+    "ai-ceo": [],
+    "5-gguf": [],
+    "keychron-g6-he": [],
+    "kindle": [],
+    "linux-3-6mb-wasm": [],
     "tv-boot-ad-ban": [],
-    "x-parental-controls": [],
-    "robot-startup-shutdowns": []
+    "supermarket-down-jacket": [],
+    "android-create-widget": []
   }
 }

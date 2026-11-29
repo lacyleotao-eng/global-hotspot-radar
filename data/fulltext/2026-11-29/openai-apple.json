@@ -1,0 +1,15 @@
+{
+ "slug": "openai-apple",
+ "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 581,
+ "paras": 78,
+ "subheads": 0,
+ "images": 1,
+ "mdChars": 3825,
+ "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-11-28T21:46:52.650Z"
+}

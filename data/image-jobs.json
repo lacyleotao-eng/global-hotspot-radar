@@ -1,93 +1,91 @@
 {
   "results": [
     {
-      "name": "u17-8-0-21",
-      "prompt": "体育纪实摄影：傍晚足球场上一名穿红色球衣的少年球员背对镜头奔跑庆祝，背景是模糊的看台与泛光灯，气氛热烈 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "name": "e1-c94a8f",
+      "prompt": "概念摄影：空荡的图书馆书架上留出一本书的空隙，一束冷光落在空位上，周围书脊全部虚化不可读，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/u17-8-0-21-db-1.jpeg",
-        "assets/images/u17-8-0-21-db-2.jpeg",
-        "assets/images/u17-8-0-21-db-3.jpeg"
+        "assets/images/e1-c94a8f-db-3.jpeg",
+        "assets/images/e1-c94a8f-db-4.jpeg",
+        "assets/images/e1-c94a8f-db-5.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/8a7bf0874868426ba34a043a7e722ee0.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSmVFTm1FMDVKdmI=.png?lk3s=8e244e95&rcl=20261128082439373CAC4C9B4EC84402A3&rrcfp=d623987c&x-expires=2112049479&x-signature=fFh2PNsYx3p0ynJQnvnVpJuU79E%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/1ebc5825ce1e4bd7889226d34da2653b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSmVFTm1FMDVKdmI=.png?lk3s=8e244e95&rcl=20261128082439373CAC4C9B4EC84402A3&rrcfp=d623987c&x-expires=2112049479&x-signature=jSYk5gECSVLG8gcv8XjWYjov2Fo%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/939f8293015547169a32d314f0b7c9bd.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSmVFTm1FMDVKdmI=.png?lk3s=8e244e95&rcl=20261128082439373CAC4C9B4EC84402A3&rrcfp=d623987c&x-expires=2112049479&x-signature=fOn3IDXm9g3lCtW46nvowFAL5xc%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/93e264392a4849a2bdbdecf01cfc9715.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRUR2aVQ0bWhvYTc=.png?lk3s=8e244e95&rcl=2026112908300104C200E98916F79D2A0C&rrcfp=d623987c&x-expires=2112136201&x-signature=4jTq%2BMNu99tgKjIW7M6MDg%2FL9KE%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a915997f21684ab58f7dc8569ec0aacd.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRUR2aVQ0bWhvYTc=.png?lk3s=8e244e95&rcl=2026112908300104C200E98916F79D2A0C&rrcfp=d623987c&x-expires=2112136201&x-signature=wfxrUJD%2BxHUaWkpi8328MLjzlDg%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/d51f3116bcca41e1a7e36fb212bf496b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRUR2aVQ0bWhvYTc=.png?lk3s=8e244e95&rcl=2026112908300104C200E98916F79D2A0C&rrcfp=d623987c&x-expires=2112136201&x-signature=uuVyVv%2BHGRz%2B5gvZUoGPBHYQg5Q%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        4126960,
-        3605710,
-        4330623
+        2063921,
+        2174785,
+        1795811
       ]
     },
     {
-      "name": "nvidia-seasia-pause",
-      "prompt": "科技纪实摄影：一排黑色服务器机柜在数据中心走廊里整齐排列，指示灯微亮，空无一人，冷蓝色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "name": "e5-8edfdf",
+      "prompt": "纪实摄影：银行大厅里一排等候座椅，清晨阳光透过玻璃落在地面，没有人物，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/nvidia-seasia-pause-db-1.jpeg",
-        "assets/images/nvidia-seasia-pause-db-2.jpeg",
-        "assets/images/nvidia-seasia-pause-db-3.jpeg"
+        "assets/images/e5-8edfdf-db-4.jpeg",
+        "assets/images/e5-8edfdf-db-5.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/fc78dd5f1ccc498f8dd998b1288eb7d4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOHpQME95S09qYmI=.png?lk3s=8e244e95&rcl=202611280825126E293063A489342501D8&rrcfp=d623987c&x-expires=2112049512&x-signature=BGmoWWRimdMRIMJ4Xkr742X8Z1Y%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b394e1e0cd6a4f47a99f3b9def0f6c2f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOHpQME95S09qYmI=.png?lk3s=8e244e95&rcl=202611280825126E293063A489342501D8&rrcfp=d623987c&x-expires=2112049512&x-signature=uTt4Cx71tcBpqpepx7WmFqDlzdA%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4eb0008f4c4349b0a0427bc3c2689383.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOHpQME95S09qYmI=.png?lk3s=8e244e95&rcl=202611280825126E293063A489342501D8&rrcfp=d623987c&x-expires=2112049512&x-signature=6gVxKmGyRtsDmLNm83GZ7EI9hUQ%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/23dfe6823dbd4471b74f9f1aaaee8b95.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNW1PZGd6REFGUUk=.png?lk3s=8e244e95&rcl=202611290830254A05FACC5A95FD78F5BA&rrcfp=d623987c&x-expires=2112136225&x-signature=NKy9f0%2FVqm81CCIXuGTUxf87ajo%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6f480d796f394bffbc91b96015f41da1.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNW1PZGd6REFGUUk=.png?lk3s=8e244e95&rcl=202611290830254A05FACC5A95FD78F5BA&rrcfp=d623987c&x-expires=2112136225&x-signature=E1%2BwUOxhHKIGk6oyEHolWihag8A%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        4028717,
-        3233433,
-        3686185
+        3453421,
+        3123085
       ]
     },
     {
-      "name": "indium-phosphide-squeeze",
-      "prompt": "微距摄影：一小片深色磷化铟晶圆在洁净室灯光下反射金属光泽，背景是模糊的实验室设备，冷色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
-    },
-    {
-      "name": "e11-dc4504",
-      "prompt": "纪实摄影：冬季商场服装区挂满深蓝色与米色羽绒服的展示架，没有顾客，柔和室内灯光 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "name": "ai-ceo",
+      "prompt": "工业纪实摄影：一条自动化装配线正在运转，金属零件整齐排列在传送带上，车间冷光，无人物，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/e11-dc4504-db-1.jpeg"
+        "assets/images/ai-ceo-db-4.jpeg",
+        "assets/images/ai-ceo-db-5.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/8a7bf0874868426ba34a043a7e722ee0.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSmVFTm1FMDVKdmI=.png?lk3s=8e244e95&rcl=20261128082439373CAC4C9B4EC84402A3&rrcfp=d623987c&x-expires=2112049479&x-signature=fFh2PNsYx3p0ynJQnvnVpJuU79E%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a5ed585912094cc6b1215888ed26e68f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSXpINGdraXZzdjA=.png?lk3s=8e244e95&rcl=20261129083051314D2519CED5E59B7D2D&rrcfp=d623987c&x-expires=2112136251&x-signature=AT6Wp8hsxg09ur%2BtWTt8ajqev%2FE%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4764c40dd2824690afdb4e9d56f283cc.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSXpINGdraXZzdjA=.png?lk3s=8e244e95&rcl=20261129083051314D2519CED5E59B7D2D&rrcfp=d623987c&x-expires=2112136251&x-signature=kInd6fwP2pQ8Xcb9Ox2AJH87EVQ%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        4126960
+        4670086,
+        4385468
       ]
     },
     {
-      "name": "tv-boot-ad-ban",
-      "prompt": "纪实摄影：客厅里一台黑屏平板电视放在浅色电视柜上，遥控器摆在旁边，清晨自然光，画面简洁 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
+      "name": "e2-185a1e",
+      "prompt": "概念摄影：一只手握着银行卡停在手机屏幕前，屏幕发出冷蓝光且内容虚化，背景暗色，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/e2-185a1e-db-4.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/526cbacd47eb4edfbeab794696a85936.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExTFIwdmZsUVVNTUk=.png?lk3s=8e244e95&rcl=20261129083123F7057572121F243322C7&rrcfp=d623987c&x-expires=2112136283&x-signature=Yu7Nhk%2B7vDwumHtVPgyedJ%2Bc6Qo%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2158790
+      ]
     },
     {
-      "name": "x-parental-controls",
-      "prompt": "科技摄影：一部手机竖立在桌面，屏幕显示模糊的蓝绿色抽象界面，旁边放着一台平板电脑，柔和自然光 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
-    },
-    {
-      "name": "robot-startup-shutdowns",
-      "prompt": "纪实摄影：空置的现代创业办公室，桌上留下一只马克杯和几张空白纸，窗外是模糊城市天际线，冷色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
+      "name": "openai-apple",
+      "prompt": "概念摄影：一张空着的会议长桌，两侧各放一台合上的笔记本电脑，冷色调自然光，无人，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/openai-apple-db-5.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/761d602bbc5746a7a04a062400f0930a.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNU9OZU5rbDIxM08=.png?lk3s=8e244e95&rcl=20261129083146687212A4028087338FEE&rrcfp=d623987c&x-expires=2112136306&x-signature=AEvzlifYDoJnKsL9%2FUoHvYfv1s8%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        1858508
+      ]
     }
   ]
 }

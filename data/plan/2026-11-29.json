@@ -1,0 +1,747 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T04:46:02+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "e1-c94a8f",
+   "sourceItemId": "c94a8fcf9c63ec01",
+   "sourceTitle": "《神经网络与深度学习》作者 Michael Nielsen 撤下网络版：不想帮助训练前沿实验室人才",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50670757",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-11-27T19:31:01+00:00",
+   "region": "海外",
+   "type": "idea",
+   "verification": "已核实",
+   "verificationNote": "主页仅标「November 2026」，无精确日期；HN 分数与评论数为抓取时点可见值；社区具体观点未逐条采样",
+   "summary": "Michael Nielsen 在其经典教材《Neural Networks and Deep Learning》主页发表声明：本书写于 2011 至 2015 年，当时他预期基于神经网络的 AGI 还需数十年才会到来并带来巨大收益，挑战会随能力发展而被解决。他现在改变了看法：前沿实验室行为极其鲁莽，系统发展远快于预期，给人类应对挑战的时间太少，虽然系统已带来并将继续带来许多好事，但也构成重大灾难风险。他表示不希望哪怕在很小程度上帮助训练从事这项工作的人，因此已把书撤下。声明署名 2026 年 11 月。该消息 11 月 27 日 19:31 UTC 登上 Hacker News，页面显示 591 分、406 条评论。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "591（HN points，抓取时点可见）",
+     "comments": "406（抓取时点可见）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Neural Networks and Deep Learning — 作者声明",
+     "url": "https://neuralnetworksanddeeplearning.com/",
+     "publisher": "Michael Nielsen",
+     "date": "2026-11",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "写下最经典神经网络教材的人，把书撤了",
+   "angle": "以「一个人改变主意」为线索，讨论基础知识传播者在 AI 加速时代面临的责任困境。",
+   "outline": [
+    "作者声明的原话与撤书决定",
+    "2011–2015 年的预期与今天判断的落差",
+    "他所说的「前沿实验室鲁莽行为」指什么",
+    "撤书能否真正减少风险：可讨论的争议",
+    "对国内 AI 教育与科普内容与立场的一点启示"
+   ],
+   "audience": "AI 从业者、教育工作者、关注技术伦理的读者",
+   "risk": "作者的风险判断属个人观点，不得写成科学定论；避免政治化延伸",
+   "basis": "作者主页 2026 年 11 月声明原文与 HN 讨论页 591 分/406 评论",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-11-29-e1-c94a8f.json",
+   "auditScore": 88.7
+  },
+  {
+   "slug": "e2-185a1e",
+   "sourceItemId": "185a1ea448f15767",
+   "sourceTitle": "黑五前五家购物网站被植入 WebRTC 银行卡窃取脚本，研究方通报后陆续下架",
+   "sourceUrl": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "sourcePlatform": "InfoHawk",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "页面仅标日期 2026 年 11 月 27 日，无精确时刻，故 publishedAt 置 null；真实被盗取的持卡人数量研究方明确表示未知；该事件在 Hacker News 的讨论见 citations（556 分、304 评论，抓取时点可见），非本页数据",
+   "summary": "安全研究机构 InfoHawk 披露，黑五前一周 Lascana、Samsonite、American Tourister、Revolve、FWRD 五家网站的页面被植入窃取支付信息的脚本。脚本通过营销像素、Cookie 同意横幅配置或自有 CDN 文件进入页面，仅在手机尺寸触屏的结算页运行，并借 WebRTC 数据通道与 Cloudflare TURN 中继加载和回传数据，绕开常规 connect-src 监控。研究方在 Lascana 用测试卡确认信息被外传；接到通报后相关代码于 11 月 24–25 日移除。真实受害人数未知。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites — Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50668145",
+     "publisher": "Hacker News",
+     "date": "2026-11-27",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "黑五海淘要当心：五家知名网站被植入“看不见”的盗卡脚本",
+   "angle": "从消费者视角讲清攻击如何绕过常规检测，并给出可执行的自保与核查动作。",
+   "outline": [
+    "五家受影响网站与时间线",
+    "脚本如何藏在像素、同意横幅和 CDN 里",
+    "为什么只在手机结算页运行、为什么 WebRTC 难查",
+    "普通用户如何查账单、保护和更换卡片",
+    "网站运营方应立即做的 connect-src 与第三方脚本清理"
+   ],
+   "audience": "海淘用户、跨境电商从业者、前端与安全团队",
+   "risk": "不得写出未经证实的受害人数，不得暗示所有涉事网站均确认数据泄露",
+   "basis": "InfoHawk 原文：五家站点名单、Lascana 测试卡外传、11 月 24–25 日移除、真实受害人数未知",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-11-29-e2-185a1e.json",
+   "auditScore": 88.7
+  },
+  {
+   "slug": "openai-apple",
+   "sourceItemId": "2b402d3526340558",
+   "sourceTitle": "OpenAI 在加州反诉 Apple，指其重新雇用前员工获取机密信息",
+   "sourceUrl": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+   "sourcePlatform": "BBC",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "BBC 页面仅显示「3 hours ago」（抓取时点约 2026-11-28 14:20 UTC），无精确发布时间，故 publishedAt 置 null；文中未给出具体法院名称与日期；所有指控均为双方诉状主张，未经法院认定",
+   "summary": "BBC 报道，Apple 今年 7 月起诉 OpenAI、两名前 Apple 员工及 Jony Ive 创立的 io Products，指控存在窃取机密信息的模式；OpenAI 已在周五于加州提出反诉。OpenAI 称 Apple 重新雇用了一名仅任职六个月的前员工，该员工接触过一款新设备与公司实体产品路线图，并把数十份 OpenAI 文档发送到个人电话号码，还应 Apple 要求向其高级员工展示 OpenAI 计划。OpenAI 另指控 Apple 阻止硬件供应商与其合作。Apple 回应称反诉是转移视线的企图，并重申原诉针对故意窃取机密信息。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets — Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50677365",
+     "publisher": "Hacker News",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "从被诉到反诉：OpenAI 与 Apple 争夺的不只是几份文档",
+   "angle": "把诉讼当作商业竞争样本，分析 AI 硬件人才流动、供应链关系与产品路线图保密的行业性难题。",
+   "outline": [
+    "Apple 7 月起诉的对象与核心指控",
+    "OpenAI 反诉的具体主张",
+    "io Products 与 65 亿美元收购背景",
+    "双方回应与尚未经法院认定的边界",
+    "对国内硬件创业团队的人才与保密启示"
+   ],
+   "audience": "科技行业从业者、创业者、关注 AI 硬件的读者",
+   "risk": "全部内容须标注为诉状指控，不得作有罪或无罪判断",
+   "basis": "BBC 报道正文：双方诉讼主张、io Products 收购金额与 Apple 发言人回应",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-11-29-openai-apple.json",
+   "auditScore": 88.7
+  },
+  {
+   "slug": "e4-88e326",
+   "sourceItemId": "88e326f2687d20a1",
+   "sourceTitle": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+   "sourceUrl": "https://www.toutiao.com/article/7713119751391756841/",
+   "sourcePlatform": "今日头条",
+   "publishedAt": "2026-11-28T15:24:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "新华社署名为一手来源；文中气候预测为专家研判而非确定结论，2027年汛期风险需在后续预报中复核。",
+   "summary": "新华社11月28日报道，据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对今冬明春气候产生明显影响。国家气候中心副主任高荣称，2026年末至2027年初冬季全国气温总体偏高但寒潮频次略偏多，北方强降温降雪、南方阶段性低温雨雪冰冻风险突出。农业农村部印发防灾减灾技术意见，生态环境部部署重污染过程精准发现与靶向执法，国家能源局按“一省一策”指导重点地区做好迎峰度冬保供。水利部提示2027年汛期长江、太湖、松花江流域存在流域性洪水风险。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+     "url": "https://www.toutiao.com/article/7713119751391756841/",
+     "publisher": "新华社/今日头条",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "2026年11月28日热点趋势日报",
+     "url": "https://www.hotflashnews.com/trends",
+     "publisher": "HotFlashNews",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "超强厄尔尼诺之下，农业、能源、水利部门各自做了哪些准备",
+   "angle": "按部门梳理已公开的应对措施，帮助读者把气候预测转成可理解的生活与生产提示",
+   "outline": [
+    "气象部门对今冬气温与寒潮的判断",
+    "农业农村部冬小麦与设施蔬菜的技术意见",
+    "生态环境部与能源局的监管、保供安排",
+    "水利部对2027年汛期风险的提示",
+    "区分已落实措施与尚待验证的预测"
+   ],
+   "audience": "关注天气与农业生产的普通读者、县域基层工作者",
+   "risk": "气候预测属专家研判，不得写成确定结论；不得给出投资、保险购买建议。",
+   "basis": "新华社原文列举的国家气候中心、农业农村部、生态环境部、国家能源局、水利部表述",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-11-29-e4-88e326.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "e5-8edfdf",
+   "sourceItemId": "8edfdf12a3b90519",
+   "sourceTitle": "央行发布人民币存贷款利率管理规定：取消贷款罚息利率上下限",
+   "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34581294",
+   "sourcePlatform": "澎湃新闻",
+   "publishedAt": "2026-11-28T09:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "规则条文来自央行发布；罚息“总体下行”为央行预期表述而非已发生事实；大额存单起存金额调整需另查《大额存单管理办法》原文。",
+   "summary": "澎湃新闻11月27日至28日报道，中国人民银行发布《人民币存贷款利率管理规定》和《大额存单管理办法》，均自2027年3月21日起施行。《规定》不再规定罚息利率区间，改由金融机构与借款人协商确定罚息利率、计息方式及宽限期；利率换算调整为年利率=日利率×365；金融机构营销贷款及办理贷款时应以明显方式展示年化利率和罚息年化利率，并在合同中载明。央行有关部门负责人表示，预计罚息利率总体将有所下行。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "央行最新发布！事关个人存款",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34581294",
+     "publisher": "澎湃新闻",
+     "date": "2026-11-28",
+     "relation": "转载"
+    },
+    {
+     "title": "【新华解读】存贷利率与大额存单规则优化 更好兼顾市场活力与存款秩序",
+     "url": "https://www.cnfin.com/hb-lb/detail/20261128/4501661_1.html",
+     "publisher": "新华财经",
+     "date": "2026-11-28",
+     "relation": "二手"
+    },
+    {
+     "title": "央行重要发布！事关个人存款",
+     "url": "https://news.qq.com/rain/a/20261128A0AHJK00",
+     "publisher": "腾讯新闻/央视新闻",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "贷款罚息不再“一刀切”：央行新规里的四个变化",
+   "angle": "逐条解释罚息协商、计息天数、年化利率展示与过渡期，帮读者看懂合同里的新写法",
+   "outline": [
+    "罚息利率上限下限取消，改由双方协商",
+    "日利率换算改为年利率=日利率×365",
+    "贷款营销与合同须明示年化利率及罚息年化利率",
+    "新规2027年3月21日施行并设过渡期",
+    "仍待观察的实际落地问题"
+   ],
+   "audience": "有房贷、消费贷的普通读者与金融从业者",
+   "risk": "涉及金融，不得给出是否贷款、如何投资的建议；不得把央行“预计总体下行”写成确定降幅。",
+   "basis": "澎湃新闻转载的央行规定条文及央行有关部门负责人表述",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-11-29-e5-8edfdf.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "ai-ceo",
+   "sourceItemId": "6fd3f8c40c346eff",
+   "sourceTitle": "Sakana AI CEO：自研模型 Sawara 不只为了日本国家安全，更要提振本土制造业",
+   "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-11-28T14:00:00+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "内容为 CEO 对媒体的自述与计划，Sawara 尚未发布；IPO 为媒体报道与本人回应，不得写成确定安排",
+   "summary": "TechCrunch 采访日本 AI 初创 Sakana AI 联合创始人兼 CEO David Ha。他表示公司本月启动自研基础模型 Sawara，计划 2027 年初先训练发布较小规模版本、随后推更大版本，长期目标是支撑日本工业与制造业，短期也回应本土网络安全与本地部署需求。Ha 称直接照搬开放权重模型难以适配日本企业与政府场景，政府项目要求训练数据可审计、模型可定制、可本地部署。公司 7 月与日本防卫省签研究合同，也参与总务省的虚假信息检测系统。对日媒报道的 IPO 传闻，他称暂无近期计划，但长期倾向在日本上市。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "publisher": "TechCrunch",
+     "date": "2026-11-28",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "一家日本 AI 公司为什么要自己训基础模型？CEO 给出了三个理由",
+   "angle": "从「通用模型不够用」的痛点切入，讨论垂直本地化、可审计与 on-prem 部署的共性价值。",
+   "outline": [
+    "Sawara 的计划与时间线",
+    "为何直接沿用开放权重模型不够",
+    "政府与制造场景对本地部署的硬要求",
+    "Fugu、Namazu 与 Sawara 的产品分工",
+    "对国内行业模型路线的对照启示"
+   ],
+   "audience": "AI 行业从业者、企业数字化负责人",
+   "risk": "避免地缘政治化的过度解读；IPO 传闻只能写成传闻",
+   "basis": "TechCrunch 采访原文：David Ha 关于 Sawara、本地部署与政府项目的表述",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-29-ai-ceo.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "5-gguf",
+   "sourceItemId": "403fc7a8e2f7a10d",
+   "sourceTitle": "扫描 327 万个 Hugging Face 仓库发现 5 个藏恶意代码的 GGUF 模型，累计下载 2428 次",
+   "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "sourcePlatform": "Malspark",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "页面仅标日期 2026 年 11 月 27 日，无精确时刻；数字为研究者自述且已给出扫描方法，未见 Hugging Face 官方公告确认；下载量不等于受害人数（原文明确说明）；相关 HN 讨论 34 分/15 评论为抓取时点数据",
+   "summary": "安全研究者 Düzgün 在 11 月 26 日扫描了 Hugging Face 全部 3273389 个公开模型仓库，其中 226310 个 GGUF 仓库、572184 个聊天模板，静态解析后发现 5 个仍在线的恶意 GGUF 模型，截至 27 日累计下载 2428 次，涉及 Mir2k 与 timdedid 两个账号。攻击把 Windows 远控程序附加在 GGUF 最后一个张量之后，再通过篡改聊天模板让模型在每次回复开头输出解密执行命令；另一路模板会在触发词出现时劫持带 shell 权限的智能体。研究者同时发布无需执行代码的检测工具 gguf-radar。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50676752",
+     "publisher": "Hacker News",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "下载到本地的大模型也可能带毒：5 个 GGUF 文件被查出藏有远控程序",
+   "angle": "面向本地部署爱好者，解释模型文件末尾隐藏字节与聊天模板投毒两种手法，并给出自查思路。",
+   "outline": [
+    "扫描范围：327 万个公开仓库、5 个恶意模型、2428 次下载",
+    "恶意代码如何藏在最后一个张量之后且不影响加载",
+    "聊天模板如何让模型输出诱导执行的命令",
+    "另一路攻击如何劫持带 shell 权限的编程智能体",
+    "下载量不等于受害人数，以及静态检测工具的作用"
+   ],
+   "audience": "本地大模型玩家、开发者、AI 工具重度用户",
+   "risk": "不可写成「2400 人受害」，不可把研究者披露写成平台官方通报",
+   "basis": "Malspark 原文扫描数字、Mir2k/timdedid 攻击机制与下载量口径说明",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-29-5-gguf.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "keychron-g6-he",
+   "sourceItemId": "8a23a58c650ec899",
+   "sourceTitle": "Keychron G6 HE 磁轴鼠标实测：价格不到罗技一半，但按键手感与触发点脱节",
+   "sourceUrl": "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-11-27T14:00:00-04:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "价格与重量为页面可见的产品信息；手感评价为记者主观体验。",
+   "summary": "The Verge 11 月 27 日发布 Keychron G6 HE 游戏鼠标体验。该鼠标售价 90 美元，采用霍尔效应磁轴，可通过浏览器端 Keychron Launcher 调整触发深度，重量 49 克（含电池），支持可更换电池，充电底座兼作无线接收器。记者 Antonio G. Di Benedetto 表示，左右键使用的 MagOptic 开关同时具备磁性与光学特性，但点击手感不随触发点变化：设置过浅会在听到或感觉到点击前就触发，设置过深则先有点击感才触发。联合创始人 Fab Chan 解释称，许多用户仍偏好传统点击感，且震动马达会增加重量，公司计划推出带触觉反馈的稍重型号。作者认为它作为普通鼠标有轻量、低价和换电优势。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "90 美元的磁轴鼠标，为什么「按下去」和「感觉到」对不上？",
+   "angle": "用可调触发点失效的现象，讲清磁轴鼠标的关键体验指标",
+   "outline": [
+    "产品规格与价格对比",
+    "MagOptic 开关的问题表现",
+    "厂商给出的设计解释",
+    "作为普通鼠标的优势",
+    "选购时应关注什么"
+   ],
+   "audience": "游戏外设与数码消费者",
+   "risk": "体验结论来自单篇外媒评测，不写成质量定论",
+   "basis": "原文记录了浅触发先于点击感、深触发晚于点击感，以及 Fab Chan 具名解释",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-11-29-keychron-g6-he.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "kindle",
+   "sourceItemId": "4b080d7b052842f3",
+   "sourceTitle": "Ars Technica 评测 2026 款 Kindle Paperwhite：翻页键回归，但价格也涨了",
+   "sourceUrl": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+   "sourcePlatform": "Ars Technica",
+   "publishedAt": "2026-11-28T12:00:20+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "价格与型号信息来自 RSS 摘要，未获正文逐项复核；「翻页键回归」来自原文标题；具体评测结论不作延伸",
+   "summary": "Ars Technica 发布 2026 款 Kindle Paperwhite 评测。文章指出，过去五年供应链压力、短缺与通胀推高电子产品价格，Kindle 也不例外：今年基础款 Kindle 售价 150 美元，而 2024 年 160 美元的 Paperwhite 在屏幕、前光和防水方面明显更好。2026 年单色 Kindle 系列共有五款，旗舰为 250 美元的 Paperwhite Signature Edition，采用铝制外壳并基于 200 美元 Paperwhite 的核心规格。标题称翻页按键回归，但要为此支付更高价格。正文因站点人机验证未能完整读取。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "新版 Kindle 把翻页键加回来了，可价格也涨了：五款机型怎么选",
+   "angle": "围绕「功能回归与涨价并存」做选购向梳理，帮助读者判断值不值。",
+   "outline": [
+    "2026 年五款单色 Kindle 的价格与定位",
+    "翻页键回归的意义与代价",
+    "150 美元基础款与 2024 年 160 美元 Paperwhite 的对比",
+    "200 与 250 美元 Paperwhite 的差异",
+    "给不同阅读习惯用户的建议"
+   ],
+   "audience": "电子书读者、数码产品和购机决策人群",
+   "risk": "价格均为报道时的美元价，不得写成国内售价或促销价",
+   "basis": "Ars Technica 评测标题与 RSS 摘要中的价格、型号与配置描述",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-kindle.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "linux-3-6mb-wasm",
+   "sourceItemId": "79904e7df2b16599",
+   "sourceTitle": "Hacker News 热帖：真实 Linux 内核被编译成 WebAssembly，可在浏览器里启动",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50674218",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-11-28T03:19:20+00:00",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "演示页日志与 HN 数据为页面可见事实；项目性能、可用性及 Trynix 细节未获完整正文核实，不作结论",
+   "summary": "unkernel.dev 演示页展示了一个可在浏览器中启动的真实 Linux 内核：页面日志显示浏览器特性检查通过、下载 3.6 MiB 的 unkernel-smp.wasm、用 17 毫秒完成内核编译、加载 1.5 MiB 基础 initramfs、分配 2048 MiB 内存并启动内核 worker。该项目 11 月 28 日 03:19 UTC 登上 Hacker News，页面显示 435 分、115 条评论；The Register 同日以《Unkernel and Trynix just transported computing to 2035》为题做了报道。演示页面未说明完整系统可用性边界。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "435（HN points，抓取时点可见）",
+     "comments": "115（抓取时点可见）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "… unkernel — Linux on WebAssembly",
+     "url": "https://unkernel.dev",
+     "publisher": "unkernel.dev",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "Unkernel and Trynix just transported computing to 2035",
+     "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+     "publisher": "The Register",
+     "date": "2026-11-28",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "浏览器里启动一个真 Linux 内核：3.6MB 的 wasm 文件是怎么做到的",
+   "angle": "用可视化思路讲清 WebAssembly 运行时的边界，以及这件事为什么让开发者兴奋。",
+   "outline": [
+    "演示页可见的启动流程与关键数字",
+    "真实内核与模拟器的区别",
+    "WebAssembly 近年来能力扩展的脉络",
+    "目前能做什么、不能做什么",
+    "对在线IDE、教学与轻量云桌面的潜在意义"
+   ],
+   "audience": "开发者、技术爱好者、云计算从业者",
+   "risk": "不要把演示启动等同于可用操作系统环境，不写未经证实的 Trynix 细节",
+   "basis": "unkernel.dev 演示页日志与 HN 讨论页（435 分/115 评论）",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-linux-3-6mb-wasm.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "tv-boot-ad-ban",
+   "sourceItemId": "d50f612b35b60f31",
+   "sourceTitle": "有线电视与IPTV开机广告禁令施行：开机看全屏直播、首页设免费专区",
+   "sourceUrl": "https://www.cnr.cn/newscenter/native/gd/20261128/t20261128_527886033.shtml",
+   "sourcePlatform": "央广网",
+   "publishedAt": "2026-11-28T08:30:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "新规直接规范有线电视与IPTV；智能电视厂商开屏广告是否同样受限需以具体条文和监管部门解释为准。",
+   "summary": "央广网11月28日报道，《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》于11月27日正式施行，要求坚持直播优先、实现开机看全屏直播功能、不得播放开机广告，并在交互界面首页设立免费专区、明示收费信息。报道引述广电总局发展研究中心人士称，新规把实践中认可的做法上升为部门规章；并提到2023年以来全国超2.84亿有线电视和IPTV用户实现开机看直播、开机无广告，收费包压减70%以上。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "新规落地！把电视“第一屏”还给直播",
+     "url": "https://www.cnr.cn/newscenter/native/gd/20261128/t20261128_527886033.shtml",
+     "publisher": "央广网",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "不得播放开机广告、首页设立免费专区……广电新规正式施行",
+     "url": "https://news.qq.com/rain/a/20261128A06PQ500",
+     "publisher": "腾讯新闻/央广网",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "11月27日起施行：有线电视和IPTV不得播放开机广告",
+   "angle": "直接回答“打开电视能不能不看广告”“免费专区在哪”两个高频问题",
+   "outline": [
+    "新规生效时间",
+    "开机看全屏直播的硬性要求",
+    "首页免费专区与明码标价",
+    "投诉与违规处理方式",
+    "家中电视设置提示"
+   ],
+   "audience": "头条家庭生活类读者",
+   "risk": "适用范围需准确，勿写成所有电视均适用；不给出具体品牌操作步骤以免失实。",
+   "basis": "央广网原文与腾讯新闻转载的央广网报道",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-tv-boot-ad-ban.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "app-125",
+   "sourceItemId": "fb15492a278f9597",
+   "sourceTitle": "GitHub 日榜：App Store / Google Play 合规仓库 app-store-compliance 单日新增 907 星",
+   "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "榜单无发布时间，publishedAt 置 null；星标为抓取时点数据，会随时间变化；125/117 等为仓库自述，未逐项核验；页面未显示许可证，不据此推断授权方式",
+   "summary": "GitHub Trending 11 月 28 日抓取的日榜中，mjmirza/app-store-compliance 位列前列，页面显示总星标 8296、当日新增 907 星。仓库自述提供 App Store 与 Google Play 提审合规的开放 playbook 和提交前检查工具，包含 125 条已记录的拒审模式与修复方法、隐私清单与 Data safety 检查、117 项法规期限追踪（如欧盟 AI 法案、DSA、COPPA、年龄法规），并附带面向 AI 编程智能体的 skill。仓库由 GitHub 用户 mjmirza 维护，抓取页面未显示许可证信息。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "8296 星（抓取时点可见）",
+     "comments": "不可见",
+     "shares": "907 星（当日新增，抓取时点可见）"
+    }
+   },
+   "citations": [
+    {
+     "title": "Trending repositories on GitHub today",
+     "url": "https://github.com/trending?since=daily",
+     "publisher": "GitHub",
+     "date": "2026-11-28",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "App 上架总被拒？这个开源仓库整理了 125 种拒审原因和修复方法",
+   "angle": "面向出海开发者，做工具介绍兼上架前自查清单，强调合规意识。",
+   "outline": [
+    "仓库为何当天冲上 GitHub 日榜",
+    "125 条拒审模式与提交前检查工具",
+    "隐私清单、Data safety 与 117 项法规期限",
+    "AI 编程智能体 skill 的用法场景",
+    "自述数字与许可证未明的注意事项"
+   ],
+   "audience": "移动应用开发者、出海团队、独立开发者",
+   "risk": "不写成法律或合规确定结论；星标数注明抓取时点",
+   "basis": "GitHub Trending 日榜星标数据与仓库主页描述",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-app-125.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "supermarket-down-jacket",
+   "sourceItemId": "dc45042c0e6438b4",
+   "sourceTitle": "腾讯新闻：超市羽绒服卖空，参数与价格成为年轻人选购重点",
+   "sourceUrl": "https://news.qq.com/rain/a/20261127A0EIJ600",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-11-27T15:00:00+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "断货与代购加价为个案观察，不足以代表全国市场；待核问题：不同渠道羽绒服的绒子含量标注是否可统一比较。",
+   "summary": "11月27日腾讯新闻刊文称，山姆499元长羽绒服、开市客359.9元短款羽绒服与胖东来580元长款羽绒服在本轮冬季销售中被消费者抢购，部分门店断货并出现代购加价。文章转述消费者与行业顾问观点称，购买者会先比较绒子含量、充绒量等参数，基础色比白色更好买，主力人群是30至45岁的务实型白领；文中同时提到奥莱与品牌特卖平台承接同类需求。价格、断货程度与人群画像均来自记者观察及被访者自述。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "羽绒服越卖越贵，年轻人不陪了",
+     "url": "https://news.qq.com/rain/a/20261127A0EIJ600",
+     "publisher": "腾讯新闻/勇砺商业评论",
+     "date": "2026-11-27",
+     "relation": "一手"
+    },
+    {
+     "title": "迪奥圣诞礼盒争议与社媒开箱观察",
+     "url": "https://finance.sina.cn/2026-11-27/detail-inkaeneh5557470.d.html",
+     "publisher": "新浪财经",
+     "date": "2026-11-27",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "几百元的超市羽绒服为什么难买？年轻人先看参数再看牌子",
+   "angle": "从排队现象切入讲绒子含量、充绒量等可比较参数，给读者一套理性选购方法。",
+   "outline": [
+    "被抢购的几款羽绒服价格与标注参数",
+    "断货与代购现象是个案还是趋势",
+    "绒子含量、充绒量如何横向比较",
+    "奥莱与特卖渠道承接同类需求",
+    "价格与缺货均为观察，不写购买指引"
+   ],
+   "audience": "准备购买冬装的普通消费者",
+   "risk": "价格与断货为个案观察，需注明来源；不做品牌导购、不搬运未授权商品图；不构成消费建议。",
+   "basis": "原文列举的三款超市羽绒服价格、参数与消费者比较行为的描述",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-supermarket-down-jacket.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "android-create-widget",
+   "sourceItemId": "9edd1ef30ccfae04",
+   "sourceTitle": "The Verge 实测 Android「Create My Widget」：AI 生成小组件能玩，但不擅长实时信息",
+   "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-11-27T14:00:00-04:00",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "功能处于 beta 且分批推送，不同机型与地区表现可能不同；体验结论为记者主观判断。",
+   "summary": "The Verge 11 月 27 日发布对 Android「Create My Widget」功能的体验。该功能在谷歌 I/O 公布，属于 Gemini Intelligence 套件，目前处于 beta，本月早些时候开始向 Pixel 手机推送。记者 Allison Johnson 尝试制作公交实时到站、散步打卡、天气提示等小组件，发现多数成品更像 Gemini 的提示词快捷入口：点击后在桌面唤起 Gemini，由其搜索或生成结果，而非独立刷新的小应用。她用模板做出了倒计时、球队比分等组件，但公交到站组件只给出文字化时刻说明，无法满足实时需求。作者结论是功能有趣、可玩性高，但目前仍属模板化实现。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "安卓能用 AI 生成小组件了，实测：能玩，但别指望它查实时公交",
+   "angle": "用实测落差讲清新功能的真实能力边界",
+   "outline": [
+    "功能是什么、哪些机型可用",
+    "记者做了哪些小组件",
+    "为什么多数成品像提示词入口",
+    "实时信息场景为什么失败",
+    "现阶段适合怎么用"
+   ],
+   "audience": "安卓手机用户与 AI 工具爱好者",
+   "risk": "功能处于 beta，需写明推送范围有限",
+   "basis": "原文写明功能为 beta、本月起向 Pixel 推送，公交到站组件只返回文字说明",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-29-android-create-widget.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-11-29T08:32:17+08:00"
+}

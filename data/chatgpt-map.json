@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T00:40:20.919Z",
+  "updatedAt": "2026-11-29T00:27:52.236Z",
   "items": {
     "7": [
       {
@@ -163,6 +163,42 @@
       {
         "src": "assets/images/robot-startup-shutdowns-cg-1.png",
         "prompt": "纪实摄影：空置的现代创业办公室，桌上留下一只马克杯和几张空白纸，窗外是模糊城市天际线，冷色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "e5-8edfdf": [
+      {
+        "src": "assets/images/e5-8edfdf-cg-1.png",
+        "prompt": "纪实摄影：银行柜台前空着的座椅与一排低矮隔断，光线明亮但没有人，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "ai-ceo": [
+      {
+        "src": "assets/images/ai-ceo-cg-1.png",
+        "prompt": "纪实摄影：日本风格的精密电子制造车间，一排机械臂正在运作，冷色调金属反光，无人物特写，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "app-125": [
+      {
+        "src": "assets/images/app-125-cg-1.png",
+        "prompt": "科技摄影：桌面上的手机显示抽象蓝绿色应用图标界面，旁边放着一根数据线，柔和自然光，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "supermarket-down-jacket": [
+      {
+        "src": "assets/images/supermarket-down-jacket-cg-1.png",
+        "prompt": "生活纪实摄影：超市服装区挂满深色羽绒服，一位顾客背影正在挑选，货架与灯光虚化，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "android-create-widget": [
+      {
+        "src": "assets/images/android-create-widget-cg-1.png",
+        "prompt": "科技摄影：一部手机横放在桌面，屏幕显示几个抽象色块组成的小组件，手指在旁边悬停，自然光，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
+      }
+    ],
+    "5-gguf": [
+      {
+        "src": "assets/images/5-gguf-cg-1.png",
+        "prompt": "概念摄影：暗色背景中的电脑主机，侧面透出蓝绿色光带，一根网线垂落，氛围冷静，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。"
       }
     ]
   }

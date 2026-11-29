@@ -1,0 +1,70 @@
+{
+  "slug": "e2-185a1e",
+  "date": "2026-11-29",
+  "builtAt": "2026-11-29T04:49:21+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e2-185a1e/raw-1.jpeg",
+      "bytes": 356954,
+      "w": 1600,
+      "h": 634,
+      "url": "https://www.infohawk.com/_app/immutable/assets/hero.Bde-_Sb9.png",
+      "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "alt": "Illustration: a Black Friday checkout order summary with a Place order button, and a dotted line from the button to a re",
+      "md5": "e5480aa4a04f3e4d7721bf4ada90ffa8",
+      "status": "approved",
+      "reason": "#1 结算页与 WebRTC 脚本注释图，#2 InfoHawk 研究方原文封面，均直接对应本文；无平台水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e2-185a1e/raw-2.png",
+      "bytes": 166832,
+      "w": 1200,
+      "h": 630,
+      "url": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png",
+      "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "alt": "",
+      "md5": "131466c7e6ba6a44b185bfdb8821ab43",
+      "status": "approved",
+      "reason": "#1 结算页与 WebRTC 脚本注释图，#2 InfoHawk 研究方原文封面，均直接对应本文；无平台水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e2-185a1e/raw-1.jpeg",
+      "bytes": 356954,
+      "w": 1600,
+      "h": 634,
+      "url": "https://www.infohawk.com/_app/immutable/assets/hero.Bde-_Sb9.png",
+      "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "alt": "Illustration: a Black Friday checkout order summary with a Place order button, and a dotted line from the button to a re",
+      "md5": "e5480aa4a04f3e4d7721bf4ada90ffa8",
+      "status": "approved",
+      "reason": "#1 结算页与 WebRTC 脚本注释图，#2 InfoHawk 研究方原文封面，均直接对应本文；无平台水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e2-185a1e/raw-2.png",
+      "bytes": 166832,
+      "w": 1200,
+      "h": 630,
+      "url": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png",
+      "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "alt": "",
+      "md5": "131466c7e6ba6a44b185bfdb8821ab43",
+      "status": "approved",
+      "reason": "#1 结算页与 WebRTC 脚本注释图，#2 InfoHawk 研究方原文封面，均直接对应本文；无平台水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-29T04:49:54+08:00"
+}

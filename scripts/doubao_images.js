@@ -76,7 +76,7 @@ try {
   const task = await getSpace();
   const page = (await task.pages())[0] || await task.adopt((await task.tabs())[0].page);
   await page.goto("https://www.doubao.com/chat/", { waitUntil: "domcontentloaded", timeout: 45000 });
-  await page.waitForTimeout(3500);
+  await page.waitForTimeout(9000); // 2026-11-29：页面冷启动慢，3.5 秒会误判「无输入框」
 
   const hasEditor = await page.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
   if (!hasEditor) throw new Error("豆包页面无输入框，可能未登录或页面结构变化");

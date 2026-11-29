@@ -1,0 +1,55 @@
+{
+  "slug": "openai-apple",
+  "date": "2026-11-29",
+  "builtAt": "2026-11-29T04:49:21+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/openai-apple/raw-1.webp",
+      "bytes": 55750,
+      "w": 1536,
+      "h": 864,
+      "url": "https://ichef.bbci.co.uk/news/1536/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg.webp",
+      "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+      "alt": "Reuters A composite image showing the OpenAI logo - which spells out the name is black letters on a white background - n",
+      "md5": "35980f8fab145e108398db4b10c0d070",
+      "status": "approved",
+      "reason": "#1 OpenAI/Apple 标牌为 BBC 原文配图；#2 与#1同场景近重复且带 BBC NEWS 角标，丢弃",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/openai-apple/raw-2.jpeg",
+      "bytes": 62218,
+      "w": 1024,
+      "h": 576,
+      "url": "https://ichef.bbci.co.uk/news/1024/branded_news/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+      "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+      "alt": "",
+      "md5": "a46f0653c795549939d9b8e666f3e66d",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/openai-apple/raw-1.webp",
+      "bytes": 55750,
+      "w": 1536,
+      "h": 864,
+      "url": "https://ichef.bbci.co.uk/news/1536/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg.webp",
+      "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+      "alt": "Reuters A composite image showing the OpenAI logo - which spells out the name is black letters on a white background - n",
+      "md5": "35980f8fab145e108398db4b10c0d070",
+      "status": "approved",
+      "reason": "#1 OpenAI/Apple 标牌为 BBC 原文配图；#2 与#1同场景近重复且带 BBC NEWS 角标，丢弃",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-29T04:49:55+08:00"
+}

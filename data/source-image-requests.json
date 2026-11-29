@@ -1,98 +1,93 @@
 {
-  "builtAt": "2026-11-28T04:46:21+08:00",
+  "builtAt": "2026-11-29T04:47:03+08:00",
   "jobs": [
     {
-      "slug": "nvidia-seasia-pause",
+      "slug": "e1-c94a8f",
       "urls": [
-        "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
-        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        "https://neuralnetworksanddeeplearning.com/",
+        "https://news.ycombinator.com/item?id=50670757"
       ]
     },
     {
-      "slug": "e2-fa901a",
+      "slug": "e2-185a1e",
       "urls": [
-        "http://mp.weixin.qq.com/s?__biz=Mzk0MjQxMDY1Mg==&mid=2247506152&idx=1&sn=75dc0568e25dabef1fe5d0d868e6519c&chksm=c395e8e2334aec1245d5455d3918cb310753024defa57573bd7323305dd15770ace7696b6a4a#rd",
-        "https://www.toutiao.com/article/7712769107728368162/"
+        "https://news.ycombinator.com/item?id=50668145",
+        "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       ]
     },
     {
-      "slug": "1password-security-incident",
+      "slug": "openai-apple",
       "urls": [
-        "https://news.ycombinator.com/item?id=50644817",
-        "https://1password.com/blog/update-on-nov-2026-security-incident"
+        "https://news.ycombinator.com/item?id=50677365",
+        "https://www.bbc.com/news/articles/cm15ekqvlezeo"
       ]
     },
     {
-      "slug": "hdd-price-hike",
+      "slug": "e4-88e326",
       "urls": [
-        "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-        "https://news.ycombinator.com/item?id=50661646"
+        "https://www.hotflashnews.com/trends",
+        "https://www.toutiao.com/article/7713119751391756841/"
       ]
     },
     {
-      "slug": "iphone",
+      "slug": "e5-8edfdf",
       "urls": [
-        "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+        "https://www.thepaper.cn/newsDetail_forward_34581294",
+        "https://news.qq.com/rain/a/20261128A0AHJK00",
+        "https://www.cnfin.com/hb-lb/detail/20261128/4501661_1.html"
       ]
     },
     {
-      "slug": "gta-vi-anthropic",
+      "slug": "ai-ceo",
       "urls": [
-        "https://www.businesswire.com/news/home/20261120446139/en/Grand-Theft-Auto-VI-Shatters-Entertainment-Box-Office-Records-with-%243.79-Billion-in-Day-One-Retail-Sales",
-        "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
       ]
     },
     {
-      "slug": "90",
+      "slug": "5-gguf",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50676752",
+        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      ]
+    },
+    {
+      "slug": "keychron-g6-he",
       "urls": [
         "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions"
       ]
     },
     {
-      "slug": "android-create-my-widget",
+      "slug": "kindle",
       "urls": [
-        "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+        "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
       ]
     },
     {
-      "slug": "u17-8-0-21",
+      "slug": "linux-3-6mb-wasm",
       "urls": [
-        "http://mp.weixin.qq.com/s?__biz=MzY4NDQyNDU5NQ==&mid=2247492555&idx=1&sn=0b9ab34e2d96e05e30de97d9fb1ae6be&chksm=f27bb5d3ddf4a7b5322eecb088906497ca2309a9bd3f166816b3a6861651116bc8d53be494e2#rd",
-        "https://rshub.site/"
+        "https://unkernel.dev",
+        "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+        "https://news.ycombinator.com/item?id=50674218"
       ]
     },
     {
-      "slug": "indium-phosphide-squeeze",
+      "slug": "tv-boot-ad-ban",
       "urls": [
-        "https://tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure"
+        "https://news.qq.com/rain/a/20261128A06PQ500",
+        "https://www.cnr.cn/newscenter/native/gd/20261128/t20261128_527886033.shtml"
       ]
     },
     {
-      "slug": "e11-dc4504",
+      "slug": "supermarket-down-jacket",
       "urls": [
         "https://news.qq.com/rain/a/20261127A0EIJ600",
         "https://finance.sina.cn/2026-11-27/detail-inkaeneh5557470.d.html"
       ]
     },
     {
-      "slug": "tv-boot-ad-ban",
+      "slug": "android-create-widget",
       "urls": [
-        "https://news.qq.com/rain/a/20261127A05CS900",
-        "https://www.toutiao.com/article/7712668805784175130/",
-        "https://www.toutiao.com/article/7712758598551503398/"
-      ]
-    },
-    {
-      "slug": "x-parental-controls",
-      "urls": [
-        "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
-      ]
-    },
-    {
-      "slug": "robot-startup-shutdowns",
-      "urls": [
-        "https://m.thepaper.cn/newsDetail_forward_34407303",
-        "https://new.qq.com/rain/a/20261110A07LDS00"
+        "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
       ]
     }
   ]

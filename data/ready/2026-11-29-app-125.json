@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "date": "2026-11-29",
+  "slug": "app-125",
+  "sourceItemId": "fb15492a278f9597",
+  "sourceTitle": "GitHub 日榜：App Store / Google Play 合规仓库 app-store-compliance 单日新增 907 星",
+  "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "部分核实",
+  "verificationNote": "榜单无发布时间，publishedAt 置 null；星标为抓取时点数据，会随时间变化；125/117 等为仓库自述，未逐项核验；页面未显示许可证，不据此推断授权方式",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "出海工具",
+      "title": "App上架总被拒？这个仓库的125条真相",
+      "digest": "GitHub 日榜上一个合规仓库单日新增 907 星，自述整理 125 条拒审模式和 117 项法规期限。数字是仓库自述，别当成法律结论。",
+      "images": [
+        {
+          "src": "assets/images/app-125-cg-1.png",
+          "caption": "AI 生成示意图：科技摄影：桌面上的手机显示抽象蓝绿色应用图标界面（ChatGPT，非新闻现场）",
+          "origin": "chatgpt"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天做出海App的人都在看一个仓库：GitHub日榜上，app-store-compliance单日新增907星，总星标8296。数据来自11月28日抓取时点，会随时间变化；榜单没给发布时间，当天排在前列。"
+        },
+        {
+          "type": "para",
+          "text": "它自称是开放playbook，整理了拒审模式和修复方法，每条对应具体指南条款与改法；提交前检查工具会扫描项目里的rejection-patterns.json。期限检查每次调用守卫时也会自动跑一遍。"
+        },
+        {
+          "type": "para",
+          "text": "最容易踩坑的两块也覆盖了：隐私清单和Data safety声明，要求和实际运行行为、包括每个SDK都对得上；演示账号要有可用后端，应用内购买规则、权限和账号删除也列进检查。检查顺序上，隐私清单和演示账号排在最前。"
+        },
+        {
+          "type": "para",
+          "text": "仓库还追踪117项法规期限，点名欧盟AI法案、DSA、COPPA和年龄法规；检查会列出90天内到期的地区条目，每条带来源说明，镜像或二手摘要会被标注。"
+        },
+        {
+          "type": "para",
+          "text": "另一个细节是它带了面向AI编程智能体的skill，装进工具后每次提审前自动拦一道，slash命令也能跑同一套审计。安装脚本要用到git和bash，多数工具还要python3。仓库由GitHub用户mjmirza维护。"
+        },
+        {
+          "type": "para",
+          "text": "数字都来自仓库自述：125是抓取摘要时点的记录，当前页面已写成128条；许可证现写OpenRoots Agent License 2.3，具体授权以仓库页面为准。你上架时被拒过最离谱的一条理由是什么？"
+        }
+      ],
+      "imageNote": "1 张配图：ChatGPT 生成1 张"
+    }
+  ]
+}

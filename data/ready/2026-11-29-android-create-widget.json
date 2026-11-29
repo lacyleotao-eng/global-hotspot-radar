@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "date": "2026-11-29",
+  "slug": "android-create-widget",
+  "sourceItemId": "9edd1ef30ccfae04",
+  "sourceTitle": "The Verge 实测 Android「Create My Widget」：AI 生成小组件能玩，但不擅长实时信息",
+  "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "sourcePlatform": "The Verge",
+  "verification": "部分核实",
+  "verificationNote": "功能处于 beta 且分批推送，不同机型与地区表现可能不同；体验结论为记者主观判断。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "安卓实测",
+      "title": "安卓AI小组件能玩？但别指望实时公交",
+      "digest": "The Verge 实测 Create My Widget：20 秒做出台词组件，公交到站却只返回文字说明。beta 功能能玩，边界也清楚。",
+      "images": [
+        {
+          "src": "assets/images/android-create-widget-cg-1.png",
+          "caption": "AI 生成示意图：科技摄影：一部手机横放在桌面（ChatGPT，非新闻现场）",
+          "origin": "chatgpt"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "刚刚看到The Verge的实测：记者在Pixel 11 Pro上用Android的Create My Widget，20秒就做出一个每小时换一句《侏罗纪公园》台词的小组件，点开是电影台词社区；她特意说明是原版，不是续集。"
+        },
+        {
+          "type": "para",
+          "text": "这功能是谷歌I/O公布的，属于Gemini Intelligence套件，本月早些时候开始向Pixel分批推送，目前还是beta，别当成所有安卓都能用。创建界面会推荐习惯追踪、食谱灵感等类别，也能直接描述需求。"
+        },
+        {
+          "type": "para",
+          "text": "她还做了下雨时提示的组件，下雨就显示一句电影台词，没雨就写着现在没下雨；作者住在西雅图，估计用得上。记录一周散步的那个只是写着Log Walk的入口，点一下让Gemini把散步加进日历。"
+        },
+        {
+          "type": "para",
+          "text": "记者看完后的判断是：多数成品更像Gemini的提示词快捷入口。点一下，桌面上唤起Gemini，想一会儿再搜索或生成结果；倒计时、球队比分这类也走模板，并非她想要的独立小应用。"
+        },
+        {
+          "type": "para",
+          "text": "最想解决的实时公交没成。她要的是到站列表，拿到的是写着Bus Arrivals的卡片；点开App选站会耽误时间，而Gemini给的是班次频率和时间说明，文字一大段，不是实时到站。"
+        },
+        {
+          "type": "para",
+          "text": "作者的结论很直白：好玩、可玩性高，但仍是模板化实现，别指望它做独立刷新的小应用。她说做这些小组件挺好玩。你现在手机桌面还留着几个小组件？"
+        }
+      ],
+      "imageNote": "1 张配图：ChatGPT 生成1 张"
+    }
+  ]
+}

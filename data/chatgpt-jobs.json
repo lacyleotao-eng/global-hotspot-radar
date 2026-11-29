@@ -1,27 +1,39 @@
 {
   "jobs": [
     {
-      "name": "indium-phosphide-squeeze",
-      "prompt": "微距摄影：一小片深色磷化铟晶圆在洁净室灯光下反射金属光泽，背景是模糊的实验室设备，冷色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "prefix": "assets/images/indium-phosphide-squeeze-cg",
+      "name": "e5-8edfdf",
+      "prompt": "纪实摄影：银行柜台前空着的座椅与一排低矮隔断，光线明亮但没有人，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/e5-8edfdf-cg",
       "count": 1
     },
     {
-      "name": "tv-boot-ad-ban",
-      "prompt": "纪实摄影：客厅里一台黑屏平板电视放在浅色电视柜上，遥控器摆在旁边，清晨自然光，画面简洁 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "prefix": "assets/images/tv-boot-ad-ban-cg",
+      "name": "ai-ceo",
+      "prompt": "纪实摄影：日本风格的精密电子制造车间，一排机械臂正在运作，冷色调金属反光，无人物特写，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/ai-ceo-cg",
       "count": 1
     },
     {
-      "name": "x-parental-controls",
-      "prompt": "科技摄影：一部手机竖立在桌面，屏幕显示模糊的蓝绿色抽象界面，旁边放着一台平板电脑，柔和自然光 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "prefix": "assets/images/x-parental-controls-cg",
+      "name": "app-125",
+      "prompt": "科技摄影：桌面上的手机显示抽象蓝绿色应用图标界面，旁边放着一根数据线，柔和自然光，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/app-125-cg",
       "count": 1
     },
     {
-      "name": "robot-startup-shutdowns",
-      "prompt": "纪实摄影：空置的现代创业办公室，桌上留下一只马克杯和几张空白纸，窗外是模糊城市天际线，冷色调 画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "prefix": "assets/images/robot-startup-shutdowns-cg",
+      "name": "supermarket-down-jacket",
+      "prompt": "生活纪实摄影：超市服装区挂满深色羽绒服，一位顾客背影正在挑选，货架与灯光虚化，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/supermarket-down-jacket-cg",
+      "count": 1
+    },
+    {
+      "name": "android-create-widget",
+      "prompt": "科技摄影：一部手机横放在桌面，屏幕显示几个抽象色块组成的小组件，手指在旁边悬停，自然光，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/android-create-widget-cg",
+      "count": 1
+    },
+    {
+      "name": "5-gguf",
+      "prompt": "概念摄影：暗色背景中的电脑主机，侧面透出蓝绿色光带，一根网线垂落，氛围冷静，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "prefix": "assets/images/5-gguf-cg",
       "count": 1
     }
   ]

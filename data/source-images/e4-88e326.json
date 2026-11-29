@@ -1,0 +1,24 @@
+{
+  "slug": "e4-88e326",
+  "date": "2026-11-29",
+  "builtAt": "2026-11-29T04:49:21+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e4-88e326/raw-1.png",
+      "bytes": 180974,
+      "w": 1200,
+      "h": 630,
+      "url": "https://hotflashnews.com/og-image.png",
+      "page": "https://www.hotflashnews.com/trends",
+      "alt": "",
+      "md5": "581c040318784ad94893642de46e5e78",
+      "status": "drop",
+      "reason": "人工淘汰：唯一候选是 HotFlashNews 聚合站首页图，与厄尔尼诺主题无关，原文图不可用",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-11-29T04:49:55+08:00"
+}

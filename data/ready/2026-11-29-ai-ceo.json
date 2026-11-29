@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "date": "2026-11-29",
+  "slug": "ai-ceo",
+  "sourceItemId": "6fd3f8c40c346eff",
+  "sourceTitle": "Sakana AI CEO：自研模型 Sawara 不只为了日本国家安全，更要提振本土制造业",
+  "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "已核实",
+  "verificationNote": "内容为 CEO 对媒体的自述与计划，Sawara 尚未发布；IPO 为媒体报道与本人回应，不得写成确定安排",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "模型观察",
+      "title": "2027 年才有小模型：日本 AI 公司自研，真相不只是安全",
+      "digest": "Sakana AI 的 CEO 说，自研基础模型 Sawara 先做小版本，长期指向制造业。为什么开放权重模型不够用？政府项目又提出了哪些硬要求？",
+      "images": [
+        {
+          "src": "assets/images/ai-ceo-db-1.jpeg",
+          "caption": "AI 生成示意图：工业纪实摄影：精密制造车间的清晨（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-ceo-db-2.jpeg",
+          "caption": "AI 生成示意图：工业纪实摄影：精密制造车间的清晨（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-ceo-db-3.jpeg",
+          "caption": "AI 生成示意图：工业纪实摄影：精密制造车间的清晨（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-ceo-db-4.jpeg",
+          "caption": "AI 生成示意图：工业纪实摄影：一条自动化装配线正在运转（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-ceo-db-5.jpeg",
+          "caption": "AI 生成示意图：工业纪实摄影：一条自动化装配线正在运转（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-ceo-cg-1.png",
+          "caption": "AI 生成示意图：日本风格的精密电子制造车间（ChatGPT，非新闻现场）",
+          "origin": "chatgpt"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，一家日本 AI 公司的自研模型计划被反复讨论：11 月 28 日的采访中，Sakana AI 联合创始人兼 CEO David Ha 说，Sawara 计划 2027 年初先训练并发布较小版本。他强调，这件事不只是为了国家安全。"
+        },
+        {
+          "type": "para",
+          "text": "时间安排来自本人自述：本月启动 Sawara 的相关工作，先做小规模版本，随后再推更大版本。长期目标是支撑日本工业与制造业；短期也要回应本土网络安全与本地部署需求。Sawara 目前尚未发布，本文不写任何性能结论。"
+        },
+        {
+          "type": "para",
+          "text": "为什么不直接用开放权重模型？Ha 的说法是，这类模型往往带有创作者所在地的偏向，可能拒绝回答关于日本或日本政治的问题，也可能给出当地人不愿听到的答案。这是他的判断，不是对某款模型的检测结果。"
+        },
+        {
+          "type": "para",
+          "text": "政府场景的要求更硬：训练数据可审计、模型可定制、可本地部署。他在采访中说，网络安全等场景尤其需要在本地部署定制模型。公司 7 月与日本防卫省签了研究合同，也参与过总务省的虚假信息检测系统——这些是已公开的合作关系，不等于模型已被采用。"
+        },
+        {
+          "type": "para",
+          "text": "产品分工也在采访里讲清了：Fugu 是按任务调度多个大模型的编排系统，Namazu 是在 Meta、DeepSeek 开放权重模型上做日语微调的模型，Sawara 则被他称为补上预训练这块拼图。企业客户可以混用这几条路线，政府相关项目目前集中在虚假信息检测分析和多源数据融合。"
+        },
+        {
+          "type": "para",
+          "text": "至于 IPO，日媒此前的报道属于传闻。Ha 的回应是暂无近期上市计划，长期倾向于在日本上市；报道中的时间与估值被他称为推测。整条新闻的本质仍是一位 CEO 对产品和计划的自述，不能写成已经确定的产品发布或资本安排。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成5 张、ChatGPT 生成1 张"
+    }
+  ]
+}
