@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T12:55:03",
- "total": 26,
+ "updatedAt": "2026-11-29T14:04:04",
+ "total": 28,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -45,6 +45,26 @@
    "digestAt": "2026-11-29"
   },
   {
+   "slug": "2026-11-29-travel-7_6twtki",
+   "url": "data/yt-digest/2026-11-29-travel-7_6twtki/article.html",
+   "title": "金泽一日游：800日元一日券照这5站走完",
+   "dek": "从金泽站买巴士一日券出发，按字幕拆解近江町市场、东茶屋街、兼六园金泽城与咖喱晚餐的路线和价位。",
+   "category": "城市攻略 / 旅行",
+   "categoryKey": "travel",
+   "place": "日本 · 金泽",
+   "source": "youtube",
+   "channel": "Yoshida Japan TV",
+   "videoId": "7_6tWTKiNPg",
+   "videoUrl": "https://www.youtube.com/watch?v=7_6tWTKiNPg",
+   "duration": 1412,
+   "views": 315354,
+   "publishedAt": "20250509",
+   "steps": 10,
+   "images": 12,
+   "cover": "data/yt-digest/2026-11-29-travel-7_6twtki/img/01-bus-info-counter.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
    "slug": "2026-11-29-travel-2gu-jqcn",
    "url": "data/yt-digest/2026-11-29-travel-2gu-jqcn/article.html",
    "title": "福冈近郊1日游：15到20分钟到小仓，400日元坐船吃河豚",
@@ -82,6 +102,26 @@
    "steps": 14,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-how-to-buy-a-used-car-step-by/img/01-blue-hatchback-rear.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-how-much-does-a-house-refurb-r",
+   "url": "data/yt-digest/2026-11-29-how-much-does-a-house-refurb-r/article.html",
+   "title": "翻新50万英镑老房：照这10步把3万预算盯住",
+   "dek": "英国全屋翻新实录拆解：看房检查、报价话术、8周施工顺序与实际账单3.6万英镑。",
+   "category": "家居 / 装修",
+   "categoryKey": "home",
+   "place": "英国 · 白金汉郡",
+   "source": "youtube",
+   "channel": "Samuel Leeds",
+   "videoId": "Q8cvHaSNIK0",
+   "videoUrl": "https://www.youtube.com/watch?v=Q8cvHaSNIK0",
+   "duration": 820,
+   "views": 78841,
+   "publishedAt": "20250721",
+   "steps": 10,
+   "images": 12,
+   "cover": "data/yt-digest/2026-11-29-how-much-does-a-house-refurb-r/img/01-house-sold-sign.jpg",
    "digestAt": "2026-11-29"
   },
   {
