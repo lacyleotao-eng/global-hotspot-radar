@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T10:48:35",
- "total": 22,
+ "updatedAt": "2026-11-29T11:48:56",
+ "total": 24,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -25,6 +25,26 @@
    "digestAt": "2026-11-29"
   },
   {
+   "slug": "2026-11-29-travel-2gu-jqcn",
+   "url": "data/yt-digest/2026-11-29-travel-2gu-jqcn/article.html",
+   "title": "福冈近郊1日游：15到20分钟到小仓，400日元坐船吃河豚",
+   "dek": "从博多出发、门司港进小仓出的当日往返路线，按字幕拆成交通、票价、排队和开放日清单。",
+   "category": "城市攻略 / 旅行",
+   "categoryKey": "travel",
+   "place": "日本 · 福冈近郊（门司港 / 小仓）",
+   "source": "youtube",
+   "channel": "醉旅宿 Merry Journey",
+   "videoId": "2GU-jQCnJ-4",
+   "videoUrl": "https://www.youtube.com/watch?v=2GU-jQCnJ-4",
+   "duration": 1332,
+   "views": 323012,
+   "publishedAt": "20240928",
+   "steps": 12,
+   "images": 12,
+   "cover": "data/yt-digest/2026-11-29-travel-2gu-jqcn/img/01-old-moji-customs.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
    "slug": "2026-11-29-how-to-buy-a-used-car-step-by",
    "url": "data/yt-digest/2026-11-29-how-to-buy-a-used-car-step-by/article.html",
    "title": "花1天挑二手车：按这8步查清保险、车况和贷款",
@@ -42,6 +62,26 @@
    "steps": 14,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-how-to-buy-a-used-car-step-by/img/01-blue-hatchback-rear.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-four-quick-and-easy-home-style",
+   "url": "data/yt-digest/2026-11-29-four-quick-and-easy-home-style/article.html",
+   "title": "照着做4道家常菜：3个辣椒、1:4芡汁和一勺豆瓣酱",
+   "dek": "按字幕拆开手撕包菜、番茄炒蛋、酸辣土豆丝和红烧豆腐四道家常菜的步骤、火候与配比。",
+   "category": "美食探店 / 做饭",
+   "categoryKey": "food",
+   "place": "家常菜 · 四道快手菜",
+   "source": "youtube",
+   "channel": "七食七 Qi's Unique Flavors",
+   "videoId": "J8QDNLM2uxw",
+   "videoUrl": "https://www.youtube.com/watch?v=J8QDNLM2uxw",
+   "duration": 657,
+   "views": 794063,
+   "publishedAt": "20190926",
+   "steps": 9,
+   "images": 12,
+   "cover": "data/yt-digest/2026-11-29-four-quick-and-easy-home-style/img/01-braised-tofu-finished.jpg",
    "digestAt": "2026-11-29"
   },
   {

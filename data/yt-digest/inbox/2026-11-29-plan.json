@@ -48,7 +48,7 @@
    "score": 0,
    "hasSubs": true,
    "slug": "2026-11-29-four-quick-and-easy-home-style",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0
   },
@@ -64,8 +64,8 @@
    "score": 6,
    "hasSubs": true,
    "slug": "2026-11-29-buying-guide-the-hottest-full",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "字幕轨全部拉取失败（bot 校验后重导 cookie 仍失败，yt-dlp 报 no subtitles）",
    "buffer": 0
   },
   {
@@ -112,7 +112,7 @@
    "score": 2,
    "hasSubs": true,
    "slug": "2026-11-29-travel-2gu-jqcn",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0
   },
