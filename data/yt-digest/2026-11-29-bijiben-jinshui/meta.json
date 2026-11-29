@@ -1,0 +1,30 @@
+{
+ "id": "BV1j5ZnYTEdF",
+ "bvid": "BV1j5ZnYTEdF",
+ "source": "bilibili",
+ "aid": 114256078966831,
+ "cid": 29163326947,
+ "title": "专业维修师傅演示笔记本进水急救黄金10秒 别让错误操作毁了你的电脑",
+ "channel": "小波维修",
+ "duration": 650,
+ "viewCount": 582150,
+ "uploadDate": "2025-03-31",
+ "webpage": "https://www.bilibili.com/video/BV1j5ZnYTEdF",
+ "category": "数码维修 / 进水急救",
+ "categoryKey": "gadget",
+ "guideTitle": "电脑进水后 10 分钟做什么：4 步能保住主板",
+ "dek": "两台进水机的对照：一台当天断电断电池、清完水就开机；一台放了两年，只剩换芯片换电容才点亮。把前 10 分钟拆成能照着做的 4 步。",
+ "city": "笔记本电脑 · 进水处置",
+ "steps": 9,
+ "images": 8,
+ "cover": "img/01-inner-overview.jpg",
+ "digestAt": "2026-11-29",
+ "stats": {
+  "view": 582150,
+  "like": 5319,
+  "favorite": 2508,
+  "danmaku": 291
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "B 站 x/player/v2 返回的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为本地 ASR 转写，未采信平台字幕；ASR 对「升压/暗屏/充电芯片」有错字，已在正文页脚说明"
+}

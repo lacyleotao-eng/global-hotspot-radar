@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T18:42:17",
- "total": 30,
+ "updatedAt": "2026-11-29T19:31:09",
+ "total": 31,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -202,6 +202,26 @@
    "steps": 13,
    "images": 11,
    "cover": "data/yt-digest/2026-11-29-engineer-explains-how-to-decid/img/01-red-suv-rocks.jpg",
+   "digestAt": "2026-11-29"
+  },
+  {
+   "slug": "2026-11-29-bijiben-jinshui",
+   "url": "data/yt-digest/2026-11-29-bijiben-jinshui/article.html",
+   "title": "电脑进水后 10 分钟做什么：4 步能保住主板",
+   "dek": "两台进水机的对照：一台当天断电断电池、清完水就开机；一台放了两年，只剩换芯片换电容才点亮。把前 10 分钟拆成能照着做的 4 步。",
+   "category": "数码维修 / 进水急救",
+   "categoryKey": "gadget",
+   "place": "笔记本电脑 · 进水处置",
+   "source": "bilibili",
+   "channel": "小波维修",
+   "videoId": "BV1j5ZnYTEdF",
+   "videoUrl": "https://www.bilibili.com/video/BV1j5ZnYTEdF",
+   "duration": 650,
+   "views": 582150,
+   "publishedAt": "2025-03-31",
+   "steps": 9,
+   "images": 8,
+   "cover": "data/yt-digest/2026-11-29-bijiben-jinshui/img/01-inner-overview.jpg",
    "digestAt": "2026-11-29"
   },
   {
