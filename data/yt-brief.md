@@ -387,7 +387,13 @@ B 站稿固定加一节 **「弹幕里观众在问什么」**，位置在「避�
 
 - **B 站补位**：需要「视频里才有的细节」（现场动线、哪个闸口排队、储物柜在哪）且 B 站有同题材时，用 `scripts/bili_asr.py` 本地转写，2–3 分钟/条，事实可靠。
 - **YouTube 只当画面来源**：要用它的口播事实，必须先跑 `scripts/yt_transcript_ui.js` 探到 ≥50 段，探不到就只用画面、不引口播。
-- **产出双份**：`article.html`（站内）+ `article-gzh.html`（公众号排版，用 `gzh-design` 技能出，粘进编辑器即可）。
+- **产出双份**：`article.html`（站内）+ `article-gzh.html`（公众号排版）。公众号版不要手写内联样式，走确定性装配：
+  1. 写 `data/gzh-spec/<slug>.json`（结构照 `data/gzh-spec/zhuhai-2d.json`，items 支持 `p/table/ol/pill/tip/img/card`，行内标记 `**加粗**` `__下划线__` `==高亮==` `!!红字!!`，时间码自动转标签）
+  2. `python3 scripts/gzh_build.py <spec> <输出> ` 生成「摸鱼绿」主题 HTML
+  3. `~/.workbuddy/skills/gzh-design/scripts/validate_gzh_html.py <输出>` 校验，ERROR 与半角标点 WARNING 必须清零
+  4. `wrap_preview.py <输出>` 出带「复制到公众号」按钮的预览页，点一下复制、粘进编辑器
+
+  图片在编辑器里会被微信重新上传，本地相对路径不影响粘贴；粘完检查一遍图序。
 
 ### 1. 选题多两条硬条件
 

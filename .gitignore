@@ -16,3 +16,6 @@ __pycache__/
 
 # B 站探测产物与登录态导出（含会话信息，不入库）
 data/bili-probe/
+
+# 公众号预览外壳（由 article-gzh.html 生成，可复现，不入库）
+*_预览.html

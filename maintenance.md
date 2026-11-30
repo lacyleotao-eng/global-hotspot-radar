@@ -757,3 +757,27 @@ data/taobao-index.json + data/taobao-embed.js
 
 - 官方页抓取受网络影响大（今天 `zh.chimelong.com` 直接 fetch failed，WebSearch 能拿到官方摘要）。规则已写进任务：官网打不开就 WebSearch 找官方域名摘要，仍拿不到就退回队列换一条，不硬写。
 - 公众号版 `article-gzh.html` 由 `gzh-design` 技能产出，前两篇样板还没补，明天起新稿双份交付。
+
+---
+
+## 2026-11-30 中午 · 两篇样板补公众号排版版
+
+### 怎么做的
+
+没有手写内联样式，新写了确定性装配脚本 `scripts/gzh_build.py`：内容写在 `data/gzh-spec/<slug>.json`，组件 HTML 全部照 `gzh-design` 的「摸鱼绿」组件库抄。理由是两个：手写 600 行内联样式必然出错，且明天起三篇/天需要可复现的产物。
+
+- spec 支持的 item 类型：`p` 段落、`table` 表格、`ol` 编号列表、`pill` 胶囊、`tip`（green/warn/yellow/info）、`img` 图加图注、`card` 金句卡。
+- 行内标记：`**绿色加粗**`、`__绿色下划线__`、`==黄色高亮==`、`!!红色下划线!!`，形如 `00:02:16` 的时间码自动转成灰底标签。
+- 校验：`validate_gzh_html.py` 两篇都过（287 / 222 个 `span leaf` 包裹，0 ERROR、0 半角标点 WARNING）。
+- 视觉复核：Chrome 无头截图（`--headless=new --force-device-scale-factor=2`）看过封面、目录、表格、图片、正文标注，无溢出无错位。
+
+产物：`data/yt-digest/2026-11-30-gd-zhuhai-2d/article-gzh.html`、`.../2026-11-30-gd-sz-hotspring/article-gzh.html`，各自附一份 `_预览.html`（已加进 `.gitignore`，可复现不入库）。
+
+### 顺手改的
+
+- 三条出稿任务（09:00 / 16:20 / 19:30）的 prompt 全部改成走 `gzh_build.py`，不再让模型现场拼样式。
+- `data/yt-brief.md` §0「产出双份」补了四步装配流程。
+
+### 已知边界
+
+微信会重新上传粘贴进来的图片，所以本地相对路径不影响粘贴；但粘完必须人工核一遍图序，公众号编辑器偶尔会把同段落的两张图并排。
