@@ -388,10 +388,18 @@ B 站稿固定加一节 **「弹幕里观众在问什么」**，位置在「避�
 - **B 站补位**：需要「视频里才有的细节」（现场动线、哪个闸口排队、储物柜在哪）且 B 站有同题材时，用 `scripts/bili_asr.py` 本地转写，2–3 分钟/条，事实可靠。
 - **YouTube 只当画面来源**：要用它的口播事实，必须先跑 `scripts/yt_transcript_ui.js` 探到 ≥50 段，探不到就只用画面、不引口播。
 - **产出双份**：`article.html`（站内）+ `article-gzh.html`（公众号排版）。公众号版不要手写内联样式，走确定性装配：
-  1. 写 `data/gzh-spec/<slug>.json`（结构照 `data/gzh-spec/zhuhai-2d.json`，items 支持 `p/table/ol/pill/tip/img/card`，行内标记 `**加粗**` `__下划线__` `==高亮==` `!!红字!!`，时间码自动转标签）
+  1. 写 `data/gzh-spec/<slug>.json`（结构照 `data/gzh-spec/zhuhai-2d.json`，items 支持 `p/table/ol/pill/tip/img/card`，行内标记 `**加粗**` `__下划线__` `==高亮==` `!!红字!!`）
   2. `python3 scripts/gzh_build.py <spec> <输出> ` 生成「摸鱼绿」主题 HTML
   3. `~/.workbuddy/skills/gzh-design/scripts/validate_gzh_html.py <输出>` 校验，ERROR 与半角标点 WARNING 必须清零
   4. `wrap_preview.py <输出>` 出预览页（可选，本地看版式用）
+
+  **公众号版必须干净，不留「内容来自视频」的痕迹**（读者看到的是「一篇攻略」，不是「转述某个视频」）。硬规则：
+  - 不写时间码（`00:02:16` 这类）、不写「视频截帧」图注、不写「原片 / 视频 / 字幕 / 博主 / 频道 / YouTube / 作者说」。
+  - 边界声明改写成读者视角，只保留对读者的承诺，例如「票价与身高线以官方/门店公示为准（核对时间 X）」，**不要**写「本文只写视频里出现过的…」。
+  - 出处段改成「核对说明 / 暂未确认 / 配图说明」三段，不写信息是转述来的。
+  - 配图说明写「现场实景，已避开人物正脸」，不写截帧、不写裁水印。
+  - `gzh_build.py` 会自动清时间码与「· 视频截帧」后缀，并用 `VIDEO_WORDS` 拦截漏网的语义词：**拦截就改 spec 重跑，不许绕过**（`sys.exit(2)` 就是不许出稿）。
+  - 站内版 `article.html` 保留完整的时间戳与出处（内部溯源用），两份不要混。
 
   **取稿入口在站内**：`article-gzh.html` 提交后，`yt_build_index.py` 会在这个 slug 上写 `gzhUrl`，卡片点「读攻略 →」打开抽屉，右上角出现「站内版 / 公众号版」切换和「复制到公众号」——点一下就把整篇（含内联样式）放进剪贴板，粘进编辑器即可。所以**不必**依赖预览页文件。
 

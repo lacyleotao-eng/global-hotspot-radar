@@ -34,6 +34,55 @@ def img_src(u):
 
 BODY = "font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;"
 
+# 公众号版是给读者看的，不能留「内容来自视频」的痕迹：时间码、视频截帧图注、
+# 原片/字幕/频道/博主这类词一律不许出现。时间码与「· 视频截帧」后缀能机械清掉，
+# 语义层面的词（原片、视频、博主…）交给 check() 拦下来，逼作者重写成读者视角。
+VIDEO_WORDS = ["视频", "原片", "截帧", "字幕", "博主", "频道", "YouTube", "youtube",
+               "UP主", "up主", "视频号", "B站", "bilibili", "作者"]
+TIME_RE = re.compile(r"[·、]?\s*\d{1,2}:\d{2}:\d{2}(?:\s*[/·、]\s*\d{1,2}:\d{2}:\d{2})*")
+
+
+def scrub(s):
+    """机械清除时间码与残留的图注后缀。"""
+    s = TIME_RE.sub("", s)
+    s = re.sub(r"\s*·\s*视频(?:截帧|截图)\s*", "", s)
+    s = re.sub(r"\s*·\s*(?=[。，；：！？]|$)", "", s)
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"\s+([，。；：！？])", r"\1", s)
+    return s.strip()
+
+
+def walk_str(o, fn):
+    if isinstance(o, str):
+        return fn(o)
+    if isinstance(o, list):
+        return [walk_str(x, fn) for x in o]
+    if isinstance(o, dict):
+        return {k: walk_str(v, fn) for k, v in o.items()}
+    return o
+
+
+def check_video_free(spec):
+    """返回还带视频痕迹的片段列表；非空就拒绝出稿。"""
+    bad = []
+
+    def visit(o, path=""):
+        if isinstance(o, str):
+            for w in VIDEO_WORDS:
+                if w in o:
+                    bad.append((path, w, o[:90]))
+                    break
+        elif isinstance(o, list):
+            for i, x in enumerate(o):
+                visit(x, f"{path}[{i}]")
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                visit(v, f"{path}.{k}" if path else k)
+
+    visit(spec)
+    return bad
+
+
 WRAP = ('<section style="max-width:677px;margin:0 auto;background:#ffffff;'
         + BODY + 'color:#374151;line-height:1.75;letter-spacing:0.5px;overflow-x:hidden;">')
 
@@ -41,8 +90,8 @@ WRAP = ('<section style="max-width:677px;margin:0 auto;background:#ffffff;'
 def inline(s):
     """行内标记 → 组件 HTML。顺序：先长后短，避免嵌套串味。"""
     s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    s = re.sub(r"(\d{2}:\d{2}:\d{2})",
-               r'<span style="background:#F3F4F6;color:#1F2937;padding:1px 5px;border-radius:4px;font-size:12px;font-weight:600;"><span leaf="">\1</span></span>', s)
+    # 公众号版不显示时间码（scrub 已清过一轮，这里再兜一次，防止漏网）
+    s = re.sub(r"\d{1,2}:\d{2}:\d{2}", "", s)
     s = re.sub(r"\*\*(.+?)\*\*", r'<strong style="color:#059669;"><span leaf="">\1</span></strong>', s)
     s = re.sub(r"__(.+?)__", r'<span style="border-bottom:2px solid #A7F3D0;font-weight:600;"><span leaf="">\1</span></span>', s)
     s = re.sub(r"==(.+?)==", r'<span style="background:linear-gradient(120deg,#FDE68A 0%,rgba(255,255,255,0) 100%);padding:0 4px;border-radius:2px;font-weight:600;color:#111827;"><span leaf="">\1</span></span>', s)
@@ -256,6 +305,14 @@ def main():
     # 线上图片目录 = data/yt-digest/<slug>/img/xxx，slug 就是输出目录名
     IMG_BASE = f"{SITE}data/yt-digest/{out.parent.name}/"
     spec = json.loads(src.read_text(encoding="utf-8"))
+    spec = walk_str(spec, scrub)
+    bad = check_video_free(spec)
+    if bad:
+        print(f"[拒绝出稿] {src} 里还有 {len(bad)} 处视频痕迹，公众号版不允许出现：")
+        for path, word, txt in bad:
+            print(f"  - {path}  含「{word}」：{txt}")
+        print("改写成读者视角（不提视频、不提原片、不写时间戳）后重跑。")
+        sys.exit(2)
     out.write_text(build(spec), encoding="utf-8")
     print(f"wrote {out} ({out.stat().st_size} bytes) img-base={IMG_BASE}")
 
