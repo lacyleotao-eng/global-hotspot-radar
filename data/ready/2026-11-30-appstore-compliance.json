@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "slug": "appstore-compliance",
+  "sourceItemId": "fb15492a278f9597",
+  "sourceTitle": "GitHub 日榜：App Store / Google Play 合规仓库 app-store-compliance 单日新增 907 星",
+  "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "部分核实",
+  "verificationNote": "榜单无发布时间，publishedAt 置 null；星标为抓取时点数据，会随时间变化；125/117 等为仓库自述，未逐项核验；抓取摘要时页面未显示许可证，当前页面显示为 OpenRoots Agent License 2.3",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "907星一天冲榜，但这仓库说128条拒审它也不能保过？",
+      "images": [
+        {
+          "src": "assets/images/appstore-compliance-db-1.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影：桌面上放着一部屏幕内容完全模糊的智能手机（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "今天刷GitHub日榜，11月28日抓取那一档里，mjmirza/app-store-compliance一天新增907星、总数8296星；仓库开头却先写：不能保证过审。"
+        },
+        {
+          "type": "para",
+          "text": "它把App Store和Google Play的提审避坑做成开放playbook，自称收录128条拒审模式与修复方法，每条都对应具体guideline和修法，并配了提交前检查工具。抓取摘要时记的是125条，当前页面已改成128条，数字以页面现状为准。"
+        },
+        {
+          "type": "para",
+          "text": "清单里能直接扫代码的是116条检测命令，另有11项要看商店页面和账号，没法自动查；隐私清单、Data safety表单也被单列。guard每次运行会看未来90天窗口，用文件和行号指出问题。仓库还追117个法规期限，例子包括欧盟AI法案、DSA、COPPA和年龄法规。"
+        },
+        {
+          "type": "para",
+          "text": "README说两个现代常见拒审点是能用的人工审核账号加可用后端，以及和实际运行一致、覆盖每个SDK的隐私声明；页面称今年一季度两大商店发版同比约增六成。它把guard做成可装进Claude Code、Codex CLI、Gemini CLI、Cursor等工具的skill，Claude插件方式会装钩子加两个skill，Codex插件方式只有skill。"
+        },
+        {
+          "type": "para",
+          "text": "星标是抓取时点数据；许可在摘要页未显示，当前页写的是OpenRoots Agent License 2.3，年营收低于2000万美元可免费商用，超过部分按0.5%收版税、每年封顶25万美元，商用前得自己读条款。"
+        },
+        {
+          "type": "para",
+          "text": "页面还特意提醒：别让AI代理擅自替你点星、关注或fork。上架前你更怕被拒，还是更怕这些自动检查把正常流程卡住？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

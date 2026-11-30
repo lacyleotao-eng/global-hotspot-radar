@@ -1,0 +1,54 @@
+{
+  "slug": "20",
+  "date": "2026-11-30",
+  "builtAt": "2026-11-30T04:55:52+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/20/raw-1.png",
+      "bytes": 76477,
+      "w": 300,
+      "h": 300,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/image/1005/process/23539f1a555e44ce8c95a36348e79c96.png",
+      "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119",
+      "alt": "",
+      "md5": "e7daf6414993bb2cb0e94d528aaa5e69",
+      "status": "drop",
+      "reason": "像素不足 300x300",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/20/raw-2.png",
+      "bytes": 209236,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+      "page": "https://news.qq.com/rain/a/20261129A05HPE00",
+      "alt": "趣玩游戏",
+      "md5": "16b9cd0f51a20bb15529d523713408a9",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1为央视新闻来了栏目片头(非赛事画面)，#2#3为游戏广告，留08:10豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/20/raw-3.png",
+      "bytes": 180546,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+      "page": "https://news.qq.com/rain/a/20261129A05HPE00",
+      "alt": "趣玩游戏",
+      "md5": "ba4d692490d8dece3cc12a70bd8cb543",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1为央视新闻来了栏目片头(非赛事画面)，#2#3为游戏广告，留08:10豆包补",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-11-30T04:58:53+08:00"
+}

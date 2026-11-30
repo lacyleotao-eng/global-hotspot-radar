@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "slug": "cursor-plugins",
+  "sourceItemId": "06fadbf80d05795d",
+  "sourceTitle": "GitHub 趋势榜：Cursor 发布官方插件规范与 marketplace，第三方集成覆盖 Gmail、GitHub 等",
+  "sourceUrl": "https://github.com/cursor/plugins",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "已核实",
+  "verificationNote": "star 增量与总数为抓取时点数据，会随时间变化；页面未显示发布时间",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "2万星背后：Cursor把插件做成市场，但Gmail能直接用吗？",
+      "images": [
+        {
+          "src": "assets/images/ai-claude-ship-db-1.jpeg",
+          "caption": "AI 生成示意图：软件工程团队协作办公场景（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "今天刷GitHub日榜，cursor/plugins一天多了约177星，累计约2.03万星；点进去，根目录一张清单把Gmail、GitHub、Zoom排在一起。"
+        },
+        {
+          "type": "para",
+          "text": "这不是教程合集，而是Cursor的多插件市场：根目录marketplace.json列出全部插件，每个插件用自己的plugin.json描述，里面可放skills、rules和mcp.json。点进任一插件目录，还能看到skills下的SKILL.md、rules下的规则文件，以及一份MCP服务定义。"
+        },
+        {
+          "type": "para",
+          "text": "README里能看到的官方插件包括教学、创建插件、Cursor SDK、Grok语音；第三方集成列到Gmail、Google Drive、Google Calendar、GitHub、Salesforce、Playwright、Zoom，还出现飞书和Lark。清单用表格按开发者工具、生产力、集成等分类，标出作者和一句话描述。仓库许可写的是MIT，最新可见提交日期是11月29日。"
+        },
+        {
+          "type": "para",
+          "text": "星标是抓取时点数据，会随时间变化；页面也没给出这些插件的调用成功率或延迟评测，能不能顺手还得自己装了试。仓库里还放着CHANGELOG和每个插件自己的README，版本更新能顺着提交记录看；README给的安装方式很朴素，把仓库克隆下来，按清单挑插件。"
+        },
+        {
+          "type": "para",
+          "text": "对国内开发者，真正值得看的不是又多了多少AI功能，而是配置被写进纯文本目录：规则、技能、MCP连接都能跟着仓库走，清单本身也是一份JSON文件，改规则不必重编译编辑器本体，团队复用比截图教程实在。"
+        },
+        {
+          "type": "para",
+          "text": "当编码工具开始比谁的插件生态更顺手，你会先接邮件日历，还是先接代码审查？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

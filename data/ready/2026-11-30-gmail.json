@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "slug": "gmail",
+  "sourceItemId": "396ff31fa60c6c93",
+  "sourceTitle": "Gmail 将于 2027 年 1 月停止第三方邮箱『Send as』与 POP 收信，HN 热议域名邮箱出路",
+  "sourceUrl": "https://news.ycombinator.com/item?id=50681509",
+  "sourcePlatform": "Hacker News",
+  "verification": "部分核实",
+  "verificationNote": "官方支持页内容经 HN 评论引用而非直接抓取；emailfa.st 原文写作方式被评论质疑，故以官方说明为准",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "邮箱迁移",
+      "title": "2027年1月Gmail停用第三方发信：域名邮箱先别慌，前提要看清",
+      "digest": "第三方Send as与POP收信将停，Gmail别名和Workspace不受影响。域名邮箱用户该盘点的，是发信身份与收信路径两件事。",
+      "images": [
+        {
+          "src": "assets/source/gmail/raw-1.png",
+          "caption": "原文刊发的现场画面（图源：Hacker News）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-1.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-2.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-3.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-4.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：昏暗桌面上一部智能手机亮着屏幕（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-5.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：昏暗桌面上一部智能手机亮着屏幕（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "最近，域名邮箱用户的讨论有了一个明确时间点：据Google官方支持页被Hacker News讨论引用的内容，2027年1月起，Gmail网页版与移动应用将不再支持从用户拥有的第三方邮箱地址以“Send as”发信。"
+        },
+        {
+          "type": "para",
+          "text": "同时取消的是另一条老路径：“Check mail from other accounts”不再通过POP把第三方邮箱的邮件拉进Gmail收件箱。官方被引用的说明写明，Gmail之间的别名、Google Workspace账户内的“Send as”不受影响；这里说的是第三方、非Google托管的地址。"
+        },
+        {
+          "type": "para",
+          "text": "这解释了为什么“免费域名转发＋Gmail”组合被讨论得最多。转发负责把域名地址的来信送进Gmail，回复时再用“Send as”顶着自己的域名身份发出去；现在后半截被明确取消。转发服务本身是否继续、会否受影响，本批材料里没有说明，写“不可见”。"
+        },
+        {
+          "type": "para",
+          "text": "IMAP和POP也别混为一谈。HN评论里有人指出，Gmail应用仍可通过IMAP访问其他账户，但那些邮件不会被导入Gmail收件箱，也不在网页版里；这次停止的是Gmail自己用POP拉取并导入的能力。评论还提醒，官方措辞只提到POP，界面上的功能描述更宽，具体范围以官方支持页为准。"
+        },
+        {
+          "type": "para",
+          "text": "证据口径要说清：本批材料没有直接抓取官方支持页，内容来自讨论区对官方页面的引用；引发讨论的emailfa.st文章，其写法也被评论质疑，因此这里只采用被引用的官方表述。帖子在抓取时可见501分、270条评论，属于时点数据。"
+        },
+        {
+          "type": "para",
+          "text": "替代思路在评论区里有三类：把发信交回自有域名的邮件服务或SMTP、改用独立邮件客户端统一管理、用Workspace承载自有域名。评论同时提到个人Gmail迁往Workspace并没有平滑路径；这些都属于用户讨论，不是平台承诺，也不是唯一答案。"
+        },
+        {
+          "type": "para",
+          "text": "现在可做的只有两件事：列出哪些地址依赖“Send as”，哪些收信路径依赖POP；然后在2027年1月前分别试一次迁移。尚不确定的细节，就先标成“尚未得到官方确认”，别用传闻替自己下决定。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}

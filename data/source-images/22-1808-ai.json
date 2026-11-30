@@ -1,0 +1,40 @@
+{
+  "slug": "22-1808-ai",
+  "date": "2026-11-30",
+  "builtAt": "2026-11-30T04:55:54+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/22-1808-ai/raw-1.png",
+      "bytes": 2081476,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+      "page": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "alt": "",
+      "md5": "cfe08f091fd9a93df3855dd833c08c48",
+      "status": "approved",
+      "reason": "采用The Decoder原文信息图(素描/放大镜/问号)，与1808年谜题主题直接相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/22-1808-ai/raw-1.png",
+      "bytes": 2081476,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+      "page": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "alt": "",
+      "md5": "cfe08f091fd9a93df3855dd833c08c48",
+      "status": "approved",
+      "reason": "采用The Decoder原文信息图(素描/放大镜/问号)，与1808年谜题主题直接相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-30T04:58:54+08:00"
+}

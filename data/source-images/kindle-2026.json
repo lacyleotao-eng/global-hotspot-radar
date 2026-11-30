@@ -1,0 +1,40 @@
+{
+  "slug": "kindle-2026",
+  "date": "2026-11-30",
+  "builtAt": "2026-11-30T04:55:53+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/kindle-2026/raw-1.jpeg",
+      "bytes": 122496,
+      "w": 1152,
+      "h": 648,
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
+      "page": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "alt": "",
+      "md5": "bd20e32e49bafb4221b4027c5e3da818",
+      "status": "approved",
+      "reason": "采用Ars Technica原文Kindle实拍配图，与2026款Paperwhite评测直接相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/kindle-2026/raw-1.jpeg",
+      "bytes": 122496,
+      "w": 1152,
+      "h": 648,
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
+      "page": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "alt": "",
+      "md5": "bd20e32e49bafb4221b4027c5e3da818",
+      "status": "approved",
+      "reason": "采用Ars Technica原文Kindle实拍配图，与2026款Paperwhite评测直接相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-30T04:58:53+08:00"
+}

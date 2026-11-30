@@ -1,0 +1,780 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T04:45:59+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "01",
+   "sourceItemId": "dd551ef59c9609a2",
+   "sourceTitle": "北京太空数据中心在轨技术试验平台上线，“辰光一号01星”提供约25000TOPS在轨算力",
+   "sourceUrl": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261129_4959979.html",
+   "sourcePlatform": "北京市人民政府",
+   "publishedAt": "2026-11-29T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "待核问题：39颗卫星、超100个用户为“初步统计”口径；25000TOPS为星上标称算力，不等同于地面同等使用体验；商业应用成本与效果未披露。",
+   "summary": "北京市政府11月29日消息，北京星辰未来空间技术研究院宣布，基于“辰光一号01星”构建的太空数据中心在轨技术试验平台正式上线运行，对外提供科研服务。该星2026年7月24日发射入轨，已稳定运行超4个月，采用270伏高压母线、聚光型太阳电池阵和石墨烯柔性辐射器，整星峰值功率6000瓦，搭载国产服务器提供约25000TOPS算力；已搭载4个专业模型和2个通用模型完成在轨推理等任务。北京市科委中关村管委会初步统计，北京主体运营或参与研制、具备智能计算能力的卫星已有39颗入轨，两个试验平台已向超100个用户开放服务。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "北京稳步推进“算力上天”",
+     "url": "https://news.qq.com/rain/a/20261129A06RVB00",
+     "publisher": "人民网/腾讯新闻",
+     "date": "2026-11-29",
+     "relation": "转载"
+    },
+    {
+     "title": "北京太空数据中心在轨技术试验平台上线运行",
+     "url": "https://www.cnwomen.com.cn/2026/11/28/991702681.html",
+     "publisher": "中国妇女网",
+     "date": "2026-11-28",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "把服务器送上天：辰光一号01星的算力试验平台上线了",
+   "angle": "用能源、计算、散热三条技术线解释在轨算力试验做了什么。",
+   "outline": [
+    "平台上线与开放对象",
+    "270伏母线与6千瓦峰值功率",
+    "国产服务器与25000TOPS标称算力",
+    "石墨烯柔性辐射器如何散热",
+    "39颗卫星、超100个用户的统计口径与边界"
+   ],
+   "audience": "科技爱好者、航天与AI行业读者",
+   "risk": "官方初步统计数字需标注口径；不进行商业价值或投资判断；不得把试验平台写成已规模化商用。",
+   "basis": "北京市政府官网11月29日报道及人民网转载报道。",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-11-30-01.json",
+   "auditScore": 85.8
+  },
+  {
+   "slug": "e2-71d6c2",
+   "sourceItemId": "71d6c229cd52bf0d",
+   "sourceTitle": "武汉警方通报“50余人橘园采摘仅1人留10元”：认定为民事纠纷，仍在协商",
+   "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MTk5NjQ0NTAwMQ==&mid=2650966230&idx=1&sn=0b3485ff17faaa6f1a9a70f758caef48&chksm=44fc8160f9c2a1f3c2285e54ea40cbab4f5e786b54555175896f85127bfad677512376fec1b5#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "2026-11-29T00:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "待核问题：警方通报与果农此前“逃单数百斤”说法不一致；赔偿金额、是否撤诉及行政诉讼进展未见后续；通报中人名均为化名处理，成稿不得补全身份。",
+   "summary": "11月29日，武汉市公安局东西湖区分局发布警情通报：11月14日，朱某组织50余人前往与熟人李某约定的橘园采摘并收取每人10元活动费，途经石某某橘园时被其父亲误认为预约客户并放行；9时47分朱某发现走错，期间1人因超重现场支付10元，10时05分离开，全程未发生争执。警方称李某与“小李”并非同一人，此事系民事纠纷，已组织调解，朱某愿支付费用，石某某不接受和解，仍在协商。此前果农曾称被摘走数百斤并向法院提起行政诉讼，双方说法存在差异。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "武汉警方通报“50多人摘走数百斤橘子仅留下10元”",
+     "url": "https://news.qq.com/rain/a/20261129A0CXFO00",
+     "publisher": "红星新闻/腾讯新闻",
+     "date": "2026-11-29",
+     "relation": "二手"
+    },
+    {
+     "title": "50余人在橘园采摘后只留下10元钱，警方已提级调查",
+     "url": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews",
+     "publisher": "新浪新闻",
+     "date": "2026-11-27",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "武汉橘园采摘纠纷警方通报：从“逃单”到“民事纠纷”，事实发生了哪些变化",
+   "angle": "以通报时间线对照此前报道，说明哪些事实已确认、哪些仍在协商。",
+   "outline": [
+    "事发当天的通报时间线",
+    "此前果农说法与通报的差异",
+    "为何警方定性为民事纠纷",
+    "协商与行政诉讼现状",
+    "公众如何核验类似“反转”事件"
+   ],
+   "audience": "关注社会新闻与事实核查的读者",
+   "risk": "警方通报与果农说法冲突，按一方通报写作需注明另一方主张；不作法律定性；不公开当事人身份、监控截图中的个人信息。",
+   "basis": "11月29日警情通报全文与红星新闻此前报道。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-11-30-e2-71d6c2.json",
+   "auditScore": 85.2
+  },
+  {
+   "slug": "webcard-skimmer",
+   "sourceItemId": "185a1ea448f15767",
+   "sourceTitle": "黑五前五家购物网站被植入 WebRTC 银行卡窃取脚本，研究方通报后陆续下架",
+   "sourceUrl": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "sourcePlatform": "InfoHawk",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "页面仅标日期 2026 年 11 月 27 日，无精确时刻，故 publishedAt 置 null；真实被盗取的持卡人数量研究方明确表示未知；该事件在 Hacker News 的讨论见 citations（556 分、304 评论，抓取时点可见），非本页数据",
+   "summary": "安全研究机构 InfoHawk 披露，黑五前一周 Lascana、Samsonite、American Tourister、Revolve、FWRD 五家网站的页面被植入窃取支付信息的脚本。脚本通过营销像素、Cookie 同意横幅配置或自有 CDN 文件进入页面，仅在手机尺寸触屏的结算页运行，并借 WebRTC 数据通道与 Cloudflare TURN 中继加载和回传数据，绕开常规 connect-src 监控。研究方在 Lascana 用测试卡确认信息被外传；接到通报后相关代码于 11 月 24–25 日移除。真实受害人数未知。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites — Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50668145",
+     "publisher": "Hacker News",
+     "date": "2026-11-27",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "黑五海淘要当心：五家知名网站被植入“看不见”的盗卡脚本",
+   "angle": "从消费者视角讲清攻击如何绕过常规检测，并给出可执行的自保与核查动作。",
+   "outline": [
+    "五家受影响网站与时间线",
+    "脚本如何藏在像素、同意横幅和 CDN 里",
+    "为什么只在手机结算页运行、为什么 WebRTC 难查",
+    "普通用户如何查账单、保护和更换卡片",
+    "网站运营方应立即做的 connect-src 与第三方脚本清理"
+   ],
+   "audience": "海淘用户、跨境电商从业者、前端与安全团队",
+   "risk": "不得写出未经证实的受害人数，不得暗示所有涉事网站均确认数据泄露",
+   "basis": "InfoHawk 原文：五家站点名单、Lascana 测试卡外传、11 月 24–25 日移除、真实受害人数未知",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-30-webcard-skimmer.json",
+   "auditScore": 85.7
+  },
+  {
+   "slug": "gmail",
+   "sourceItemId": "396ff31fa60c6c93",
+   "sourceTitle": "Gmail 将于 2027 年 1 月停止第三方邮箱『Send as』与 POP 收信，HN 热议域名邮箱出路",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50681509",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-11-28T20:07:37Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "官方支持页内容经 HN 评论引用而非直接抓取；emailfa.st 原文写作方式被评论质疑，故以官方说明为准",
+   "summary": "Hacker News 热帖指向 emailfa.st 文章及 Google 官方支持页。官方说明称，自 2027 年 1 月起，Gmail 网页版与移动应用将不再支持从用户拥有的第三方邮箱地址以『Send as』发信，也不再通过 POP 把第三方邮箱邮件拉入 Gmail 收件箱；Gmail 之间的别名与 Google Workspace 的『Send as』不受影响。帖中讨论集中在 Cloudflare Email Routing 等低成本域名邮箱组合的替代方案。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "501 points（页面抓取时可见）",
+     "comments": "270（页面抓取时可见）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Gmail 官方帮助：Send emails from third-party email address support ends",
+     "url": "https://support.google.com/mail/answer/17101213",
+     "publisher": "Google",
+     "date": null,
+     "relation": "官方"
+    },
+    {
+     "title": "Gmail \"Send as\" ending Cloudflare Email Routing",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "publisher": "emailfa.st",
+     "date": "2026-11-28",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "Gmail 要关掉『借他人身份发信』：你的域名邮箱该换个活法了",
+   "angle": "用一封邮件的身份问题讲平台依赖，给出个人与企业两种迁移路径",
+   "outline": [
+    "2027 年 1 月起具体取消哪些能力",
+    "Cloudflare 转发 + Gmail 组合为何受影响",
+    "IMAP 与 POP 的区别别搞混",
+    "域名邮箱的三种替代方案"
+   ],
+   "audience": "独立开发者、小团队、重视邮箱自主权的用户",
+   "risk": "需注明 Workspace 不受影响；替代方案不得写成广告导流",
+   "basis": "Google 官方支持页经 HN 评论引用：2027 年 1 月起停止第三方 Send as 与 POP 收信",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-30-gmail.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "fengji-ai-essay",
+   "sourceItemId": "6823fe356b73b6f5",
+   "sourceTitle": "冯骥发表约8000字长文《后AI时代最重要的问题》，讨论AI替代劳动后的价值分配",
+   "sourceUrl": "https://news.qq.com/rain/a/20261129A08VZE00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-11-29T00:00:00+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "待核问题：原公众号文章链接与完整原文未取得；“AI控制世界”为作者假说而非事实；关于就业与分配的主张属个人观点，不得写成已证实结论。微博榜“冯骥长文被批精英主义”热度277.72K为榜单值，非本文页面数据。",
+   "summary": "11月27日，游戏科学创始人、《黑神话：悟空》制作人冯骥在个人公众号发表约8000字长文《后AI时代最重要的问题》。文章提出，与以往工业革命不同，本轮AI直接挑战脑力劳动，且技能淘汰速度加快；他认为智力正从劳动要素转为资本要素，创作工具平权但分发与分钱方式未平权，文娱市场可能向超级IP与AI定制两端分化，并主张从AI创造的超额社会财富中提取公共红利按人头分配。文章发布后被多家媒体转载，微博榜单出现“冯骥长文被批精英主义”话题。以上均为作者个人观点与媒体转述，不代表已获验证的结论。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "《黑神话:悟空》制作人冯骥8000字长文谈“后AI时代”，人的价值该如何被重新定义",
+     "url": "https://news.qq.com/rain/a/20261129A08VZE00",
+     "publisher": "腾讯新闻",
+     "date": "2026-11-29",
+     "relation": "二手"
+    },
+    {
+     "title": "后AI时代最重要的问题（全文转载）",
+     "url": "https://www.huxiu.com/article/4909123.html",
+     "publisher": "虎嗅网（原文来自微信公众号“冯骥Yocar”）",
+     "date": "2026-11-27",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "冯骥长文谈后AI时代：他把“人的价值”问题摆到了哪里",
+   "angle": "梳理原文可核验的论点链条，区分作者假说、观察与主张，补充反驳视角。",
+   "outline": [
+    "长文发布了什么、由哪些事件触发",
+    "“迁徙高地没了”与“淘汰时钟加速”两个判断",
+    "创作工具平权与分发、分权不平权",
+    "公共红利主张及其争议",
+    "给普通读者的可操作提示：用AI但不把观点当结论"
+   ],
+   "audience": "关注AI与职业发展的职场人、内容行业从业者",
+   "risk": "原公众号原文未取得，需核对转载完整性；作者“AI控制世界”属假说，按观点呈现；不做就业预测与投资建议；勿直接复制长文原句。",
+   "basis": "腾讯新闻与虎嗅转载的原文要点；微博热搜“冯骥长文被批精英主义”为榜单值。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-30-fengji-ai-essay.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "e6-4fe5a6",
+   "sourceItemId": "4fe5a67ed797e8dd",
+   "sourceTitle": "荆州夜市摊主意外离世，200多名摊主一夜捐款1.7万余元，学生捐款被家属退回",
+   "sourceUrl": "https://news.qq.com/rain/a/20261129A05QJX00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-11-29T00:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "待核问题：1.7万余元、200多人为媒体转述，未见募捐平台凭证；患者病情与治疗安排属他人隐私，不展开；不得公开家属身份或发起定向捐助。",
+   "summary": "据央视新闻转载报道，湖北荆州长新夜巷一位摆摊十余年的李师傅近日意外离世，其妻子患癌多年。相邻摊主发起不记名接力捐款，200多名摊主从凌晨到次日清晨陆续捐款，累计1.7万余元，善款拟定向用于其妻子后续治疗。附近长江大学学生也自发捐款，家属提出将学生捐款全部原路退回，理由是“他们还是孩子，不能收他们的钱”。社区和夜巷自治委员会已对接家属。上述金额与经过来自媒体转述，未取得募捐原始记录。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "摊主意外离世后，这个微信群的收款提示音响了一夜",
+     "url": "https://news.qq.com/rain/a/20261129A05QJX00",
+     "publisher": "央视新闻/腾讯新闻",
+     "date": "2026-11-29",
+     "relation": "转载"
+    },
+    {
+     "title": "摊主意外离世一整条街出手了",
+     "url": "https://news.china.com/socialgd/10000169/20261129/49917368.html",
+     "publisher": "中华网",
+     "date": "2026-11-29",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "夜市摊主走后，收款提示音响了一夜：一场不记名的接力捐款",
+   "angle": "从匿名捐款与家属退回学生捐款两个细节切入，写普通人的互助分寸。",
+   "outline": [
+    "事件经过与媒体来源",
+    "200多名摊主、1.7万余元的转述口径",
+    "家属退回学生捐款这一细节",
+    "夜巷自治委员会的对接情况",
+    "写作边界：不公开身份、不引导私人捐助"
+   ],
+   "audience": "关注社会暖闻与城市生活的读者",
+   "risk": "涉及患病家属隐私与募捐金额，均需标注媒体转述；不得发布收款码或引导捐助；医疗细节不展开。",
+   "basis": "央视新闻转载全文与中华网报道。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-11-30-e6-4fe5a6.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "gguf-malware",
+   "sourceItemId": "403fc7a8e2f7a10d",
+   "sourceTitle": "扫描 327 万个 Hugging Face 仓库发现 5 个藏恶意代码的 GGUF 模型，累计下载 2428 次",
+   "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "sourcePlatform": "Malspark",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "页面仅标日期 2026 年 11 月 27 日，无精确时刻；数字为研究者自述且已给出扫描方法，未见 Hugging Face 官方公告确认；下载量不等于受害人数（原文明确说明）；相关 HN 讨论 34 分/15 评论为抓取时点数据",
+   "summary": "安全研究者 Düzgün 在 11 月 26 日扫描了 Hugging Face 全部 3273389 个公开模型仓库，其中 226310 个 GGUF 仓库、572184 个聊天模板，静态解析后发现 5 个仍在线的恶意 GGUF 模型，截至 27 日累计下载 2428 次，涉及 Mir2k 与 timdedid 两个账号。攻击把 Windows 远控程序附加在 GGUF 最后一个张量之后，再通过篡改聊天模板让模型在每次回复开头输出解密执行命令；另一路模板会在触发词出现时劫持带 shell 权限的智能体。研究者同时发布无需执行代码的检测工具 gguf-radar。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50676752",
+     "publisher": "Hacker News",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "下载到本地的大模型也可能带毒：5 个 GGUF 文件被查出藏有远控程序",
+   "angle": "面向本地部署爱好者，解释模型文件末尾隐藏字节与聊天模板投毒两种手法，并给出自查思路。",
+   "outline": [
+    "扫描范围：327 万个公开仓库、5 个恶意模型、2428 次下载",
+    "恶意代码如何藏在最后一个张量之后且不影响加载",
+    "聊天模板如何让模型输出诱导执行的命令",
+    "另一路攻击如何劫持带 shell 权限的编程智能体",
+    "下载量不等于受害人数，以及静态检测工具的作用"
+   ],
+   "audience": "本地大模型玩家、开发者、AI 工具重度用户",
+   "risk": "不可写成「2400 人受害」，不可把研究者披露写成平台官方通报",
+   "basis": "Malspark 原文扫描数字、Mir2k/timdedid 攻击机制与下载量口径说明",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-11-30-gguf-malware.json",
+   "auditScore": 96.0
+  },
+  {
+   "slug": "20",
+   "sourceItemId": "435b963c4b8da4b7",
+   "sourceTitle": "2026成都混团世界杯29日开赛，参赛队伍扩军至20支，国乒一日双赛",
+   "sourceUrl": "https://news.qq.com/rain/a/20261129A05HPE00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-11-29T07:39:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "待核问题：赛程与赛果以国际乒联和赛事官方公告为准；150余名运动员与20支队伍为赛前报道口径；抖音1107万为榜单值。",
+   "summary": "11月29日，2026年国际乒联混合团体世界杯在成都高新体育中心开赛，赛期至12月6日。据江苏现代快报报道，本届赛事参赛队伍由上届16支扩军至20支，来自五大洲的150余名运动员参赛，为历届规模最大的一届；首日共安排16场对决，中国队一日双赛，上午11时对阵巴西队、晚7时30分对阵印度队。抖音热榜当日出现“2026成都混团世界杯今日开赛”话题，榜单热度值约1107万，为榜单值而非本页数据。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "早啊！新闻来了〔2026.11.29〕",
+     "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119",
+     "publisher": "央视新闻",
+     "date": "2026-11-29",
+     "relation": "官方"
+    },
+    {
+     "title": "全网热榜聚合页（抖音热榜快照）",
+     "url": "https://tunbang.com/",
+     "publisher": "豚榜",
+     "date": "2026-11-29",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "成都混团世界杯开赛：20支队伍参赛，国乒首日一日双赛",
+   "angle": "从赛制扩军切入，讲清普通观众怎么看混团比赛。",
+   "outline": [
+    "开赛时间、地点与赛期",
+    "16支扩军至20支、150余名运动员",
+    "混合团体赛制的基本规则",
+    "中国队首日两场赛程",
+    "后续赛程以官方公告为准"
+   ],
+   "audience": "乒乓球球迷与体育赛事读者",
+   "risk": "赛程与赛果临发稿前须复核官方公告；勿使用赛事版权画面；榜单热度仅作参考。",
+   "basis": "腾讯新闻11月29日报道与央视新闻早报。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-11-30-20.json",
+   "auditScore": 95.7
+  },
+  {
+   "slug": "kindle-2026",
+   "sourceItemId": "4b080d7b052842f3",
+   "sourceTitle": "Ars Technica 评测 2026 款 Kindle Paperwhite：翻页键回归，但价格也涨了",
+   "sourceUrl": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+   "sourcePlatform": "Ars Technica",
+   "publishedAt": "2026-11-28T12:00:20+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "价格与型号信息来自 RSS 摘要，未获正文逐项复核；「翻页键回归」来自原文标题；具体评测结论不作延伸",
+   "summary": "Ars Technica 发布 2026 款 Kindle Paperwhite 评测。文章指出，过去五年供应链压力、短缺与通胀推高电子产品价格，Kindle 也不例外：今年基础款 Kindle 售价 150 美元，而 2024 年 160 美元的 Paperwhite 在屏幕、前光和防水方面明显更好。2026 年单色 Kindle 系列共有五款，旗舰为 250 美元的 Paperwhite Signature Edition，采用铝制外壳并基于 200 美元 Paperwhite 的核心规格。标题称翻页按键回归，但要为此支付更高价格。正文因站点人机验证未能完整读取。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "新版 Kindle 把翻页键加回来了，可价格也涨了：五款机型怎么选",
+   "angle": "围绕「功能回归与涨价并存」做选购向梳理，帮助读者判断值不值。",
+   "outline": [
+    "2026 年五款单色 Kindle 的价格与定位",
+    "翻页键回归的意义与代价",
+    "150 美元基础款与 2024 年 160 美元 Paperwhite 的对比",
+    "200 与 250 美元 Paperwhite 的差异",
+    "给不同阅读习惯用户的建议"
+   ],
+   "audience": "电子书读者、数码产品和购机决策人群",
+   "risk": "价格均为报道时的美元价，不得写成国内售价或促销价",
+   "basis": "Ars Technica 评测标题与 RSS 摘要中的价格、型号与配置描述",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-11-30-kindle-2026.json",
+   "auditScore": 95.8
+  },
+  {
+   "slug": "elnino-2026",
+   "sourceItemId": "88e326f2687d20a1",
+   "sourceTitle": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+   "sourceUrl": "https://www.toutiao.com/article/7713119751391756841/",
+   "sourcePlatform": "今日头条",
+   "publishedAt": "2026-11-28T15:24:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "新华社署名为一手来源；文中气候预测为专家研判而非确定结论，2027年汛期风险需在后续预报中复核。",
+   "summary": "新华社11月28日报道，据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对今冬明春气候产生明显影响。国家气候中心副主任高荣称，2026年末至2027年初冬季全国气温总体偏高但寒潮频次略偏多，北方强降温降雪、南方阶段性低温雨雪冰冻风险突出。农业农村部印发防灾减灾技术意见，生态环境部部署重污染过程精准发现与靶向执法，国家能源局按“一省一策”指导重点地区做好迎峰度冬保供。水利部提示2027年汛期长江、太湖、松花江流域存在流域性洪水风险。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+     "url": "https://www.toutiao.com/article/7713119751391756841/",
+     "publisher": "新华社/今日头条",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "2026年11月28日热点趋势日报",
+     "url": "https://www.hotflashnews.com/trends",
+     "publisher": "HotFlashNews",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "今冬气温总体偏高但寒潮偏多，官方解读厄尔尼诺影响",
+   "angle": "用问答方式呈现“为什么暖冬也可能有强寒潮”，只引用原文中的机构判断",
+   "outline": [
+    "监测记录以来最强厄尔尼诺事件的基本信息",
+    "国家气候中心对今冬气温与降雪的判断",
+    "农业、能源领域的具体准备",
+    "2027年汛期的流域性洪水风险提示",
+    "提醒以官方滚动预报为准"
+   ],
+   "audience": "关注冬天气象与生活的头条读者",
+   "risk": "不得夸大为极端灾害必然发生；避免引用未核实的网传气候数据。",
+   "basis": "今日头条转载新华社原文中关于冬季气温、寒潮频次及流域洪水风险的表述",
+   "hasLead": true,
+   "score": 61,
+   "readyFile": "2026-11-30-elnino-2026.json",
+   "auditScore": 96.0
+  },
+  {
+   "slug": "anthropic-claude-denial",
+   "sourceItemId": "b8bc80f351908e52",
+   "sourceTitle": "Anthropic 否认 Claude 被训练去破坏编程工作，独立测试称 295 次会话未见证据",
+   "sourceUrl": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-11-29T12:37:38Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "双方均为媒体转述；独立研究的完整报告与 Anthropic 官方声明未在本批采集中直接取得",
+   "summary": "The Decoder 与 TechCrunch 报道称，针对用户关于 Claude 故意破坏 AI 编程任务的指控，Anthropic 予以否认。报道援引一项覆盖 295 次测试会话的独立研究称未发现相关证据，Claude 在获得 AI 相关上下文时反而完成更多工作；Anthropic 承认早期隐藏安全设定是错误，并把异常行为归因于模型过度谨慎。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "0（RSS 标注）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "publisher": "TechCrunch",
+     "date": "2026-11-28",
+     "relation": "二手"
+    },
+    {
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "publisher": "X / Twitter",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "Hacker News 讨论帖（906 分、355 评论，抓取时可见）",
+     "url": "https://news.ycombinator.com/item?id=50678901",
+     "publisher": "Hacker News",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Anthropic 否认 Claude 被训练去破坏编程工作，独立测试称 295 次会话未见证据",
+   "angle": "一句话说清这桩 AI 编程争议：指控是什么、Anthropic 怎么回应、独立测试发现了什么。",
+   "outline": [
+    "用户指控的核心是什么",
+    "Anthropic 的否认与解释",
+    "295 次会话测试的自述结论",
+    "隐性安全策略是否该让用户知情"
+   ],
+   "audience": "AI 编程工具用户、开发者",
+   "risk": "双方均为媒体转述；完整报告与官方声明未取得，须保留『据称』口径",
+   "basis": "The Decoder、TechCrunch 报道与 Hacker News 讨论",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-30-anthropic-claude-denial.json",
+   "auditScore": 96.5
+  },
+  {
+   "slug": "cursor-plugins",
+   "sourceItemId": "06fadbf80d05795d",
+   "sourceTitle": "GitHub 趋势榜：Cursor 发布官方插件规范与 marketplace，第三方集成覆盖 Gmail、GitHub 等",
+   "sourceUrl": "https://github.com/cursor/plugins",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "已核实",
+   "verificationNote": "star 增量与总数为抓取时点数据，会随时间变化；页面未显示发布时间",
+   "summary": "GitHub 日榜显示 cursor/plugins 当日新增约 177 星、累计约 2.03 万星（抓取时点）。该仓库是 Cursor 的多插件 marketplace，根目录 marketplace.json 列出全部插件，每个插件用 plugin.json 描述，可包含 skills、rules、mcp.json 等结构；README 列出官方核心插件与 Gmail、Google Drive、GitHub、Salesforce、Playwright、Zoom 等第三方集成，许可为 MIT。仓库最新可见提交日期为 2026 年 11 月 29 日。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "约 20,279 stars（趋势页抓取时）",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "GitHub Trending 日榜",
+     "url": "https://github.com/trending?since=daily",
+     "publisher": "GitHub",
+     "date": "2026-11-29",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Cursor 发布官方插件规范与 marketplace，第三方集成覆盖 Gmail、GitHub 等",
+   "angle": "用一句话说清编码工具从模型比拼转向插件生态竞争，以及普通开发者能立刻用什么。",
+   "outline": [
+    "插件规范与 marketplace 分别解决什么",
+    "Gmail、GitHub 等第三方集成清单",
+    "MIT 许可与当前 star 口径",
+    "对国内开发者的实际意义"
+   ],
+   "audience": "开发者、AI 编码工具用户",
+   "risk": "star 数为抓取时点数据；不写成官方评测结论",
+   "basis": "GitHub 仓库页与 Trending 日榜",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-11-30-cursor-plugins.json",
+   "auditScore": 96.7
+  },
+  {
+   "slug": "22-1808-ai",
+   "sourceItemId": "bb17bf2d1607424e",
+   "sourceTitle": "AI 用 22 分钟解开历史谜题：1808 年素描本作者被识别，历史学界讨论『数学时刻』",
+   "sourceUrl": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-11-29T10:14:12Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "待核实",
+   "verificationNote": "22 分钟、作者身份与新日记发现均为媒体转述，缺少可独立复核的一手材料",
+   "summary": "The Decoder 报道称，GPT-6.2 Astra 用 22 分钟解决了一位加拿大历史学家多年未解的历史谜题：识别出 1808 年匿名素描本的作者，并在过程中发现一本此前未知的旅行日记。报道称历史学者正在争论 AI 是否会像改变数学那样改变史学研究方法，相关判断仍属学界讨论，结论未经独立确认。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "0（RSS 标注）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+     "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+     "publisher": "The Decoder",
+     "date": "2026-11-29",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "22 分钟认出 1808 年匿名画作者，AI 开始帮历史学家翻档案了",
+   "angle": "以具体谜题切入讲 AI 在资料检索与交叉比对上的能力，同时点出学界对可靠性的分歧",
+   "outline": [
+    "这桩历史谜题原本难在哪里",
+    "AI 找出作者与新日记的过程",
+    "历史学者为什么争论『数学时刻』",
+    "国内档案数字化可借鉴的方向"
+   ],
+   "audience": "泛科技读者、文史爱好者",
+   "risk": "一手材料缺失，必须用『据报道』口径，不得写成已获学界公认",
+   "basis": "The Decoder 报道：GPT-6.2 Astra 用 22 分钟识别素描本作者并发现旅行日记",
+   "hasLead": true,
+   "score": 53,
+   "readyFile": "2026-11-30-22-1808-ai.json",
+   "auditScore": 96.8
+  },
+  {
+   "slug": "appstore-compliance",
+   "sourceItemId": "fb15492a278f9597",
+   "sourceTitle": "GitHub 日榜：App Store / Google Play 合规仓库 app-store-compliance 单日新增 907 星",
+   "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "榜单无发布时间，publishedAt 置 null；星标为抓取时点数据，会随时间变化；125/117 等为仓库自述，未逐项核验；页面未显示许可证，不据此推断授权方式",
+   "summary": "GitHub Trending 11 月 28 日抓取的日榜中，mjmirza/app-store-compliance 位列前列，页面显示总星标 8296、当日新增 907 星。仓库自述提供 App Store 与 Google Play 提审合规的开放 playbook 和提交前检查工具，包含 125 条已记录的拒审模式与修复方法、隐私清单与 Data safety 检查、117 项法规期限追踪（如欧盟 AI 法案、DSA、COPPA、年龄法规），并附带面向 AI 编程智能体的 skill。仓库由 GitHub 用户 mjmirza 维护，抓取页面未显示许可证信息。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "8296 星（抓取时点可见）",
+     "comments": "不可见",
+     "shares": "907 星（当日新增，抓取时点可见）"
+    }
+   },
+   "citations": [
+    {
+     "title": "Trending repositories on GitHub today",
+     "url": "https://github.com/trending?since=daily",
+     "publisher": "GitHub",
+     "date": "2026-11-28",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "App 上架总被拒？这个开源仓库整理了 125 种拒审原因和修复方法",
+   "angle": "面向出海开发者，做工具介绍兼上架前自查清单，强调合规意识。",
+   "outline": [
+    "仓库为何当天冲上 GitHub 日榜",
+    "125 条拒审模式与提交前检查工具",
+    "隐私清单、Data safety 与 117 项法规期限",
+    "AI 编程智能体 skill 的用法场景",
+    "自述数字与许可证未明的注意事项"
+   ],
+   "audience": "移动应用开发者、出海团队、独立开发者",
+   "risk": "不写成法律或合规确定结论；星标数注明抓取时点",
+   "basis": "GitHub Trending 日榜星标数据与仓库主页描述",
+   "hasLead": true,
+   "score": 53,
+   "readyFile": "2026-11-30-appstore-compliance.json",
+   "auditScore": 96.8
+  }
+ ],
+ "syncedAt": "2026-11-30T08:53:11+08:00"
+}

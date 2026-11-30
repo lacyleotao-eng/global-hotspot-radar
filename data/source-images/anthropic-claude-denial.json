@@ -1,0 +1,70 @@
+{
+  "slug": "anthropic-claude-denial",
+  "date": "2026-11-30",
+  "builtAt": "2026-11-30T04:55:54+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/anthropic-claude-denial/raw-1.jpeg",
+      "bytes": 72931,
+      "w": 1200,
+      "h": 798,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+      "page": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "alt": "",
+      "md5": "44e59847a06146ff173a3233629cfe57",
+      "status": "approved",
+      "reason": "采用TechCrunch原文Claude主题配图与Anthropic品牌图，均与本文争议相关，无水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/anthropic-claude-denial/raw-2.png",
+      "bytes": 834784,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+      "page": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "alt": "",
+      "md5": "9796368e7def14ecf96d16b83e0b28fa",
+      "status": "approved",
+      "reason": "采用TechCrunch原文Claude主题配图与Anthropic品牌图，均与本文争议相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/anthropic-claude-denial/raw-1.jpeg",
+      "bytes": 72931,
+      "w": 1200,
+      "h": 798,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+      "page": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "alt": "",
+      "md5": "44e59847a06146ff173a3233629cfe57",
+      "status": "approved",
+      "reason": "采用TechCrunch原文Claude主题配图与Anthropic品牌图，均与本文争议相关，无水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/anthropic-claude-denial/raw-2.png",
+      "bytes": 834784,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+      "page": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "alt": "",
+      "md5": "9796368e7def14ecf96d16b83e0b28fa",
+      "status": "approved",
+      "reason": "采用TechCrunch原文Claude主题配图与Anthropic品牌图，均与本文争议相关，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-30T04:58:53+08:00"
+}

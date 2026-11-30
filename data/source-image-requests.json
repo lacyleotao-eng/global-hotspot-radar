@@ -1,93 +1,91 @@
 {
-  "builtAt": "2026-11-29T04:47:03+08:00",
+  "builtAt": "2026-11-30T04:49:20+08:00",
   "jobs": [
     {
-      "slug": "e1-c94a8f",
+      "slug": "01",
       "urls": [
-        "https://neuralnetworksanddeeplearning.com/",
-        "https://news.ycombinator.com/item?id=50670757"
+        "https://news.qq.com/rain/a/20261129A06RVB00",
+        "https://www.cnwomen.com.cn/2026/11/28/991702681.html",
+        "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261129_4959979.html"
       ]
     },
     {
-      "slug": "e2-185a1e",
+      "slug": "e2-71d6c2",
+      "urls": [
+        "http://mp.weixin.qq.com/s?__biz=MTk5NjQ0NTAwMQ==&mid=2650966230&idx=1&sn=0b3485ff17faaa6f1a9a70f758caef48&chksm=44fc8160f9c2a1f3c2285e54ea40cbab4f5e786b54555175896f85127bfad677512376fec1b5#rd",
+        "https://news.qq.com/rain/a/20261129A0CXFO00",
+        "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
+      ]
+    },
+    {
+      "slug": "webcard-skimmer",
       "urls": [
         "https://news.ycombinator.com/item?id=50668145",
         "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       ]
     },
     {
-      "slug": "openai-apple",
+      "slug": "gmail",
       "urls": [
-        "https://news.ycombinator.com/item?id=50677365",
-        "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+        "https://support.google.com/mail/answer/17101213",
+        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "https://news.ycombinator.com/item?id=50681509"
       ]
     },
     {
-      "slug": "e4-88e326",
+      "slug": "fengji-ai-essay",
       "urls": [
-        "https://www.hotflashnews.com/trends",
-        "https://www.toutiao.com/article/7713119751391756841/"
+        "https://news.qq.com/rain/a/20261129A08VZE00",
+        "https://www.huxiu.com/article/4909123.html"
       ]
     },
     {
-      "slug": "e5-8edfdf",
+      "slug": "e6-4fe5a6",
       "urls": [
-        "https://www.thepaper.cn/newsDetail_forward_34581294",
-        "https://news.qq.com/rain/a/20261128A0AHJK00",
-        "https://www.cnfin.com/hb-lb/detail/20261128/4501661_1.html"
+        "https://news.qq.com/rain/a/20261129A05QJX00",
+        "https://news.china.com/socialgd/10000169/20261129/49917368.html"
       ]
     },
     {
-      "slug": "ai-ceo",
-      "urls": [
-        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-      ]
-    },
-    {
-      "slug": "5-gguf",
+      "slug": "gguf-malware",
       "urls": [
         "https://news.ycombinator.com/item?id=50676752",
         "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
       ]
     },
     {
-      "slug": "keychron-g6-he",
+      "slug": "20",
       "urls": [
-        "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions"
+        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119",
+        "https://news.qq.com/rain/a/20261129A05HPE00",
+        "https://tunbang.com/"
       ]
     },
     {
-      "slug": "kindle",
+      "slug": "kindle-2026",
       "urls": [
         "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
       ]
     },
     {
-      "slug": "linux-3-6mb-wasm",
+      "slug": "elnino-2026",
       "urls": [
-        "https://unkernel.dev",
-        "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
-        "https://news.ycombinator.com/item?id=50674218"
+        "https://www.hotflashnews.com/trends",
+        "https://www.toutiao.com/article/7713119751391756841/"
       ]
     },
     {
-      "slug": "tv-boot-ad-ban",
+      "slug": "anthropic-claude-denial",
       "urls": [
-        "https://news.qq.com/rain/a/20261128A06PQ500",
-        "https://www.cnr.cn/newscenter/native/gd/20261128/t20261128_527886033.shtml"
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://news.ycombinator.com/item?id=50678901",
+        "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
       ]
     },
     {
-      "slug": "supermarket-down-jacket",
+      "slug": "22-1808-ai",
       "urls": [
-        "https://news.qq.com/rain/a/20261127A0EIJ600",
-        "https://finance.sina.cn/2026-11-27/detail-inkaeneh5557470.d.html"
-      ]
-    },
-    {
-      "slug": "android-create-widget",
-      "urls": [
-        "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+        "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
       ]
     }
   ]

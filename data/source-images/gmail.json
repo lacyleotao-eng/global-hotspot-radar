@@ -1,0 +1,40 @@
+{
+  "slug": "gmail",
+  "date": "2026-11-30",
+  "builtAt": "2026-11-30T04:55:53+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/gmail/raw-1.png",
+      "bytes": 223920,
+      "w": 1200,
+      "h": 630,
+      "url": "https://emailfa.st/og.png",
+      "page": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "alt": "",
+      "md5": "87a107ec976646203b7f3e1349db8008",
+      "status": "approved",
+      "reason": "采用emailfa.st原文配图(域名邮箱宣传头图)，与Gmail迁移主题相关，1200px无水印；非广告导流",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/gmail/raw-1.png",
+      "bytes": 223920,
+      "w": 1200,
+      "h": 630,
+      "url": "https://emailfa.st/og.png",
+      "page": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "alt": "",
+      "md5": "87a107ec976646203b7f3e1349db8008",
+      "status": "approved",
+      "reason": "采用emailfa.st原文配图(域名邮箱宣传头图)，与Gmail迁移主题相关，1200px无水印；非广告导流",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-11-30T04:57:48+08:00"
+}

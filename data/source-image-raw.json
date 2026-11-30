@@ -1,10 +1,165 @@
 {
-  "updatedAt": "2026-11-28T20:49:06.965Z",
+  "updatedAt": "2026-11-29T20:55:39.168Z",
   "items": {
-    "e1-c94a8f": [],
-    "e2-185a1e": [
+    "20": [
       {
-        "file": "assets/source/e2-185a1e/raw-1.png",
+        "file": "assets/source/20/raw-1.png",
+        "bytes": 76477,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/image/1005/process/23539f1a555e44ce8c95a36348e79c96.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119"
+      },
+      {
+        "file": "assets/source/20/raw-2.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05HPE00"
+      },
+      {
+        "file": "assets/source/20/raw-3.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05HPE00"
+      }
+    ],
+    "01": [
+      {
+        "file": "assets/source/01/raw-1.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A06RVB00"
+      },
+      {
+        "file": "assets/source/01/raw-2.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A06RVB00"
+      }
+    ],
+    "e2-71d6c2": [
+      {
+        "file": "assets/source/e2-71d6c2/raw-1.jpeg",
+        "bytes": 94467,
+        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Kv1mTKQ45h88zxfIk0Ao0jwBrSmuX8YBs5QmxFDr45E3GckIMjKuKtYOkuGMkEuMdqhzNsdia5hgNQEBCXrU9ibF3FrY9E7wTcbicib44ae1Fsk/0?wx_fmt=jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "http://mp.weixin.qq.com/s?__biz=MTk5NjQ0NTAwMQ==&mid=2650966230&idx=1&sn=0b3485ff17faaa6f1a9a70f758caef48&chksm=44fc8160f9c2a1f3c2285e54ea40cbab4f5e786b54555175896f85127bfad677512376fec1b5#rd"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-2.png",
+        "bytes": 976900,
+        "url": "https://inews.gtimg.com/om_bt/Ozh5PojZ4lxJSaBP3VFk0AJc-z6JXKanjsJtUfz3oyrIQAA/1000",
+        "w": 1000,
+        "h": 1776,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-3.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-4.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-5.png",
+        "bytes": 717833,
+        "url": "https://inews.gtimg.com/om_bt/OZRVYtbmbX5VsAPm10kEi5yARZLg2IhxJF6M1KzRV-ALQAA/641",
+        "w": 960,
+        "h": 530,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-6.png",
+        "bytes": 781848,
+        "url": "https://inews.gtimg.com/om_bt/OqHPhKCIasLG6aNhODqv7bzZltHXzeThSBWBAnifGH-NgAA/641",
+        "w": 919,
+        "h": 478,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-7.jpeg",
+        "bytes": 41648,
+        "url": "https://inews.gtimg.com/om_ls/OSC6xMKvtRESHRYiLdhwLyvRBgsaMeq2Yg6CezzYqEMvkAA_330330/0",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-8.jpeg",
+        "bytes": 221387,
+        "url": "https://k.sinaimg.cn/n/sinakd20261129s/18/w750h868/20261129/d8d1-f66af13e24abd18d18689b3ac629721c.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+        "w": 700,
+        "h": 810,
+        "alt": "",
+        "from": "img",
+        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-9.jpeg",
+        "bytes": 269561,
+        "url": "https://k.sinaimg.cn/n/sinakd20261129s/415/w750h465/20261129/727c-75094f6cd2720ecc76a58772b1b02971.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+        "w": 700,
+        "h": 434,
+        "alt": "",
+        "from": "img",
+        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
+      },
+      {
+        "file": "assets/source/e2-71d6c2/raw-10.jpeg",
+        "bytes": 58894,
+        "url": "http://n.sinaimg.cn/sinakd20261129s/415/w750h465/20261129/727c-75094f6cd2720ecc76a58772b1b02971.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
+      }
+    ],
+    "webcard-skimmer": [
+      {
+        "file": "assets/source/webcard-skimmer/raw-1.png",
         "bytes": 356954,
         "url": "https://www.infohawk.com/_app/immutable/assets/hero.Bde-_Sb9.png",
         "w": 1792,
@@ -14,7 +169,7 @@
         "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       },
       {
-        "file": "assets/source/e2-185a1e/raw-2.png",
+        "file": "assets/source/webcard-skimmer/raw-2.png",
         "bytes": 166832,
         "url": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png",
         "w": 0,
@@ -24,31 +179,209 @@
         "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       }
     ],
-    "openai-apple": [
+    "gmail": [
       {
-        "file": "assets/source/openai-apple/raw-1.webp",
-        "bytes": 55750,
-        "url": "https://ichef.bbci.co.uk/news/1536/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg.webp",
-        "w": 729,
-        "h": 410,
-        "alt": "Reuters A composite image showing the OpenAI logo - which spells out the name is black letters on a white background - n",
-        "from": "img",
-        "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
-      },
-      {
-        "file": "assets/source/openai-apple/raw-2.jpeg",
-        "bytes": 62218,
-        "url": "https://ichef.bbci.co.uk/news/1024/branded_news/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+        "file": "assets/source/gmail/raw-1.png",
+        "bytes": 223920,
+        "url": "https://emailfa.st/og.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+        "page": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
       }
     ],
-    "e4-88e326": [
+    "fengji-ai-essay": [
       {
-        "file": "assets/source/e4-88e326/raw-1.png",
+        "file": "assets/source/fengji-ai-essay/raw-1.png",
+        "bytes": 316363,
+        "url": "https://inews.gtimg.com/news_bt/Oh_qda099TVeAOK3S06PlUOedkYkgLkZG_VY2vkoUO9ZQAA/641",
+        "w": 960,
+        "h": 853,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
+      },
+      {
+        "file": "assets/source/fengji-ai-essay/raw-2.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
+      },
+      {
+        "file": "assets/source/fengji-ai-essay/raw-3.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
+      },
+      {
+        "file": "assets/source/fengji-ai-essay/raw-4.png",
+        "bytes": 57340,
+        "url": "https://inews.gtimg.com/news_bt/Oro3wihZLHxsUR82CHJaIhHFc1JYu28gM8wPEXoiA6ZDEAA/641",
+        "w": 949,
+        "h": 492,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
+      }
+    ],
+    "e6-4fe5a6": [
+      {
+        "file": "assets/source/e6-4fe5a6/raw-1.png",
+        "bytes": 733579,
+        "url": "https://inews.gtimg.com/om_bt/OGxInni7arAV-QZPoCH-pJzLdN3nu6vAvuKAS9ERs98xsAA/641",
+        "w": 960,
+        "h": 1659,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-2.png",
+        "bytes": 525633,
+        "url": "https://inews.gtimg.com/om_bt/O5d5i55yxmDpnvD7L6cuP9nuK_JiDGevhXkcPorgRsIasAA/1000",
+        "w": 1000,
+        "h": 604,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-3.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-4.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-5.png",
+        "bytes": 542240,
+        "url": "https://inews.gtimg.com/om_bt/OES1ZDfVA1CKPLk6wfQYkzq2ZOz2vNdyUMfaPcnKHhEdEAA/641",
+        "w": 960,
+        "h": 540,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-6.png",
+        "bytes": 812772,
+        "url": "https://inews.gtimg.com/om_bt/OsaXAE9zyhM7fYeXmx-wTEFEM6xT_piFCyoNfA-Nef3u8AA/641",
+        "w": 886,
+        "h": 582,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      },
+      {
+        "file": "assets/source/e6-4fe5a6/raw-7.jpeg",
+        "bytes": 77277,
+        "url": "https://inews.gtimg.com/om_bt/OLPQ3ksnucuwXeDANO9x2BTL4GwG3Olb2v_uDEawIGdrMAA/641",
+        "w": 960,
+        "h": 484,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+      }
+    ],
+    "gguf-malware": [
+      {
+        "file": "assets/source/gguf-malware/raw-1.webp",
+        "bytes": 160020,
+        "url": "https://malspark.com/_next/static/media/imhex-mir2k-embedded-tor.0vm9x2vyf7_zy.webp",
+        "w": 881,
+        "h": 751,
+        "alt": "Hex view of the ollie binary at offset 0x000E88A0, where miner strings end and the embedded Tor executable's MZ header b",
+        "from": "img",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      {
+        "file": "assets/source/gguf-malware/raw-2.webp",
+        "bytes": 165418,
+        "url": "https://malspark.com/_next/static/media/imhex-gguf-polyglot.0zgq03w03cwl7.webp",
+        "w": 881,
+        "h": 751,
+        "alt": "Hex view of a synthetic GGUF and ZIP polyglot test file, with tensor data ending at 0x59F and a ZIP archive holding audi",
+        "from": "img",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      {
+        "file": "assets/source/gguf-malware/raw-3.webp",
+        "bytes": 161924,
+        "url": "https://malspark.com/_next/static/media/imhex-gguf-deadblock.1xhn84e1yxph-.webp",
+        "w": 881,
+        "h": 751,
+        "alt": "Hex view of a synthetic GGUF test file with two Q8_0 blocks at 0x160 and 0x182 whose scales are +0.0 and -0.0, carrying ",
+        "from": "img",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      {
+        "file": "assets/source/gguf-malware/raw-4.webp",
+        "bytes": 376242,
+        "url": "https://malspark.com/_next/static/media/hf-timdedid-template.1eeblfb0bc1gq.webp",
+        "w": 881,
+        "h": 583,
+        "alt": "Hugging Face GGUF metadata viewer for timdedid/qwen3.8-cyber-uncensored with three marked parts: the What is trigger, th",
+        "from": "img",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      {
+        "file": "assets/source/gguf-malware/raw-5.webp",
+        "bytes": 104844,
+        "url": "https://malspark.com/_next/static/media/vscode-mir2k-deflate.1xk-8vl87e6mn.webp",
+        "w": 881,
+        "h": 467,
+        "alt": "Inkling chat template with the French system message, the read of the last 4.2 MB of the GGUF file, in-memory Deflate de",
+        "from": "img",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      {
+        "file": "assets/source/gguf-malware/raw-6.png",
+        "bytes": 57255,
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      }
+    ],
+    "kindle-2026": [
+      {
+        "file": "assets/source/kindle-2026/raw-1.jpeg",
+        "bytes": 122496,
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+      }
+    ],
+    "elnino-2026": [
+      {
+        "file": "assets/source/elnino-2026/raw-1.png",
         "bytes": 180974,
         "url": "https://hotflashnews.com/og-image.png",
         "w": 0,
@@ -58,14 +391,39 @@
         "page": "https://www.hotflashnews.com/trends"
       }
     ],
-    "e5-8edfdf": [],
-    "ai-ceo": [],
-    "5-gguf": [],
-    "keychron-g6-he": [],
-    "kindle": [],
-    "linux-3-6mb-wasm": [],
-    "tv-boot-ad-ban": [],
-    "supermarket-down-jacket": [],
-    "android-create-widget": []
+    "anthropic-claude-denial": [
+      {
+        "file": "assets/source/anthropic-claude-denial/raw-1.jpeg",
+        "bytes": 72931,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      {
+        "file": "assets/source/anthropic-claude-denial/raw-2.png",
+        "bytes": 834784,
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+      }
+    ],
+    "22-1808-ai": [
+      {
+        "file": "assets/source/22-1808-ai/raw-1.png",
+        "bytes": 2081476,
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+      }
+    ]
   }
 }

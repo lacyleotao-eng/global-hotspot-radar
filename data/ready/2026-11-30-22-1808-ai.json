@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "slug": "22-1808-ai",
+  "sourceItemId": "bb17bf2d1607424e",
+  "sourceTitle": "AI 用 22 分钟解开历史谜题：1808 年素描本作者被识别，历史学界讨论『数学时刻』",
+  "sourceUrl": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+  "sourcePlatform": "The Decoder",
+  "verification": "待核实",
+  "verificationNote": "22 分钟、作者身份与新日记发现均为媒体转述，缺少可独立复核的一手材料",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "22分钟认出1808年画作者，但历史学的“数学时刻”来了吗？",
+      "images": [
+        {
+          "src": "assets/source/22-1808-ai/raw-1.png",
+          "caption": "原文刊发的现场画面（图源：The Decoder）",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，一位加拿大历史学家把1808年的匿名素描本交给AI：22分钟后，屏幕里跳出一个他从没听过的名字。"
+        },
+        {
+          "type": "para",
+          "text": "据The Decoder报道，滑铁卢大学教授Mark Humphries在耶鲁图书馆目录里见过这本素描，路线是蒙特利尔到威廉堡；能画的人可能有几千，只有少数图写着日期，他查了好几年没结果。"
+        },
+        {
+          "type": "para",
+          "text": "他把扫描页、自己一篇论文和两个候选人名喂给GPT-6.2 Astra。模型用带日期的画先排除两位候选人，又从毛皮商Frobisher的日记里找到“6月6日出发”，对上五天后渥太华河边的那张画。此人是法国贵族Rohan-Chabot，大革命后流亡，1808年在加拿大当英军军官。"
+        },
+        {
+          "type": "para",
+          "text": "更关键的是一本此前未知的旅行日记：模型顺着2014年一篇论文的脚注找到缩微胶片，Humphries调出后核对笔迹、路线和日期，6月18日那页甚至描述了画里的堡垒视角。日记第二部分约162页，还摘了后来被毁的西北公司文件。"
+        },
+        {
+          "type": "para",
+          "text": "换Claude Fable 5.2，约35分钟也认出同一人，但没找到日记。拿到日记后，GPT-6.2 Astra反而反复怀疑署名，Humphries认为这种过度审慎也会拖住发现。有学者认为这只是在找资料，解释权仍在人手里；Humphries觉得像数学界那次转折。"
+        },
+        {
+          "type": "para",
+          "text": "报道没有给出可独立复核的一手材料，学界结论尚未得到确认。AI帮你翻出冷档案，算不算做出了研究？"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}
