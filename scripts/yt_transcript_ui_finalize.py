@@ -30,6 +30,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dir")
     ap.add_argument("--region", default="")
+    ap.add_argument("--series", default="")
     args = ap.parse_args()
 
     d = Path(args.dir)
@@ -61,7 +62,7 @@ def main():
         "webpage": f"https://www.youtube.com/watch?v={meta.get('id')}",
         "segments": len(segs),
         "usedSubtitle": "web-transcript-panel",
-        "series": "gd-family",
+        "series": args.series,
         "region": args.region,
         "fetchedAt": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
     }

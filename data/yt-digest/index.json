@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:00:28",
+ "updatedAt": "2026-11-30T11:01:04",
  "total": 35,
  "targetDaily": 10,
  "biliDaily": 1,
@@ -23,7 +23,7 @@
    "images": 11,
    "cover": "data/yt-digest/2026-11-30-travel-awos7_o5/img/01-hofburg-square.jpg",
    "digestAt": "2026-11-30",
-   "series": "gd-family",
+   "series": "",
    "region": "",
    "kidsAge": ""
   },
@@ -46,7 +46,7 @@
    "images": 11,
    "cover": "data/yt-digest/2026-11-30-how-to-set-up-your-fujifilm-ca/img/01-tromso-aerial.jpg",
    "digestAt": "2026-11-30",
-   "series": "gd-family",
+   "series": "",
    "region": "",
    "kidsAge": ""
   },
