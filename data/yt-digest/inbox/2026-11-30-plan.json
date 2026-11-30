@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "target": 10,
  "buffer": 5,
- "planned": 22,
+ "planned": 23,
  "activeCount": 15,
  "abandonedCount": 7,
  "generatedAt": "",
@@ -255,7 +255,7 @@
    "score": 2,
    "hasSubs": true,
    "slug": "2026-11-30-iphone-18-pro-series-review-he",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1
   },
@@ -370,6 +370,22 @@
    "status": "abandoned",
    "notes": "人工复核：幕后花絮无可拆解的 5 个以上动作",
    "buffer": 0
+  },
+  {
+   "videoId": "Cn0ZILNkL6o",
+   "url": "https://www.youtube.com/watch?v=Cn0ZILNkL6o",
+   "title": "The Ultimate DIY Home Paint Job Tutorial - Car Bumper & Bodywork Repair!",
+   "channel": "CVR POV",
+   "duration": 1478,
+   "views": 726185,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 2,
+   "hasSubs": true,
+   "slug": "2026-11-30-diy-car-bumper-paint-cn0zilnk",
+   "status": "done",
+   "notes": "轮次5补料：当天候选池中未入计划的条目",
+   "buffer": 1
   }
  ]
 }
