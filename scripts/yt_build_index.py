@@ -79,6 +79,9 @@ def build():
             "images": images,
             "cover": f"data/yt-digest/{d.name}/{cover}" if cover else "",
             "digestAt": meta.get("digestAt", d.name[:10]),
+            "series": meta.get("series", ""),
+            "region": meta.get("region", ""),
+            "kidsAge": meta.get("kidsAge", ""),
         })
 
     docs.sort(key=lambda x: (x["digestAt"], x["slug"]), reverse=True)

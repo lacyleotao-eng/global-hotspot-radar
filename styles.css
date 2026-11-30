@@ -590,6 +590,8 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:10px
 .yt-plat{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.92);color:#b8352c;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;letter-spacing:.02em}
 .yt-plat.bili{color:#0b84c4}
 .yt-chip-src{border-style:dashed}
+.yt-chip-gd{background:#fdf6e8;border-color:#e8d5a8;color:#8a6420}
+.yt-chip-gd.on{background:#a8842c;border-color:#a8842c;color:#fff}
 .yt-body{padding:13px 15px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .yt-body h3{margin:0;font-size:14.5px;line-height:1.5;letter-spacing:-.005em}
 .yt-dek{margin:0;font-size:12px;color:var(--muted);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}

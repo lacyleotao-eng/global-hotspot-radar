@@ -14,21 +14,26 @@
 
 const fs = await import("node:fs/promises");
 
-const JOB_PATH = "/tmp/yt-frames-job.json";
+// 多轮出稿并发时共享的 /tmp/yt-frames-job.json 会被别的任务覆盖，本轮优先读专属文件
+const JOB_PATH = "/tmp/yt-frames-job-round1.json";
 let job;
 try {
   job = JSON.parse(await fs.readFile(JOB_PATH, "utf8"));
 } catch (e) {
-  job = {
+  try {
+    job = JSON.parse(await fs.readFile("/tmp/yt-frames-job.json", "utf8"));
+  } catch (e2) {
+    job = {
     url: "https://www.youtube.com/watch?v=rEH7BZK-Rt4",
     outDir: "/tmp/yt-shamian/frames",
     times: [138, 421, 470, 1378]
-  };
+    };
+  }
 }
 const URL_ = job.url;
 const OUT_DIR = job.outDir;
 const TIMES = job.times;
-const SPACE = "YouTube 拆解";
+const SPACE = job.space || "YouTube 拆解";
 
 await fs.mkdir(OUT_DIR, { recursive: true });
 
@@ -43,7 +48,9 @@ async function getSpace() {
 }
 
 const task = await getSpace();
-const page = (await task.pages())[0] || (await task.adopt((await task.tabs())[0].page));
+const pages = await task.pages();
+const tabs = await task.tabs();
+const page = pages[0] || (tabs.length ? await task.adopt(tabs[0].page) : await task.newPage());
 
 const vid = (URL_.match(/[?&]v=([\w-]{6,})/) || [])[1] || "";
 const cur = (await page.url()) || "";
@@ -51,6 +58,28 @@ if (!vid || cur.indexOf("v=" + vid) < 0) {
   await page.goto(URL_, { waitUntil: "domcontentloaded", timeout: 90000 });
 }
 await page.waitForSelector("video", { state: "visible", timeout: 60000 });
+
+// 强制 1080p：播放器按窗口自适应，ego 视口小的时候只给 480p，截出来放大就糊。
+await page.evaluate(() => {
+  const p = document.querySelector("#movie_player");
+  try {
+    if (p && p.setPlaybackQualityRange) p.setPlaybackQualityRange("hd1080", "hd1080");
+    if (p && p.setPlaybackQuality) p.setPlaybackQuality("hd1080");
+  } catch (e) {}
+});
+for (let i = 0; i < 25; i++) {
+  const w = await page.evaluate(() => {
+    const v = document.querySelector("video");
+    return v ? v.videoWidth : 0;
+  });
+  if (w >= 1600) break;
+  await page.waitForTimeout(600);
+}
+const vw = await page.evaluate(() => {
+  const v = document.querySelector("video");
+  return v ? v.videoWidth : 0;
+});
+if (vw < 1200) console.log(`[warn] 画质只有 ${vw}px，截帧会糊`);
 // 片头广告：广告播放时 seek 会落成广告帧，先等广告播完（可跳过就点跳过）再抽。
 for (let i = 0; i < 60; i++) {
   const ad = await page.evaluate(() => {

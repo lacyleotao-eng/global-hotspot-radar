@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>照着调富士相机3组参数：白平衡饱和度和对比度</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e6e3dc; --paper:#fbfaf6; --card:#fff;
+    --accent:#8a5a2b; --accent-soft:#f4ece1; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(24,20,12,.04),0 8px 24px rgba(24,20,12,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(138,90,43,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f4f8f6;border-color:#d9e7e0}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f6f4ee;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  .ts{font-size:12px;color:var(--ink-3);background:#f1efe9;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#f1efe9}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="tag">摄影 / 剪辑 / 创作</span>
+    <span>富士相机 · 色彩设定</span><span>·</span><span>3 组参数 · R/B 色盘 · S 曲线</span>
+  </div>
+  <h1>照着调富士相机3组参数：白平衡饱和度和对比度</h1>
+  <p class="lede">一支 12 分 29 秒的富士相机设定片，作者用自己在挪威、丹麦拍的照片做对照，把白平衡、饱和度、对比度拆成可操作的三组开关。看完你能知道每个开关管暖色、冷色还是高光，并按环境挑一个值。本文只写字幕里出现过的内容。</p>
+  <div class="meta">
+    <span>素材：YouTube 视频《富士相機怎麼設定？》（频道「Casper Film」）</span>
+    <span>时长 <b>12:29</b></span><span>发布 <b>视频里没说</b></span><span>播放 <b>约 10.5 万</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-tromso-aerial.jpg" alt="挪威特罗姆瑟的航拍城市与海湾，傍晚光线呈粉蓝色" loading="lazy">
+    <figcaption><b>作者此行去了瑞典、挪威、丹麦，主要在挪威特罗姆瑟追极光。</b><span class="ts">视频截帧 00:01:17</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：先记住这 4 组对照</h2>
+<div class="grid">
+  <div class="kpi"><div class="n">6500K / 3800K <span class="ts">00:01:53</span><span class="ts">00:02:01</span></div><div class="l">作者举的清晨阴冷与黄昏温暖两个环境色温</div></div>
+  <div class="kpi"><div class="n">R 管色调 · B 管色温 <span class="ts">00:03:39</span></div><div class="l">富士白平衡偏移盘的两条轴</div></div>
+  <div class="kpi"><div class="n">3 个饱和度开关 <span class="ts">00:05:38</span></div><div class="l">色彩管整体、彩色效果管暖色、蓝色特效管冷色</div></div>
+  <div class="kpi"><div class="n">3 个对比度开关 <span class="ts">00:09:02</span></div><div class="l">动态范围、D 范围优先、色调曲线</div></div>
+</div>
+<p><b>适合谁：</b>已经会用富士相机、想把色彩设定从"套个胶片模拟"再往前调一步的人。作者说知道这些设定后，再叠加软片模拟，相机会更好用<span class="ts">00:00:54</span><span class="ts">00:01:03</span>。</p>
+<p><b>不适合谁：</b>要精确参数表的人。作者反复说差异随环境光而变，同一设定在不同光线下表现不同<span class="ts">00:06:19</span>。</p>
+<p><b>视频里没说：</b>X-S20 的完整规格、影片发布日、各设定的官方取值范围表。</p>
+
+<h2><span class="num">1</span>怎么开始：先分清三件事各管什么</h2>
+<p>别一上来就乱拉滑块。作者把调整拆成色相、饱和度、对比度三段，各管不同的画面属性<span class="ts">00:00:54</span>。</p>
+<ul>
+  <li><b>色相：</b>靠白平衡和色温调整，决定画面偏暖黄还是偏冷蓝<span class="ts">00:01:44</span>。</li>
+  <li><b>饱和度：</b>富士系统里有三个开关，分别管整体、暖色和冷色<span class="ts">00:05:38</span><span class="ts">00:05:47</span>。</li>
+  <li><b>对比度：</b>也是三个开关，分别针对高光、亮暗一起，以及手动亮暗<span class="ts">00:09:02</span>。</li>
+</ul>
+<p><b>这次的素材背景：</b>作者去了瑞典、挪威、丹麦三个国家，主要在北极圈内的小镇特罗姆瑟拍极光<span class="ts">00:01:03</span><span class="ts">00:01:10</span><span class="ts">00:01:17</span>。</p>
+
+<h2><span class="num">2</span>关键决策点：照视频里的说法对照着选</h2>
+<table>
+  <tr><th>要决定的事</th><th>视频里的说法</th><th>照着做</th></tr>
+  <tr><td>想让画面偏绿偏暖，R/B 怎么动</td><td>R 管色调、B 管色温；减一点 R 再减一点 B，整体偏暖并带一点绿<span class="ts">00:03:39</span><span class="ts">00:03:47</span><span class="ts">00:03:55</span></td><td>先在色盘上做小幅偏移，别一次拉到底</td></tr>
+  <tr><td>K 值调高会偏冷还是偏暖</td><td>环境色温数字越大越冷；但相机 K 值调高是"抵消"冷色，成片反而偏暖黄<span class="ts">00:02:01</span><span class="ts">00:04:26</span><span class="ts">00:04:35</span></td><td>把两条规则分开记：环境是一回事，相机设定是另一回事<span class="ts">00:04:43</span></td></tr>
+  <tr><td>暖色饱和度用哪个开关</td><td>「彩色效果」管暖色，例如人的肤色和暖色建筑；阴冷环境下可调 Strong，普通环境作者多用 Weak<span class="ts">00:06:37</span><span class="ts">00:07:02</span><span class="ts">00:07:19</span></td><td>冷天用 Strong，平时 Weak；Strong 可能让肤色偏黄</td></tr>
+  <tr><td>冷色饱和度用哪个开关</td><td>「色彩渐变特效蓝色」专门针对冷色：天空、夜里的蓝色灯<span class="ts">00:07:28</span><span class="ts">00:07:35</span></td><td>有 Strong / Weak / 关闭三档可比较<span class="ts">00:07:44</span></td></tr>
+  <tr><td>想保留高光细节还是全部细节</td><td>动态范围特别针对高光；D 范围优先同时调亮部与暗部，强度不可单独调整<span class="ts">00:09:46</span><span class="ts">00:09:54</span></td><td>只要高光就调动态范围；不想管就开 D 范围优先</td></tr>
+  <tr><td>光线反差大时优先哪个</td><td>色调曲线可以分别调亮部和暗部，作者说反差大的环境优先用它，灵活度更高<span class="ts">00:11:39</span><span class="ts">00:11:48</span></td><td>先开曲线，按 S 曲线或反向曲线微调<span class="ts">00:10:49</span></td></tr>
+</table>
+
+<h2><span class="num">3</span>色相第一步：把白平衡色盘拆成两条轴</h2>
+<p>富士的白平衡偏移盘看着复杂，作者建议拆成"色调"和"色温"两条来理解<span class="ts">00:03:25</span><span class="ts">00:03:32</span>。</p>
+<figure>
+  <img src="img/02-whitebalance-grid.jpg" alt="富士相机白平衡偏移色盘，红绿蓝黄四色网格与中心十字" loading="lazy">
+  <figcaption><b>白平衡偏移盘：作者说富士用 R 与 B 两个字母分别代表色调与色温。</b><span class="ts">视频截帧 00:03:25</span></figcaption>
+</figure>
+<p><b>环境色温的方向：</b>作者举例，清晨阴冷可能 6500K，夕阳黄昏较温暖可能 3800K；环境数字越大越冷，越小越暖<span class="ts">00:01:53</span><span class="ts">00:02:01</span>。</p>
+<p><b>白平衡的目的：</b>把不同时间的光线颜色还原成"正确的颜色"，避免整体发蓝或发黄；作者用白色物体做判断参照<span class="ts">00:02:09</span><span class="ts">00:02:17</span><span class="ts">00:02:39</span>。</p>
+<figure>
+  <img src="img/03-rb-gradient.jpg" alt="两条水平渐变色带，一条从蓝到黄，一条从绿到洋红" loading="lazy">
+  <figcaption><b>把二维色盘拆成两条一维轴，就对应后期软件里常见的色调与色温滑块。</b><span class="ts">视频截帧 00:03:30</span></figcaption>
+</figure>
+<p><b>不一定要还原：</b>作者说旅拍不是商业或人像摄影，可以刻意做暖黄或蓝色调风格<span class="ts">00:02:47</span><span class="ts">00:02:55</span><span class="ts">00:03:08</span><span class="ts">00:03:16</span>。</p>
+
+<h2><span class="num">4</span>色相第二步：在菜单里改 R / B 偏移</h2>
+<p>打开相机的白平衡设定，会看到色盘与下方的 R、B 数值<span class="ts">00:03:16</span>。</p>
+<figure>
+  <img src="img/04-wb-shift-menu.jpg" alt="相机白平衡偏移设置画面，横向与纵向滑块分别代表 R 与 B 方向" loading="lazy">
+  <figcaption><b>菜单里的白平衡偏移：横向与纵向各控制一个方向，R、B 数值显示在下方。</b><span class="ts">视频截帧 00:03:39</span></figcaption>
+</figure>
+<p><b>作者的例子：</b>想要暖色带一点偏绿，就减一点 R、再减一点 B，整体就会偏暖并带绿<span class="ts">00:03:47</span><span class="ts">00:03:55</span>。除了自动、日光、阴天等预设，还可以直接调 K 值<span class="ts">00:04:03</span>。</p>
+
+<h2><span class="num">5</span>色相第三步：K 值要反过来记</h2>
+<p>这是全片最容易搞反的地方：环境色温数字越大越冷，但相机 K 值越高，成片越暖<span class="ts">00:04:35</span><span class="ts">00:04:43</span>。</p>
+<figure>
+  <img src="img/05-kelvin-menu.jpg" alt="相机白平衡菜单，显示日光预设、K 值与 R/B 数值" loading="lazy">
+  <figcaption><b>K 值菜单：作者说它比较符合直觉——数字越高越暖黄，越低越冷蓝。</b><span class="ts">视频截帧 00:04:03</span></figcaption>
+</figure>
+<p><b>为什么反过来：</b>相机白平衡是在"抵消"环境色温；环境 6500K 阴冷，K 值也设 6500K 才能抵消，结果成片偏暖黄<span class="ts">00:04:17</span><span class="ts">00:04:26</span><span class="ts">00:04:35</span>。</p>
+<p><b>按 5500K 做基准：</b>作者说环境最中间正常时可以看作 5500K；K 值调到 6500K 会得到偏暖黄，调到 3800K 会偏冷蓝<span class="ts">00:04:51</span><span class="ts">00:04:57</span><span class="ts">00:05:05</span>。</p>
+
+<h2><span class="num">6</span>饱和度：三个开关分别管整体、暖色、冷色</h2>
+<p>富士系统里调饱和度的有三个：色彩、彩色效果、色彩渐变特效蓝色<span class="ts">00:05:38</span><span class="ts">00:05:47</span>。</p>
+<figure>
+  <img src="img/06-color-samples.jpg" alt="同一座钟楼街景的三张照片，分别对应色彩设为 -4、0、+4" loading="lazy">
+  <figcaption><b>「色彩」管整体饱和度：作者在同一时间地点、色温固定下比较 -4、0、+4。</b><span class="ts">视频截帧 00:06:15</span></figcaption>
+</figure>
+<p><b>色彩：</b>同时调整冷色与暖色的饱和度；作者实测 -4、0、+4 的差异很细微，主要可以看人的肤色比较<span class="ts">00:06:03</span><span class="ts">00:06:11</span><span class="ts">00:06:28</span>。</p>
+<p><b>差异看环境：</b>作者说不同环境光感下，调整后明显程度也不同<span class="ts">00:06:19</span>。</p>
+
+<h2><span class="num">7</span>暖色饱和：彩色效果在冷天调 Strong</h2>
+<p>「彩色效果」只管暖色饱和度，例如人的肤色、暖色建筑<span class="ts">00:06:37</span>。</p>
+<figure>
+  <img src="img/07-color-effect-samples.jpg" alt="同一街角人物的两张照片，对比彩色效果开启与关闭的肤色差异" loading="lazy">
+  <figcaption><b>彩色效果 Strong 与关闭的对照：作者说它会让肤色和暖色建筑更跳出来。</b><span class="ts">视频截帧 00:06:54</span></figcaption>
+</figure>
+<p><b>怎么选：</b>这次在阴冷的挪威，作者优先调到 Strong；他同时说中间还有 Weak 选项<span class="ts">00:06:54</span><span class="ts">00:07:02</span>。</p>
+<p><b>什么时候别用：</b>作者的经验是，在没那么冷的环境里调 Strong，人的肤色会显得太黄，所以平时他多调 Weak<span class="ts">00:07:11</span><span class="ts">00:07:19</span>。</p>
+
+<h2><span class="num">8</span>冷色饱和：蓝色特效专门管天空与蓝灯</h2>
+<p>「色彩渐变特效蓝色」名字很长，但用途很直白：针对冷色调，比如天空、夜里蓝色的灯<span class="ts">00:07:28</span><span class="ts">00:07:35</span>。</p>
+<figure>
+  <img src="img/08-blue-effect-samples.jpg" alt="同一座夜间建筑的三张照片，对比蓝色特效 Strong、Weak 与关闭" loading="lazy">
+  <figcaption><b>蓝色特效 Strong / Weak / OFF 三档对照，主要看冷色部分的饱和度变化。</b><span class="ts">视频截帧 00:07:50</span></figcaption>
+</figure>
+<p><b>复盘三个开关：</b>色彩管整体，彩色效果管暖色，色彩渐变特效蓝色管冷色<span class="ts">00:07:52</span><span class="ts">00:08:01</span>。</p>
+
+<h2><span class="num">9</span>对比度：先分清动态范围与 D 范围优先</h2>
+<p>作者在丹麦遇到强光比：亮部过曝或暗部黑成一片，于是专门讲对比度<span class="ts">00:08:38</span><span class="ts">00:08:46</span><span class="ts">00:08:54</span>。</p>
+<p><b>动态范围：</b>数字越小，画面中间调越少、对比越强；数字调高则能保留更多中间调细节。它主要针对高光<span class="ts">00:09:17</span><span class="ts">00:09:25</span><span class="ts">00:09:31</span><span class="ts">00:09:46</span>。</p>
+<figure>
+  <img src="img/09-dynamic-range-samples.jpg" alt="同一日落街景的三张照片，分别对应动态范围 400、200、100 的效果" loading="lazy">
+  <figcaption><b>同为日落街景、色温固定，作者用三组动态范围值对比亮暗细节。</b><span class="ts">视频截帧 00:09:45</span></figcaption>
+</figure>
+<p><b>D 范围优先：</b>同时调整亮部与暗部，不能单独调强度；作者把它形容成"无脑模式"，开了就不用管，细节会尽量保留，后期也还有调整空间<span class="ts">00:09:54</span><span class="ts">00:10:02</span><span class="ts">00:10:10</span>。</p>
+
+<h2><span class="num">10</span>对比度：手动党用色调曲线</h2>
+<p>如果你每个环境都想微调，作者建议用色调曲线，而不是把一切交给相机运算<span class="ts">00:10:18</span><span class="ts">00:10:26</span>。</p>
+<figure>
+  <img src="img/10-tone-curve-panel.jpg" alt="后期软件中的色调曲线面板，红色背景照片旁显示曲线与参数" loading="lazy">
+  <figcaption><b>色调曲线：虽然名字叫曲线，作者说它本质上就是对比度控制。</b><span class="ts">视频截帧 00:10:50</span></figcaption>
+</figure>
+<p><b>怎么拉：</b>靠近一端是暗部，另一端是亮部；往上拉变亮，往下拉变暗。最常见的 S 曲线是亮部拉亮、暗部拉暗，对比更强<span class="ts">00:10:34</span><span class="ts">00:10:42</span><span class="ts">00:10:49</span>。</p>
+<p><b>反向拉：</b>亮部拉暗、暗部拉亮，对比变小，画面更平，暗部可能有一点褪色效果<span class="ts">00:10:58</span><span class="ts">00:11:06</span>。</p>
+<figure>
+  <img src="img/11-shadow-samples.jpg" alt="同一条林间小路的两张照片，对比不同阴影强度的效果" loading="lazy">
+  <figcaption><b>同一时间地点、色温固定，只调阴影强度的两张对照。</b><span class="ts">视频截帧 00:11:14</span></figcaption>
+</figure>
+<p><b>三选一怎么定：</b>动态范围偏重高光，D 范围优先亮暗一起管且不能细调，色调曲线则可以分别控制亮部与暗部、带不同强度；反差大的地方优先试曲线<span class="ts">00:11:21</span><span class="ts">00:11:31</span><span class="ts">00:11:39</span><span class="ts">00:11:48</span>。</p>
+
+<h2><span class="num">11</span>避坑清单</h2>
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>把环境色温规则和相机 K 值规则记混<span class="ts">00:02:01</span><span class="ts">00:04:35</span></td><td>分开记：环境数字越大越冷，相机 K 值越高成片越暖<span class="ts">00:04:43</span></td></tr>
+  <tr><td>以为「色彩」调 -4 到 +4 会有巨大变化<span class="ts">00:06:11</span></td><td>作者说差异很细微，且随环境光而变，主要看肤色比较<span class="ts">00:06:19</span><span class="ts">00:06:28</span></td></tr>
+  <tr><td>不分冷暖就套用彩色效果 Strong<span class="ts">00:07:02</span></td><td>阴冷环境作者用 Strong；一般环境他多用 Weak，否则肤色偏黄<span class="ts">00:07:11</span><span class="ts">00:07:19</span></td></tr>
+  <tr><td>把蓝色特效当成整体饱和度开关<span class="ts">00:07:28</span></td><td>它只针对冷色，如天空和夜里的蓝灯<span class="ts">00:07:35</span></td></tr>
+  <tr><td>以为动态范围会同时管亮部暗部<span class="ts">00:09:46</span></td><td>动态范围主要调高光；亮暗一起调的是 D 范围优先<span class="ts">00:09:54</span></td></tr>
+  <tr><td>选了 D 范围优先还想单独调强度<span class="ts">00:09:54</span></td><td>它不能单独调，想细调就换色调曲线<span class="ts">00:11:39</span></td></tr>
+  <tr><td>把 S 曲线方向拉反<span class="ts">00:10:49</span></td><td>亮部拉亮、暗部拉暗是强对比；反之变平<span class="ts">00:10:58</span></td></tr>
+</table>
+
+<h2><span class="num">12</span>一页速查</h2>
+<ul>
+  <li>色相：用白平衡；先拆成色调（R）和色温（B）两条轴<span class="ts">00:03:39</span>。</li>
+  <li>想偏暖带绿：减一点 R，再减一点 B<span class="ts">00:03:47</span><span class="ts">00:03:55</span>。</li>
+  <li>K 值：5500K 作基准，6500K 偏暖黄，3800K 偏冷蓝<span class="ts">00:04:51</span><span class="ts">00:04:57</span><span class="ts">00:05:05</span>。</li>
+  <li>饱和度三开关：色彩=整体，彩色效果=暖色，蓝色特效=冷色<span class="ts">00:07:52</span><span class="ts">00:08:01</span>。</li>
+  <li>彩色效果：冷天 Strong，平时 Weak；Strong 可能让肤色太黄<span class="ts">00:07:02</span><span class="ts">00:07:19</span>。</li>
+  <li>对比度三开关：动态范围=高光，D 范围优先=亮暗一起，色调曲线=手动亮暗<span class="ts">00:11:21</span><span class="ts">00:11:31</span><span class="ts">00:11:39</span>。</li>
+  <li>S 曲线=强对比；反向拉=画面更平、暗部略褪色<span class="ts">00:10:49</span><span class="ts">00:11:06</span>。</li>
+  <li>反差大的环境优先试色调曲线，灵活度更高<span class="ts">00:11:48</span>。</li>
+</ul>
+
+<footer>
+  <p><b>事实来源：</b>YouTube 视频《富士相機怎麼設定？》（Casper Film，12:29）网页转写面板逐句字幕，共 80 段；文中参数、档位与对照图均出自该视频，时间码对应原片位置。配图为同一视频播放器截帧。</p>
+  <p><b>未采信：</b>作者对自己体验的主观描述（如"很棒的小相机""无脑模式"）仅作转述，不作为性能结论；片中未给出发布日，故写「视频里没说」。</p>
+  <p><b>配图说明：</b>11 张均为原片截帧或片中展示的菜单、样张与色盘画面，已裁去博主出镜与手部；图注时间码与截帧位置一致。首图为封面。</p>
+</footer>
+
+</div>
+</body>
+</html>

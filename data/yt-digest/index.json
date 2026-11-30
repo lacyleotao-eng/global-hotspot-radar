@@ -1,9 +1,101 @@
 {
- "updatedAt": "2026-11-29T19:31:09",
- "total": 31,
+ "updatedAt": "2026-11-30T11:00:28",
+ "total": 35,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
+  {
+   "slug": "2026-11-30-travel-awos7_o5",
+   "url": "data/yt-digest/2026-11-30-travel-awos7_o5/article.html",
+   "title": "照着走维也纳一日游：提前2到3天订美泉宫门票",
+   "dek": "按视频路线走完美泉宫、纳许市场、卡尔教堂、霍夫堡宫，并按预算选夜间活动。",
+   "category": "城市攻略",
+   "categoryKey": "travel",
+   "place": "维也纳",
+   "source": "youtube",
+   "channel": "微途WeTour",
+   "videoId": "AWOS7_o5jV4",
+   "videoUrl": "https://www.youtube.com/watch?v=AWOS7_o5jV4",
+   "duration": 643,
+   "views": 38340,
+   "publishedAt": "20250709",
+   "steps": 13,
+   "images": 11,
+   "cover": "data/yt-digest/2026-11-30-travel-awos7_o5/img/01-hofburg-square.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "",
+   "kidsAge": ""
+  },
+  {
+   "slug": "2026-11-30-how-to-set-up-your-fujifilm-ca",
+   "url": "data/yt-digest/2026-11-30-how-to-set-up-your-fujifilm-ca/article.html",
+   "title": "照着调富士相机3组参数：白平衡饱和度和对比度",
+   "dek": "把白平衡、饱和度、对比度拆成三组开关，按环境挑参数并看懂样张差异。",
+   "category": "摄影 / 剪辑 / 创作",
+   "categoryKey": "create",
+   "place": "",
+   "source": "youtube",
+   "channel": "Casper Film",
+   "videoId": "Wey2c9Ln9RQ",
+   "videoUrl": "https://www.youtube.com/watch?v=Wey2c9Ln9RQ",
+   "duration": 749,
+   "views": 104991,
+   "publishedAt": "20241118",
+   "steps": 13,
+   "images": 11,
+   "cover": "data/yt-digest/2026-11-30-how-to-set-up-your-fujifilm-ca/img/01-tromso-aerial.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "",
+   "kidsAge": ""
+  },
+  {
+   "slug": "2026-11-30-gd-zhuhai-2d",
+   "url": "data/yt-digest/2026-11-30-gd-zhuhai-2d/article.html",
+   "title": "珠海两天一夜：80元缆车加滑车，一条不用赶的带娃路线",
+   "dek": "香炉湾一条线：景山缆车上滑车下、野狸岛双人车、日月贝、渔女、爱情邮局，逐段标价格和带娃注意。",
+   "category": "城市攻略 / 旅行",
+   "categoryKey": "travel",
+   "place": "广东 · 珠海（香炉湾 / 野狸岛）",
+   "source": "youtube",
+   "channel": "草根貓 Grassroots Cat",
+   "videoId": "vb6mNHksk3k",
+   "videoUrl": "https://www.youtube.com/watch?v=vb6mNHksk3k",
+   "duration": 1556,
+   "views": 423368,
+   "publishedAt": "20240718",
+   "steps": 12,
+   "images": 9,
+   "cover": "data/yt-digest/2026-11-30-gd-zhuhai-2d/img/01-jingshan-cable-car.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "珠海",
+   "kidsAge": "5 岁以上"
+  },
+  {
+   "slug": "2026-11-30-gd-sz-hotspring",
+   "url": "data/yt-digest/2026-11-30-gd-sz-hotspring/article.html",
+   "title": "深圳南山2万平米汤泉：1.2米以下免费，一天不用出门",
+   "dek": "地铁桃园站直达，泡汤+电玩+VR+9D影院+虫洞舱，孩子1.2米以下不收费，下雨天也能待一整天。",
+   "category": "城市攻略 / 旅行",
+   "categoryKey": "travel",
+   "place": "广东 · 深圳南山（桃园站）",
+   "source": "youtube",
+   "channel": "機械貓",
+   "videoId": "uC_uTbXwRkA",
+   "videoUrl": "https://www.youtube.com/watch?v=uC_uTbXwRkA",
+   "duration": 1082,
+   "views": 27690,
+   "publishedAt": "20260322",
+   "steps": 10,
+   "images": 9,
+   "cover": "data/yt-digest/2026-11-30-gd-sz-hotspring/img/03-price-board.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "深圳",
+   "kidsAge": "3 岁以上"
+  },
   {
    "slug": "2026-11-29-汽车点不着火-为什么自己诊断维修更靠谱-轻松diy更换汽车起",
    "url": "data/yt-digest/2026-11-29-汽车点不着火-为什么自己诊断维修更靠谱-轻松diy更换汽车起/article.html",
@@ -22,7 +114,10 @@
    "steps": 13,
    "images": 10,
    "cover": "data/yt-digest/2026-11-29-汽车点不着火-为什么自己诊断维修更靠谱-轻松diy更换汽车起/img/01-white-z4-side.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-which-camera-should-i-buy-in-2",
@@ -42,7 +137,10 @@
    "steps": 10,
    "images": 11,
    "cover": "data/yt-digest/2026-11-29-which-camera-should-i-buy-in-2/img/01-ricoh-gr4-on-table.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-travel-7_6twtki",
@@ -62,7 +160,10 @@
    "steps": 10,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-travel-7_6twtki/img/01-bus-info-counter.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-travel-2gu-jqcn",
@@ -82,7 +183,10 @@
    "steps": 12,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-travel-2gu-jqcn/img/01-old-moji-customs.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-how-to-make-hunan-small-fried",
@@ -102,7 +206,10 @@
    "steps": 11,
    "images": 11,
    "cover": "data/yt-digest/2026-11-29-how-to-make-hunan-small-fried/img/01-bowl-of-peppers.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-how-to-buy-a-used-car-step-by",
@@ -122,7 +229,10 @@
    "steps": 14,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-how-to-buy-a-used-car-step-by/img/01-blue-hatchback-rear.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-how-much-does-a-house-refurb-r",
@@ -142,7 +252,10 @@
    "steps": 10,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-how-much-does-a-house-refurb-r/img/01-house-sold-sign.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-four-quick-and-easy-home-style",
@@ -162,7 +275,10 @@
    "steps": 9,
    "images": 12,
    "cover": "data/yt-digest/2026-11-29-four-quick-and-easy-home-style/img/01-braised-tofu-finished.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-food-beptbm6t",
@@ -182,7 +298,10 @@
    "steps": 10,
    "images": 10,
    "cover": "data/yt-digest/2026-11-29-food-beptbm6t/img/01-tomato-paste-wok.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-engineer-explains-how-to-decid",
@@ -202,7 +321,10 @@
    "steps": 13,
    "images": 11,
    "cover": "data/yt-digest/2026-11-29-engineer-explains-how-to-decid/img/01-red-suv-rocks.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-29-bijiben-jinshui",
@@ -222,7 +344,10 @@
    "steps": 9,
    "images": 8,
    "cover": "data/yt-digest/2026-11-29-bijiben-jinshui/img/01-inner-overview.jpg",
-   "digestAt": "2026-11-29"
+   "digestAt": "2026-11-29",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-train-your-whole-body-in-4-day",
@@ -242,7 +367,10 @@
    "steps": 10,
    "images": 8,
    "cover": "data/yt-digest/2026-11-28-train-your-whole-body-in-4-day/img/01-gym-floor.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-samsung-a14-screen-replacement",
@@ -262,7 +390,10 @@
    "steps": 10,
    "images": 9,
    "cover": "data/yt-digest/2026-11-28-samsung-a14-screen-replacement/img/01-open-phone.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-how-to-repair-and-remove-dents",
@@ -282,7 +413,10 @@
    "steps": 10,
    "images": 11,
    "cover": "data/yt-digest/2026-11-28-how-to-repair-and-remove-dents/img/01-dented-door.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-how-to-invest-for-beginners-in",
@@ -302,7 +436,10 @@
    "steps": 10,
    "images": 8,
    "cover": "data/yt-digest/2026-11-28-how-to-invest-for-beginners-in/img/01-chart.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-how-to-detail-faded-paint-by-h",
@@ -322,7 +459,10 @@
    "steps": 10,
    "images": 9,
    "cover": "data/yt-digest/2026-11-28-how-to-detail-faded-paint-by-h/img/01-old-suv.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-how-to-build-the-best-capsule",
@@ -342,7 +482,10 @@
    "steps": 10,
    "images": 8,
    "cover": "data/yt-digest/2026-11-28-how-to-build-the-best-capsule/img/01-capsule-rack.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-discovering-hungary-one-bite-a",
@@ -362,7 +505,10 @@
    "steps": 10,
    "images": 9,
    "cover": "data/yt-digest/2026-11-28-discovering-hungary-one-bite-a/img/01-central-market.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-chef-reviews-rates-premium-gad",
@@ -382,7 +528,10 @@
    "steps": 9,
    "images": 8,
    "cover": "data/yt-digest/2026-11-28-chef-reviews-rates-premium-gad/img/01-blender.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-a-pro-chef-s-guide-to-nyc-s-be",
@@ -402,7 +551,10 @@
    "steps": 11,
    "images": 9,
    "cover": "data/yt-digest/2026-11-28-a-pro-chef-s-guide-to-nyc-s-be/img/01-fish-cheeks-facade.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-28-a-local-s-guide-to-the-perfect",
@@ -422,7 +574,10 @@
    "steps": 12,
    "images": 10,
    "cover": "data/yt-digest/2026-11-28-a-local-s-guide-to-the-perfect/img/01-sushi-plate.jpg",
-   "digestAt": "2026-11-28"
+   "digestAt": "2026-11-28",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-work-wospqfgk",
@@ -442,7 +597,10 @@
    "steps": 11,
    "images": 8,
    "cover": "data/yt-digest/2026-11-27-work-wospqfgk/img/01-milanote-overview.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-what-does-a-luxury-home-remode",
@@ -462,7 +620,10 @@
    "steps": 11,
    "images": 12,
    "cover": "data/yt-digest/2026-11-27-what-does-a-luxury-home-remode/img/01-front-driveway.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-travel-9jamfdcy",
@@ -482,7 +643,10 @@
    "steps": 10,
    "images": 10,
    "cover": "data/yt-digest/2026-11-27-travel-9jamfdcy/img/01-ikebukuro-street.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-tokyo-5d",
@@ -502,7 +666,10 @@
    "steps": 10,
    "images": 11,
    "cover": "data/yt-digest/2026-11-27-tokyo-5d/img/01-shibuya-crossing.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-shucai-qiefa",
@@ -522,7 +689,10 @@
    "steps": 10,
    "images": 8,
    "cover": "data/yt-digest/2026-11-27-shucai-qiefa/img/01-veg-lineup.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-shamian-yumcha",
@@ -542,7 +712,10 @@
    "steps": 10,
    "images": 11,
    "cover": "data/yt-digest/2026-11-27-shamian-yumcha/img/01-hotel-entrance.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-rust-hole-repair",
@@ -562,7 +735,10 @@
    "steps": 10,
    "images": 11,
    "cover": "data/yt-digest/2026-11-27-rust-hole-repair/img/01-rust-hole-floor.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-car-xbppkusw",
@@ -582,7 +758,10 @@
    "steps": 11,
    "images": 9,
    "cover": "data/yt-digest/2026-11-27-car-xbppkusw/img/01-bmw-on-jacks.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-agent-skills",
@@ -602,7 +781,10 @@
    "steps": 9,
    "images": 10,
    "cover": "data/yt-digest/2026-11-27-agent-skills/img/01-skill-md-frontmatter.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   },
   {
    "slug": "2026-11-27-5-things-i-wish-i-knew-before",
@@ -622,7 +804,10 @@
    "steps": 10,
    "images": 9,
    "cover": "data/yt-digest/2026-11-27-5-things-i-wish-i-knew-before/img/01-vanity-toilet.jpg",
-   "digestAt": "2026-11-27"
+   "digestAt": "2026-11-27",
+   "series": "",
+   "region": "",
+   "kidsAge": ""
   }
  ]
 }

@@ -8,7 +8,7 @@
   var STATUS = ['已核实', '部分核实', '待核实', '未核实'];
   var REGION = ['国内', '海外'];
 
-  var state = { items: [], meta: {}, picks: null, ready: { docs: [] }, viral: { items: [], meta: {}, benchmark: [] }, audit: null, q: '', type: '', region: '', verify: '', sort: 'collected', page: 1, per: 24, view: 'issue', target: '', priority: '', draftOpen: null, viralForm: '', viralSort: 'score', viralTier: '', viralOpen: null, auditForm: '', auditToday: true, issue: null, yt: { docs: [], total: 0 }, ytCat: '', ytSrc: '' };
+  var state = { items: [], meta: {}, picks: null, ready: { docs: [] }, viral: { items: [], meta: {}, benchmark: [] }, audit: null, q: '', type: '', region: '', verify: '', sort: 'collected', page: 1, per: 24, view: 'issue', target: '', priority: '', draftOpen: null, viralForm: '', viralSort: 'score', viralTier: '', viralOpen: null, auditForm: '', auditToday: true, issue: null, yt: { docs: [], total: 0 }, ytCat: '', ytSrc: '', ytSeries: '' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -1501,7 +1501,11 @@
     var catMap = {};
     docs.forEach(function (d) { catMap[d.category] = (catMap[d.category] || 0) + 1; });
     var biliN = docs.filter(function (d) { return d.source === 'bilibili'; }).length;
+    var gdN = docs.filter(function (d) { return d.series === 'gd-family'; }).length;
     var chips = ['<button class="yt-chip' + (state.ytCat ? '' : ' on') + '" data-cat="">全部 ' + docs.length + '</button>'];
+    if (gdN) {
+      chips.push('<button class="yt-chip yt-chip-gd' + (state.ytSeries === 'gd-family' ? ' on' : '') + '" data-series="gd-family">广东亲子 ' + gdN + '</button>');
+    }
     if (biliN) {
       chips.push('<button class="yt-chip yt-chip-src' + (state.ytSrc === 'bilibili' ? ' on' : '') + '" data-src="bilibili">B站 ' + biliN + '</button>');
       chips.push('<button class="yt-chip yt-chip-src' + (state.ytSrc === 'youtube' ? ' on' : '') + '" data-src="youtube">YouTube ' + (docs.length - biliN) + '</button>');
@@ -1515,6 +1519,9 @@
         if (b.hasAttribute('data-src')) {
           var s = b.getAttribute('data-src');
           state.ytSrc = state.ytSrc === s ? '' : s;
+        } else if (b.hasAttribute('data-series')) {
+          state.ytSeries = state.ytSeries ? '' : 'gd-family';
+          state.ytCat = '';
         } else {
           state.ytCat = b.getAttribute('data-cat');
         }
@@ -1525,6 +1532,7 @@
     var rows = docs.filter(function (d) {
       if (state.ytSrc === 'bilibili' && d.source !== 'bilibili') return false;
       if (state.ytSrc === 'youtube' && d.source === 'bilibili') return false;
+      if (state.ytSeries && d.series !== state.ytSeries) return false;
       return !state.ytCat || d.category === state.ytCat;
     });
     empty.hidden = rows.length > 0;
