@@ -127,7 +127,7 @@
    "hasSubs": true,
    "score": 0,
    "slug": "2026-11-30-repair-jeans-with-sashiko-and",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0
   },
@@ -143,8 +143,8 @@
    "hasSubs": true,
    "score": 0,
    "slug": "2026-11-30-三维图解-杭州西湖-一日游-攻略-3d-illustrati",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "网页转写面板无字幕按钮且 hasCaptions=false；yt-dlp --list-subs 显示无字幕轨（计划探测已过期）",
    "buffer": 0
   },
   {
@@ -159,7 +159,7 @@
    "score": 2,
    "hasSubs": true,
    "slug": "2026-11-30-diy更换自动变速箱油-常见误区解答-全网最细教程-彻底学懂",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0
   },
