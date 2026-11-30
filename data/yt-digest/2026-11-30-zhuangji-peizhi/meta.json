@@ -1,0 +1,30 @@
+{
+ "id": "BV1KXZJYpEut",
+ "bvid": "BV1KXZJYpEut",
+ "source": "bilibili",
+ "aid": 114256381086118,
+ "cid": 34369175841,
+ "title": "【2025年4月电脑装机配置推荐】不做无脑推荐！24套高性价比主机！含5060以及5060TI方案！新手小白预算3-36K怎么装机？含显卡游戏性能天梯图！",
+ "channel": "和微论件",
+ "duration": 2035,
+ "viewCount": 1995738,
+ "uploadDate": "2025-03-31",
+ "webpage": "https://www.bilibili.com/video/BV1KXZJYpEut",
+ "category": "数码 · 装机配置",
+ "categoryKey": "gadget",
+ "guideTitle": "3 千到 3 万 6：24 套装机配置，只卡在 5 个决定上",
+ "dek": "24 套整机、5 个预算段，最便宜 ¥4406、最贵 ¥35410，每套都跑了游戏帧数与十分钟烤机。不抄清单，只理顺序：先定分辨率，再定显卡，最后才是内存硬盘电源。",
+ "city": "台式整机 · DIY 装机",
+ "steps": 9,
+ "images": 9,
+ "cover": "img/01-5k-4060ti.jpg",
+ "digestAt": "2026-11-30",
+ "stats": {
+  "view": 1995738,
+  "like": 23508,
+  "favorite": 3885,
+  "danmaku": 494
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "B 站 x/player/v2 的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为片内音轨的本地 ASR；ASR 把 AMD/英伟达/铭瑄/九州风神/电竞叛客/无立柱海景房/天梯图 等词听错，已在正文页脚列错字对照；型号与价格以画面配置单为准"
+}

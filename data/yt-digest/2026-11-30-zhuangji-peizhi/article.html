@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 千到 3 万 6：24 套装机配置，只卡在 5 个决定上</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e4e6e9; --paper:#fafbfc; --card:#fff;
+    --accent:#2b5f86; --accent-soft:#e9f1f7; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(18,24,32,.04),0 8px 24px rgba(18,24,32,.06);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  .src-tag{background:#fdeef0;color:#c0392b;padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 8px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(43,95,134,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box h3{margin-top:0}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f3f7fa;border-color:#d8e4ed}
+  ul,ol{margin:10px 0 10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f6f8;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  td.num-cell{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+  .ts{font-size:12px;color:var(--ink-3);background:#f0f2f4;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .quote{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px;margin:16px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src{font-size:13px;color:var(--ink-2)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#eef0f2}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="src-tag">B 站</span>
+    <span class="tag">数码 · 装机</span>
+    <span>·</span>
+    <span>选购路径 · 预算分档</span>
+  </div>
+  <h1>3 千到 3 万 6：24 套装机配置，只卡在 5 个决定上</h1>
+  <p class="lede">24 套整机、5 个预算段，最便宜的整机 ¥4406，最贵的 ¥35410，每一套都跑了游戏帧数和十分钟烤机。这篇不抄清单——清单每月都会过期——只把「钱该先花在哪、哪些件可以省、什么情况下必须加钱」的顺序理出来。</p>
+  <div class="meta">
+    <span>素材：B 站视频 <b>《【2025年4月电脑装机配置推荐】…24套高性价比主机》</b>（UP 主「和微论件」）</span>
+    <span>时长 <b>33:55</b></span>
+    <span>发布 <b>2025-03-31</b></span>
+    <span>播放 <b>199.6 万</b></span>
+    <span>弹幕 <b>494</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-5k-4060ti.jpg" alt="视频画面中的 5K 预算配置单：左侧八行配件与 PDD 价格，右侧是 i5-13490F 盒装产品图" loading="lazy">
+    <figcaption><b>这套是全片的中间档：5K 预算、4060Ti、标准 2K 方案。</b>左边八行是 CPU、主板、内存、显卡、硬盘、电源、散热、机箱，右边是这套的总价——自行组装配件 ¥5316，店铺装好送上门 ¥5379。<span class="ts">视频截帧 00:10:20</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：24 套里没有「最优解」，只有「先定哪一项」</h2>
+
+<div class="grid">
+  <div class="kpi"><div class="n">24 套</div><div class="l">覆盖 3K–36K，每套都实测过帧数与温度</div></div>
+  <div class="kpi"><div class="n">5 个段</div><div class="l">3–6K / 中端 i5 / AM5 7500F / 14600KF / 9700X / 高端 X3D</div></div>
+  <div class="kpi"><div class="n">¥4406</div><div class="l">全片最便宜的一套整机（4K 预算 · 4060 方案）</div></div>
+  <div class="kpi"><div class="n">¥35410</div><div class="l">顶配 5090D 整机，比最低档贵 8 倍</div></div>
+</div>
+
+<p><b>适合谁</b>：预算 4 千到 4 万、要从零配一台、想知道「哪几个件能省、哪几个不能省」的人；手上有一台老机器、只想换显卡的人（第 2、3 节有两处「只换显卡就能兼容」的说明）。</p>
+<p><b>不适合谁</b>：想直接照抄一份配置单的人——视频自己的承诺也只是「发布后 10 天内能按这个价买到」<span class="ts">00:01:22</span>，价格是会动的；以及想买整机不想自己装的人，这一篇讲的是 DIY。</p>
+
+<p>整片的结构很清楚：按预算从低到高，每个段位给几张显卡选项，每套方案列出八行配件和价格，然后统一跑游戏帧数、统一做十分钟烤机<span class="ts">00:01:01</span>。所以这篇也按同一个逻辑走——先定分辨率，再定显卡，再定平台，最后才是内存硬盘电源机箱这五个「配角」。</p>
+
+<h2><span class="num">1</span>第一步不是选 CPU，是先把分辨率定下来</h2>
+
+<p><b>结论：先回答「2K 还是 4K」和「只打游戏还是要生产力」这两个问题，档位自己就出来了。</b></p>
+
+<p>视频把 24 套按预算分成几段，最低一段落在 3–6K，这一段里能选的全新显卡有 7650GRE、7700XT、4060、4060Ti，还有英特尔的 B580<span class="ts">00:02:18</span>。这个段位的关键信息不是型号，而是<b>它能撑到什么分辨率</b>。</p>
+
+<p>五款游戏的实测环境都一样：<b>2K 分辨率、画质全最高</b><span class="ts">00:06:04</span>。结果分两档：7600GRE 和 4060 想跑 2K 最高画质的 3A「还是有点勉强」，需要降画质换帧数<span class="ts">00:06:13</span>；B580、4060Ti、7700XT 则「没什么压力」<span class="ts">00:06:18</span>。</p>
+
+<table>
+  <tr><th>你的目标</th><th>起点档位</th><th>依据</th></tr>
+  <tr><td>2K 高画质能玩</td><td>4K–5K 档（4060 / 4060Ti）</td><td>4060 跑 2K 最高画质偏勉强，4060Ti 无压力<span class="ts">00:06:13</span></td></tr>
+  <tr><td>2K 高刷、网游为主</td><td>6K 档往上（7700XT / 5070）</td><td>7700XT 在网游里「追求极致帧数」更合适<span class="ts">00:06:23</span></td></tr>
+  <tr><td>4K 入门</td><td>8K 档（5070 4K 入门方案）</td><td>视频把 5070 单独列成「4K 入门」<span class="ts">00:12:01</span></td></tr>
+  <tr><td>要跑本地模型 / 生产力</td><td>看显存：7800XT 16G</td><td>16GB 显存对本地部署「的确还是有一定帮助」<span class="ts">00:11:05</span></td></tr>
+</table>
+
+<figure>
+  <img src="img/02-4k-4060.jpg" alt="4K 预算配置单：左侧八行配件清单，右侧是白色显卡产品图，右下角总价 4406 元" loading="lazy">
+  <figcaption><b>最低这一档：4K 预算、4060、标准 2K 方案。</b>总价 ¥4406（自行组装），店铺装好是 ¥4419。想把预算压到 5 千以内，这是全片唯一的一条路——代价就是 3A 大作要接受「降一点画质」。<span class="ts">视频截帧 00:05:00</span></figcaption>
+</figure>
+
+<h2><span class="num">2</span>显卡怎么选：同一价位，只看三个数</h2>
+
+<p><b>结论：同一价位段的卡，跑分差距没有价格差距大，真正要盯的是「跑分 / 功耗 / 送保」这三项。</b></p>
+
+<p>视频对 3–6K 段的五张卡都做了同样的测试：3DMark 跑分、十分钟甜甜圈满载、记录功耗与温度。下面这张表是它的实测数字，可以直接横向比。</p>
+
+<table>
+  <tr><th>显卡</th><th>3DMark 跑分</th><th>满载功耗</th><th>核心温度</th></tr>
+  <tr><td>铭瑄 B580 电竞之星</td><td class="num-cell">14890</td><td>142 W</td><td>68 ℃<span class="ts">00:07:17</span></td></tr>
+  <tr><td>7650GRE 合金</td><td class="num-cell">11431</td><td>144 W</td><td>61 ℃（热点 78）<span class="ts">00:07:37</span></td></tr>
+  <tr><td>华硕 4060 雪豹</td><td class="num-cell">10385</td><td>114.4 W</td><td>60.4 ℃（热点 68.5）<span class="ts">00:08:01</span></td></tr>
+  <tr><td>7700XT 星空</td><td class="num-cell">16894</td><td>233 W</td><td>60 ℃（热点 81）<span class="ts">00:08:22</span></td></tr>
+  <tr><td>电竞叛客 4060Ti X2W Pro</td><td class="num-cell">13578</td><td>158 W</td><td>68.7 ℃（热点 80.9）<span class="ts">00:08:44</span></td></tr>
+</table>
+
+<p>三个可以直接用的判断：</p>
+<ul>
+  <li><b>B580 是这一档的意外项。</b>跑分 14890，「甚至持平 4060Ti」<span class="ts">00:07:13</span>，功耗只有 142W，600W 电源就够<span class="ts">00:07:22</span>。代价是它属于英特尔显卡，生态和优化不如 N 卡普及。</li>
+  <li><b>7700XT 是这一档的帧数王</b>，但满载 233W，电源要留余量<span class="ts">00:08:22</span>；而且它已经宣布停产，部分品牌开始涨价<span class="ts">00:08:28</span>。</li>
+  <li><b>4060Ti 这一级不必纠结品牌。</b>原话是「功耗并不是很高，所以各个品牌用料方面体现不出太大的差距」，选卡只要认准<b>支持三年个人送保的 AIC 品牌</b><span class="ts">00:09:01</span>。</li>
+</ul>
+
+<div class="box calm">
+  <h3>「停产」这两个字，在这一档比跑分重要</h3>
+  <p>视频专门点了两款要退市的卡：6750GRE「因为停产涨价，现在性价比不是很高了」，除非还能买到 1800 元左右的<span class="ts">00:02:32</span>；7700XT「也即将停产，且买且珍惜」<span class="ts">00:02:36</span>。同价位里这两张卡的性价比是被自己的供货拖下来的，不是性能问题。</p>
+</div>
+
+<h2><span class="num">3</span>CPU 平台：Intel 十三代/十四代，还是 AM5</h2>
+
+<p><b>结论：如果你打算「先配一台、两三年后只换 CPU」，选 AM5；如果你只求这一台用得舒服、不折腾，Intel 这边更便宜。</b></p>
+
+<p>Intel 这边的性价比点在 i5-13490F：价格「700 元出头」，只比 12400F 贵 100 元，但多了 4 个小核、频率加了 0.4GHz，视频的说法是「与 12600KF 已经体验不出什么差距」<span class="ts">00:09:19</span>。配 DDR4 主板（铭瑄 B760M Gaming Ace WiFi DDR4）把成本压住，两个 M.2 都是 PCIe 4.0×4<span class="ts">00:10:10</span>。</p>
+
+<p>但这条路有一个硬伤，视频讲得很直接：<b>英特尔平台已经换成 LGA1851 接口</b>，意味着现在买的 13/14 代 CPU，以后升级也只能在这几代里挑<span class="ts">00:14:11</span>；而且 13/14 代被曝出过缩缸问题<span class="ts">00:14:21</span>。它的补救是：新 BIOS 限制了高压高温，i5-14600KF 这种频率保守的型号缩缸风险更低，<b>质保也延长到了 5 年</b><span class="ts">00:19:24</span>。</p>
+
+<figure>
+  <img src="img/03-cpu-socket.jpg" alt="主板 CPU 插槽特写：一颗 Intel Core Ultra 9 285K 已装入 LGA1851 插槽，右侧是两条内存插槽" loading="lazy">
+  <figcaption><b>这就是「换接口」的实物。</b>LGA1851 插槽里的 Core Ultra 9 285K——新一代平台换了针脚，老 CPU 装不进来，反过来也一样。视频用它来解释：为什么现在买 13/14 代，以后没有升级余地。<span class="ts">视频截帧 00:30:07</span></figcaption>
+</figure>
+
+<p>AMD 这边的主线是 AM5：视频说这个平台「至少可以用到 2027 年不换接口」<span class="ts">00:14:26</span>。落到具体型号上，千元内的 7500F 后面可以直上 7800X3D 或 9800X3D，「未来升级 CPU 不用换主板」<span class="ts">00:14:39</span>。再往上，9700X 的游戏性能「非常接近 9800X3D」，视频给的数字是只落后 9.7%<span class="ts">00:24:42</span>，而一块 B650 就能跑满它<span class="ts">00:24:46</span>。</p>
+
+<table>
+  <tr><th>对比项</th><th>Intel i5-13490F / 14600KF</th><th>AMD 7500F / 9700X</th></tr>
+  <tr><td>CPU 价格</td><td>13490F 700 元出头<span class="ts">00:09:12</span></td><td>7500F 千元内<span class="ts">00:14:30</span></td></tr>
+  <tr><td>内存</td><td>可上 DDR4，成本更低</td><td>DDR5（6000C30 是常用档）<span class="ts">00:15:44</span></td></tr>
+  <tr><td>后续升级</td><td>接口已换 LGA1851，只能在这几代里选<span class="ts">00:14:11</span></td><td>AM5 承诺 2027 年前不换接口<span class="ts">00:14:26</span></td></tr>
+  <tr><td>已知风险</td><td>13/14 代有缩缸问题，靠新 BIOS 与 5 年质保兜底<span class="ts">00:19:24</span></td><td>视频没提风险项</td></tr>
+  <tr><td>适合</td><td>这一台用到底、预算紧</td><td>打算两三年后只换 CPU</td></tr>
+</table>
+
+<figure>
+  <img src="img/04-8k-5070.jpg" alt="8K 预算配置单：左侧配件清单，右侧白色三风扇显卡产品图，总价 8306 元" loading="lazy">
+  <figcaption><b>8K 这一档是「4K 入门」的起点：5070 方案，总价 ¥8306。</b>从这一档开始，显卡的定位从「2K 能玩」变成「4K 能进」，价格也翻了近一倍——5K 档的整机是 ¥5316。<span class="ts">视频截帧 00:18:20</span></figcaption>
+</figure>
+
+<h2><span class="num">4</span>各预算档的钱到底花在哪</h2>
+
+<p><b>结论：每一档加的钱，几乎都加在显卡上；CPU 从 700 元到 3000 元的过程里，整机价格翻了 5 倍，显卡翻了 7 倍。</b></p>
+
+<p>把七套方案的整机价排在一起，能看出加价的节奏。注意最后两档（19K、36K）的溢价主要来自显卡本身的市场溢价，不是配件堆料。</p>
+
+<table>
+  <tr><th>预算档</th><th>方案</th><th>整机价（自行组装）</th><th>这一档多花的钱买到什么</th></tr>
+  <tr><td class="num-cell">4K</td><td>4060 标准 2K</td><td class="num-cell">¥4406</td><td>2K 能玩，3A 要降画质</td></tr>
+  <tr><td class="num-cell">5K</td><td>4060Ti 标准 2K</td><td class="num-cell">¥5316</td><td>2K 最高画质不勉强</td></tr>
+  <tr><td class="num-cell">8K</td><td>5070 4K 入门</td><td class="num-cell">¥8306</td><td>第一次能进 4K</td></tr>
+  <tr><td class="num-cell">12K</td><td>5070Ti 标准 4K 入门</td><td class="num-cell">¥11637</td><td>4K + 光追 + DLSS4</td></tr>
+  <tr><td class="num-cell">12K</td><td>9070XT 4K 入门</td><td class="num-cell">¥11650</td><td>同价位换阵营：光栅更强、光追稍弱</td></tr>
+  <tr><td class="num-cell">19K</td><td>5080 究极 4K 游戏机</td><td class="num-cell">¥18876</td><td>4K 高刷 + 生产力</td></tr>
+  <tr><td class="num-cell">36K</td><td>5090D 地表最强游戏机</td><td class="num-cell">¥35410</td><td>顶到功耗与显存的天花板</td></tr>
+</table>
+
+<p>同价不同阵营的那两套值得单独说：12K 的 5070Ti 和 9070XT 只差 13 元，视频给的分法是——5070Ti「更适合光追以及生产力的需求」，9070XT「更偏性价比」，纯打游戏的话 9070XT 在 4K 下「表现非常接近 5070Ti」，网游里还能反超<span class="ts">00:17:21</span>。</p>
+
+<figure>
+  <img src="img/05-12k-5070ti.jpg" alt="12K 预算配置单：5070Ti 方案的八行配件与价格，右侧为显卡产品图，总价 11637 元" loading="lazy">
+  <figcaption><b>12K · 5070Ti 方案，¥11637。</b>这一档开始把显卡之外的件也拉齐：主板、电源、机箱都换成了配合 4K 的规格。同一预算的另一套是 ¥11650 的 9070XT——两张卡差 13 块钱，选的是阵营不是钱。<span class="ts">视频截帧 00:24:10</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/06-12k-9070xt.jpg" alt="12K 预算 9070XT 方案配置单，右侧为显卡产品图，总价 11650 元" loading="lazy">
+  <figcaption><b>12K · 9070XT 方案，¥11650。</b>和上一张放在一起看：预算一样，配件几乎一样，只有显卡和配套的电源不同。这就是「同价不同阵营」最直观的样子。<span class="ts">视频截帧 00:26:40</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/07-19k-5080.jpg" alt="19K 预算 5080 方案配置单，右侧为黑色机箱产品图，总价 18876 元" loading="lazy">
+  <figcaption><b>19K · 5080 方案，¥18876。</b>到这一档，视频的提醒变了：5080「目前普遍都溢加到了 9000 到 1 万」，整机贵是因为卡本身在溢价，不是配件堆得多<span class="ts">00:29:44</span>。<span class="ts">视频截帧 00:31:40</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/08-36k-5090d.jpg" alt="36K 预算 5090D 方案配置单，总价 35410 元" loading="lazy">
+  <figcaption><b>36K · 5090D 方案，¥35410。</b>全片最贵的一套，也是唯一一套把电源直接拉到 1200W 的——5090D 满载实测 571W<span class="ts">00:32:39</span>，电源「最低也得 1200W 起步」<span class="ts">00:32:44</span>。<span class="ts">视频截帧 00:32:40</span></figcaption>
+</figure>
+
+<h2><span class="num">5</span>剩下五个件：这些地方能省，这些地方别省</h2>
+
+<p><b>结论：内存和机箱可以按性价比挑，散热按 CPU 功耗配，电源按显卡功耗配——电源是最不该省的那一个。</b></p>
+
+<h3>内存：同频不同时序，游戏里差距不大</h3>
+<p>视频拿 6000C30 和 6000C28 对比过，结论是「游戏帧数与 6000C28 并没有太大的差距」<span class="ts">00:15:44</span>。另外海力士 A 带颗粒因为缺货涨价，M 带没受影响、性价比更高<span class="ts">00:15:53</span>。这条对省钱的指导意义很直接：不必为时序多掏钱。</p>
+
+<h3>散热：四热管够用，除非上到带 K 的高功耗 U</h3>
+<p>实测三组温度：玄冰 400 压 R5 5600，全核 4.2GHz 时 56.3 度<span class="ts">00:07:01</span>；同款压 i5-13490F（130W）是 65 度<span class="ts">00:12:30</span>；换成 14600KF（186W、1.2V）用双塔 PA120 SE，温度到 86 度<span class="ts">00:22:33</span>。也就是说四热管风冷压「不带 K」的 CPU 完全够，带 K 的要双塔或水冷。</p>
+
+<h3>电源：按显卡满载功耗往上留</h3>
+<table>
+  <tr><th>显卡</th><th>满载实测</th><th>视频配的电源</th></tr>
+  <tr><td>7800XT</td><td>266 W<span class="ts">00:13:30</span></td><td>750 W 金牌全模组</td></tr>
+  <tr><td>9070XT</td><td>317 W<span class="ts">00:18:55</span></td><td>850 W（考虑后续换 CPU）</td></tr>
+  <tr><td>5080</td><td>360 W<span class="ts">00:29:36</span></td><td>850 W</td></tr>
+  <tr><td>5090D</td><td>571 W<span class="ts">00:32:39</span></td><td>1200 W 起<span class="ts">00:32:44</span></td></tr>
+</table>
+
+<h3>机箱：百元档就够了</h3>
+<p>全片反复出现的是爱国者 W60，「百元价位里，颜值和质感都还不错」<span class="ts">00:03:30</span>；只有顶配那几套才换成更大的海景房。机箱是最不影响性能的一项，预算紧时它是第一个可以被压的。</p>
+
+<figure>
+  <img src="img/09-case-build.jpg" alt="白色海景房机箱内部：蓝色灯光的冷排与风扇，水冷管与白色定制线" loading="lazy">
+  <figcaption><b>加钱之后的样子。</b>白色海景房 + 360 水冷 + 定制线，属于「为了好看多花的钱」——视频把它放在中高档位（配 5070 及以上），而不是性能必需项。<span class="ts">视频截帧 00:29:55</span></figcaption>
+</figure>
+
+<h2><span class="num">6</span>避坑清单</h2>
+
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>为了省 100 块买 12400F</td><td>13490F 只贵 100 元，多 4 个小核、频率 +0.4GHz<span class="ts">00:09:15</span></td></tr>
+  <tr><td>买已经停产、正在涨价的卡</td><td>6750GRE 已涨价，7700XT 即将停产<span class="ts">00:02:36</span></td></tr>
+  <tr><td>同价位死磕显卡品牌</td><td>4060Ti 这级用料差距小，认准 3 年个人送保的 AIC<span class="ts">00:09:01</span></td></tr>
+  <tr><td>买了 13/14 代还指望以后升级 CPU</td><td>接口已换 LGA1851，只能在这几代里选<span class="ts">00:14:11</span></td></tr>
+  <tr><td>上 13/14 代 i9 求稳定</td><td>视频直说 i9 缩缸概率很大，即便开防缩缸设定性能也有损失<span class="ts">00:29:55</span></td></tr>
+  <tr><td>现在追 5080 / 5090D</td><td>5080 普遍溢价到 9000–1 万，5090D 的溢价「没有上个月那么夸张，但不是没有」<span class="ts">00:30:26</span></td></tr>
+  <tr><td>电源按「能开机」配</td><td>按显卡满载往上留：5090D 571W 就要 1200W<span class="ts">00:32:44</span></td></tr>
+  <tr><td>以为买了 5060 系还要换主板</td><td>视频多次说明：这几套方案「只需要更换一张显卡」就能兼容<span class="ts">00:05:22</span></td></tr>
+</table>
+
+<h2><span class="num">7</span>弹幕里观众在问什么（B 站独有的一段）</h2>
+
+<p><b>这一节每一句都来自弹幕，不是视频作者说的，也没有经过验证</b>——挑出来是因为它们补了视频没讲的部分，或者直接对视频的说法提了异议。</p>
+
+<table>
+  <tr><th>弹幕在说什么</th><th>出现在</th><th>值不值得听</th></tr>
+  <tr><td>「5600 还是太能打了，2k 装机无敌手」</td><td>00:47</td><td>和视频的判断一致：5600 是「上代产品，但性价比依然是入门首选」<span class="ts">00:03:36</span>。算观众共识，不算新信息</td></tr>
+  <tr><td>「整了这么个活儿结果没有推荐 265K 吗」</td><td>01:55</td><td>问的是视频没讲的：Ultra 7 265K 只在开头提了一句「降了 800 多块」<span class="ts">00:00:41</span>，24 套里确实没有它的方案</td></tr>
+  <tr><td>「9700x+9070xt 居然打不过 7500f！」</td><td>01:40</td><td>质疑但没给依据，视频也没回应过这个组合。<b>未验证</b>，当个待查的问题看</td></tr>
+  <tr><td>「艾湃电竞还真有品牌溢价」</td><td>27:05</td><td>指正视频原话。视频说的是「艾湃电竞没有品牌溢价，所以很值得推荐」<span class="ts">00:27:13</span>——两边说法相反，<b>未验证</b>，买之前自己比价</td></tr>
+  <tr><td>「在等 60/60ti」「还没买，等 618 降价呢」</td><td>00:26 / 00:33</td><td>购买时机。视频给的信息是 5060 会有 16GB 与 8GB 两个版本、4 月中到 4 月底陆续发<span class="ts">00:05:45</span>，且这几套方案只换显卡就能兼容<span class="ts">00:05:22</span></td></tr>
+  <tr><td>「万年 5600」「R5 5600 YYDS」</td><td>00:42 / 02:14</td><td>情绪居多，但指向的事实成立：5600 六核十二线程、32MB 三缓，游戏性能略优于 12400F<span class="ts">00:03:46</span></td></tr>
+</table>
+
+<p>另外，全片弹幕里出现频率最高的其实是「正在刷弹幕」「哈哈哈」「好看」「学到了」这类平台填充弹幕（各 45–54 次），真正带信息的评论不到十分之一——所以这一节能挑出来的只有上面六条。</p>
+
+<h2><span class="num">8</span>一页速查</h2>
+
+<div class="box calm">
+  <ul>
+    <li><b>先定两件事</b>：2K 还是 4K；只打游戏还是要生产力。这两条决定档位，其余都是细节。</li>
+    <li><b>预算顺序</b>：4K 档 ¥4406 → 5K 档 ¥5316 → 8K 档 ¥8306 → 12K 档 ¥11637/¥11650 → 19K 档 ¥18876 → 36K 档 ¥35410。</li>
+    <li><b>2K 能不能玩</b>：4060 / 7600GRE 偏勉强；4060Ti、B580、7700XT 无压力<span class="ts">00:06:13</span>。</li>
+    <li><b>选卡三看</b>：跑分、满载功耗、是否支持 3 年个人送保<span class="ts">00:09:01</span>。</li>
+    <li><b>平台选择</b>：这一台用到底选 Intel + DDR4（便宜）；想以后只换 CPU 选 AM5（2027 年前不换接口）<span class="ts">00:14:26</span>。</li>
+    <li><b>能省</b>：内存时序、机箱、非 K 型号的散热。</li>
+    <li><b>别省</b>：电源（5090D 要 1200W<span class="ts">00:32:44</span>）、硬盘颗粒（TLC + 独立缓存）。</li>
+    <li><b>一句话</b>：预算加的钱几乎全在显卡上，先把显卡和分辨率对上，剩下的再按「够用」配。</li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>事实来源</b>：本文全部配置、价格、跑分与温度，均来自 B 站视频《【2025年4月电脑装机配置推荐】不做无脑推荐！24套高性价比主机！含5060以及5060TI方案！新手小白预算3-36K怎么装机？》（UP 主「和微论件」，2025-03-31 发布，时长 33:55，播放 199.6 万，弹幕 494）的<b>本地语音转写</b>与原片画面；括号里的时间戳可直接回查原片。整机价格取自视频画面中各档配置单右下角的总价，是<b>配件自行组装价</b>，店铺装机另有一档（每套贵几十到几百元）。</p>
+  <p><b>为什么用本地转写而不是平台字幕</b>：B 站接口返回的 AI 字幕地址不稳定——同一请求连发多次，约 40% 会指向另一条视频的字幕文件。本稿的事实源是片内音轨的本地 ASR，平台字幕一律未采用。</p>
+  <p><b>转写已知错字</b>：ASR 把「AMD」听成「MD」、「英伟达」听成「因为达/英文以达」、「铭瑄」听成「明轩」、「九州风神」听成「九车风神/九折封城」、「电竞叛客」听成「电竞盘克/电竞版格」、「无立柱海景房」听成「无力珠海景防」、「天梯图」听成「天地图」、「和微论件」听成「何人年」。本文按上下文修正为通用名称；型号后缀（如具体显卡的 SKU）以画面里的配置单为准，视频口播与画面不一致时，本文以画面表格为准。</p>
+  <p><b>未采信的部分</b>：弹幕里「9700X + 9070XT 打不过 7500F」「艾湃电竞有品牌溢价」两条与视频说法冲突，均未经证实，只作观众说法并列；片头「没有一套会踩坑」「保证 10 天内按下单价买到」属于作者承诺，本文只作为作者口径引用，不当作对读者的保证；UP 主自营店铺的装机价本文未作为推荐依据。</p>
+  <p><b>配图说明</b>：全部 9 张配图均为原片截帧（1280×720 画面裁切后压缩至 1100px 宽），<b>已裁掉画面顶部的频道 logo 与方案标题条、底部的烧制字幕条与章节进度栏，且不含 UP 主出镜、正脸、自拍、手持与手部特写</b>；其中 7 张是各预算档的配置单界面，2 张是硬件实拍（CPU 上机、水冷整机）。每张图注都标了截帧时间，可回原片核对。</p>
+  <p><b>时效与免责</b>：本文是视频内容拆解，不是装机指导，也不构成购买建议。配件价格按月波动，视频只承诺发布后 10 天内的价格，本文引用的是 2025 年 3 月底的行情；下单前请以当期价格与店铺条款为准。自行装机涉及静电、短路与保修条款，没有把握请让店家装。</p>
+</footer>
+
+</div>
+</body>
+</html>
