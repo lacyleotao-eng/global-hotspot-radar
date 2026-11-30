@@ -192,7 +192,10 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:10px
 .draft-tab{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:8px;padding:7px 12px;font-size:12px;cursor:pointer}
 .draft-tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
 .draft-tools{display:flex;gap:8px;align-items:center}
-.draft-copy{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:7px 13px;font-size:12px;font-weight:600;cursor:pointer}
+.draft-copy{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:7px 13px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.draft-copy[disabled]{opacity:.7;cursor:default}
+/* 同一按钮的桌面长标签 / 窄屏短标签，由 CSS 切换，JS 只改整体状态 */
+.lbl-short{display:none}
 .draft-copy:hover{background:var(--accent);color:#fff}
 .draft-close{border:0;background:transparent;font-size:24px;color:var(--muted);cursor:pointer;line-height:1}
 .draft-scroll{overflow:auto;padding:26px 8vw 50px;background:#fff}
@@ -606,6 +609,10 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:10px
 .yt-shell{background:#fff;border-radius:16px;width:min(860px,100%);height:min(92vh,1100px);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.3)}
 .yt-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);background:#fbfcfe}
 .yt-top-label{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.yt-seg{display:flex;background:#eef1f6;border-radius:8px;padding:2px;gap:2px}
+.yt-seg[hidden]{display:none}
+.yt-seg-btn{border:0;background:transparent;color:#6b7280;font-size:12px;font-weight:600;padding:5px 10px;border-radius:6px;cursor:pointer;white-space:nowrap}
+.yt-seg-btn.on{background:#fff;color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 #ytFrame{flex:1;width:100%;border:0;background:#fbfaf6}
 
 @media(max-width:700px){
@@ -615,6 +622,14 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:10px
   .yt-grid{grid-template-columns:1fr}
   .yt-mask{padding:0}
   .yt-shell{width:100%;height:100%;border-radius:0}
+  /* 窄屏顶栏：标题独占一行，按钮另起一行，避免「复制到公众号」被挤成竖排 */
+  .yt-topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .yt-top-label{order:-1;flex:1 1 100%;width:100%}
+  .draft-tools{width:100%;justify-content:flex-end;gap:6px}
+  .lbl-long{display:none}
+  .lbl-short{display:inline}
+  .yt-seg-btn{font-size:11.5px;padding:5px 8px}
+  .draft-copy{font-size:11.5px;padding:6px 10px}
   .yt-body h3{font-size:14px}
 }
 

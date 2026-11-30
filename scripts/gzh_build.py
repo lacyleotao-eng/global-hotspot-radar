@@ -19,6 +19,19 @@ import re
 import sys
 from pathlib import Path
 
+# 图片必须是公网绝对地址：粘进公众号编辑器时，微信要按 src 去抓图再转存到自己的
+# 图床，相对路径抓不到，粘过去就是一排碎图。所以这里按输出目录反推线上路径。
+SITE = "https://lacyleotao-eng.github.io/global-hotspot-radar/"
+IMG_BASE = ""
+
+
+def img_src(u):
+    if not u:
+        return ""
+    if u.startswith(("http://", "https://", "//")):
+        return u
+    return IMG_BASE + u.lstrip("./")
+
 BODY = "font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;"
 
 WRAP = ('<section style="max-width:677px;margin:0 auto;background:#ffffff;'
@@ -175,7 +188,7 @@ def chapter(ch, first=False):
             caphtml = (f'<p style="font-size:11px;color:#9CA3AF;margin:6px 0 0;line-height:1.6;letter-spacing:0.5px;">'
                        f'<span leaf="">{inline(cap)}</span></p>') if cap else ""
             body.append(f'''<section style="text-align:center;margin-bottom:24px;border-radius:12px;overflow:hidden;">
-  <img src="{it["src"]}" style="width:100%;border-radius:12px;display:block;" alt="{it.get('alt','')}">
+  <img src="{img_src(it["src"])}" style="width:100%;border-radius:12px;display:block;" alt="{it.get('alt','')}">
   {caphtml}
 </section>''')
     return f'''<section style="margin-top:{mt}px;margin-bottom:32px;padding:0 20px;">
@@ -238,10 +251,13 @@ def build(spec):
 
 
 def main():
+    global IMG_BASE
     src, out = Path(sys.argv[1]), Path(sys.argv[2])
+    # 线上图片目录 = data/yt-digest/<slug>/img/xxx，slug 就是输出目录名
+    IMG_BASE = f"{SITE}data/yt-digest/{out.parent.name}/"
     spec = json.loads(src.read_text(encoding="utf-8"))
     out.write_text(build(spec), encoding="utf-8")
-    print(f"wrote {out} ({out.stat().st_size} bytes)")
+    print(f"wrote {out} ({out.stat().st_size} bytes) img-base={IMG_BASE}")
 
 
 if __name__ == "__main__":

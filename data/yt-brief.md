@@ -391,9 +391,11 @@ B 站稿固定加一节 **「弹幕里观众在问什么」**，位置在「避�
   1. 写 `data/gzh-spec/<slug>.json`（结构照 `data/gzh-spec/zhuhai-2d.json`，items 支持 `p/table/ol/pill/tip/img/card`，行内标记 `**加粗**` `__下划线__` `==高亮==` `!!红字!!`，时间码自动转标签）
   2. `python3 scripts/gzh_build.py <spec> <输出> ` 生成「摸鱼绿」主题 HTML
   3. `~/.workbuddy/skills/gzh-design/scripts/validate_gzh_html.py <输出>` 校验，ERROR 与半角标点 WARNING 必须清零
-  4. `wrap_preview.py <输出>` 出带「复制到公众号」按钮的预览页，点一下复制、粘进编辑器
+  4. `wrap_preview.py <输出>` 出预览页（可选，本地看版式用）
 
-  图片在编辑器里会被微信重新上传，本地相对路径不影响粘贴；粘完检查一遍图序。
+  **取稿入口在站内**：`article-gzh.html` 提交后，`yt_build_index.py` 会在这个 slug 上写 `gzhUrl`，卡片点「读攻略 →」打开抽屉，右上角出现「站内版 / 公众号版」切换和「复制到公众号」——点一下就把整篇（含内联样式）放进剪贴板，粘进编辑器即可。所以**不必**依赖预览页文件。
+
+  两个坑：①`gzh_build.py` 会把 `img` 的 `src` 拼成线上绝对地址（`https://lacyleotao-eng.github.io/.../img/xx.jpg`），微信按 src 抓图转存，相对路径粘过去就是一排碎图；②图序粘完要人眼核一遍，编辑器偶尔把同段两张图并排。
 
 ### 1. 选题多两条硬条件
 

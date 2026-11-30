@@ -8,7 +8,7 @@
   var STATUS = ['已核实', '部分核实', '待核实', '未核实'];
   var REGION = ['国内', '海外'];
 
-  var state = { items: [], meta: {}, picks: null, ready: { docs: [] }, viral: { items: [], meta: {}, benchmark: [] }, audit: null, q: '', type: '', region: '', verify: '', sort: 'collected', page: 1, per: 24, view: 'issue', target: '', priority: '', draftOpen: null, viralForm: '', viralSort: 'score', viralTier: '', viralOpen: null, auditForm: '', auditToday: true, issue: null, yt: { docs: [], total: 0 }, ytCat: '', ytSrc: '', ytSeries: '' };
+  var state = { items: [], meta: {}, picks: null, ready: { docs: [] }, viral: { items: [], meta: {}, benchmark: [] }, audit: null, q: '', type: '', region: '', verify: '', sort: 'collected', page: 1, per: 24, view: 'issue', target: '', priority: '', draftOpen: null, viralForm: '', viralSort: 'score', viralTier: '', viralOpen: null, auditForm: '', auditToday: true, issue: null, yt: { docs: [], total: 0 }, ytCat: '', ytSrc: '', ytSeries: '', ytDoc: null, ytMode: 'web' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -343,6 +343,12 @@
     document.getElementById('viralMask').onclick = function (e) { if (e.target.id === 'viralMask') closeViral(); };
     document.getElementById('ytClose').onclick = closeYt;
     document.getElementById('ytMask').onclick = function (e) { if (e.target.id === 'ytMask') closeYt(); };
+    Array.prototype.forEach.call(document.querySelectorAll('.yt-seg-btn'), function (b) {
+      b.onclick = function () { setYtMode(b.getAttribute('data-mode')); };
+    });
+    document.getElementById('ytCopyGzh').onclick = function () {
+      copyGzh(state.ytDoc, document.getElementById('ytCopyGzh'));
+    };
     document.getElementById('viralCopy').onclick = function () {
       if (state.viralOpen) copyText(viralFullText(state.viralOpen), document.getElementById('viralCopy'));
     };
@@ -1570,6 +1576,67 @@
     });
   }
 
+  // 公众号版：把 article-gzh.html 的正文段（最外层 section）连同样式一起塞进剪贴板。
+  // 微信编辑器读 text/html，粘进去就是排好的版；图片必须先转成绝对地址，
+  // 否则微信按相对路径抓不到图，粘过去是一排碎图。
+  // 按钮文案分「桌面 / 窄屏」两套，切状态时统一从这张表取，避免 textContent 把
+  // 里面那个窄屏用的短标签一起抹掉。
+  var GZH_BTN = {
+    idle: '<span class="lbl-long">复制到公众号</span><span class="lbl-short">复制</span>',
+    busy: '准备中…',
+    done: '已复制 ✓',
+    fail: '复制失败'
+  };
+
+  function copyGzh(doc, btn) {
+    if (!doc || !doc.gzhUrl) return;
+    var url = new URL(doc.gzhUrl, location.href).href;
+    // 复制的就是公众号版，顺手把预览切过去，免得「看的是站内版、复制的是另一版」
+    setYtMode('gzh');
+    btn.disabled = true;
+    btn.innerHTML = GZH_BTN.busy;
+    var reset = function (state) {
+      btn.innerHTML = GZH_BTN[state];
+      setTimeout(function () { btn.innerHTML = GZH_BTN.idle; btn.disabled = false; }, 2600);
+    };
+    fetch(url, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (html) {
+      var parsed = new DOMParser().parseFromString(html, 'text/html');
+      var root = parsed.body.firstElementChild;
+      if (!root) throw new Error('正文为空');
+      Array.prototype.forEach.call(root.querySelectorAll('img[src]'), function (im) {
+        im.setAttribute('src', new URL(im.getAttribute('src'), url).href);
+      });
+      Array.prototype.forEach.call(root.querySelectorAll('a[href]'), function (a) {
+        a.setAttribute('href', new URL(a.getAttribute('href'), url).href);
+      });
+      var text = (root.textContent || '').replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').trim();
+      if (navigator.clipboard && window.ClipboardItem) {
+        return navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([root.outerHTML], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })]).then(function () { reset('done'); });
+      }
+      return navigator.clipboard.writeText(text).then(function () { reset('done'); });
+    }).catch(function (e) {
+      console.warn('[gzh copy]', e);
+      reset('fail');
+    });
+  }
+
+  function setYtMode(mode) {
+    var doc = state.ytDoc;
+    if (!doc) return;
+    state.ytMode = mode;
+    var useGzh = mode === 'gzh' && doc.gzhUrl;
+    document.getElementById('ytFrame').src = useGzh ? doc.gzhUrl : doc.url;
+    Array.prototype.forEach.call(document.querySelectorAll('.yt-seg-btn'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-mode') === mode);
+    });
+  }
+
   function openYt(doc) {
     var mask = document.getElementById('ytMask');
     var frame = document.getElementById('ytFrame');
@@ -1577,7 +1644,12 @@
     var src = document.getElementById('ytSource');
     src.href = doc.videoUrl || '#';
     src.style.display = doc.videoUrl ? '' : 'none';
-    frame.src = doc.url;
+    // 只有生成过公众号排版版的稿子才显示这组按钮
+    state.ytDoc = doc;
+    document.getElementById('ytSeg').hidden = !doc.gzhUrl;
+    document.getElementById('ytCopyGzh').hidden = !doc.gzhUrl;
+    setYtMode('web');
+    if (!doc.gzhUrl) frame.src = doc.url;
     mask.hidden = false;
     document.body.style.overflow = 'hidden';
   }
@@ -1586,6 +1658,7 @@
     var mask = document.getElementById('ytMask');
     if (!mask || mask.hidden) return;
     mask.hidden = true;
+    state.ytDoc = null;
     document.getElementById('ytFrame').src = 'about:blank';
     document.body.style.overflow = '';
   }

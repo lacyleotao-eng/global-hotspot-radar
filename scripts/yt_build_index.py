@@ -63,6 +63,9 @@ def build():
         docs.append({
             "slug": d.name,
             "url": f"data/yt-digest/{d.name}/article.html",
+            # 有公众号排版版才给按钮：前端据此显示「公众号版 / 复制到公众号」
+            "gzhUrl": (f"data/yt-digest/{d.name}/article-gzh.html"
+                       if (d / "article-gzh.html").exists() else ""),
             "title": meta.get("guideTitle") or parse_title(html) or d.name,
             "dek": meta.get("dek", ""),
             "category": meta.get("category", "未分类"),

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>全球热点情报站 · 每日热点 / 资源 / 需求聚合</title>
 <meta name="description" content="每天汇总国内外热点、新闻、帖子、资源、需求与想法，附来源链接、核实状态、评价与引用溯源。">
-<link rel="stylesheet" href="styles.css?v=1130a">
+<link rel="stylesheet" href="styles.css?v=1130c">
 </head>
 <body>
 <header class="topbar">
@@ -320,7 +320,12 @@
     <div class="yt-topbar">
       <span class="yt-top-label" id="ytTopLabel">视频攻略</span>
       <div class="draft-tools">
-        <a class="draft-copy" id="ytSource" href="#" target="_blank" rel="noopener">打开原视频 ↗</a>
+        <div class="yt-seg" id="ytSeg" hidden>
+          <button class="yt-seg-btn on" data-mode="web" type="button">站内版</button>
+          <button class="yt-seg-btn" data-mode="gzh" type="button">公众号版</button>
+        </div>
+        <button class="draft-copy" id="ytCopyGzh" type="button" hidden><span class="lbl-long">复制到公众号</span><span class="lbl-short">复制</span></button>
+        <a class="draft-copy" id="ytSource" href="#" target="_blank" rel="noopener"><span class="lbl-long">打开原视频 ↗</span><span class="lbl-short">原视频 ↗</span></a>
         <button class="draft-close" id="ytClose" aria-label="关闭">×</button>
       </div>
     </div>
@@ -336,6 +341,6 @@
 <script src="data/audit-embed.js"></script>
 <script src="data/yt-embed.js?v=1130a"></script>
 <script src="data/taobao-embed.js?v=1128p"></script>
-<script src="app.js?v=1130a"></script>
+<script src="app.js?v=1130d"></script>
 </body>
 </html>
