@@ -9,8 +9,8 @@
 | 地区 | 素材 | 形态 | 目录 |
 |---|---|---|---|
 | 珠海 | [香炉湾 · 景山公园 / 野狸岛 / 日月贝](https://www.youtube.com/watch?v=vb6mNHksk3k) | 两日路线 | `2026-11-30-gd-zhuhai-2d` |
-| 深圳 | [福田 · 奈尔宝家庭中心（卓悦中心）](https://www.youtube.com/watch?v=45vdc7rvfrg) | 单点深度 | `2026-11-30-gd-sz-neobio` |
 | 深圳 | [龙华 · 阿奇拉汤泉](https://www.youtube.com/watch?v=uC_uTbXwRkA) | 单点深度 | `2026-11-30-gd-sz-hotspring` |
+| 广州 | [番禺 · 长隆度假区](https://www.youtube.com/watch?v=sLWh8NBWidg) | 两日路线 | `2026-11-30-gd-gz-chimelong-2d` |
 | 佛山 | [顺德 · 欢乐海岸 PLUS](https://www.youtube.com/watch?v=SYc6QeeAvXk) | 单点深度 | `2026-11-30-gd-foshan-octplus` |
 
 ## 二、待拆队列（按顺序取，一天 3 篇）
@@ -24,14 +24,14 @@
 | 6 | 深圳 | [南山 · 深圳野生动物园（西丽）](https://www.youtube.com/watch?v=hNlyTPvT6tM) | 单点深度 | 一天刷完动物园：入园时间、路线、投喂点 | 野生动物园身高线与投喂时间官方可查 |
 | 7 | 珠海 | [情侣路 · 亚朵酒店](https://www.youtube.com/watch?v=GyK1PH78Kvg) | 两日路线 | 300 元住情侣路：海鲜夜市 + 景山滑道 | 300 元住海边，价格型选题 |
 | 8 | 广州 | [番禺 · 长隆四大乐园](https://www.youtube.com/watch?v=Y3cyo2LMExs) | 区域合集 | 四大乐园怎么选：动物世界/欢乐世界/飞鸟/水上 | 四大乐园怎么选，广州亲子第一问 |
-| 9 | 广州 | [番禺 · 长隆度假区](https://www.youtube.com/watch?v=sLWh8NBWidg) | 两日路线 | 人均 500 住园区酒店：无限次入园怎么用 | 住园区酒店无限次入园，官方套票可核 |
-| 10 | 广东 | [熹乐谷](https://www.youtube.com/watch?v=hmwC-Ow7uzY) | 酒店度假 | 温泉 + 亲子水乐园 + 遛娃清单 | 温泉 + 水乐园，冬季旺季 |
-| 11 | 深圳 | [光明 · 五星酒店 + 科技馆 + 马术](https://www.youtube.com/watch?v=R05G4HQO98o) | 两日路线 | 光明区两天一夜：骑马、科技馆、酒店 | 光明两日：马术 + 科技馆，官方预约规则能核 |
-| 12 | 清远 | [英德 · 芸居度假酒店](https://www.youtube.com/watch?v=CLmZjZeP0Yc) | 酒店度假 | 自驾清远：小桂林日落 + 温泉酒店 | 自驾清远，酒店官方价可核 |
-| 13 | 惠州 | [双月湾](https://www.youtube.com/watch?v=KN6NWLAdLVw) | 酒店度假 | 4 天 3 夜：无边泳池 + 酒店试住 | 双月湾酒店集群，住哪个湾 |
-| 14 | 佛山 | [禅城 · 祖庙 / 岭南天地](https://www.youtube.com/watch?v=KCoJ6e8q_KQ) | 区域合集 | 佛山一日：祖庙 + 岭南天地 + 南风古灶 | 佛山高铁一日，祖庙票价公开 |
-| 15 | 珠海 | [横琴 · 创新方（两大室内乐园）](https://www.youtube.com/watch?v=yonQuLaJPzU) | 两日路线 | 雨天备选：横琴创新方室内乐园 + 酒店 | 雨天备选，横琴室内乐园 |
-| 16 | 珠海 | [横琴 · 宇宙飞船 + 飞船酒店](https://www.youtube.com/watch?v=3aTRr-StOUg) | 两日路线 | 3 日 2 夜套票：两大乐园 + 新室内乐园 | 飞船酒店 + 新室内乐园，套票可核 |
+| 9 | 广东 | [熹乐谷](https://www.youtube.com/watch?v=hmwC-Ow7uzY) | 酒店度假 | 温泉 + 亲子水乐园 + 遛娃清单 | 温泉 + 水乐园，冬季旺季 |
+| 10 | 深圳 | [光明 · 五星酒店 + 科技馆 + 马术](https://www.youtube.com/watch?v=R05G4HQO98o) | 两日路线 | 光明区两天一夜：骑马、科技馆、酒店 | 光明两日：马术 + 科技馆，官方预约规则能核 |
+| 11 | 清远 | [英德 · 芸居度假酒店](https://www.youtube.com/watch?v=CLmZjZeP0Yc) | 酒店度假 | 自驾清远：小桂林日落 + 温泉酒店 | 自驾清远，酒店官方价可核 |
+| 12 | 惠州 | [双月湾](https://www.youtube.com/watch?v=KN6NWLAdLVw) | 酒店度假 | 4 天 3 夜：无边泳池 + 酒店试住 | 双月湾酒店集群，住哪个湾 |
+| 13 | 佛山 | [禅城 · 祖庙 / 岭南天地](https://www.youtube.com/watch?v=KCoJ6e8q_KQ) | 区域合集 | 佛山一日：祖庙 + 岭南天地 + 南风古灶 | 佛山高铁一日，祖庙票价公开 |
+| 14 | 珠海 | [横琴 · 创新方（两大室内乐园）](https://www.youtube.com/watch?v=yonQuLaJPzU) | 两日路线 | 雨天备选：横琴创新方室内乐园 + 酒店 | 雨天备选，横琴室内乐园 |
+| 15 | 珠海 | [横琴 · 宇宙飞船 + 飞船酒店](https://www.youtube.com/watch?v=3aTRr-StOUg) | 两日路线 | 3 日 2 夜套票：两大乐园 + 新室内乐园 | 飞船酒店 + 新室内乐园，套票可核 |
+| 16 | 深圳 | [福田 · 奈尔宝家庭中心（卓悦中心）](https://www.youtube.com/watch?v=45vdc7rvfrg) | 单点深度 | 下雨天/暑假，5 万呎室内乐园怎么买票、怎么分层玩 | 深圳奈尔宝：11-30 只落了字幕、没成稿，退回队列补写 |
 
 ## 三、观察（不出稿，备用）
 

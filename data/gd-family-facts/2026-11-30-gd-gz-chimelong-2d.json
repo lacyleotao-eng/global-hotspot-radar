@@ -1,0 +1,90 @@
+{
+ "slug": "2026-11-30-gd-gz-chimelong-2d",
+ "videoId": "sLWh8NBWidg",
+ "place": "广州番禺 · 长隆旅游度假区（野生动物世界 + 飞鸟乐园 + 国际大马戏）",
+ "address": "广州市番禺区汉溪大道东 299 号（长隆野生动物世界）",
+ "checkedAt": "2026-11-30T19:55:00+08:00",
+ "checkedBy": "slot3 自动化：官网 gz 票务页 + 园区页 + 交通页 + 飞鸟乐园 FAQ",
+ "tickets": [
+  {"park": "长隆野生动物世界", "name": "标准票（平日）", "price": 300, "note": "官方门市价，平日", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "标准票（特定日）", "price": 350, "note": "周末、法定假期、寒暑假等特定日", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "儿童票（平日/特定日）", "price": 210, "price2": 245, "note": "3 周岁（含）–12 周岁（不含），或身高 1.0–1.5 米", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "青少年票（平日/特定日）", "price": 240, "price2": 280, "note": "12–18 周岁且身高超 1.5 米，需学生证", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "长者票（平日/特定日）", "price": 210, "price2": 245, "note": "年满 65 周岁", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆飞鸟乐园", "name": "标准票", "price": 100, "note": "官方票务页标「优惠」价", "source": "https://www.chimelong.com/gz/birdspark/"},
+  {"park": "长隆飞鸟乐园", "name": "儿童票 / 长者票 / 优待票", "price": 70, "note": "儿童 3–12 周岁或 1.0–1.5 米；长者 65 周岁以上", "source": "https://www.chimelong.com/gz/birdspark/"},
+  {"park": "长隆飞鸟乐园", "name": "青少年票", "price": 80, "note": "12–18 周岁且身高超 1.5 米", "source": "https://www.chimelong.com/gz/birdspark/"},
+  {"park": "长隆国际大马戏", "name": "普通座标准票（高峰场次）", "price": 450, "note": "一人一座一票制；普通场次更便宜，按官网当日场次价", "source": "https://www.chimelong.com/gz/circus/"},
+  {"park": "长隆国际大马戏", "name": "普通座儿童/优待票（高峰场次）", "price": 315, "note": "身高 1.0–1.5 米", "source": "https://www.chimelong.com/gz/circus/"},
+  {"park": "长隆国际大马戏", "name": "普通座青少年票（高峰场次）", "price": 360, "note": "身高 1.5 米以上未成年人，需学生证", "source": "https://www.chimelong.com/gz/circus/"},
+  {"park": "套票", "name": "(2 园 2 日) 野生动物世界 + 飞鸟乐园 标准票", "price": 380, "note": "首日起 2 天内任选时间玩两园，每园限同一人进园一次", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "套票", "name": "(2 园 2 日) 动物世界 + 飞鸟 儿童/长者/优待票", "price": 275, "note": "同上适用条件", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "套票", "name": "野生动物世界 + 广州大马戏 普通座标准票（平日/特定日）", "price": 550, "price2": 595, "note": "当日游园一次 + 按预订场次看马戏一次", "source": "https://www.chimelong.com/gz/ticket/"}
+ ],
+ "heightRules": [
+  {"max": 1.0, "rule": "身高未达 1.0 米（或未满 3 周岁）免票；1 名购票成人限带 1 名免票儿童，需出示身份证明原件"},
+  {"min": 1.0, "max": 1.5, "rule": "按儿童票计（与 3–12 周岁满足其一即可）"},
+  {"min": 1.5, "rule": "超 1.5 米按标准票或青少年票（12–18 周岁需学生证）"}
+ ],
+ "ageRules": [
+  {"from": 0, "to": 3, "rule": "未满 3 周岁免票（1 成人限带 1 名）"},
+  {"from": 3, "to": 12, "rule": "儿童票"},
+  {"from": 12, "to": 18, "rule": "青少年票（身高超 1.5 米，需学生证）"},
+  {"from": 65, "rule": "长者票"}
+ ],
+ "hours": [
+  {"date": "2026-12-01 至 12-31", "park": "野生动物世界", "open": "09:30", "close": "18:00", "source": "https://www.chimelong.com/gz/safaripark/"},
+  {"date": "2026-12-01 至 12-31", "park": "飞鸟乐园", "open": "09:30", "close": "18:00", "source": "https://www.chimelong.com/gz/birdspark/"},
+  {"date": "常规日", "park": "国际大马戏", "open": "17:00", "close": "19:30 开演", "source": "https://www.chimelong.com/gz/circus/"}
+ ],
+ "transport": {
+  "metro": "广州地铁 3 号线 / 7 号线「汉溪长隆」站 E 出口，步行约 5 分钟到长隆地铁广场穿梭巴士站，换乘度假区穿梭巴",
+  "bus": ["129 路（06:15–22:30）", "番 163 路（08:00–20:30）", "番 109 路（07:20–19:00）到「汉溪长隆」站", "304 路（07:00–21:30）", "526 路（06:00–22:00）到「长隆野生动物世界」站"],
+  "source": "https://www.chimelong.com/gz/traffic/type_4.html"
+ },
+ "parking": {
+  "small": "日间 08:00–23:00：3 小时内每半小时 2 元，超 3 小时每半小时 3 元；夜间 23:00–08:00 每半小时 1 元；24 小时封顶 36 元",
+  "source": "https://www.chimelong.com/gz/birdspark/question/?open=3441"
+ },
+ "lockers": {
+  "small": "小柜 10 元/前 2 小时，超时每小时 5 元，封顶 25 元",
+  "medium": "中柜（22 寸内）20 元/前 2 小时，封顶 45 元",
+  "large": "大柜（29 寸内）40 元/前 3 小时，封顶 65 元",
+  "source": "https://www.chimelong.com/gz/birdspark/question/?open=3440",
+  "note": "飞鸟乐园 FAQ 公示口径，动物世界是否同价未核"
+ },
+ "misc": {
+  "dateTypes": "特定日：元旦/春节/清明/五一/端午/暑期 7.1–8.31/中秋/国庆/玩圣节期间/12.31 全天/所有周六周日及特别活动日；其余为平日",
+  "circusRule": "大马戏一人一座一票制，未满 3 周岁或身高未达 1.0 米不建议入场，坚持入场需买儿童票",
+  "circusSeat": "普通座不对号，先到先得；一等座/VIP 需取号对号入座",
+  "animalWorld": "500 余种两万余只动物；全球唯一存活大熊猫三胞胎；澳洲以外最大考拉种群；自驾小火车 + 空中缆车观赏",
+  "birdPark": "300 多种一万余只鸟类；「百鸟飞歌」行为展示；乘船探索秘境"
+ },
+ "booking": "官网 / 官方小程序按日期购票，凭身份证件入园；大马戏按场次售票",
+ "unknown": [
+  "小火车与空中缆车的具体运营时段（官网展区开放时间表为图片，未取到文字）",
+  "大马戏演出时长",
+  "住园区酒店是否含「2 日多次入园」（需在订单页确认套餐内容）",
+  "动物世界是否与飞鸟乐园同价寄存",
+  "水上乐园 12 月是否运营（季节性项目，需当日确认）"
+ ],
+ "sources": [
+  "https://www.chimelong.com/gz/ticket/",
+  "https://www.chimelong.com/gz/safaripark/",
+  "https://www.chimelong.com/gz/birdspark/",
+  "https://www.chimelong.com/gz/circus/",
+  "https://www.chimelong.com/gz/traffic/type_4.html"
+ ],
+ "conflicts": [
+  {
+   "field": "野生动物世界标准票",
+   "values": ["官网平日 300 / 特定日 350", "OTA（同程）299 起", "视频口播未提票价"],
+   "resolution": "以官网 300/350 为准，稿中两个价都写清「平日 / 周末特定日」"
+  },
+  {
+   "field": "大马戏标准票",
+   "values": ["官网高峰场次 450", "官网套票「动物世界+大马戏」平日 550、特定日 595 反推约 250/245 差价", "OTA 普通座 350 起"],
+   "resolution": "官网只公示高峰场次 450，其他场次价格随场次浮动；稿中写「普通座高峰场次 450，其他场次以官网当日价为准」，不写 OTA 低价"
+  }
+ ]
+}

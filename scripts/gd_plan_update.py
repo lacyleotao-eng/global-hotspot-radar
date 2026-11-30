@@ -17,8 +17,8 @@ MD = ROOT / "data/gd-family-plan.md"
 
 # 已交付（目录名 = slug）
 DONE = {
-    "45vdc7rvfrg": "2026-11-30-gd-sz-neobio",
     "vb6mNHksk3k": "2026-11-30-gd-zhuhai-2d",
+    "sLWh8NBWidg": "2026-11-30-gd-gz-chimelong-2d",
     "uC_uTbXwRkA": "2026-11-30-gd-sz-hotspring",
     "SYc6QeeAvXk": "2026-11-30-gd-foshan-octplus",
 }
@@ -34,7 +34,6 @@ QUEUE = [
     ("hNlyTPvT6tM", "野生动物园身高线与投喂时间官方可查"),
     ("GyK1PH78Kvg", "300 元住海边，价格型选题"),
     ("Y3cyo2LMExs", "四大乐园怎么选，广州亲子第一问"),
-    ("sLWh8NBWidg", "住园区酒店无限次入园，官方套票可核"),
     ("hmwC-Ow7uzY", "温泉 + 水乐园，冬季旺季"),
     ("R05G4HQO98o", "光明两日：马术 + 科技馆，官方预约规则能核"),
     ("CLmZjZeP0Yc", "自驾清远，酒店官方价可核"),
@@ -42,6 +41,7 @@ QUEUE = [
     ("KCoJ6e8q_KQ", "佛山高铁一日，祖庙票价公开"),
     ("yonQuLaJPzU", "雨天备选，横琴室内乐园"),
     ("3aTRr-StOUg", "飞船酒店 + 新室内乐园，套票可核"),
+    ("45vdc7rvfrg", "深圳奈尔宝：11-30 只落了字幕、没成稿，退回队列补写"),
 ]
 
 WATCH = {

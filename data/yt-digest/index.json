@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T19:34:56",
- "total": 45,
+ "updatedAt": "2026-11-30T19:46:02",
+ "total": 46,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -219,6 +219,30 @@
    "series": "gd-family",
    "region": "深圳",
    "kidsAge": "3 岁以上"
+  },
+  {
+   "slug": "2026-11-30-gd-gz-chimelong-2d",
+   "url": "data/yt-digest/2026-11-30-gd-gz-chimelong-2d/article.html",
+   "gzhUrl": "data/yt-digest/2026-11-30-gd-gz-chimelong-2d/article-gzh.html",
+   "title": "广州长隆两天一夜：平日 300，两园两日票省 80",
+   "dek": "动物世界平日 300、周末 350，飞鸟乐园 100；动物世界加飞鸟的两园两日票 380，一家三口周末比分开买省 180。大马戏 19:30 开演，一天看动物、一晚看马戏、第二天半天看鸟。",
+   "category": "城市攻略 / 亲子",
+   "categoryKey": "travel",
+   "place": "广东 · 广州（番禺 · 长隆度假区）",
+   "source": "youtube",
+   "channel": "點點dimdim",
+   "videoId": "sLWh8NBWidg",
+   "videoUrl": "https://www.youtube.com/watch?v=sLWh8NBWidg",
+   "duration": 826,
+   "views": 68567,
+   "publishedAt": "unknown",
+   "steps": 10,
+   "images": 8,
+   "cover": "data/yt-digest/2026-11-30-gd-gz-chimelong-2d/img/01-panda-mengzhu.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "广州",
+   "kidsAge": "3 岁以上（1 米以上更划算）"
   },
   {
    "slug": "2026-11-30-gd-foshan-octplus",
