@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T15:33:20",
- "total": 43,
+ "updatedAt": "2026-11-30T16:37:07",
+ "total": 44,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -195,6 +195,30 @@
    "series": "gd-family",
    "region": "深圳",
    "kidsAge": "3 岁以上"
+  },
+  {
+   "slug": "2026-11-30-gd-foshan-octplus",
+   "url": "data/yt-digest/2026-11-30-gd-foshan-octplus/article.html",
+   "gzhUrl": "data/yt-digest/2026-11-30-gd-foshan-octplus/article-gzh.html",
+   "title": "顺德欢乐海岸 PLUS：0 元入园，1 米以下只有 2 项能玩",
+   "dek": "进园 0 元，摩天轮 90，单项机动 20–35。按身高线拆开：1 米以下只剩两项，100–140 厘米是甜区，140 以上才是刺激区。",
+   "category": "城市攻略 / 亲子",
+   "categoryKey": "travel",
+   "place": "广东 · 佛山（顺德大良）",
+   "source": "youtube",
+   "channel": "Dish Travel",
+   "videoId": "SYc6QeeAvXk",
+   "videoUrl": "https://www.youtube.com/watch?v=SYc6QeeAvXk",
+   "duration": 327,
+   "views": 33375,
+   "publishedAt": "2023",
+   "steps": 12,
+   "images": 9,
+   "cover": "data/yt-digest/2026-11-30-gd-foshan-octplus/img/01-quyuan-waterfront-mwheel.jpg",
+   "digestAt": "2026-11-30",
+   "series": "gd-family",
+   "region": "佛山",
+   "kidsAge": "3 岁以上（1 米以上更好玩）"
   },
   {
    "slug": "2026-11-30-diy更换自动变速箱油-常见误区解答-全网最细教程-彻底学懂",

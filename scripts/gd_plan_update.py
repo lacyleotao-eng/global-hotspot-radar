@@ -20,6 +20,7 @@ DONE = {
     "45vdc7rvfrg": "2026-11-30-gd-sz-neobio",
     "vb6mNHksk3k": "2026-11-30-gd-zhuhai-2d",
     "uC_uTbXwRkA": "2026-11-30-gd-sz-hotspring",
+    "SYc6QeeAvXk": "2026-11-30-gd-foshan-octplus",
 }
 
 # 待拆队列：按「读者最想要 × 官方信息最全」排序。

@@ -11,9 +11,9 @@
  },
  "counts": {
   "total": 29,
-  "待拆": 16,
+  "待拆": 15,
   "观察": 10,
-  "已拆": 3
+  "已拆": 4
  },
  "items": [
   {
@@ -53,25 +53,6 @@
    "score": 2,
    "queue": 2,
    "queueWhy": "0 元遛娃，6 个玩乐区，官方公告能核"
-  },
-  {
-   "id": "SYc6QeeAvXk",
-   "url": "https://www.youtube.com/watch?v=SYc6QeeAvXk",
-   "title": "佛山親子好去處2023👨‍👩‍👧‍👦丨帶你玩轉順德歡樂海岸PLUS丨順德O'Plaza購物中心丨0元入場超大型機動樂園🎢丨亞洲第一煲食傳統順德私房菜丨打卡明清古風商業街丨#大灣區 #吃喝玩樂",
-   "channel": "Dishreserve",
-   "duration": 327,
-   "views": 33375,
-   "region": "佛山",
-   "place": "顺德 · 欢乐海岸 PLUS",
-   "form": "单点深度",
-   "angle": "0 元入场机动乐园，5 分钟看完",
-   "subs": "none",
-   "photoRisk": 3,
-   "status": "待拆",
-   "note": "时长 5 分半，偏短",
-   "score": null,
-   "queue": 3,
-   "queueWhy": "0 元入场机动乐园，顺德周末高频"
   },
   {
    "id": "Crt-ZJZvUxs",
@@ -501,6 +482,25 @@
    "slug": "2026-11-30-gd-sz-hotspring"
   },
   {
+   "id": "SYc6QeeAvXk",
+   "url": "https://www.youtube.com/watch?v=SYc6QeeAvXk",
+   "title": "佛山親子好去處2023👨‍👩‍👧‍👦丨帶你玩轉順德歡樂海岸PLUS丨順德O'Plaza購物中心丨0元入場超大型機動樂園🎢丨亞洲第一煲食傳統順德私房菜丨打卡明清古風商業街丨#大灣區 #吃喝玩樂",
+   "channel": "Dishreserve",
+   "duration": 327,
+   "views": 33375,
+   "region": "佛山",
+   "place": "顺德 · 欢乐海岸 PLUS",
+   "form": "单点深度",
+   "angle": "0 元入场机动乐园，5 分钟看完",
+   "subs": "none",
+   "photoRisk": 3,
+   "status": "已拆",
+   "note": "时长 5 分半，偏短",
+   "score": null,
+   "queueWhy": "0 元入场机动乐园，顺德周末高频",
+   "slug": "2026-11-30-gd-foshan-octplus"
+  },
+  {
    "id": "nRXGYtZo_PU",
    "url": "https://www.youtube.com/watch?v=nRXGYtZo_PU",
    "title": "『第一次去深圳必看！深圳自由行10個必去景點、住宿、地圖一次看懂』",
@@ -562,5 +562,12 @@
   "backup": "B 站补位（可下音轨，本地 ASR 是可靠事实源），用于需要『现场才知道』的细节",
   "youtubeRule": "只当画面来源；要用它的口播事实，必须先跑 yt_transcript_ui.js 探到 ≥50 段",
   "daily": 3
- }
+ },
+ "queueNotes": [
+  {
+   "at": "2026-11-30T16:20:00+08:00",
+   "slot": 2,
+   "why": "今日已成稿 珠海(zhuhai-2d)、深圳(sz-hotspring) 两城，第2篇需换城市且优先 0 元/100 元以内；原队首珠海长隆(450元)与队首第2 深圳中心公园 均不合，遂把 佛山顺德欢乐海岸PLUS（0元入园）提到队首，珠海长隆退到第3。"
+  }
+ ]
 }

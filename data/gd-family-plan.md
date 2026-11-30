@@ -2,7 +2,7 @@
 
 > 数据真源 `data/gd-family-plan.json`，本文由 `scripts/gd_plan_update.py` 生成，别手改。
 > 路线：**官方信息为主 + 少量原片截帧补现场**。字幕取不到不再是卡点，事实走官网，画面走截帧。
-> 队列：已拆 3 / 待拆 16 / 观察 10
+> 队列：已拆 4 / 待拆 15 / 观察 10
 
 ## 一、已交付
 
@@ -11,6 +11,7 @@
 | 珠海 | [香炉湾 · 景山公园 / 野狸岛 / 日月贝](https://www.youtube.com/watch?v=vb6mNHksk3k) | 两日路线 | `2026-11-30-gd-zhuhai-2d` |
 | 深圳 | [福田 · 奈尔宝家庭中心（卓悦中心）](https://www.youtube.com/watch?v=45vdc7rvfrg) | 单点深度 | `2026-11-30-gd-sz-neobio` |
 | 深圳 | [龙华 · 阿奇拉汤泉](https://www.youtube.com/watch?v=uC_uTbXwRkA) | 单点深度 | `2026-11-30-gd-sz-hotspring` |
+| 佛山 | [顺德 · 欢乐海岸 PLUS](https://www.youtube.com/watch?v=SYc6QeeAvXk) | 单点深度 | `2026-11-30-gd-foshan-octplus` |
 
 ## 二、待拆队列（按顺序取，一天 3 篇）
 
@@ -18,7 +19,6 @@
 |---|---|---|---|---|---|
 | 1 | 珠海 | [横琴 · 长隆海洋王国 + 飞船乐园](https://www.youtube.com/watch?v=DR4A1DL7sZY) | 单点深度 | 两大乐园一天怎么取舍：鲸鲨馆、三大过山车、5D 影院 | 官方票价齐（395/280，1.0 米免票），双乐园取舍是高频搜索 |
 | 2 | 深圳 | [福田 · 中心公园](https://www.youtube.com/watch?v=4sTqFBw1Mek) | 免费公园 | 0 元遛娃：6 大玩乐区、无人机外卖、野餐点 | 0 元遛娃，6 个玩乐区，官方公告能核 |
-| 3 | 佛山 | [顺德 · 欢乐海岸 PLUS](https://www.youtube.com/watch?v=SYc6QeeAvXk) | 单点深度 | 0 元入场机动乐园，5 分钟看完 | 0 元入场机动乐园，顺德周末高频 |
 | 4 | 深圳 | [深圳 · 海洋主题亲子酒店](https://www.youtube.com/watch?v=Crt-ZJZvUxs) | 酒店度假 | 不出城两天一夜：人造沙滩、海盗船泳池、亲子套房 | 不出城两天一夜，酒店官方价能核 |
 | 5 | 珠海 | [拱北 · 日月贝 / 野狸岛](https://www.youtube.com/watch?v=n_sDTMnVR0o) | 一日路线 | 澳门过来一日：免费接驳车 + 公交教学 | 免费地标串联 + 公交/接驳，适合澳门来客与深圳客 |
 | 6 | 深圳 | [南山 · 深圳野生动物园（西丽）](https://www.youtube.com/watch?v=hNlyTPvT6tM) | 单点深度 | 一天刷完动物园：入园时间、路线、投喂点 | 野生动物园身高线与投喂时间官方可查 |

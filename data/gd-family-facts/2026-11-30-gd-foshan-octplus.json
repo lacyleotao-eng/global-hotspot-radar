@@ -1,0 +1,335 @@
+{
+ "slug": "2026-11-30-gd-foshan-octplus",
+ "checkedAt": "2026-11-30T16:40:00+08:00",
+ "place": "佛山顺德 · 华侨城欢乐海岸PLUS（欢乐时光主题公园 + 曲水湾 + O'PLAZA）",
+ "address": "广东省佛山市顺德区大良街道欢乐大道1号",
+ "gate": {
+  "freeEntry": true,
+  "note": "开放式园区，无首道门票；机动项目按单项收费或买畅享票",
+  "source": [
+   "https://www.octharbourplus.com/frmHuanle.aspx（官方：开放式主题公园，打破传统一票制模式）",
+   "http://www.fsxcb.gov.cn/gzdt/zxdt/content/post_1025929.html（佛山市委宣传部 2026-10：项目为开放式，无首道门票）"
+  ]
+ },
+ "tickets": [
+  {
+   "name": "入园（园区首道门票）",
+   "price": 0,
+   "note": "免费，长期政策，不是限时活动",
+   "source": "https://www.octharbourplus.com/frmHuanle.aspx"
+  },
+  {
+   "name": "顺德眼摩天轮 · 成人票",
+   "price": 90,
+   "note": "成人或身高 140cm 以上儿童；当日票同价",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "顺德眼摩天轮 · 儿童票",
+   "price": 50,
+   "note": "身高 110cm（不含）–140cm（含），须成人陪同",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "顺德眼摩天轮 · 长者票",
+   "price": 50,
+   "note": "65 岁及以上",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "顺德眼摩天轮 · 家庭票",
+   "price": 185,
+   "note": "限 3 人，其中必须含一位儿童或长者",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "顺德眼摩天轮 · 包舱票",
+   "price": 420,
+   "note": "1 个座舱，限 6 人同时乘坐，总重不超 420kg",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "A 类项目单项票",
+   "price": 35,
+   "note": "丛林飞车 / 雷神之锤 / 加勒比旋风 / 火箭蹦极（火箭蹦极现暂停开放）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "B 类项目单项票",
+   "price": 30,
+   "note": "虫虫碰碰车 / 魔法转马 / XD 动感影院 / 梦幻陀螺",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "C 类项目单项票",
+   "price": 20,
+   "note": "疯狂巴士 / 青蛙跳",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "欢乐时光成人畅享票",
+   "price": 150,
+   "note": "当日票；另有一档 160 元，含项目范围以页面说明为准",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "欢乐时光儿童 / 优待畅享票",
+   "price": 100,
+   "note": "优待票限残疾、现役军人等持证人士；儿童畅享票页面适用人群文案写的是「65 岁及以上长者」，疑似页面笔误，购买前问客服",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "name": "玛雅海滩水公园",
+   "price": null,
+   "note": "一票制单独购票；官方页写明营业时间一般 5 月至 10 月，12 月不开放",
+   "source": "https://www.octharbourplus.com/frmMaya.aspx"
+  }
+ ],
+ "heightRules": [
+  {
+   "max": 0.7,
+   "rule": "官方 FAQ：除摩天轮不限身高外，其余机动设备要求身高 70cm（含）以上，且需家长陪同。换句话说 1 米以下基本只有摩天轮和魔法转马两项",
+   "source": "https://www.octharbourplus.com/frmcommonProblem.aspx"
+  },
+  {
+   "min": 0.7,
+   "max": 1.1,
+   "rule": "魔法转马：70cm（含）以上，70–110cm（含）须成人陪同（30 元）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.0,
+   "max": 1.3,
+   "rule": "梦幻陀螺：100cm（含）以上，100–130cm（含）须成人陪同（30 元）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.0,
+   "max": 1.3,
+   "rule": "青蛙跳：限 100cm（含）–130cm（含）儿童游玩（20 元），成人不能坐",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.1,
+   "max": 1.4,
+   "rule": "疯狂巴士：110cm（含）以上，110–140cm（含）须成人陪同（20 元）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.1,
+   "max": 1.3,
+   "rule": "XD 动感影院：110cm（含）以上，110–130cm（含）须成人陪同并坐专用坐垫（30 元）；60 岁以上谢绝",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.2,
+   "max": 1.4,
+   "rule": "虫虫碰碰车：120cm（含）以上，120–140cm（含）须成人陪同（30 元）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.2,
+   "max": 1.4,
+   "rule": "丛林飞车：120cm（含）以上，120–140cm（含）须成人陪同（35 元）",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": 1.4,
+   "max": null,
+   "rule": "雷神之锤、加勒比旋风：140cm（含）以上，且 60 周岁以下（不含）；加勒比旋风另要求体重小于 100kg",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  },
+  {
+   "min": null,
+   "max": 1.4,
+   "rule": "摩天轮不限身高，但 140cm 以下须成人陪同；每轿厢最多 6 人、总重不超 420kg",
+   "source": "https://www.octharbourplus.com/frmhuanleProject.aspx"
+  }
+ ],
+ "ageRules": [
+  {
+   "from": 0,
+   "to": 12,
+   "rule": "雷神之锤、加勒比旋风、XD 动感影院、海盗船、潮玩迪士高均写明 60 周岁（含）以上谢绝，带爷爷奶奶同行要注意",
+   "source": "https://www.octharbourplus.com/frmhuanleProject.aspx"
+  },
+  {
+   "from": 12,
+   "to": 48,
+   "rule": "火箭蹦极限 12–48 周岁、身高 140–190cm、体重 40–80kg；该项目现暂停开放",
+   "source": "https://www.octharbourplus.com/frmticket.aspx?id=1"
+  }
+ ],
+ "hours": [
+  {
+   "date": "欢乐时光主题公园（园区）",
+   "open": "10:00",
+   "close": "22:00",
+   "note": "官方设备表按项目列出，开园 10:00、闭园 22:00",
+   "source": "https://www.octharbourplus.com/frmopenTime.aspx"
+  },
+  {
+   "date": "顺德眼摩天轮",
+   "open": "10:30",
+   "close": "22:00",
+   "note": "工作日与非工作日相同",
+   "source": "https://www.octharbourplus.com/frmopenTime.aspx"
+  },
+  {
+   "date": "树屋攀爬",
+   "open": "10:00",
+   "close": "21:30",
+   "note": "工作日 10:00–21:30，非工作日 10:00–22:00",
+   "source": "https://www.octharbourplus.com/frmopenTime.aspx"
+  },
+  {
+   "date": "青蛙跳",
+   "open": "11:00",
+   "close": "21:30",
+   "note": "工作日与非工作日相同",
+   "source": "https://www.octharbourplus.com/frmopenTime.aspx"
+  },
+  {
+   "date": "虫虫碰碰车",
+   "open": "11:00",
+   "close": "22:00",
+   "note": "工作日 11:00 开，非工作日 10:30 开",
+   "source": "https://www.octharbourplus.com/frmopenTime.aspx"
+  },
+  {
+   "date": "顺德美食博物馆",
+   "open": "10:00",
+   "close": "18:00",
+   "note": "周一闭馆；免费",
+   "source": "https://www.octharbourplus.com/frmnative.aspx?id=JZRfM3"
+  }
+ ],
+ "booking": "官网与购票页没有设置入园预约环节：园区免费进，机动项目在公众号「欢乐海岸PLUS」、官网或现场售票处买单票/畅享票即可（官方 FAQ 口径）。团队和活动日以公告为准。",
+ "transport": [
+  {
+   "mode": "地铁",
+   "detail": "佛山地铁 3 号线「顺德欢乐海岸」站，出站步行直达；官方交通页未标具体出口，站内看指示牌",
+   "source": "https://www.octharbourplus.com/frmtrafficGuide.aspx"
+  },
+  {
+   "mode": "公交",
+   "detail": "311 / 316 / 320 / 918 / S7 路，站名「华侨城主题公园」；311 首末班 06:30–22:00",
+   "source": "https://www.octharbourplus.com/frmtrafficGuide.aspx"
+  },
+  {
+   "mode": "自驾",
+   "detail": "广珠西线「顺德大良」出口 → 南国路；去主题公园导航「欢乐海岸PLUS主题公园南门/停车场」，去曲水湾、博物馆导航「商业街/停车场」",
+   "source": "https://www.octharbourplus.com/frmtrafficGuide.aspx"
+  },
+  {
+   "mode": "城轨",
+   "detail": "广州南站 → 顺德学院站约 11 分钟，出站打车约 6 分钟或转公交；顺德站打车约 12 分钟",
+   "source": "https://www.octharbourplus.com/frmtrafficGuide.aspx"
+  }
+ ],
+ "parking": {
+  "lots": [
+   {
+    "name": "P1",
+    "entrance": "欢乐大道",
+    "spaces": "地下 1500 + 地面 900"
+   },
+   {
+    "name": "P2",
+    "entrance": "逢沙大道",
+    "spaces": "地面 512"
+   },
+   {
+    "name": "P3",
+    "entrance": "龙盘北路（乔岸路）",
+    "spaces": "地面 280"
+   },
+   {
+    "name": "P4",
+    "entrance": "碧桂路",
+    "spaces": "地面 400"
+   },
+   {
+    "name": "P5",
+    "entrance": "欢乐大道",
+    "spaces": "地面 800（含大巴位）"
+   }
+  ],
+  "fee": "官网交通页只列车位不标费率，见 conflicts",
+  "source": "https://www.octharbourplus.com/frmtrafficGuide.aspx"
+ },
+ "freeParts": [
+  {
+   "name": "曲水湾风情商业街",
+   "note": "免费逛；牌坊光影秀为裸眼 3D 场景，晚间上演",
+   "source": "https://www.octharbourplus.com/frmqushuiwan.aspx"
+  },
+  {
+   "name": "顺德美食博物馆",
+   "note": "免费；周一闭馆，周二至周日 10:00–18:00；欢乐海岸广场 1 栋 1–3 楼",
+   "source": "https://www.octharbourplus.com/frmnative.aspx?id=JZRfM3"
+  },
+  {
+   "name": "园区巡游与街头演艺",
+   "note": "官方演艺页列为免费、适游人群「全部」，具体场次以现场公告为准",
+   "source": "https://www.octharbourplus.com/frmhuanleArtsDetail.aspx?id=3E3qAf&cid=FfiQ73"
+  }
+ ],
+ "rules": [
+  "不可带食品入园（婴幼儿辅食除外）；600 毫升以下饮用水可带，需当场试饮；园区不设食品寄存",
+  "宠物不可入园（残疾人士服务动物除外）",
+  "园区禁飞无人机；非公共道路区域禁用滑板车、平衡车",
+  "园内有婴儿车服务、行李寄存、应急救助、儿童走失登记；医务室在玛雅海滩水公园储物区右侧",
+  "咨询电话 0757-29299001（10:00–22:00）",
+  "官网公告：幽灵古堡、火箭蹦极暂停开放；水公园「飞跃加勒比」设备到期停止使用"
+ ],
+ "unknown": [
+  "停车具体费率（官网未标，第三方说法打架）",
+  "婴儿车租赁价格",
+  "树屋攀爬是否单收费（官网购票页未单列票种）",
+  "灯光水舞秀、牌坊光影秀的固定场次时间（官方页只写「全天」，以现场公告为准）",
+  "树屋攀爬的身高要求（官网设备表只列开放时间，未标身高）"
+ ],
+ "sources": [
+  "https://www.octharbourplus.com/frmticket.aspx?id=1（官方购票页：票种与价格）",
+  "https://www.octharbourplus.com/frmhuanleProject.aspx（官方项目页：各项目身高要求）",
+  "https://www.octharbourplus.com/frmcommonProblem.aspx（官方 FAQ：儿童可玩设备的身高下限）",
+  "https://www.octharbourplus.com/frmopenTime.aspx（官方设备开放时间表）",
+  "https://www.octharbourplus.com/frmtrafficGuide.aspx（官方交通与停车场）",
+  "https://www.octharbourplus.com/frmnative.aspx?id=JZRfM3（顺德美食博物馆：免费、周一闭馆）",
+  "https://www.octharbourplus.com/frmMaya.aspx（玛雅海滩水公园：5–10 月）",
+  "http://www.fsxcb.gov.cn/gzdt/zxdt/content/post_1025929.html（佛山市委宣传部：无首道门票）"
+ ],
+ "conflicts": [
+  {
+   "item": "摩天轮成人票",
+   "a": "官网购票页 90 元",
+   "b": "佛山市委宣传部 2026-10 发布写「单人票 50 元（5 折）」，按 5 折反推门市价 100 元；携程列 80 元、同程列 90 元",
+   "handling": "正文写官网 90 元，并注明各渠道有差价、以购票页当日价为准"
+  },
+  {
+   "item": "畅享票",
+   "a": "官网 150 元（当日票）/160 元",
+   "b": "同程列成人 150 元；政府 5 折活动价 80 元 → 反推 160 元",
+   "handling": "正文只写 150–160 元区间"
+  },
+  {
+   "item": "停车费",
+   "a": "第三方：前 3 小时免费、之后 5 元/小时、30 元封顶",
+   "b": "另一来源：地下 8 元/小时封顶 60 元、户外 4 元/小时封顶 30 元，会员工作日免费 3 小时",
+   "handling": "两边都不写进正文数字，正文写「官网未标费率，以入口公示为准」"
+  },
+  {
+   "item": "儿童畅享票适用人群",
+   "a": "票名叫「儿童畅享票」",
+   "b": "页面适用人群写「65 岁及以上长者」，与票名矛盾，疑似笔误",
+   "handling": "正文提示购买前问客服"
+  },
+  {
+   "item": "丛林飞车身高线",
+   "a": "官网购票页：120 厘米（含）以上",
+   "b": "官网项目页：1.1 米（含）以上",
+   "handling": "正文按 1.2 米（更严的一侧）写，并注明两处标注不一致，现场以闸口告示为准"
+  }
+ ]
+}
