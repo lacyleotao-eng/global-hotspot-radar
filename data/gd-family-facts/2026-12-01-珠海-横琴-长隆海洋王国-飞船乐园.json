@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-01-珠海-横琴-长隆海洋王国-飞船乐园",
+  "videoId": "DR4A1DL7sZY",
+  "place": "珠海横琴 · 长隆海洋王国 + 长隆飞船乐园",
+  "checkedAt": "2026-11-30T11:45:00+08:00",
+  "checkedBy": "seed（供 12-01 第 1 篇直接复用，写稿前复核一次价格是否变动）",
+  "tickets": [
+    {"park": "长隆海洋王国", "name": "标准票（成人）", "price": 395, "note": "官方门市价", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆海洋王国", "name": "儿童票", "price": 280, "note": "3 周岁（含）至 12 周岁（不含），或身高 1.0–1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆海洋王国", "name": "青少年票", "price": 315, "note": "12–18 周岁且身高超 1.5 米，需学生证", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆海洋王国", "name": "长者票", "price": 280, "note": "年满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆飞船乐园", "name": "标准票（成人）", "price": 450, "note": "官方门市价", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆飞船乐园", "name": "儿童票", "price": 315, "note": "3 周岁（含）至 12 周岁（不含），或身高 1.0–1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆飞船乐园", "name": "青少年票", "price": 360, "note": "12–18 周岁且身高超 1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
+    {"park": "长隆飞船乐园", "name": "长者票", "price": 315, "note": "年满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"}
+  ],
+  "heightRules": [
+    {"max": 1.0, "rule": "身高未达 1.0 米免票；1 名购票成人限带 1 名免票儿童"},
+    {"min": 1.0, "max": 1.5, "rule": "按儿童票计（与 3–12 周岁二者满足其一即可）"}
+  ],
+  "ageRules": [
+    {"from": 0, "to": 3, "rule": "未满 3 周岁免票（需出示有效身份证明原件）"},
+    {"from": 3, "to": 12, "rule": "儿童票"},
+    {"from": 65, "rule": "长者票"}
+  ],
+  "hours": [],
+  "booking": "官网/官方小程序按日期购票，需填身份证件；具体是否需另做入园预约以购票页提示为准",
+  "transport": null,
+  "unknown": [
+    "当日开放时间（官网票务页未列，需查官方小程序「长隆旅游」当日公告）",
+    "儿童推车能否入园、是否有租借",
+    "两大乐园之间是否需出园再入园、接驳方式"
+  ],
+  "sources": [
+    "https://www.chimelong.com/zh/ticket",
+    "https://bk.chimelong.com/zh/ticket"
+  ],
+  "conflicts": [
+    {
+      "field": "海洋王国标准票价",
+      "values": ["官网 395", "OTA（同程）395", "视频口播 450"],
+      "resolution": "以官网 395 为准；视频里的 450 是旧价或含其他项目，稿中不采用，若要提价差必须标注「官方门市价 395」"
+    },
+    {
+      "field": "开放时间",
+      "values": ["OTA 显示 10:00–20:00", "官网票务页未列"],
+      "resolution": "OTA 数据不作为事实源，稿中写「以官方当日公告为准」"
+    }
+  ]
+}
