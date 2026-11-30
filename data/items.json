@@ -2,567 +2,15 @@
   "version": 2,
   "items": [
     {
-      "title": "什么值得买社区核查“270元七件Dior”笔记：话术雷同，评论区求码引流站外",
-      "summary": "什么值得买社区11月30日文章称，11月28日至30日小红书集中出现一批句式雷同的“270元买七件迪奥”笔记，互动结构表现为评论多于点赞、收藏个位数，留言集中在“求码”“蹲蹲”；站外也有低粉账号复制标题后引流。文章按品牌官方渠道价格核算称该说法不成立，并提醒圣诞满赠有门槛。文章未取得活动主办方说明。本条为需求归纳：用户集中求购低价套装、求分享口令与代购渠道。",
-      "type": "demand",
-      "subtype": "消费避坑",
-      "region": "国内",
-      "platform": "什么值得买",
-      "url": "https://post.m.smzdm.com/p/arzle93z",
-      "publishedAt": "2026-11-30T10:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:00+08:00",
-      "image": null,
-      "heat": {
-        "stage": "缓慢起量",
-        "signals": {
-          "views": "不可见",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "部分核实",
-        "method": "读取什么值得买社区核查文章，核对其引用的品牌官方小程序价格与笔记描述",
-        "verifiedAt": "2026-11-30T21:23:00+08:00",
-        "notes": "小红书原笔记与站外群未逐条核验；待核问题：是否存在真实活动页与口令来源尚无官方说明。"
-      },
-      "citations": [
-        {
-          "title": "小红书相关笔记（文中转述）",
-          "url": "https://www.xiaohongshu.com/",
-          "publisher": "小红书",
-          "date": "2026-11-30",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "需求侧信号是低价套装与折扣口令的真实搜索量，但渠道可疑，不产出导购或引流线索。",
-        "community": "讨论以价格核算和渠道质疑为主。",
-        "sentiment": "负面",
-        "source": ""
-      },
-      "tags": [
-        "消费避坑",
-        "Dior",
-        "小红书",
-        "引流"
-      ],
-      "needs": [
-        "低价美妆套装求购",
-        "圣诞礼盒折扣口令求分享",
-        "正品渠道与价格核验"
-      ],
-      "leads": [],
-      "id": "56b9969c7afd5940"
-    },
-    {
-      "title": "B站AI创造公开赛作品与AI翻唱进入全站热门榜",
-      "summary": "B站官方综合热门榜11月30日快照显示，“deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】”位列第5，播放量约114万；“在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】”位列第6，播放量约82万。榜单为官方综合热度排序而非播放量降序，数据截至当日9时10分，后续随榜单变化。视频页为公开链接，其他互动数据不可见。",
-      "type": "discussion",
-      "subtype": "内容创作",
-      "region": "国内",
-      "platform": "B站",
-      "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-      "publishedAt": null,
-      "collectedAt": "2026-11-30T21:01:03+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "榜单值：约114万播放（B站官方综合热门榜9:10快照，非本页实时数据）",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "部分核实",
-        "method": "对照B站官方排行榜接口快照的公众号整理与另一聚合榜单",
-        "verifiedAt": "2026-11-30T21:22:00+08:00",
-        "notes": "榜单快照、未取得视频页内实时互动数据；待核问题：视频使用的模型与素材授权情况未核实。"
-      },
-      "citations": [
-        {
-          "title": "B站全站热门TOP10（2026-11-30）",
-          "url": "http://mp.weixin.qq.com/s?__biz=MzUxMzk5NTgyNQ==&mid=2247487194&idx=1&sn=7eae5aefe33eaf163de31a1150c48a07",
-          "publisher": "微信公众号",
-          "date": "2026-11-30",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "AI创作进入平台热门榜是可讨论的内容趋势，但作品版权与素材授权需谨慎。",
-        "community": "讨论集中在AI翻唱与可交互内容的新形式。",
-        "sentiment": "中性",
-        "source": ""
-      },
-      "tags": [
-        "B站",
-        "AI创作",
-        "AI翻唱",
-        "内容平台"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "今日头条",
-          "headline": "AI翻唱作品登上B站热门榜，AI创作内容正在变常态吗",
-          "angle": "从榜单现象切入讨论AI创作的形式与版权边界",
-          "outline": [
-            "榜单中的两件AI相关作品",
-            "播放量仅为榜单快照",
-            "AI创作降低门槛的现状",
-            "素材与声音授权的边界",
-            "待核问题：作品授权与创作过程未核实"
-          ],
-          "audience": "关注内容创作与AI应用的头条读者",
-          "timeliness": "本周",
-          "priority": "低",
-          "risk": "不转用视频画面或音频；不评价具体UP主权益。",
-          "basis": "B站官方热门榜快照中的作品标题与位次"
-        }
-      ],
-      "id": "5c576c66c4623ce0"
-    },
-    {
-      "title": "知乎热议：张朝阳再称“庆幸搜狐没做大模型”，钱烧不完",
-      "summary": "11月30日知乎热榜问题讨论搜狐张朝阳再次表示“有点庆幸搜狐没做大模型，这个钱是烧不完的”，追问对搜狐而言不入局大模型是否是好选择。聚合页显示该问题在16时24分榜单中位列第一、热度约641万；早间榜单快照亦在前列。问题页正文为讨论性提问，不含已被证实的新经营数据；本条为榜单快照，页面互动数字不可见。",
-      "type": "discussion",
-      "subtype": "科技观点",
-      "region": "国内",
-      "platform": "知乎",
-      "url": "https://www.zhihu.com/question/21103612140816182755",
-      "publishedAt": null,
-      "collectedAt": "2026-11-30T21:01:06+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "榜单值：约641万热度（16:24知乎热榜快照，非本页数据）",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "待核实",
-        "method": "核对知乎问题链接与两份公众号热榜汇编的问题标题和位次",
-        "verifiedAt": "2026-11-30T21:21:00+08:00",
-        "notes": "榜单快照、未取得问题页内可引用回答；待核问题：张朝阳原话的出处与完整语境未在聚合页给出。"
-      },
-      "citations": [
-        {
-          "title": "11月30日热搜速览：微博、知乎双榜TOP20",
-          "url": "http://mp.weixin.qq.com/s?__biz=Mzk2NDMzMzIxMw==&mid=2247483679&idx=1&sn=4c9fd4bf01e1c1f6c5a603d1710780fa",
-          "publisher": "微信公众号",
-          "date": "2026-11-30",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "可作为“要不要 all in 大模型”的观点讨论切口，需把原话当作待核表述而非确定的公司战略。",
-        "community": "知乎讨论围绕烧钱门槛与搜狐的业务选择。",
-        "sentiment": "争议",
-        "source": ""
-      },
-      "tags": [
-        "张朝阳",
-        "搜狐",
-        "大模型",
-        "知乎热榜"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "今日头条",
-          "headline": "张朝阳再谈没做大模型：知乎上的争论集中在哪",
-          "angle": "梳理“烧钱”与“入局”两种观点，明确原话出处尚待核实",
-          "outline": [
-            "热榜问题的公开表述",
-            "大模型投入门槛的讨论",
-            "搜狐自身业务的公开背景",
-            "不入局的可能代价",
-            "待核问题：原话完整语境未确认"
-          ],
-          "audience": "关注互联网公司战略的头条读者",
-          "timeliness": "当日",
-          "priority": "中",
-          "risk": "不引用未核实的具体金额；不替公司下战略结论。",
-          "basis": "知乎热榜问题标题与公众号榜单快照"
-        }
-      ],
-      "id": "4af4aec2734537d6"
-    },
-    {
-      "title": "微博话题“建议大家要多交低熵体朋友”登顶热搜",
-      "summary": "11月30日，“建议大家要多交低熵体朋友”位列微博热搜榜首位，豚榜15时03分快照显示约108万热度。公众号晚间榜单汇编将该话题解释为倡导与情绪稳定、少内耗的人交往。该词为网络流行表达，无权威定义；本条为榜单快照，未取得原始微博帖子链接，页面互动数据不可见。",
-      "type": "discussion",
-      "subtype": "社交情绪",
-      "region": "国内",
-      "platform": "微博",
-      "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
-      "publishedAt": null,
-      "collectedAt": "2026-11-30T21:01:09+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "榜单值：约108万（豚榜15:03快照，非本页数据）",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "待核实",
-        "method": "对照豚榜聚合页与公众号晚间榜单汇编",
-        "verifiedAt": "2026-11-30T21:20:00+08:00",
-        "notes": "榜单快照、未取得原链接（微博原帖）；“低熵体”无权威定义，待核问题：话题最初出处与发起者未确认。"
-      },
-      "citations": [
-        {
-          "title": "话题今日热榜2026-11-30晚间版",
-          "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NjUxNDYzNw==&mid=2247484119&idx=1&sn=fc19093cf5a416a2c26415b414b3e0a6",
-          "publisher": "微信公众号",
-          "date": "2026-11-30",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "话题情绪价值强，适合写轻观点，但不应包装成心理学结论。",
-        "community": "讨论多为对社交内耗的共鸣与自嘲。",
-        "sentiment": "中性",
-        "source": ""
-      },
-      "tags": [
-        "低熵体",
-        "社交",
-        "热搜",
-        "情绪"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "今日头条",
-          "headline": "“多交低熵体朋友”冲上热搜，这个词到底在说什么",
-          "angle": "解释网络表达的含义与流行背景，给出轻量社交观察，不冒充心理学结论",
-          "outline": [
-            "话题在热搜中的位置",
-            "网络语境里“低熵体”的常见理解",
-            "为什么情绪稳定的社交对象被看重",
-            "避免过度标签化他人",
-            "待核问题：词的最初出处未确认"
-          ],
-          "audience": "关注社交与情绪话题的头条读者",
-          "timeliness": "当日",
-          "priority": "中",
-          "risk": "不得引用具体用户原句或账号；不作心理健康诊断。",
-          "basis": "微博热搜榜单快照与公众号晚间汇编"
-        }
-      ],
-      "id": "3b02dae183e8310e"
-    },
-    {
-      "title": "“上海31度”上热搜，上海市气象局回应：双休日最高约25至26℃",
-      "summary": "11月30日话题“上海31度”冲上微博热搜，有网友发现手机天气应用显示南方多地12月6日最高气温超30℃。光明网报道称，上海市气象局发文回应：“本周上海罕见大回暖，目前资料分析，双休日上海的最高气温在25~26℃左右”；中国天气网援引中央气象台预报称上海12月5日最高气温可达26℃，回暖趋势明确但具体数值需看临近预报。文中提到手机天气应用可能因数据源解析异常造成偏差，建议以气象部门官方渠道为准。",
-      "type": "hotspot",
-      "subtype": "天气辟谣",
-      "region": "国内",
-      "platform": "光明网",
-      "url": "https://m.gmw.cn/2026-11/30/content_1304590828.htm",
-      "publishedAt": "2026-11-30T16:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:12+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "不可见",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "已核实",
-        "method": "对照上海市气象局与中国天气网的公开回应（经光明网整理）",
-        "verifiedAt": "2026-11-30T21:19:00+08:00",
-        "notes": "官方口径为25~26℃；待核问题：12月5日以后临近预报仍可能调整。"
-      },
-      "citations": [
-        {
-          "title": "知乎相关讨论：12月初多地大回暖",
-          "url": "https://www.zhihu.com/question/211029389980992011713",
-          "publisher": "知乎",
-          "date": "2026-11-30",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "属于可快速澄清的信息差，写作时直接给出官方数值，不放大“破纪录”表述。",
-        "community": "讨论从手机天气截图转向回暖趋势与预报误差。",
-        "sentiment": "中性",
-        "source": ""
-      },
-      "tags": [
-        "上海天气",
-        "回暖",
-        "辟谣",
-        "天气预报"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "公众号",
-          "headline": "“上海31度”上了热搜，气象部门回应是25到26度",
-          "angle": "用官方回应澄清数字，顺带解释手机天气与气象台预报的差异",
-          "outline": [
-            "热搜中的31℃从何而来",
-            "上海市气象局的回应数值",
-            "中国天气网援引的中央气象台预报",
-            "手机天气应用可能产生偏差的原因",
-            "提醒以官方渠道为准"
-          ],
-          "audience": "关注天气与出行安排的读者",
-          "timeliness": "当日",
-          "priority": "中",
-          "risk": "预报会随临近时次调整，避免写成确定气候结论。",
-          "basis": "光明网整理的上海市气象局与中国天气网公开回应"
-        }
-      ],
-      "id": "c26b4702bd63384f"
-    },
-    {
-      "title": "上海AI Lab开源四维视觉基础模型π⁴，0.5B参数一次前向完成重建与跟踪",
-      "summary": "机器之心11月29日报道，上海人工智能实验室物理智能中心开源四维视觉基础模型π⁴，约0.5B参数，论文、推理代码与模型权重均已公开。模型接受未标定单张照片、无序图像集合或视频，一次前向输出稠密三维几何、相机位姿与真实尺度；输入多帧时还输出二维、三维点轨迹并识别运动物体。训练样本最多64个视图，推理可一次送入上千张图。团队称在论文列出的16项几何评测中综合第一；论文亦讨论主体占画面大且背景缺纹理时可能混淆相机与主体运动。",
-      "type": "resource",
-      "subtype": "开源模型",
-      "region": "国内",
-      "platform": "机器之心",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076953&idx=2&sn=f309c43a50c64bd0cebd0d05f2826fbd",
-      "publishedAt": "2026-11-29T18:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:15+08:00",
-      "image": null,
-      "heat": {
-        "stage": "缓慢起量",
-        "signals": {
-          "views": "不可见",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "部分核实",
-        "method": "读取机器之心公众号原文，核对文中给出的arXiv编号与GitHub、Hugging Face链接",
-        "verifiedAt": "2026-11-30T21:18:00+08:00",
-        "notes": "“16项评测综合第一”为论文自述口径，待核问题：需第三方按同一设置复核；长序列真实场景精度与显存未独立验证。"
-      },
-      "citations": [
-        {
-          "title": "π⁴论文",
-          "url": "https://arxiv.org/abs/2611.23144",
-          "publisher": "arXiv",
-          "date": "2026-11-29",
-          "relation": "一手"
-        },
-        {
-          "title": "π⁴代码仓库",
-          "url": "https://github.com/yyfz/Pi4",
-          "publisher": "GitHub",
-          "date": "2026-11-29",
-          "relation": "一手"
-        }
-      ],
-      "evaluation": {
-        "editor": "开源链接齐全，适合做开发者向的资源介绍；性能排名必须注明为团队论文口径。",
-        "community": "讨论集中在小参数规模、长序列推理与四维重建的落地成本。",
-        "sentiment": "正面",
-        "source": ""
-      },
-      "tags": [
-        "开源模型",
-        "四维重建",
-        "上海AI Lab",
-        "机器人视觉"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "公众号",
-          "headline": "0.5B参数开源模型π⁴，一次前向重建千帧四维场景",
-          "angle": "面向开发者介绍模型能做什么、如何获取，并保留论文自述口径",
-          "outline": [
-            "模型与开源地址",
-            "输入形式与输出能力",
-            "几何与运动共享编码器的设计",
-            "论文中列出的评测与局限",
-            "待核问题：第三方复现尚未出现"
-          ],
-          "audience": "计算机视觉与机器人开发者",
-          "timeliness": "本周",
-          "priority": "中",
-          "risk": "性能排名为论文自述，不得写成业界公认；不转载原文图片除非获授权。",
-          "basis": "机器之心报道与文中公开的arXiv、GitHub链接"
-        }
-      ],
-      "id": "50bfa98b4e745bc9"
-    },
-    {
-      "title": "36氪：知乎间接投资DeepSeek并向其开放内容检索，股价四个交易日上涨约28%",
-      "summary": "36氪11月29日报道，知乎11月23日公告称此前入股的基金通过投资主体间接投资深度求索（DeepSeek），公司称持股比例为“低个位数百分比”，36氪测算穿透后约0.25%；11月27日知乎宣布通过数据开放平台为DeepSeek提供社区问答、文章、热榜与话题讨论的检索能力，答案中展示来源标识并可跳转原文。报道称11月23日起知乎港股四个交易日累计上涨约28%，美股累计涨34.5%。持股比例测算与上市预期均为报道方判断。",
-      "type": "idea",
-      "subtype": "财经科技",
-      "region": "国内",
-      "platform": "36氪",
-      "url": "https://36kr.com/p/4090360491244169",
-      "publishedAt": "2026-11-29T20:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:18+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "不可见",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "部分核实",
-        "method": "对照36氪原文、腾讯新闻转载与微信公号版本，并核查知乎港交所公告的转述",
-        "verifiedAt": "2026-11-30T21:17:00+08:00",
-        "notes": "0.25%为36氪测算而非公司披露；股价涨幅为报道时点数据，随时变动。待核问题：合作收入模式与股权锁定期条款需看原始公告。"
-      },
-      "citations": [
-        {
-          "title": "DeepSeek成了知乎的答案（转载）",
-          "url": "https://news.qq.com/rain/a/20261129A08X0500",
-          "publisher": "腾讯新闻",
-          "date": "2026-11-29",
-          "relation": "转载"
-        },
-        {
-          "title": "知乎港交所公告（文中转述）",
-          "url": "https://www.hkexnews.hk/",
-          "publisher": "港交所",
-          "date": "2026-11-23",
-          "relation": "官方"
-        }
-      ],
-      "evaluation": {
-        "editor": "内容平台向模型厂商“卖水”的路径值得讨论，但股权穿透与股价数据要严格区分事实与测算。",
-        "community": "讨论聚焦知乎AI战略转向与DeepSeek上市预期。",
-        "sentiment": "中性",
-        "source": ""
-      },
-      "tags": [
-        "知乎",
-        "DeepSeek",
-        "内容授权",
-        "AI搜索"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "公众号",
-          "headline": "知乎把社区内容接进DeepSeek，为什么说是换了一条路",
-          "angle": "从RAG合作切入，讲清内容平台与模型厂商的授权关系变化",
-          "outline": [
-            "入股与内容合作的两项公开动作",
-            "RAG调用与来源标识的产品形态",
-            "公司披露持股与第三方测算的差别",
-            "数据开放平台调用量的公开说法",
-            "待核问题：合作收入尚未披露"
-          ],
-          "audience": "关注内容生态与AI商业化的读者",
-          "timeliness": "本周",
-          "priority": "中",
-          "risk": "股权比例与股价为测算/时点数据，不得写成确定投资事实；不构成投资建议。",
-          "basis": "36氪原文及腾讯新闻转载中的公告转述"
-        }
-      ],
-      "id": "9c4b6d97e98af22e"
-    },
-    {
-      "title": "虎嗅：AI消费硬件融资数量一年减少约四成，资本转向盈利兑现",
-      "summary": "虎嗅11月30日文章称，据36氪旗下硅基观察Pro筛选的63家AI消费硬件初创企业，2025年有27家获融资，截至2026年11月11日降至15家，较上一年全年减少约44%；其中AI眼镜获融资企业从9家降至5家，AI陪伴企业从7家降至2家。文章引述投资人观点称，资本关注点从“下一代入口”故事转向出货量、落地场景、收入增长与盈利兑现，并提到Oura暂停IPO传闻与苹果AI硬件推迟的市场说法。",
-      "type": "idea",
-      "subtype": "科技创投",
-      "region": "国内",
-      "platform": "虎嗅",
-      "url": "https://www.huxiu.com/article/4909454.html",
-      "publishedAt": "2026-11-30T12:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:21+08:00",
-      "image": null,
-      "heat": {
-        "stage": "上升",
-        "signals": {
-          "views": "不可见",
-          "likes": "不可见",
-          "comments": "不可见",
-          "shares": "不可见"
-        }
-      },
-      "verification": {
-        "status": "部分核实",
-        "method": "读取虎嗅原文，并核对文中注明的36氪硅基观察Pro统计口径",
-        "verifiedAt": "2026-11-30T21:16:00+08:00",
-        "notes": "融资家数为第三方样本统计，样本筛选方法未完全展开；Oura暂停IPO与苹果硬件推迟为文中所述传闻，待核问题：需以公司公告为准。"
-      },
-      "citations": [
-        {
-          "title": "36氪硅基观察Pro统计（文中引用）",
-          "url": "https://36kr.com/",
-          "publisher": "36氪",
-          "date": "2026-11-11",
-          "relation": "二手"
-        }
-      ],
-      "evaluation": {
-        "editor": "趋势判断有数据支撑但样本口径有限，适合写行业观察而非投资建议；不应给具体公司估值结论。",
-        "community": "讨论集中在AI眼镜、AI陪伴硬件的商业化压力。",
-        "sentiment": "中性",
-        "source": ""
-      },
-      "tags": [
-        "AI硬件",
-        "融资",
-        "创业",
-        "行业观察"
-      ],
-      "needs": [],
-      "leads": [
-        {
-          "target": "公众号",
-          "headline": "AI硬件融资企业数一年少了四成，资本在看什么",
-          "angle": "用文中样本数据解释资本从概念到盈利的转向，给创业者可核对的自查清单",
-          "outline": [
-            "63家样本与融资家数变化",
-            "AI眼镜、AI陪伴两个细分的下滑",
-            "投资人给出的新衡量指标",
-            "产品回归真实场景与合理价格",
-            "待核问题：样本筛选口径与公司传闻需复核"
-          ],
-          "audience": "AI硬件创业者与行业观察者",
-          "timeliness": "本周",
-          "priority": "中",
-          "risk": "统计为样本口径不可外推为全行业；涉及公司传闻须标注，不构成投资建议。",
-          "basis": "虎嗅文中引用的硅基观察Pro统计与投资人表述"
-        }
-      ],
-      "id": "1052ad3aafd4ae49"
-    },
-    {
-      "title": "科技部发布《智能机器人研发伦理指引》，明确五原则与高风险场景要求",
-      "summary": "新华社11月30日报道，科技部当日发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究制定。指引厘清智能机器人、具身智能、人—机器人交互概念，明确以人为本、增进福祉，安全可控、人类监督，隐私保护、最小必要，公平公正、普惠包容，责任担当、失责可溯五项基本原则。指引要求设置易识别身份标识、不得刻意模仿人类导致误认，并针对儿童、老年人、残疾人等脆弱群体和情感交互场景提出专项风险评估、退出机制等要求。",
+      "title": "亚马逊计划 2027 年末起向外部数据中心直卖 Trainium AI 芯片",
+      "summary": "The Decoder 11 月 30 日报道，亚马逊计划从 2027 年末开始把自研 Trainium AI 芯片直接卖给外部数据中心，此前仅通过 AWS 出租算力。CEO Jassy 称若计入内部销售，该芯片业务约 500 亿美元规模、年增速超过 100%，到 2027 年末或翻倍至 1000 亿美元。公司用 AI 编码智能体开发了精确控制硬件与自动翻译 PyTorch 代码的两套工具，并以 75 亿美元收购 Decart AI 的技术与团队；台积电产能被列为瓶颈，更多细节将在 re:Invent 公布。",
       "type": "news",
-      "subtype": "科技政策",
-      "region": "国内",
-      "platform": "腾讯新闻",
-      "url": "https://news.qq.com/rain/a/20261130A0F25I00",
-      "publishedAt": "2026-11-30T15:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:24+08:00",
+      "subtype": "科技/AI/商业",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "publishedAt": "2026-11-30T13:56:35Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
       "image": null,
       "heat": {
         "stage": "新出现",
@@ -574,71 +22,432 @@
         }
       },
       "verification": {
-        "status": "已核实",
-        "method": "对照新华社通稿在腾讯新闻、证券时报与科技日报专家解读中的一致表述",
-        "verifiedAt": "2026-11-30T21:15:00+08:00",
-        "notes": "政策发布与条文要点来自官方通稿；待核问题：指引全文链接与实施日期未在转载中给出。"
+        "status": "部分核实",
+        "method": "WebFetch 读取 The Decoder 正文，文中引用 Bloomberg 专访与高管表述",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "属媒体转述，未见亚马逊官方公告原文；500 亿/1000 亿美元为 CEO 估算，75 亿美元收购与 2027 年时间表均据该报道"
       },
       "citations": [
         {
-          "title": "我国发布伦理指引规范智能机器人研发",
-          "url": "https://www.stcn.com/article/detail/4360159.html",
-          "publisher": "证券时报网",
-          "date": "2026-11-30",
-          "relation": "转载"
-        },
-        {
-          "title": "专家解读《智能机器人研发伦理指引》",
-          "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html",
-          "publisher": "科技日报",
-          "date": "2026-11-30",
+          "title": "Amazon's AI chip ambitions set it on a course to compete with Nvidia",
+          "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+          "publisher": "Bloomberg",
+          "date": "2026-11-29",
           "relation": "二手"
         }
       ],
       "evaluation": {
-        "editor": "属于当日一手政策信息，适合面向机器人从业者与家长做条文要点解读，不推断未公布的细则。",
-        "community": "科技媒体与专家解读集中在身份标识、脆弱群体保护与责任追溯。",
-        "sentiment": "正面",
-        "source": ""
+        "editor": "自研芯片从『云内自用』走向『对外销售』，意味着云厂商开始把芯片本身当成独立商品；软件生态能否绕开 CUDA 是真正的悬念。",
+        "community": "未见可归纳社区评价",
+        "sentiment": "中性",
+        "source": "The Decoder 转述 Bloomberg 报道"
       },
       "tags": [
-        "智能机器人",
-        "伦理指引",
-        "具身智能",
-        "科技部"
+        "Trainium",
+        "亚马逊",
+        "AI芯片",
+        "英伟达",
+        "AWS",
+        "算力"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "亚马逊要把自研 AI 芯片卖给外人，英伟达的护城河遇到新挑战",
+          "angle": "从『出租算力』到『卖芯片』的商业模式变化，拆解软件生态与产能两道门槛",
+          "outline": [
+            "直卖时间表与既有出租模式的区别",
+            "Jassy 给出的规模估算怎么理解",
+            "两套 AI 编码智能体开发的控制工具",
+            "75 亿美元收购 Decart AI 补什么",
+            "台积电产能与 CUDA 生态两道坎"
+          ],
+          "audience": "AI 基础设施从业者、投资与产业观察者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "金额与时间均为媒体转述，须写明报道口径，不写成已官宣事实",
+          "basis": "The Decoder 正文关于 2027 年末直卖、500 亿/1000 亿美元估算、Decart AI 收购与台积电瓶颈的表述"
+        }
+      ],
+      "id": "93fd3bd0bec5038d"
+    },
+    {
+      "title": "Google 扩大短信验证使用，减少自动化系统误封账号",
+      "summary": "Engadget 11 月 30 日报道，Google 宣布将『显著扩大』短信验证的使用场景，以减少用户被自动化账号封禁误伤。此前一名 Google 支持工程师在 X 上称自己的账号被自动流程封禁，帖子获得 490 万次浏览，并引发与 Antigravity 使用有关的猜测；Google 称误封由信号触发、与 AI 使用无关，账号次日由 DeepMind 员工恢复。工程师表示将从次日起扩大短信验证，让更多封禁可由用户自行解除。",
+      "type": "news",
+      "subtype": "科技/平台治理",
+      "region": "海外",
+      "platform": "Engadget",
+      "url": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/",
+      "publishedAt": "2026-11-30T13:49:17Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 Engadget 正文，文中链接 Google 官方 X 帖与工程师账号原帖",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "媒体转述 X 帖，未直接打开原帖核验互动数；490 万浏览为文中所引数据，不是本页面信号"
+      },
+      "citations": [
+        {
+          "title": "News from Google 官方说明帖",
+          "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+          "publisher": "X",
+          "date": "2026-11-30",
+          "relation": "官方"
+        },
+        {
+          "title": "被封工程师原帖",
+          "url": "https://x.com/itsnoahd/status/2126815531189596363",
+          "publisher": "X",
+          "date": "2026-11-29",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "一次高曝光误封倒逼平台调整验证流程，说明账号安全与申诉体验的平衡正在被公开舆论重新定价。",
+        "community": "事件在 X 上引发对 AI 产品是否与误封有关的集中猜测，Google 已否认该关联",
+        "sentiment": "争议",
+        "source": "Engadget 转述 X 帖与 Google 回应"
+      },
+      "tags": [
+        "Google",
+        "账号安全",
+        "短信验证",
+        "自动化封禁",
+        "平台治理"
       ],
       "needs": [],
       "leads": [
         {
           "target": "今日头条",
-          "headline": "科技部发布智能机器人研发伦理指引：不得刻意模仿人类导致误认",
-          "angle": "用问答方式解释指引管什么、对普通人和从业者意味着什么",
+          "headline": "一次误封引爆 490 万浏览，Google 宣布扩大短信验证",
+          "angle": "从一次误封事件看大厂账号申诉为什么难，以及平台如何补救",
           "outline": [
-            "发布主体与制定机构",
-            "五项基本原则逐条解释",
-            "身份标识与人类监督的通用要求",
-            "脆弱群体与情感交互的特殊要求",
-            "待核问题：全文与实施日期以官方原文为准"
+            "工程师账号被封与网络猜测",
+            "Google 对原因的官方解释",
+            "为何与 AI 使用无关",
+            "扩大短信验证能解决什么",
+            "普通用户如何降低误封风险"
           ],
-          "audience": "关注科技政策与机器人产品的头条读者",
+          "audience": "互联网账号重度用户、科技新闻读者",
           "timeliness": "当日",
-          "priority": "高",
-          "risk": "只解读已公开条文，不扩大为强制性法律义务。",
-          "basis": "新华社通稿及科技日报专家解读"
+          "priority": "中",
+          "risk": "490 万浏览为 X 帖数据，不能写成 Engadget 页面数据；不重复未经证实的 AI 关联猜测",
+          "basis": "Engadget 正文引用的 X 帖浏览量、Google 声明与推出时间"
         }
       ],
-      "id": "36b9d9fb4a4ce88c"
+      "id": "5ca60d4f0faf152e"
     },
     {
-      "title": "央视调查农村供排水项目“建而不用”，河南洛宁村民仍到取水点挑水",
-      "summary": "一篇11月30日发布的公众号文章转述总台《财经调查》报道：河南洛宁县东宋镇大宋村家家装有自来水龙头但拧开无水，村民仍到取水点挑水。2024年洛宁县住建局牵头投资2800多万元在3个乡镇5个村建供排水一体化项目，记者走访发现第一供水站大门紧锁、压力表指向零、消毒设备积灰，老管路施工时被挖断；湖南新化县也有类似情况。报道称记者走访多个部门得到不同答复。",
+      "title": "开源项目 nvdriver 用 Rust 从零实现 Linux 版英伟达内核驱动",
+      "summary": "Hacker News 11 月 30 日热帖讨论 QuixiAI/nvdriver：这是用 no_std Rust 编写的开源 Linux 内核驱动 nvidia_rs.ko，README 称可搭配未修改的 NVIDIA 用户态库运行 CUDA、PyTorch、cuDNN、NCCL 与 nvidia-smi，覆盖 Maxwell 到 Rubin 架构；在 8 张 Tesla V100 上宣称实现 77/77 项 CUDA 一致性检查，并把 HBM2 频率解锁到 1107MHz（带宽 +26.2%）。作者注明除 V100 外其他架构仅完成离线验证，尚未在实体卡上验证。",
+      "type": "resource",
+      "subtype": "开源工具/硬件",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "publishedAt": "2026-11-30T12:24:47Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": 162,
+          "comments": 133,
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 GitHub README 与 HN Algolia 讨论页；points/comments 与 HN 页面可见值一致",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "性能与兼容性均为项目自述，未见第三方复现；publishedAt 采用 HN 帖子提交时间，仓库最近提交为 11 月 29 日"
+      },
+      "citations": [
+        {
+          "title": "Hacker News 讨论帖",
+          "url": "https://news.ycombinator.com/item?id=50698903",
+          "publisher": "Hacker News",
+          "date": "2026-11-30",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "从零重写闭源驱动的工程野心很大，但真正值得跟踪的是『哪些卡跑通了』：目前只有 V100 有实体验证，其他架构仍是路线图。",
+        "community": "HN 采集时点可见 162 分、133 条评论，讨论聚焦可行性、授权边界与硬件解锁风险",
+        "sentiment": "争议",
+        "source": "GitHub 项目 README（自述）+ HN 讨论"
+      },
+      "tags": [
+        "Rust",
+        "Linux内核",
+        "NVIDIA驱动",
+        "开源",
+        "GPU"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "7dd4517978e0dcfe"
+    },
+    {
+      "title": "Hacker News 热帖：苹果开发者账号被停 69 天，多次申诉无人对接",
+      "summary": "Hacker News 11 月 30 日一则 Ask HN 帖（页面可见 506 分、170 条评论）称，发帖者 9 月 22 日在 App 更新处理完成 44 分钟后被暂停 Apple Developer Program 会员资格；邮件给出的理由涉数字资产交易与所在地，发帖者自述这两点均不符，自己是阿根廷公民并居住在阿根廷。其称已提交身份证件、税务登记与公民证明，发出正式通知、多次工单、两次电话及数据访问请求，69 天内未获决定、解释或指定联系人。评论区匿名归纳出重新注册、走法律渠道、降低单一生态依赖三类建议。",
+      "type": "discussion",
+      "subtype": "讨论/平台治理",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "publishedAt": "2026-11-30T09:28:41Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": 506,
+          "comments": 170,
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 HN 原帖及评论页，核对页面可见 points/comments",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "账号被停经过为发帖者单方自述，未见苹果方面回应；评论建议仅做匿名归纳"
+      },
+      "citations": [],
+      "evaluation": {
+        "editor": "自动化风控叠加人工申诉缺位，是开发者生态里反复出现的痛点；这条个体遭遇之所以冲上热帖，在于很多人有类似经历。",
+        "community": "评论集中在重开账号、法律函件与转向 PWA/安卓三条路径，也有人提醒借名注册可能违反平台条款",
+        "sentiment": "负面",
+        "source": "Hacker News 原帖（自述）及评论"
+      },
+      "tags": [
+        "Apple",
+        "开发者账号",
+        "App Store",
+        "申诉",
+        "平台治理"
+      ],
+      "needs": [
+        "希望获得明确申诉渠道与人工复核",
+        "希望降低对单一应用商店审核的依赖",
+        "希望知道风控触发原因与所需材料"
+      ],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "开发者称苹果账号被停 69 天无人对接，热帖引热议",
+          "angle": "从个体申诉经历切入，讲清自动化风控下开发者最怕的『没有解释』",
+          "outline": [
+            "账号被停的时间线与理由争议",
+            "发帖者做了哪些申诉动作",
+            "69 天没有结果意味着什么",
+            "评论区三类应对思路",
+            "开发者应留好哪些材料"
+          ],
+          "audience": "开发者、独立创业者、关注平台规则的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "仅为发帖者自述，苹果未回应；不得写成平台普遍政策，不复述任何个人身份细节",
+          "basis": "HN 原帖所列时间线、申诉动作与页面可见 506 分、170 条评论"
+        }
+      ],
+      "id": "f627956ee3824c4a"
+    },
+    {
+      "title": "亚马逊 AWS 推出 Quick Docs / Sheets / Slides，主打人与 AI 智能体协同的办公套件",
+      "summary": "AWS 于 11 月 30 日宣布 Quick Docs、Quick Sheets、Quick Slides 三款办公应用，加入其 AI 原生工作空间 AWS Quick，主打智能体优先架构与实时数据连接：智能体可在文件内回复评论、持有可见光标供用户追踪进度。Quick Docs 12 月开启预览，Quick Sheets 与 Quick Slides 于 2027 年 1 月预览；支持导入导出 Word、Excel、PowerPoint 格式。AWS 高管称新工具借助 AI 编码智能体开发，缩短了开发时间。",
       "type": "news",
-      "subtype": "社会民生",
-      "region": "国内",
-      "platform": "微信公众号",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
-      "publishedAt": "2026-11-30T00:00:00+08:00",
-      "collectedAt": "2026-11-30T21:01:27+08:00",
+      "subtype": "科技/AI/商业",
+      "region": "海外",
+      "platform": "The Verge",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "publishedAt": "2026-11-30T08:14:30-05:00",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": 0,
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "WebFetch 读取 The Verge 正文，并与 The Decoder 同日报道及文中所链 AWS 官方公告交叉核对",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "预览时间与功能均来自亚马逊方面表述，正式可用范围尚未公布"
+      },
+      "citations": [
+        {
+          "title": "Amazon starts rolling out AI office tools in December",
+          "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+          "publisher": "The Decoder",
+          "date": "2026-11-30",
+          "relation": "二手"
+        },
+        {
+          "title": "AWS Quick AI for Work 官方公告",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "publisher": "Amazon",
+          "date": "2026-11-30",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "办公套件的竞争点从『给旧软件加 AI 按钮』转向『为人与智能体共写文档重新设计底层结构』，对国内协同办公产品有直接参照价值。",
+        "community": "页面显示 0 条评论，未见可归纳社区反馈",
+        "sentiment": "中性",
+        "source": "The Verge 报道 + 亚马逊官方公告"
+      },
+      "tags": [
+        "AWS",
+        "AI办公",
+        "智能体",
+        "亚马逊",
+        "Microsoft 365",
+        "Google Workspace"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "亚马逊重做办公软件：文档里坐着一个能看到光标的 AI 同事",
+          "angle": "从『外挂 AI』到『智能体原生』的产品架构差异，讨论国内协同办公的下一代形态",
+          "outline": [
+            "AWS Quick 三款应用公布时间与功能",
+            "智能体光标、文件内评论与实时数据连接意味着什么",
+            "可导入导出 Office 格式的迁移现实",
+            "AI 编码智能体参与开发的行业信号",
+            "留给国内产品的三个问题"
+          ],
+          "audience": "互联网从业者、协同办公产品人、AI 应用开发者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "无",
+          "basis": "The Verge 正文所述 agent-first 架构、可见光标、导入导出格式与预览时间"
+        },
+        {
+          "target": "今日头条",
+          "headline": "亚马逊推出三款 AI 办公应用，12 月起陆续预览",
+          "angle": "用时间线讲清三款新产品何时可用、能做什么、对微软和谷歌意味着什么",
+          "outline": [
+            "三款产品分别是什么",
+            "智能体在文档里能做什么",
+            "预览排期与格式兼容",
+            "亚马逊为何此时入局",
+            "普通用户何时能用上"
+          ],
+          "audience": "关注科技新闻的大众读者、办公软件用户",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "无",
+          "basis": "The Verge 报道中的产品名、预览月份与高管表述"
+        }
+      ],
+      "id": "ef59e2ac44cf1194"
+    },
+    {
+      "title": "美国库克县巡回法院因网络安全事件临时全面改为纸质办案",
+      "summary": "The Verge 11 月 30 日报道，库克县巡回法院书记员办公室因一起网络安全事件导致案件管理系统离线，自 11 月 30 日起对所有案件类型临时采用人工纸质立案，直至数据库恢复。事件发生在感恩节当天，攻击目标是法院在线门户；书记员办公室称用户个人信息未被泄露，事件仍在调查，系统恢复时间未定，庭审按计划进行但可能出现处理延迟。",
+      "type": "news",
+      "subtype": "社会/网络安全",
+      "region": "海外",
+      "platform": "The Verge",
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "publishedAt": "2026-11-30T05:35:46-05:00",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": 1,
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "WebFetch 读取 The Verge 正文，文中链接法院行政令 PDF 及 ABC7 Chicago、NBC Chicago 报道",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "恢复时间与攻击细节尚未公布；个人信息未泄露为院方说法"
+      },
+      "citations": [
+        {
+          "title": "General Administrative Order No. 2026-20（法院通知）",
+          "url": "https://ocj-web-files.s3.us-east-2.amazonaws.com/orders/GENERAL_ADMINISTRATIVE_ORDER_NO_2026-20_Temporary_Allowance_of_Manual_Filing.pdf?VersionId=zSBTqWJPUohVfkAl7Wfq0Uvm6.eQ8TDD",
+          "publisher": "Cook County Circuit Court",
+          "date": "2026-11-30",
+          "relation": "官方"
+        },
+        {
+          "title": "Clerk Circuit Court of Cook County online portal down following cybersecurity incident",
+          "url": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+          "publisher": "NBC Chicago",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "关键公共服务在数字系统瘫痪后退回纸质流程，给『数字化韧性』提供了一个具体样本：备份不只是数据备份，还包括流程备份。",
+        "community": "页面仅 1 条评论，无可归纳观点",
+        "sentiment": "中性",
+        "source": "The Verge 报道 + 法院行政令"
+      },
+      "tags": [
+        "网络安全",
+        "法院",
+        "数字化韧性",
+        "纸质流程"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "美国一法院遭网络攻击，案件系统瘫痪后全面改回纸质办案",
+          "angle": "从法院临时『退回纸张』讲数字系统的应急备份价值",
+          "outline": [
+            "发生了什么、从哪天开始",
+            "纸质办案覆盖哪些业务",
+            "个人信息是否受影响",
+            "庭审与处理进度怎样",
+            "公共服务数字化该留哪些后手"
+          ],
+          "audience": "关注网络安全与公共服务的读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不推测攻击方与损失规模，院方未公布的信息须留白",
+          "basis": "The Verge 正文与法院行政令所述纸质立案范围、事件时间与院方声明"
+        }
+      ],
+      "id": "0023d6ba73c0e148"
+    },
+    {
+      "title": "TechCrunch：Substack 增速放缓、Beehiiv 未达营收目标，邮件通讯生意遇冷？",
+      "summary": "TechCrunch 11 月 29 日转述《华尔街日报》报道：Substack 营收增速放缓，Beehiiv 未达成第三季度营收目标，两家公司都曾探讨被收购的可能；Substack 称目前专注使用去年融资的 1 亿美元 C 轮资金，Beehiiv CEO 则表示对邮件通讯增长『非常乐观』。报道引用 Omeda 数据称，自 2025 年初以来邮件通讯整体打开率从 34% 降至 33%；Beehiiv 报告称 AI 工具扫描了更多创作者内容，却很少把读者带回来。",
+      "type": "discussion",
+      "subtype": "商业/内容产业",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "publishedAt": "2026-11-29T20:20:12Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
       "image": null,
       "heat": {
         "stage": "缓慢起量",
@@ -651,135 +460,349 @@
       },
       "verification": {
         "status": "部分核实",
-        "method": "读取公众号原文转述并与同日其他媒体早报中“农村供水工程建而不用、两地连夜整改”的表述交叉核对",
-        "verifiedAt": "2026-11-30T21:14:00+08:00",
-        "notes": "核心事实来自央视调查的二次转述；待核问题：2800万元投资额、部门答复细节应以央视原片及当地整改通报为准。"
+        "method": "WebFetch 读取 TechCrunch 正文，文中引用 WSJ 付费报道、Omeda 数据与 Beehiiv 报告",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "主体内容为对 WSJ 报道的转述，未读取 WSJ 原文；收购讨论与营收目标均为报道口径"
       },
       "citations": [
         {
-          "title": "自贡观察带您观天下（2026年11月30日）",
-          "url": "https://www.zgm.cn/content/6b0cc007ea515",
-          "publisher": "自贡网",
-          "date": "2026-11-30",
+          "title": "The Newsletter Bonanza Is Slowing Down",
+          "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+          "publisher": "Wall Street Journal",
+          "date": "2026-11-29",
           "relation": "二手"
         },
         {
-          "title": "早啊！新闻来了〔2026.11.30〕",
-          "url": "https://k.sina.com.cn/article_2656274875_9e5389bb01902yly1.html",
-          "publisher": "新浪新闻",
-          "date": "2026-11-30",
+          "title": "Beehiiv：The State of AI in Content 报告",
+          "url": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report",
+          "publisher": "Beehiiv",
+          "date": "2026-11-29",
           "relation": "二手"
         }
       ],
       "evaluation": {
-        "editor": "公共资金使用与民生供水是明确议题；写作时只复述报道事实，不替部门下结论。",
-        "community": "同日早报显示湖南、河南两地已连夜整改，舆论追问资金去向。",
-        "sentiment": "负面",
-        "source": ""
+        "editor": "打开率小幅下滑本身不足以判死刑，但『AI 抓取变多、回流变少』给内容平台提出了真问题：分发关系和版权边界要重新谈。",
+        "community": "文中引 Nate Silver 观点，认为打开率下降可能源于读者群扩大带来的非核心用户，而非内容质量下滑",
+        "sentiment": "争议",
+        "source": "TechCrunch 转述 WSJ 与行业数据"
       },
       "tags": [
-        "农村供水",
-        "央视调查",
-        "民生工程",
-        "整改"
+        "newsletter",
+        "Substack",
+        "Beehiiv",
+        "内容产业",
+        "AI搜索",
+        "商业模式"
       ],
       "needs": [],
       "leads": [
         {
           "target": "公众号",
-          "headline": "投资2800多万元的供水项目，村民为何仍要挑水",
-          "angle": "围绕“建而不用”的报道事实，梳理项目、现场状态与部门回应差异",
+          "headline": "邮件通讯生意慢下来了：打开率下滑，AI 还把流量截走了",
+          "angle": "对照国内公众号生态，讨论内容平台的增长瓶颈与 AI 时代的读者回流问题",
           "outline": [
-            "大宋村水龙头无水与取水点排队的报道描述",
-            "2024年供排水一体化项目的投资与覆盖范围",
-            "记者现场看到的供水站与管路问题",
-            "四个部门的不同答复",
-            "待核问题：整改结果与资金明细尚待官方通报"
+            "Substack 与 Beehiiv 各自的处境",
+            "Omeda 打开率数据该怎么读",
+            "Nate Silver 的反向解释",
+            "AI 扫描内容却不导流意味着什么",
+            "内容创作者还能靠什么留存读者"
           ],
-          "audience": "关注乡村民生与公共财政的读者",
+          "audience": "内容创作者、媒体从业者、独立作者",
           "timeliness": "本周",
           "priority": "高",
-          "risk": "全部表述以央视报道转述为准，避免指控性定性；不使用报道中的现场图片。",
-          "basis": "公众号转述的总台《财经调查》内容与同日媒体早报交叉印证"
+          "risk": "数据为媒体转述，不作行业定论；不照搬 WSJ 付费内容",
+          "basis": "TechCrunch 正文所述营收趋势、Omeda 打开率与 Beehiiv 报告结论"
+        },
+        {
+          "target": "今日头条",
+          "headline": "海外两大邮件通讯平台增长遇冷，AI 被指『只看不导流』",
+          "angle": "用平台经营数据讲清内容订阅生意正在发生什么变化",
+          "outline": [
+            "两家公司发生了什么",
+            "收购传闻与融资现状",
+            "打开率从 34% 到 33% 说明什么",
+            "AI 如何改变内容分发",
+            "对创作者的实际影响"
+          ],
+          "audience": "关注内容行业与商业新闻的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "营收目标与收购讨论为 WSJ 报道口径，需明确标注",
+          "basis": "TechCrunch 转述 WSJ 的营收、收购讨论与 Omeda 数据"
         }
       ],
-      "id": "f027074515559729"
+      "id": "38365790dacac6c8"
     },
     {
-      "title": "05后女大学生做“反向代购”，直播把义乌小商品卖到海外",
-      "summary": "11月30日，“05后女大学生反向代购月入6万多”进入微博热搜与百度热搜。多家公众号汇编转述称，浙江义乌一名05后大学生在商贸城直播，把本地小商品销往海外；她自述每天直播至少6小时，月收入超过1万美元，英语四级未过，采用按单发货不做囤货的模式，并表示“学业不能落下”。收入数字为当事人自述，尚无第三方核验。本条为榜单快照，未取得原始微博帖子链接。",
-      "type": "hotspot",
-      "subtype": "创业就业",
-      "region": "国内",
-      "platform": "微博",
-      "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
-      "publishedAt": null,
-      "collectedAt": "2026-11-30T21:01:30+08:00",
+      "title": "Product Hunt 上新 Parallel AI：给 Google Ads 装一层带审批卡的智能体",
+      "summary": "Product Hunt 11 月 29 日上线 Parallel AI for Google Ads，定位为只服务 Google Ads 的 AI 智能体平台：连接账户后可发现消耗预算的默认设置、清理搜索词、控制预算节奏、生成通俗报告，并把新建或修改广告系列的动作放到审批卡上，用户确认后才生效。套餐 20 美元/月起、5 天试用，另提供免费表格模板、浏览器计算器和 ChatGPT、Codex、Claude 插件。创始人自述曾管理每月 150 万美元以上广告预算。",
+      "type": "resource",
+      "subtype": "产品工具/商业",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/parallel-4",
+      "publishedAt": "2026-11-29T18:55:07-08:00",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
       "image": null,
       "heat": {
-        "stage": "上升",
+        "stage": "新出现",
         "signals": {
-          "views": "榜单值：微博热搜约29万-31万、百度热搜约771万（聚合页快照，非本页数据）",
+          "views": "不可见",
           "likes": "不可见",
           "comments": "不可见",
           "shares": "不可见"
         }
       },
       "verification": {
-        "status": "待核实",
-        "method": "核对微博热搜聚合页与两份公众号榜单汇编，交叉查看转述内容",
-        "verifiedAt": "2026-11-30T21:13:00+08:00",
-        "notes": "榜单快照、未取得原链接（微博原帖）；月收入超1万美元、直播6小时均为当事人自述，待核问题：是否有平台流水或第三方报道佐证。"
+        "status": "部分核实",
+        "method": "WebFetch 读取 Product Hunt 产品页与创始人发布说明，发布日期取官方 Atom feed",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "功能、定价与效果均为团队自述；每月 150 万美元为创始人履历自述，非产品效果数据"
+      },
+      "citations": [],
+      "evaluation": {
+        "editor": "『AI 提方案、人点确认』的审批卡设计，比全自动优化更容易获得广告投放人员的信任，对国内投放工具也有借鉴意义。",
+        "community": "未见可归纳社区评价",
+        "sentiment": "中性",
+        "source": "Product Hunt 产品页（开发者自述）"
+      },
+      "tags": [
+        "Google Ads",
+        "AI智能体",
+        "营销工具",
+        "Product Hunt",
+        "审批流"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "4c3529af3158b855"
+    },
+    {
+      "title": "哲学家托马斯·内格尔称『AI 有意识』的想法荒唐",
+      "summary": "The Decoder 11 月 29 日转述《连线》采访：89 岁的纽约大学荣休教授托马斯·内格尔在获得 100 万美元 Berggruen 哲学与文化奖后接受采访，称一些同行关于当前 AI 可能具备意识或很快具备意识的看法『just ridiculous』。他承认现代聊天机器人表现得很像人，但明确拒绝把真正的心智归属于这些系统。",
+      "type": "discussion",
+      "subtype": "观点/AI伦理",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "publishedAt": "2026-11-29T14:00:22Z",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 The Decoder 页面，页面注明消息来源为 Wired 采访",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "媒体转述，未直接读取 Wired 采访全文；引语仅短句，勿扩展成完整论点"
       },
       "citations": [
         {
-          "title": "11月30日今日热点速览",
-          "url": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
-          "publisher": "微信公众号",
-          "date": "2026-11-30",
-          "relation": "二手"
-        },
-        {
-          "title": "全网热榜聚合",
-          "url": "https://tunbang.com/",
-          "publisher": "豚榜",
-          "date": "2026-11-30",
+          "title": "Just Ridiculous: A Famished Philosopher Takes On AI Consciousness（Wired 采访）",
+          "url": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
+          "publisher": "Wired",
+          "date": "2026-11-29",
           "relation": "二手"
         }
       ],
       "evaluation": {
-        "editor": "可作为“小商品出海+直播”个案讨论，但收入数字不宜写成确定事实；跨境经营的合规、售后成本需要说明。",
-        "community": "舆论关注大学生创业与“反向代购”模式，也质疑收入口径。",
-        "sentiment": "中性",
-        "source": ""
+        "editor": "在『模型是否像人』越来越容易被拟人化叙述带节奏时，一位研究意识数十年的哲学家给出反向坐标，适合做观点对冲选题。",
+        "community": "未见可归纳社区评价",
+        "sentiment": "争议",
+        "source": "The Decoder 转述 Wired 采访"
       },
       "tags": [
-        "反向代购",
-        "义乌",
-        "大学生创业",
-        "直播电商"
+        "AI意识",
+        "托马斯·内格尔",
+        "哲学",
+        "观点"
       ],
       "needs": [],
       "leads": [
         {
-          "target": "今日头条",
-          "headline": "义乌05后女生做反向代购上热搜，自述月入超1万美元",
-          "angle": "以榜单热点切入，拆解“小商品出海”的模式与成本，明确数字为自述",
+          "target": "公众号",
+          "headline": "研究意识 60 年的哲学家说：AI 有意识？荒唐",
+          "angle": "用一位权威反对者的视角，拆解『像人』与『有心智』之间的混淆",
           "outline": [
-            "热搜话题的公开表述",
-            "当事人自述的直播时长与收入口径",
-            "按单发货的轻资产模式",
-            "跨境直播的选品、物流与售后成本",
-            "待核问题：收入无第三方流水佐证"
+            "内格尔说了什么、在什么场合说",
+            "聊天机器人拟人化的心理机制",
+            "意识问题为什么难被行为测试证明",
+            "反对者观点与主流乐观叙事的张力",
+            "普通用户该怎样看待『AI 伙伴』"
           ],
-          "audience": "关注创业与电商的头条读者",
-          "timeliness": "当日",
+          "audience": "关注 AI 伦理与科技的深度读者",
+          "timeliness": "本周",
           "priority": "中",
-          "risk": "收入数字为自述，标题已写“自述”；不得暗示稳赚或给出投资建议。",
-          "basis": "微博热搜榜单快照与公众号转述的当事人自述"
+          "risk": "这是媒体转述的短句，不要扩写为完整学术论证；不作意识问题的定论",
+          "basis": "The Decoder 页面所述 Wired 采访及『just ridiculous』原话"
         }
       ],
-      "id": "d1fbf7331e983525"
+      "id": "e3e94d3a7b27269c"
+    },
+    {
+      "title": "Product Hunt 上新 nullfar：无需注册浏览器加密一对一视频通话",
+      "summary": "Product Hunt 11 月 29 日上架 nullfar，主打浏览器内的一对一私密视频通话：打开页面后分享 ID 或链接即可通话，无需账号、安装或注册；视频通过加密 WebRTC 在设备间直连，官方称不经服务器重新压缩、不录制不存储，并适配手机、桌面与折叠屏（含 iPhone Duo 布局）。基础功能免费，群组通话与 AI 会议摘要计划放入 Plus。页面未显示投票数。",
+      "type": "resource",
+      "subtype": "产品工具/生活方式",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/nullfar",
+      "publishedAt": "2026-11-29T11:52:08-08:00",
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 Product Hunt 产品页，发布日期取官方 Atom feed",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "功能描述为开发者自述，未独立验证加密与不存储声明；页面未显示 upvote 数"
+      },
+      "citations": [],
+      "evaluation": {
+        "editor": "把视频通话压缩到『一个链接』的门槛很低，适合做轻量工具选题，但隐私声明需按开发者自述处理。",
+        "community": "未见可归纳社区评价",
+        "sentiment": "中性",
+        "source": "Product Hunt 产品页（开发者自述）"
+      },
+      "tags": [
+        "视频通话",
+        "WebRTC",
+        "隐私",
+        "Product Hunt",
+        "无注册工具"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "576598bd346928ba"
+    },
+    {
+      "title": "Anthropic CEO 发文主张放缓前沿 AI 节奏，提出立法五原则",
+      "summary": "Anthropic CEO Dario Amodei 在个人博客发表《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法五项要素：风险评估、测试与审计、内置评估员、防止完整递归自我改进的限速，以及对前沿推进设『节奏』。他主张联邦立法应为底线、各州可从严，并称不应完全信任大公司的自我监管。文中披露公司将下一次模型预训练从 11 月推迟至少六周至 1 月，以加强权重安全与对齐；数十名技术人员已转岗安全，另有 100 多人正在转入，内部已修复逾 1.8 万个安全问题。",
+      "type": "idea",
+      "subtype": "观点/AI治理",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": 46,
+          "comments": 41,
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "WebFetch 读取作者本人博客全文，HN 讨论页可直达",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "原文只标注 November 2026，未见具体日期，故 publishedAt 置 null；HN 于 11 月 30 日 13:35 UTC 提交。points/comments 取 HN 讨论页可见值"
+      },
+      "citations": [
+        {
+          "title": "Hacker News 讨论帖",
+          "url": "https://news.ycombinator.com/item?id=50699609",
+          "publisher": "Hacker News",
+          "date": "2026-11-30",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "一边说『暂停不可行』，一边把自家预训练推迟六周并推动立法，这种『边跑边设限速器』的表述比抽象安全口号更值得拆解。",
+        "community": "HN 讨论围绕立法可行性与公司自利动机展开，页面可见 46 分、41 条评论（采集时点）",
+        "sentiment": "争议",
+        "source": "Dario Amodei 本人博客（一手）"
+      },
+      "tags": [
+        "Anthropic",
+        "AI安全",
+        "AI治理",
+        "Dario Amodei",
+        "立法"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "Anthropic CEO：AI 不能停，但必须减速——他给了一份立法清单",
+          "angle": "拆解『不暂停但设限速』的治理思路，以及公司自身动作与政策主张之间的关系",
+          "outline": [
+            "五条立法要素分别是什么",
+            "为何他说暂停不可行却要减速",
+            "推迟六周预训练与人员转岗意味着什么",
+            "1.8 万个安全问题的语境",
+            "对企业与监管的现实启示"
+          ],
+          "audience": "AI 行业从业者、政策与产业观察者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "这是作者个人观点，须明确标注主张方；涉及跨国政策表述保持中立，不作政治延伸",
+          "basis": "博客原文所列五项要素、六周推迟、人员转岗与 1.8 万个安全问题"
+        }
+      ],
+      "id": "88ad1cf5841d7f51"
+    },
+    {
+      "title": "GitHub 趋势榜：Google Labs 的 Stitch Design Skills 当日新增约 571 star",
+      "summary": "GitHub Trending 日榜（抓取时点 2026-11-30 22:20 UTC+8）显示 google-labs-code/stitch-skills 当日新增约 571 star。该仓库是面向 Google Stitch 的 agent skills 与 plugins 集合，遵循 Agent Skills 开放标准，需配置 Stitch MCP 服务；支持 Codex、Antigravity、Gemini CLI、Claude Code、Cursor 等环境，能力包括代码转设计、文本或图片生成界面、提取设计系统、生成 React/React Native 组件与 shadcn/ui 集成。README 明确声明这不是 Google 官方支持的产品。",
+      "type": "resource",
+      "subtype": "开源工具/AI设计",
+      "region": "海外",
+      "platform": "GitHub Trending",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T22:20:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": 571,
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "抓取 GitHub Trending 日榜页面与仓库 README",
+        "verifiedAt": "2026-11-30T22:20:00+08:00",
+        "notes": "571 为榜单页面显示的当日新增 star，属抓取时点数据；榜单页无发布时间，故 publishedAt 置 null；likes 字段用于承载 star 增量"
+      },
+      "citations": [],
+      "evaluation": {
+        "editor": "设计到代码的技能包正在成为新的开源增长点；注意仓库挂在 google-labs-code 下但并非官方支持产品，转述时不能说成『谷歌官方发布』。",
+        "community": "榜单显示当日 star 增长明显，未见可归纳文字评价",
+        "sentiment": "正面",
+        "source": "GitHub Trending 日榜 + 仓库 README"
+      },
+      "tags": [
+        "GitHub Trending",
+        "Agent Skills",
+        "UI设计",
+        "Google Stitch",
+        "开源工具"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "30ac328d2dff3ecd"
     },
     {
       "title": "神舟二十三号返回舱成功着陆，三名航天员出舱并带回太空菜园作物",
@@ -873,6 +896,786 @@
         }
       ],
       "id": "8f86a6649446bcd3"
+    },
+    {
+      "title": "05后女大学生做“反向代购”，直播把义乌小商品卖到海外",
+      "summary": "11月30日，“05后女大学生反向代购月入6万多”进入微博热搜与百度热搜。多家公众号汇编转述称，浙江义乌一名05后大学生在商贸城直播，把本地小商品销往海外；她自述每天直播至少6小时，月收入超过1万美元，英语四级未过，采用按单发货不做囤货的模式，并表示“学业不能落下”。收入数字为当事人自述，尚无第三方核验。本条为榜单快照，未取得原始微博帖子链接。",
+      "type": "hotspot",
+      "subtype": "创业就业",
+      "region": "国内",
+      "platform": "微博",
+      "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T21:01:30+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "榜单值：微博热搜约29万-31万、百度热搜约771万（聚合页快照，非本页数据）",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "核对微博热搜聚合页与两份公众号榜单汇编，交叉查看转述内容",
+        "verifiedAt": "2026-11-30T21:13:00+08:00",
+        "notes": "榜单快照、未取得原链接（微博原帖）；月收入超1万美元、直播6小时均为当事人自述，待核问题：是否有平台流水或第三方报道佐证。"
+      },
+      "citations": [
+        {
+          "title": "11月30日今日热点速览",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
+          "publisher": "微信公众号",
+          "date": "2026-11-30",
+          "relation": "二手"
+        },
+        {
+          "title": "全网热榜聚合",
+          "url": "https://tunbang.com/",
+          "publisher": "豚榜",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "可作为“小商品出海+直播”个案讨论，但收入数字不宜写成确定事实；跨境经营的合规、售后成本需要说明。",
+        "community": "舆论关注大学生创业与“反向代购”模式，也质疑收入口径。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "反向代购",
+        "义乌",
+        "大学生创业",
+        "直播电商"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "义乌05后女生做反向代购上热搜，自述月入超1万美元",
+          "angle": "以榜单热点切入，拆解“小商品出海”的模式与成本，明确数字为自述",
+          "outline": [
+            "热搜话题的公开表述",
+            "当事人自述的直播时长与收入口径",
+            "按单发货的轻资产模式",
+            "跨境直播的选品、物流与售后成本",
+            "待核问题：收入无第三方流水佐证"
+          ],
+          "audience": "关注创业与电商的头条读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "收入数字为自述，标题已写“自述”；不得暗示稳赚或给出投资建议。",
+          "basis": "微博热搜榜单快照与公众号转述的当事人自述"
+        }
+      ],
+      "id": "d1fbf7331e983525"
+    },
+    {
+      "title": "央视调查农村供排水项目“建而不用”，河南洛宁村民仍到取水点挑水",
+      "summary": "一篇11月30日发布的公众号文章转述总台《财经调查》报道：河南洛宁县东宋镇大宋村家家装有自来水龙头但拧开无水，村民仍到取水点挑水。2024年洛宁县住建局牵头投资2800多万元在3个乡镇5个村建供排水一体化项目，记者走访发现第一供水站大门紧锁、压力表指向零、消毒设备积灰，老管路施工时被挖断；湖南新化县也有类似情况。报道称记者走访多个部门得到不同答复。",
+      "type": "news",
+      "subtype": "社会民生",
+      "region": "国内",
+      "platform": "微信公众号",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
+      "publishedAt": "2026-11-30T00:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:27+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取公众号原文转述并与同日其他媒体早报中“农村供水工程建而不用、两地连夜整改”的表述交叉核对",
+        "verifiedAt": "2026-11-30T21:14:00+08:00",
+        "notes": "核心事实来自央视调查的二次转述；待核问题：2800万元投资额、部门答复细节应以央视原片及当地整改通报为准。"
+      },
+      "citations": [
+        {
+          "title": "自贡观察带您观天下（2026年11月30日）",
+          "url": "https://www.zgm.cn/content/6b0cc007ea515",
+          "publisher": "自贡网",
+          "date": "2026-11-30",
+          "relation": "二手"
+        },
+        {
+          "title": "早啊！新闻来了〔2026.11.30〕",
+          "url": "https://k.sina.com.cn/article_2656274875_9e5389bb01902yly1.html",
+          "publisher": "新浪新闻",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "公共资金使用与民生供水是明确议题；写作时只复述报道事实，不替部门下结论。",
+        "community": "同日早报显示湖南、河南两地已连夜整改，舆论追问资金去向。",
+        "sentiment": "负面",
+        "source": ""
+      },
+      "tags": [
+        "农村供水",
+        "央视调查",
+        "民生工程",
+        "整改"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "投资2800多万元的供水项目，村民为何仍要挑水",
+          "angle": "围绕“建而不用”的报道事实，梳理项目、现场状态与部门回应差异",
+          "outline": [
+            "大宋村水龙头无水与取水点排队的报道描述",
+            "2024年供排水一体化项目的投资与覆盖范围",
+            "记者现场看到的供水站与管路问题",
+            "四个部门的不同答复",
+            "待核问题：整改结果与资金明细尚待官方通报"
+          ],
+          "audience": "关注乡村民生与公共财政的读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "全部表述以央视报道转述为准，避免指控性定性；不使用报道中的现场图片。",
+          "basis": "公众号转述的总台《财经调查》内容与同日媒体早报交叉印证"
+        }
+      ],
+      "id": "f027074515559729"
+    },
+    {
+      "title": "科技部发布《智能机器人研发伦理指引》，明确五原则与高风险场景要求",
+      "summary": "新华社11月30日报道，科技部当日发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究制定。指引厘清智能机器人、具身智能、人—机器人交互概念，明确以人为本、增进福祉，安全可控、人类监督，隐私保护、最小必要，公平公正、普惠包容，责任担当、失责可溯五项基本原则。指引要求设置易识别身份标识、不得刻意模仿人类导致误认，并针对儿童、老年人、残疾人等脆弱群体和情感交互场景提出专项风险评估、退出机制等要求。",
+      "type": "news",
+      "subtype": "科技政策",
+      "region": "国内",
+      "platform": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261130A0F25I00",
+      "publishedAt": "2026-11-30T15:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:24+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "对照新华社通稿在腾讯新闻、证券时报与科技日报专家解读中的一致表述",
+        "verifiedAt": "2026-11-30T21:15:00+08:00",
+        "notes": "政策发布与条文要点来自官方通稿；待核问题：指引全文链接与实施日期未在转载中给出。"
+      },
+      "citations": [
+        {
+          "title": "我国发布伦理指引规范智能机器人研发",
+          "url": "https://www.stcn.com/article/detail/4360159.html",
+          "publisher": "证券时报网",
+          "date": "2026-11-30",
+          "relation": "转载"
+        },
+        {
+          "title": "专家解读《智能机器人研发伦理指引》",
+          "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html",
+          "publisher": "科技日报",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "属于当日一手政策信息，适合面向机器人从业者与家长做条文要点解读，不推断未公布的细则。",
+        "community": "科技媒体与专家解读集中在身份标识、脆弱群体保护与责任追溯。",
+        "sentiment": "正面",
+        "source": ""
+      },
+      "tags": [
+        "智能机器人",
+        "伦理指引",
+        "具身智能",
+        "科技部"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "科技部发布智能机器人研发伦理指引：不得刻意模仿人类导致误认",
+          "angle": "用问答方式解释指引管什么、对普通人和从业者意味着什么",
+          "outline": [
+            "发布主体与制定机构",
+            "五项基本原则逐条解释",
+            "身份标识与人类监督的通用要求",
+            "脆弱群体与情感交互的特殊要求",
+            "待核问题：全文与实施日期以官方原文为准"
+          ],
+          "audience": "关注科技政策与机器人产品的头条读者",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "只解读已公开条文，不扩大为强制性法律义务。",
+          "basis": "新华社通稿及科技日报专家解读"
+        }
+      ],
+      "id": "36b9d9fb4a4ce88c"
+    },
+    {
+      "title": "虎嗅：AI消费硬件融资数量一年减少约四成，资本转向盈利兑现",
+      "summary": "虎嗅11月30日文章称，据36氪旗下硅基观察Pro筛选的63家AI消费硬件初创企业，2025年有27家获融资，截至2026年11月11日降至15家，较上一年全年减少约44%；其中AI眼镜获融资企业从9家降至5家，AI陪伴企业从7家降至2家。文章引述投资人观点称，资本关注点从“下一代入口”故事转向出货量、落地场景、收入增长与盈利兑现，并提到Oura暂停IPO传闻与苹果AI硬件推迟的市场说法。",
+      "type": "idea",
+      "subtype": "科技创投",
+      "region": "国内",
+      "platform": "虎嗅",
+      "url": "https://www.huxiu.com/article/4909454.html",
+      "publishedAt": "2026-11-30T12:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:21+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取虎嗅原文，并核对文中注明的36氪硅基观察Pro统计口径",
+        "verifiedAt": "2026-11-30T21:16:00+08:00",
+        "notes": "融资家数为第三方样本统计，样本筛选方法未完全展开；Oura暂停IPO与苹果硬件推迟为文中所述传闻，待核问题：需以公司公告为准。"
+      },
+      "citations": [
+        {
+          "title": "36氪硅基观察Pro统计（文中引用）",
+          "url": "https://36kr.com/",
+          "publisher": "36氪",
+          "date": "2026-11-11",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "趋势判断有数据支撑但样本口径有限，适合写行业观察而非投资建议；不应给具体公司估值结论。",
+        "community": "讨论集中在AI眼镜、AI陪伴硬件的商业化压力。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "AI硬件",
+        "融资",
+        "创业",
+        "行业观察"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "AI硬件融资企业数一年少了四成，资本在看什么",
+          "angle": "用文中样本数据解释资本从概念到盈利的转向，给创业者可核对的自查清单",
+          "outline": [
+            "63家样本与融资家数变化",
+            "AI眼镜、AI陪伴两个细分的下滑",
+            "投资人给出的新衡量指标",
+            "产品回归真实场景与合理价格",
+            "待核问题：样本筛选口径与公司传闻需复核"
+          ],
+          "audience": "AI硬件创业者与行业观察者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "统计为样本口径不可外推为全行业；涉及公司传闻须标注，不构成投资建议。",
+          "basis": "虎嗅文中引用的硅基观察Pro统计与投资人表述"
+        }
+      ],
+      "id": "1052ad3aafd4ae49"
+    },
+    {
+      "title": "36氪：知乎间接投资DeepSeek并向其开放内容检索，股价四个交易日上涨约28%",
+      "summary": "36氪11月29日报道，知乎11月23日公告称此前入股的基金通过投资主体间接投资深度求索（DeepSeek），公司称持股比例为“低个位数百分比”，36氪测算穿透后约0.25%；11月27日知乎宣布通过数据开放平台为DeepSeek提供社区问答、文章、热榜与话题讨论的检索能力，答案中展示来源标识并可跳转原文。报道称11月23日起知乎港股四个交易日累计上涨约28%，美股累计涨34.5%。持股比例测算与上市预期均为报道方判断。",
+      "type": "idea",
+      "subtype": "财经科技",
+      "region": "国内",
+      "platform": "36氪",
+      "url": "https://36kr.com/p/4090360491244169",
+      "publishedAt": "2026-11-29T20:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:18+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "对照36氪原文、腾讯新闻转载与微信公号版本，并核查知乎港交所公告的转述",
+        "verifiedAt": "2026-11-30T21:17:00+08:00",
+        "notes": "0.25%为36氪测算而非公司披露；股价涨幅为报道时点数据，随时变动。待核问题：合作收入模式与股权锁定期条款需看原始公告。"
+      },
+      "citations": [
+        {
+          "title": "DeepSeek成了知乎的答案（转载）",
+          "url": "https://news.qq.com/rain/a/20261129A08X0500",
+          "publisher": "腾讯新闻",
+          "date": "2026-11-29",
+          "relation": "转载"
+        },
+        {
+          "title": "知乎港交所公告（文中转述）",
+          "url": "https://www.hkexnews.hk/",
+          "publisher": "港交所",
+          "date": "2026-11-23",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "内容平台向模型厂商“卖水”的路径值得讨论，但股权穿透与股价数据要严格区分事实与测算。",
+        "community": "讨论聚焦知乎AI战略转向与DeepSeek上市预期。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "知乎",
+        "DeepSeek",
+        "内容授权",
+        "AI搜索"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "知乎把社区内容接进DeepSeek，为什么说是换了一条路",
+          "angle": "从RAG合作切入，讲清内容平台与模型厂商的授权关系变化",
+          "outline": [
+            "入股与内容合作的两项公开动作",
+            "RAG调用与来源标识的产品形态",
+            "公司披露持股与第三方测算的差别",
+            "数据开放平台调用量的公开说法",
+            "待核问题：合作收入尚未披露"
+          ],
+          "audience": "关注内容生态与AI商业化的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "股权比例与股价为测算/时点数据，不得写成确定投资事实；不构成投资建议。",
+          "basis": "36氪原文及腾讯新闻转载中的公告转述"
+        }
+      ],
+      "id": "9c4b6d97e98af22e"
+    },
+    {
+      "title": "上海AI Lab开源四维视觉基础模型π⁴，0.5B参数一次前向完成重建与跟踪",
+      "summary": "机器之心11月29日报道，上海人工智能实验室物理智能中心开源四维视觉基础模型π⁴，约0.5B参数，论文、推理代码与模型权重均已公开。模型接受未标定单张照片、无序图像集合或视频，一次前向输出稠密三维几何、相机位姿与真实尺度；输入多帧时还输出二维、三维点轨迹并识别运动物体。训练样本最多64个视图，推理可一次送入上千张图。团队称在论文列出的16项几何评测中综合第一；论文亦讨论主体占画面大且背景缺纹理时可能混淆相机与主体运动。",
+      "type": "resource",
+      "subtype": "开源模型",
+      "region": "国内",
+      "platform": "机器之心",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076953&idx=2&sn=f309c43a50c64bd0cebd0d05f2826fbd",
+      "publishedAt": "2026-11-29T18:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:15+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取机器之心公众号原文，核对文中给出的arXiv编号与GitHub、Hugging Face链接",
+        "verifiedAt": "2026-11-30T21:18:00+08:00",
+        "notes": "“16项评测综合第一”为论文自述口径，待核问题：需第三方按同一设置复核；长序列真实场景精度与显存未独立验证。"
+      },
+      "citations": [
+        {
+          "title": "π⁴论文",
+          "url": "https://arxiv.org/abs/2611.23144",
+          "publisher": "arXiv",
+          "date": "2026-11-29",
+          "relation": "一手"
+        },
+        {
+          "title": "π⁴代码仓库",
+          "url": "https://github.com/yyfz/Pi4",
+          "publisher": "GitHub",
+          "date": "2026-11-29",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "开源链接齐全，适合做开发者向的资源介绍；性能排名必须注明为团队论文口径。",
+        "community": "讨论集中在小参数规模、长序列推理与四维重建的落地成本。",
+        "sentiment": "正面",
+        "source": ""
+      },
+      "tags": [
+        "开源模型",
+        "四维重建",
+        "上海AI Lab",
+        "机器人视觉"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "0.5B参数开源模型π⁴，一次前向重建千帧四维场景",
+          "angle": "面向开发者介绍模型能做什么、如何获取，并保留论文自述口径",
+          "outline": [
+            "模型与开源地址",
+            "输入形式与输出能力",
+            "几何与运动共享编码器的设计",
+            "论文中列出的评测与局限",
+            "待核问题：第三方复现尚未出现"
+          ],
+          "audience": "计算机视觉与机器人开发者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "性能排名为论文自述，不得写成业界公认；不转载原文图片除非获授权。",
+          "basis": "机器之心报道与文中公开的arXiv、GitHub链接"
+        }
+      ],
+      "id": "50bfa98b4e745bc9"
+    },
+    {
+      "title": "“上海31度”上热搜，上海市气象局回应：双休日最高约25至26℃",
+      "summary": "11月30日话题“上海31度”冲上微博热搜，有网友发现手机天气应用显示南方多地12月6日最高气温超30℃。光明网报道称，上海市气象局发文回应：“本周上海罕见大回暖，目前资料分析，双休日上海的最高气温在25~26℃左右”；中国天气网援引中央气象台预报称上海12月5日最高气温可达26℃，回暖趋势明确但具体数值需看临近预报。文中提到手机天气应用可能因数据源解析异常造成偏差，建议以气象部门官方渠道为准。",
+      "type": "hotspot",
+      "subtype": "天气辟谣",
+      "region": "国内",
+      "platform": "光明网",
+      "url": "https://m.gmw.cn/2026-11/30/content_1304590828.htm",
+      "publishedAt": "2026-11-30T16:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:12+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "对照上海市气象局与中国天气网的公开回应（经光明网整理）",
+        "verifiedAt": "2026-11-30T21:19:00+08:00",
+        "notes": "官方口径为25~26℃；待核问题：12月5日以后临近预报仍可能调整。"
+      },
+      "citations": [
+        {
+          "title": "知乎相关讨论：12月初多地大回暖",
+          "url": "https://www.zhihu.com/question/211029389980992011713",
+          "publisher": "知乎",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "属于可快速澄清的信息差，写作时直接给出官方数值，不放大“破纪录”表述。",
+        "community": "讨论从手机天气截图转向回暖趋势与预报误差。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "上海天气",
+        "回暖",
+        "辟谣",
+        "天气预报"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "“上海31度”上了热搜，气象部门回应是25到26度",
+          "angle": "用官方回应澄清数字，顺带解释手机天气与气象台预报的差异",
+          "outline": [
+            "热搜中的31℃从何而来",
+            "上海市气象局的回应数值",
+            "中国天气网援引的中央气象台预报",
+            "手机天气应用可能产生偏差的原因",
+            "提醒以官方渠道为准"
+          ],
+          "audience": "关注天气与出行安排的读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "预报会随临近时次调整，避免写成确定气候结论。",
+          "basis": "光明网整理的上海市气象局与中国天气网公开回应"
+        }
+      ],
+      "id": "c26b4702bd63384f"
+    },
+    {
+      "title": "微博话题“建议大家要多交低熵体朋友”登顶热搜",
+      "summary": "11月30日，“建议大家要多交低熵体朋友”位列微博热搜榜首位，豚榜15时03分快照显示约108万热度。公众号晚间榜单汇编将该话题解释为倡导与情绪稳定、少内耗的人交往。该词为网络流行表达，无权威定义；本条为榜单快照，未取得原始微博帖子链接，页面互动数据不可见。",
+      "type": "discussion",
+      "subtype": "社交情绪",
+      "region": "国内",
+      "platform": "微博",
+      "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T21:01:09+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "榜单值：约108万（豚榜15:03快照，非本页数据）",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "对照豚榜聚合页与公众号晚间榜单汇编",
+        "verifiedAt": "2026-11-30T21:20:00+08:00",
+        "notes": "榜单快照、未取得原链接（微博原帖）；“低熵体”无权威定义，待核问题：话题最初出处与发起者未确认。"
+      },
+      "citations": [
+        {
+          "title": "话题今日热榜2026-11-30晚间版",
+          "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NjUxNDYzNw==&mid=2247484119&idx=1&sn=fc19093cf5a416a2c26415b414b3e0a6",
+          "publisher": "微信公众号",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "话题情绪价值强，适合写轻观点，但不应包装成心理学结论。",
+        "community": "讨论多为对社交内耗的共鸣与自嘲。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "低熵体",
+        "社交",
+        "热搜",
+        "情绪"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "“多交低熵体朋友”冲上热搜，这个词到底在说什么",
+          "angle": "解释网络表达的含义与流行背景，给出轻量社交观察，不冒充心理学结论",
+          "outline": [
+            "话题在热搜中的位置",
+            "网络语境里“低熵体”的常见理解",
+            "为什么情绪稳定的社交对象被看重",
+            "避免过度标签化他人",
+            "待核问题：词的最初出处未确认"
+          ],
+          "audience": "关注社交与情绪话题的头条读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不得引用具体用户原句或账号；不作心理健康诊断。",
+          "basis": "微博热搜榜单快照与公众号晚间汇编"
+        }
+      ],
+      "id": "3b02dae183e8310e"
+    },
+    {
+      "title": "知乎热议：张朝阳再称“庆幸搜狐没做大模型”，钱烧不完",
+      "summary": "11月30日知乎热榜问题讨论搜狐张朝阳再次表示“有点庆幸搜狐没做大模型，这个钱是烧不完的”，追问对搜狐而言不入局大模型是否是好选择。聚合页显示该问题在16时24分榜单中位列第一、热度约641万；早间榜单快照亦在前列。问题页正文为讨论性提问，不含已被证实的新经营数据；本条为榜单快照，页面互动数字不可见。",
+      "type": "discussion",
+      "subtype": "科技观点",
+      "region": "国内",
+      "platform": "知乎",
+      "url": "https://www.zhihu.com/question/21103612140816182755",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T21:01:06+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "榜单值：约641万热度（16:24知乎热榜快照，非本页数据）",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "核对知乎问题链接与两份公众号热榜汇编的问题标题和位次",
+        "verifiedAt": "2026-11-30T21:21:00+08:00",
+        "notes": "榜单快照、未取得问题页内可引用回答；待核问题：张朝阳原话的出处与完整语境未在聚合页给出。"
+      },
+      "citations": [
+        {
+          "title": "11月30日热搜速览：微博、知乎双榜TOP20",
+          "url": "http://mp.weixin.qq.com/s?__biz=Mzk2NDMzMzIxMw==&mid=2247483679&idx=1&sn=4c9fd4bf01e1c1f6c5a603d1710780fa",
+          "publisher": "微信公众号",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "可作为“要不要 all in 大模型”的观点讨论切口，需把原话当作待核表述而非确定的公司战略。",
+        "community": "知乎讨论围绕烧钱门槛与搜狐的业务选择。",
+        "sentiment": "争议",
+        "source": ""
+      },
+      "tags": [
+        "张朝阳",
+        "搜狐",
+        "大模型",
+        "知乎热榜"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "张朝阳再谈没做大模型：知乎上的争论集中在哪",
+          "angle": "梳理“烧钱”与“入局”两种观点，明确原话出处尚待核实",
+          "outline": [
+            "热榜问题的公开表述",
+            "大模型投入门槛的讨论",
+            "搜狐自身业务的公开背景",
+            "不入局的可能代价",
+            "待核问题：原话完整语境未确认"
+          ],
+          "audience": "关注互联网公司战略的头条读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不引用未核实的具体金额；不替公司下战略结论。",
+          "basis": "知乎热榜问题标题与公众号榜单快照"
+        }
+      ],
+      "id": "4af4aec2734537d6"
+    },
+    {
+      "title": "B站AI创造公开赛作品与AI翻唱进入全站热门榜",
+      "summary": "B站官方综合热门榜11月30日快照显示，“deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】”位列第5，播放量约114万；“在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】”位列第6，播放量约82万。榜单为官方综合热度排序而非播放量降序，数据截至当日9时10分，后续随榜单变化。视频页为公开链接，其他互动数据不可见。",
+      "type": "discussion",
+      "subtype": "内容创作",
+      "region": "国内",
+      "platform": "B站",
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
+      "publishedAt": null,
+      "collectedAt": "2026-11-30T21:01:03+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "榜单值：约114万播放（B站官方综合热门榜9:10快照，非本页实时数据）",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "对照B站官方排行榜接口快照的公众号整理与另一聚合榜单",
+        "verifiedAt": "2026-11-30T21:22:00+08:00",
+        "notes": "榜单快照、未取得视频页内实时互动数据；待核问题：视频使用的模型与素材授权情况未核实。"
+      },
+      "citations": [
+        {
+          "title": "B站全站热门TOP10（2026-11-30）",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzUxMzk5NTgyNQ==&mid=2247487194&idx=1&sn=7eae5aefe33eaf163de31a1150c48a07",
+          "publisher": "微信公众号",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "AI创作进入平台热门榜是可讨论的内容趋势，但作品版权与素材授权需谨慎。",
+        "community": "讨论集中在AI翻唱与可交互内容的新形式。",
+        "sentiment": "中性",
+        "source": ""
+      },
+      "tags": [
+        "B站",
+        "AI创作",
+        "AI翻唱",
+        "内容平台"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "AI翻唱作品登上B站热门榜，AI创作内容正在变常态吗",
+          "angle": "从榜单现象切入讨论AI创作的形式与版权边界",
+          "outline": [
+            "榜单中的两件AI相关作品",
+            "播放量仅为榜单快照",
+            "AI创作降低门槛的现状",
+            "素材与声音授权的边界",
+            "待核问题：作品授权与创作过程未核实"
+          ],
+          "audience": "关注内容创作与AI应用的头条读者",
+          "timeliness": "本周",
+          "priority": "低",
+          "risk": "不转用视频画面或音频；不评价具体UP主权益。",
+          "basis": "B站官方热门榜快照中的作品标题与位次"
+        }
+      ],
+      "id": "5c576c66c4623ce0"
+    },
+    {
+      "title": "什么值得买社区核查“270元七件Dior”笔记：话术雷同，评论区求码引流站外",
+      "summary": "什么值得买社区11月30日文章称，11月28日至30日小红书集中出现一批句式雷同的“270元买七件迪奥”笔记，互动结构表现为评论多于点赞、收藏个位数，留言集中在“求码”“蹲蹲”；站外也有低粉账号复制标题后引流。文章按品牌官方渠道价格核算称该说法不成立，并提醒圣诞满赠有门槛。文章未取得活动主办方说明。本条为需求归纳：用户集中求购低价套装、求分享口令与代购渠道。",
+      "type": "demand",
+      "subtype": "消费避坑",
+      "region": "国内",
+      "platform": "什么值得买",
+      "url": "https://post.m.smzdm.com/p/arzle93z",
+      "publishedAt": "2026-11-30T10:00:00+08:00",
+      "collectedAt": "2026-11-30T21:01:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取什么值得买社区核查文章，核对其引用的品牌官方小程序价格与笔记描述",
+        "verifiedAt": "2026-11-30T21:23:00+08:00",
+        "notes": "小红书原笔记与站外群未逐条核验；待核问题：是否存在真实活动页与口令来源尚无官方说明。"
+      },
+      "citations": [
+        {
+          "title": "小红书相关笔记（文中转述）",
+          "url": "https://www.xiaohongshu.com/",
+          "publisher": "小红书",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "需求侧信号是低价套装与折扣口令的真实搜索量，但渠道可疑，不产出导购或引流线索。",
+        "community": "讨论以价格核算和渠道质疑为主。",
+        "sentiment": "负面",
+        "source": ""
+      },
+      "tags": [
+        "消费避坑",
+        "Dior",
+        "小红书",
+        "引流"
+      ],
+      "needs": [
+        "低价美妆套装求购",
+        "圣诞礼盒折扣口令求分享",
+        "正品渠道与价格核验"
+      ],
+      "leads": [],
+      "id": "56b9969c7afd5940"
     },
     {
       "title": "Anthropic 否认 Claude 被训练去破坏编程工作，独立测试称 295 次会话未见证据",
