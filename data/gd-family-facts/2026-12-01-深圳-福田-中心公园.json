@@ -1,0 +1,48 @@
+{
+ "slug": "2026-12-01-深圳-福田-中心公园",
+ "videoId": "4sTqFBw1Mek",
+ "place": "深圳福田 · 中心公园（A/B/C/D/E 区）",
+ "address": "深圳市福田区福田街道振华西路 1 号",
+ "checkedAt": "2026-12-01T08:45:00+08:00",
+ "checkedBy": "补给轮 07:30 自动化：深圳市城市管理和综合执法局公园页 + 深圳特区报（光明网转载）+ 本地改造报道",
+ "tickets": [
+  {"name": "入园门票", "price": 0, "note": "市政公园，免费入园，无门票", "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10774634.html"}
+ ],
+ "heightRules": [],
+ "ageRules": [],
+ "hours": [
+  {"date": "全年（日常）", "open": "06:00", "close": "23:00", "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10774634.html"}
+ ],
+ "booking": "入园无需预约、无需门票；停车需提前在「深i公园」小程序预约车位（周末车位紧张）；从 E 区进园可改停笔架山公园（笔架山公园南门停车场暂停开放，以实时动态为准）。",
+ "transport": {
+  "metro": "地铁 3 号线 / 7 号线「华新」站 F 口，步行约 10 分钟到 E 区（看景观湖、木栈道首选出入口）",
+  "bus": ["市话大厦站", "园心苑站", "笔架山公园站"],
+  "source": "https://m.gmw.cn/toutiao/2026-10/16/content_1304575970.htm"
+ },
+ "zones": [
+  {"zone": "A 区", "what": "亲子游乐区：沙池、滑滑梯；另设「几何乐园」（几何造型儿童游乐设施）", "source": "https://m.gmw.cn/toutiao/2026-10/16/content_1304575970.htm"},
+  {"zone": "B 区", "what": "逐风草坪约 2 万㎡，北端约 350㎡ 木板平台；可野餐、踢球、飞盘", "source": "https://m.toutiao.com/article/7708697778042274345"},
+  {"zone": "C 区", "what": "超大草坪，可野餐、搭天幕，不可过夜露营；C2 区有公厕文化小展馆", "source": "https://m.toutiao.com/article/7708697778042274345"},
+  {"zone": "D 区", "what": "溪流石桥，适合散步、骑行", "source": "https://m.gmw.cn/toutiao/2026-10/16/content_1304575970.htm"},
+  {"zone": "E 区", "what": "景观湖、临水木栈道、网红弯弯椅；2026-10-30 正式开园；润州凤头白鸭（「烫头鸭」）观赏点", "source": "https://m.gmw.cn/toutiao/2026-10/16/content_1304575970.htm"}
+ ],
+ "misc": {
+  "area": "占地 116.8 万平方米，南北长约 2.5 公里，东西最宽约 800 米，1999-09-28 开放",
+  "phone": "0755-83231133",
+  "rules": "各大区域草坪均可露营野餐，全园禁止明火；公园内设网球场、篮球场、11 人制足球场、雕塑景区（九七回归雕塑等 5 座）",
+  "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10774634.html"
+ },
+ "unknown": [
+  "A 区几何乐园的具体设施清单、适龄段与是否有身高/年龄限制（官方页只写「儿童游乐区」）",
+  "E 区景观湖/木栈道是否单独限时（官方只给全园 6:00–23:00）",
+  "母婴室、第三卫生间位置",
+  "儿童推车、滑板车能否入园（未见官方明文）",
+  "运动场地（网球/篮球/足球）收费标准与预约方式"
+ ],
+ "sources": [
+  "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10774634.html",
+  "https://m.gmw.cn/toutiao/2026-10/16/content_1304575970.htm",
+  "https://m.toutiao.com/article/7708697778042274345"
+ ],
+ "conflicts": []
+}

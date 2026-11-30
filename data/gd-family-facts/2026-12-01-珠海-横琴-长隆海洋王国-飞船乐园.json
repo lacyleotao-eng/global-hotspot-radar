@@ -1,50 +1,73 @@
 {
-  "slug": "2026-12-01-珠海-横琴-长隆海洋王国-飞船乐园",
-  "videoId": "DR4A1DL7sZY",
-  "place": "珠海横琴 · 长隆海洋王国 + 长隆飞船乐园",
-  "checkedAt": "2026-11-30T11:45:00+08:00",
-  "checkedBy": "seed（供 12-01 第 1 篇直接复用，写稿前复核一次价格是否变动）",
-  "tickets": [
-    {"park": "长隆海洋王国", "name": "标准票（成人）", "price": 395, "note": "官方门市价", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆海洋王国", "name": "儿童票", "price": 280, "note": "3 周岁（含）至 12 周岁（不含），或身高 1.0–1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆海洋王国", "name": "青少年票", "price": 315, "note": "12–18 周岁且身高超 1.5 米，需学生证", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆海洋王国", "name": "长者票", "price": 280, "note": "年满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆飞船乐园", "name": "标准票（成人）", "price": 450, "note": "官方门市价", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆飞船乐园", "name": "儿童票", "price": 315, "note": "3 周岁（含）至 12 周岁（不含），或身高 1.0–1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆飞船乐园", "name": "青少年票", "price": 360, "note": "12–18 周岁且身高超 1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
-    {"park": "长隆飞船乐园", "name": "长者票", "price": 315, "note": "年满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"}
-  ],
-  "heightRules": [
-    {"max": 1.0, "rule": "身高未达 1.0 米免票；1 名购票成人限带 1 名免票儿童"},
-    {"min": 1.0, "max": 1.5, "rule": "按儿童票计（与 3–12 周岁二者满足其一即可）"}
-  ],
-  "ageRules": [
-    {"from": 0, "to": 3, "rule": "未满 3 周岁免票（需出示有效身份证明原件）"},
-    {"from": 3, "to": 12, "rule": "儿童票"},
-    {"from": 65, "rule": "长者票"}
-  ],
-  "hours": [],
-  "booking": "官网/官方小程序按日期购票，需填身份证件；具体是否需另做入园预约以购票页提示为准",
-  "transport": null,
-  "unknown": [
-    "当日开放时间（官网票务页未列，需查官方小程序「长隆旅游」当日公告）",
-    "儿童推车能否入园、是否有租借",
-    "两大乐园之间是否需出园再入园、接驳方式"
-  ],
-  "sources": [
-    "https://www.chimelong.com/zh/ticket",
-    "https://bk.chimelong.com/zh/ticket"
-  ],
-  "conflicts": [
-    {
-      "field": "海洋王国标准票价",
-      "values": ["官网 395", "OTA（同程）395", "视频口播 450"],
-      "resolution": "以官网 395 为准；视频里的 450 是旧价或含其他项目，稿中不采用，若要提价差必须标注「官方门市价 395」"
-    },
-    {
-      "field": "开放时间",
-      "values": ["OTA 显示 10:00–20:00", "官网票务页未列"],
-      "resolution": "OTA 数据不作为事实源，稿中写「以官方当日公告为准」"
-    }
-  ]
+ "slug": "2026-12-01-珠海-横琴-长隆海洋王国-飞船乐园",
+ "videoId": "DR4A1DL7sZY",
+ "place": "珠海横琴 · 长隆海洋王国 + 长隆飞船乐园",
+ "checkedAt": "2026-12-01T08:40:00+08:00",
+ "checkedBy": "补给轮 07:30 自动化：复核 chimelong.com 票务页 + 海洋王国园区页（含 12 月 1 日营业时间）+ 飞船乐园园区页 + 两园新闻公告",
+ "tickets": [
+  {"park": "长隆海洋王国", "name": "标准票（平日）", "price": 395, "note": "官方门市价，平日", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆海洋王国", "name": "标准票（特定日）", "price": 450, "note": "周末 / 法定节假日 / 寒暑假及特别活动日", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆海洋王国", "name": "儿童票（平日 / 特定日）", "price": 280, "price2": 315, "note": "游园当日满 3 周岁未满 12 周岁，或身高 1.0 米–1.5 米；不符需补差价", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆海洋王国", "name": "青少年票（平日 / 特定日）", "price": 315, "price2": 360, "note": "满 12 周岁未满 18 周岁且身高超 1.5 米，须学生证；不可携带免票儿童", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆海洋王国", "name": "长者票（平日 / 特定日）", "price": 280, "price2": 315, "note": "满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆海洋王国", "name": "优待票（平日 / 特定日）", "price": 280, "price2": 315, "note": "残疾军人证 / 残疾证持有人", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆飞船乐园", "name": "标准票（平日 / 特定日 / 高峰日）", "price": 325, "price2": 355, "price3": 525, "note": "票务页「长隆飞船乐园」栏目口径", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆飞船乐园", "name": "儿童票 / 长者票（平日 / 特定日 / 高峰日）", "price": 225, "price2": 245, "price3": 365, "note": "儿童满 3 周岁未满 12 周岁或身高 1.0–1.5 米；长者满 65 周岁", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "长隆飞船乐园", "name": "青少年票（平日 / 特定日 / 高峰日）", "price": 260, "price2": 280, "price3": 420, "note": "满 12 周岁未满 18 周岁且身高超 1.5 米", "source": "https://www.chimelong.com/zh/ticket"},
+  {"park": "两园套票", "name": "海洋王国 + 飞船乐园 联票", "price": null, "note": "官网票务页未见固定两园联票标价，园内「鲸鲨奇妙夜」含两日票但不等于两园联票", "source": "https://www.chimelong.com/zh/ticket"}
+ ],
+ "heightRules": [
+  {"max": 1.0, "rule": "身高未达 1.0 米（或未满 3 周岁）免票；1 名购票成人限带 1 名免票儿童，需出示身份证明原件"},
+  {"min": 1.0, "max": 1.5, "rule": "按儿童票计（与 3–12 周岁满足其一即可）"},
+  {"min": 1.5, "rule": "按标准票或青少年票（12–18 周岁需学生证）"}
+ ],
+ "ageRules": [
+  {"from": 0, "to": 3, "rule": "免票（1 名成人限带 1 名）"},
+  {"from": 3, "to": 12, "rule": "儿童票"},
+  {"from": 12, "to": 18, "rule": "青少年票（身高超 1.5 米，需学生证）"},
+  {"from": 65, "rule": "长者票"}
+ ],
+ "hours": [
+  {"date": "2026-12-01", "park": "长隆海洋王国（园区整体）", "open": "10:00", "close": "20:00", "source": "https://www.chimelong.com/zh/oceankingdom/"},
+  {"date": "2026-12-01", "park": "海洋大街 / 海洋奇观 / 横琴海", "open": "10:00", "close": "20:00", "source": "https://www.chimelong.com/zh/oceankingdom/"},
+  {"date": "2026-12-01", "park": "海豚湾", "open": "11:00", "close": "19:30", "source": "https://www.chimelong.com/zh/oceankingdom/"},
+  {"date": "2026-12-01", "park": "雨林飞翔 / 极地探险", "open": "10:00", "close": "19:30", "source": "https://www.chimelong.com/zh/oceankingdom/"},
+  {"date": "2026-12-01", "park": "英雄岛 / 海象山", "open": "10:30", "close": "19:30", "source": "https://www.chimelong.com/zh/oceankingdom/"},
+  {"date": "2026-11-01 至 11-30", "park": "长隆飞船乐园", "open": "10:00", "close": "18:00", "source": "https://www.chimelong.com/zh/zh-park-science/"}
+ ],
+ "booking": "官网 / 官方小程序按日期购票，园区实行刷二代身份证入园（2020-11-24 起）；鲸鲨奇妙夜等活动另需按场次预订。",
+ "transport": null,
+ "notices": [
+  {"item": "北极熊馆升级改造暂停营运", "date": "2026-11-03", "source": "https://www.chimelong.com/zh/oceankingdom/news/3230.html"},
+  {"item": "嘿哈猛犸大巡游停演保养维护", "date": "2026-11-27", "source": "https://www.chimelong.com/zh/oceankingdom/news/3258.html"},
+  {"item": "飞船乐园「百慕大历险」暂停开放", "date": "2026-11-19", "source": "https://www.chimelong.com/zh/zh-park-science/news/2792.html"},
+  {"item": "飞船乐园「星云转盘」等设施安全检验，调整开放时间", "date": "2026-11-29", "source": "https://www.chimelong.com/zh/zh-park-science/news/3023.html"},
+  {"item": "除婴儿食品与本人适量饮用水外，海洋王国谢绝自带食品饮品", "date": "FAQ", "source": "https://www.chimelong.com/zh/oceankingdom/question/?open=2555"},
+  {"item": "烟花秀每日上演、不另收费；恶劣天气可能取消，时间以当日公告为准", "date": "FAQ", "source": "https://www.chimelong.com/zh/oceankingdom/question/?open=2554"}
+ ],
+ "unknown": [
+  "长隆飞船乐园 12 月营业时间（官网只挂到 11 月：10:00–18:00，12 月未更新）",
+  "两园之间是否需要出园再入园、有无园内接驳车",
+  "儿童推车能否入园、园区是否提供租借",
+  "各展馆单独闭馆时间（官网仅给分区时间，馆内表演时刻表挂在新闻页图片）"
+ ],
+ "sources": [
+  "https://www.chimelong.com/zh/ticket",
+  "https://www.chimelong.com/zh/oceankingdom/",
+  "https://www.chimelong.com/zh/zh-park-science/",
+  "https://www.chimelong.com/zh/oceankingdom/news/3230.html",
+  "https://www.chimelong.com/zh/zh-park-science/news/2792.html"
+ ],
+ "conflicts": [
+  {
+   "field": "长隆飞船乐园标准票（平日）",
+   "values": ["票务页 /zh/ticket：标准 325、儿童/长者 225、青少年 260", "飞船乐园园区页价格模块：标准 395、儿童/长者 280、青少年 315"],
+   "resolution": "两个都是 chimelong.com 官方页，数字打架；395/280/315 与海洋王国平日价完全相同，疑为园区页调取了海洋王国价卡。稿中写「飞船乐园平日标准票 325 元（票务页口径）」，并注明「以官方小程序当日价为准」，不并列两个价。"
+  },
+  {
+   "field": "海洋王国标准票",
+   "values": ["官网平日 395 / 特定日 450", "视频口播与部分旧攻略写 450 为「门市价」"],
+   "resolution": "450 是特定日价，不是全时段门市价。稿中必须写「平日 395、特定日 450」，不能只写 450。"
+  }
+ ]
 }
