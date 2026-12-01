@@ -967,3 +967,59 @@ data/gzh-spec/<slug>.json 的 coverPrompt
 
 换哪一版就是 `cp` 对应文件到 `article-gzh.html`，或者用对应 spec 重跑
 `python3 scripts/gzh_build.py <spec> <out>`。
+
+---
+
+## 公众号版第四版：海报式（2026-12-01 下午，用户指定）
+
+前面三版（新闻稿 / 游记 / 攻略）都还是「文章」，用户要的是「海报」：
+
+> 背景图是一个大面积底色的底图，标题要特别大、居中、艺术字，文字内容也居中排版，
+> 然后就是各种大图。
+
+### 版式语言
+
+| 元素 | 做法 |
+| --- | --- |
+| 底 | 整块纯色满宽（落日橙 `#E4703C` / 深海蓝 `#0E4D5C` / 芥末金 `#C9852F`），不描边不加阴影 |
+| 标题 | 41px 宋体加粗、居中、字距 8px、`text-shadow:2px 3px 0` 做立体，橙底上白字，外加一圈 1px 半透明白框 |
+| 正文 | 全部 `text-align:center`，行距 2.2，一行一句 |
+| 图 | 满宽出血（章节文字缩进 32px，图片单独成块、不缩进） |
+| 四宫格 | `<table>` 两列，正方形裁图，1.5px 缝 |
+| 分隔 | 不再用线，用整块色块：「第一天」「第二天」「出发前」 |
+
+### 组件
+
+`gzh_build.py` 里新增 `build_poster()`，与前三个版式并存，靠 `"style": "poster"` 分派：
+
+- `p_hero()` 首屏橙块（内嵌白框 + 大标题 + 英文小标）
+- `p_wall()` 四宫格
+- `p_bigcard()` 深海蓝数字海报（¥376 / 两个人 · 两天）
+- `p_day()` 天与天之间的整块色块
+- `p_chapter()` 章节头 = 圆形徽章（emoji）+ 时间 + 地名，居中
+- `p_item()` / `p_img()` / `p_items()`：文字段缩进，图片段满宽，两者交替
+
+### 两个坑
+
+1. **图片会被父容器缩进**：章节文字要 32px 版心，图片必须满宽。第一版直接把 `img` 塞在同一个
+   带 `margin:0 30px` 的 section 里，图全被压成 340px。改成 `p_items()` 按类型分段：
+   连续的文字攒成一个缩进块，遇到 `img` 就 flush 并单独输出满宽块。没有用负 margin
+   （微信对负 margin 的处理不一致）。
+2. **原图是 1100×450 的电影宽幅**，两列会变成 169×69 的细条。新增 `scripts/make_wall.py`
+   把指定四张图中心裁成 700×700 方图（`img/wall-1..4.jpg`），格子才立得住。
+
+### 出稿命令
+
+```bash
+python3 scripts/make_wall.py data/yt-digest/<slug> img/a.jpg img/b.jpg img/c.jpg img/d.jpg
+python3 scripts/gzh_build.py data/gzh-spec/<slug>-poster.json data/yt-digest/<slug>/article-gzh.html
+```
+
+本地看效果时加 `--local`（图片用相对路径，避免还没推上去的图 404）；
+**对外成品必须不带 `--local`**，微信按绝对地址抓图，相对路径会碎图。
+
+### 回退
+
+四版并存，拷回对应文件即可：`article-gzh-classic.html`（新闻稿）、`article-gzh-trip.html`（游记）、
+`article-gzh-guide.html`（攻略）、`article-gzh-poster.html`（海报，当前线上）。
+`article-gzh.html` 就是「当前线上那一版」。

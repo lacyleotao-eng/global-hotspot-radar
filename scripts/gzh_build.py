@@ -653,11 +653,305 @@ def build_guide(spec):
     return "\n".join(parts) + "\n"
 
 
+# ============================================================
+# 海报版（poster）：大面积色块 + 超大居中标题 + 满宽大图
+# 参考地方文旅那种「一张图一个色块」的排法，但不写宣传腔。
+# ============================================================
+POSTER_PAPER = "#FDF4E3"
+POSTER_SUN = "#E4703C"
+POSTER_SEA = "#0E4D5C"
+POSTER_GOLD = "#C9852F"
+POSTER_INK = "#241F1A"
+POSTER_BODY = "#4A423A"
+POSTER_MUTED = "#9A8F7E"
+
+POSTER_WRAP = ('<section style="max-width:677px;margin:0 auto;background:' + POSTER_PAPER + ';'
+               + BODY + 'color:' + POSTER_BODY + ';line-height:1.9;letter-spacing:0;overflow-x:hidden;">')
+
+SHADOW = "text-shadow:2px 3px 0 rgba(96,38,12,0.20);"
+
+
+def p_inline(s):
+    """海报版行内标记：正文全居中，强调色用落日橙。"""
+    s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    s = re.sub(r"\d{1,2}:\d{2}:\d{2}", "", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r'<strong style="color:' + POSTER_SUN + r';"><span leaf="">\1</span></strong>', s)
+    s = re.sub(r"__(.+?)__", r'<span style="border-bottom:2px solid #EBC79A;"><span leaf="">\1</span></span>', s)
+    s = re.sub(r"==(.+?)==", r'<span style="background:#FBE0BE;padding:0 3px;color:' + POSTER_INK + r';"><span leaf="">\1</span></span>', s)
+    s = re.sub(r"!!(.+?)!!", r'<span style="border-bottom:2px solid #E8B48A;color:#B5562C;"><span leaf="">\1</span></span>', s)
+    return s
+
+
+def p_hero(c):
+    """首屏：整块橙色底 + 超大居中标题 + 一行小字 + 英文小标。"""
+    kicker = c.get("kicker", "")
+    lines = [x for x in (c.get("title1"), c.get("title2")) if x]
+    title = "".join(
+        f'<span style="display:block;font-size:41px;line-height:1.36;font-weight:700;'
+        f'color:#FFFFFF;letter-spacing:{c.get("spacing", 3)}px;{SHADOW}">'
+        f'<span leaf="">{x}</span></span>' for x in lines)
+    lead = c.get("lead") or []
+    lead_html = "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in lead)
+    en = c.get("en", "")
+    en_html = (f'<p style="margin:28px 0 0;font-size:10px;font-weight:700;color:#F7C6A9;'
+               f'letter-spacing:8px;line-height:1;"><span leaf="">{en}</span></p>') if en else ""
+    return f'''<section style="background:{POSTER_SUN};padding:14px;">
+<section style="border:1px solid rgba(255,255,255,0.42);padding:32px 22px 30px;text-align:center;">
+  <p style="margin:0 0 22px;font-size:10.5px;font-weight:700;color:#FBD3BC;letter-spacing:3px;line-height:1.6;">
+    <span leaf="">{kicker}</span></p>
+  {title}
+  <section style="margin:26px auto 0;width:40px;height:2px;background:rgba(255,255,255,0.55);">
+    <span leaf=""><br></span></section>
+  <p style="margin:20px 0 0;font-size:13.5px;color:#FFEFE3;line-height:2.1;">
+    {lead_html}</p>
+  {en_html}
+</section>
+</section>'''
+
+
+def p_wall(imgs):
+    """四宫格：正方形裁图，两列无间隙，像杂志跨页。"""
+    if not imgs:
+        return ""
+    cells = []
+    for i, it in enumerate(imgs):
+        pad = "0 1.5px 1.5px 0" if i % 2 == 0 else "0 0 1.5px 1.5px"
+        cells.append(
+            f'<td style="width:50%;padding:{pad};vertical-align:top;">'
+            f'<img src="{img_src(it)}" style="width:100%;display:block;" alt=""></td>')
+    rows = []
+    for i in range(0, len(cells), 2):
+        pair = cells[i:i + 2]
+        if len(pair) == 1:
+            pair.append('<td style="width:50%;"></td>')
+        rows.append("      <tr>" + "".join(pair) + "</tr>")
+    return f'''<section style="padding:1.5px 0 0;">
+  <table style="width:100%;border-collapse:collapse;table-layout:fixed;">
+    <tbody>
+{chr(10).join(rows)}
+    </tbody>
+  </table>
+</section>'''
+
+
+def p_lead(lines):
+    if not lines:
+        return ""
+    return (f'<section style="padding:44px 34px 6px;text-align:center;">'
+            f'<p style="margin:0;font-size:14.5px;line-height:2.25;color:{POSTER_BODY};">'
+            + "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in lines)
+            + '</p></section>')
+
+
+def p_bigcard(card):
+    """深海蓝色块：把「两天 / 八站 / 多少钱」做成一张数字海报。"""
+    big = "".join(
+        f'<span style="display:block;font-size:34px;line-height:1.45;font-weight:700;'
+        f'color:#FFFFFF;letter-spacing:4px;"><span leaf="">{x}</span></span>'
+        for x in card.get("lines", []))
+    note = "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in card.get("note", []))
+    foot = card.get("foot", "")
+    return f'''<section style="background:{POSTER_SEA};padding:42px 26px 40px;text-align:center;margin:34px 0 0;">
+  <p style="margin:0 0 16px;font-size:10px;font-weight:700;color:#7FB3BE;letter-spacing:6px;line-height:1;">
+    <span leaf="">{card.get("kicker","THE PLAN")}</span></p>
+  {big}
+  <p style="margin:18px 0 0;font-size:13px;color:#CFE3E6;line-height:2.05;">{note}</p>
+  <p style="margin:24px 0 0;font-size:11px;font-weight:700;color:#8FC0C9;letter-spacing:2px;">
+    <span leaf="">{foot}</span></p>
+</section>'''
+
+
+def p_day(label, sub):
+    """天与天之间用整块色块切开，超大「第一天」居中。"""
+    return f'''<section style="background:{POSTER_GOLD};padding:26px 24px 24px;text-align:center;margin:52px 0 0;">
+  <p style="margin:0;font-size:26px;font-weight:700;color:#FFFFFF;letter-spacing:6px;line-height:1.5;{SHADOW}">
+    <span leaf="">{label}</span></p>
+  <p style="margin:10px 0 0;font-size:12.5px;color:#FFF6E7;line-height:1.9;"><span leaf="">{sub}</span></p>
+</section>'''
+
+
+def p_chapter(ch):
+    """章节头：图标在上，时间 + 地名居中，不再是左边一条时间轴。"""
+    icon = ch.get("icon", "")
+    timebit = (f'<p style="margin:0 0 6px;font-size:11px;font-weight:700;color:{POSTER_SUN};'
+               f'letter-spacing:4px;line-height:1.4;"><span leaf="">{ch["time"]}</span></p>') if ch.get("time") else ""
+    sub = (f'<p style="margin:9px 0 0;font-size:12px;color:{POSTER_MUTED};line-height:1.9;">'
+           f'<span leaf="">{ch["sub"]}</span></p>') if ch.get("sub") else ""
+    icon_html = (
+        f'<section style="margin:0 auto 14px;width:40px;height:40px;border-radius:20px;'
+        f'background:#F7E5C6;line-height:40px;text-align:center;">'
+        f'<span style="font-size:17px;"><span leaf="">{icon}</span></span></section>'
+    ) if icon else ""
+    return f'''<section style="margin:44px 30px 0;text-align:center;">
+  {icon_html}
+  {timebit}
+  <p style="margin:0;font-size:22px;font-weight:700;color:{POSTER_INK};line-height:1.6;letter-spacing:2px;{SERIF}">
+    <span leaf="">{ch.get("place","")}</span></p>
+  {sub}
+</section>'''
+
+
+def p_item(it):
+    """单项渲染（图片以外的所有类型），统一居中。"""
+    t = it["t"]
+    if t == "p":
+        return (f'<p style="margin:0 0 20px;font-size:14.5px;line-height:2.15;color:{POSTER_BODY};">'
+                f'<span leaf="">{p_inline(it["x"])}</span></p>')
+    if t == "verse":
+        lines = "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in it["lines"])
+        return (f'<p style="margin:0 0 {it.get("mb", 26)}px;font-size:14.5px;'
+                f'line-height:2.2;color:{POSTER_BODY};">{lines}</p>')
+    if t == "pin":
+        return (f'<p style="margin:0 0 10px;font-size:15px;"><span leaf="">{it.get("icon","")}</span></p>'
+                f'<p style="margin:0 0 10px;font-size:10.5px;font-weight:700;color:{POSTER_SUN};'
+                f'letter-spacing:3px;"><span leaf="">{it.get("label","")}</span></p>'
+                f'<p style="margin:0 0 26px;font-size:15px;font-weight:700;color:{POSTER_INK};'
+                f'line-height:1.95;"><span leaf="">{p_inline(it["x"])}</span></p>')
+    if t == "big":
+        return (f'<section style="margin:36px 0 32px;">'
+                f'<span style="display:inline-block;width:20px;height:2px;background:{POSTER_GOLD};'
+                f'margin-bottom:14px;"><span leaf=""><br></span></span>'
+                f'<p style="margin:0;font-size:20px;line-height:1.75;font-weight:700;'
+                f'color:{POSTER_INK};letter-spacing:0.5px;{SERIF}">'
+                f'<span leaf="">{p_inline(it["x"])}</span></p></section>')
+    if t == "note":
+        rows = []
+        for i, r in enumerate(it["rows"]):
+            label, val = r[0], r[1]
+            extra = (f'<p style="margin:6px 0 0;font-size:11px;color:{POSTER_MUTED};line-height:1.7;">'
+                     f'<span leaf="">{r[2]}</span></p>') if len(r) > 2 else ""
+            last = i == len(it["rows"]) - 1
+            rows.append(
+                f'  <p style="margin:0 0 7px;font-size:11.5px;color:{POSTER_MUTED};line-height:1.7;'
+                f'letter-spacing:0.5px;"><span leaf="">{p_inline(label)}</span></p>'
+                f'  <p style="margin:0;font-size:18px;font-weight:700;color:{POSTER_INK};'
+                f'line-height:1.5;letter-spacing:0.5px;">'
+                f'<span leaf="">{p_inline(val)}</span></p>'
+                + extra
+                + ('' if last else
+                   '<span style="display:block;width:22px;height:1px;background:#E4CFA6;'
+                   'margin:18px auto 18px;"><span leaf=""><br></span></span>'))
+        return (f'<section style="background:#F8E9CC;padding:26px 22px 24px;margin:6px 0 32px;">'
+                f'<p style="margin:0 0 20px;font-size:10px;font-weight:700;color:#A8814A;'
+                f'letter-spacing:4px;line-height:1;">'
+                f'<span leaf="">{it.get("title","顺手记")}</span></p>'
+                + chr(10).join(rows) + '</section>')
+    if t == "tip":
+        return (f'<section style="margin:0 0 28px;padding:20px 22px;background:{POSTER_PAPER};'
+                f'border:1px solid #E7D3B2;">'
+                f'<p style="margin:0 0 10px;font-size:10.5px;font-weight:700;color:{POSTER_GOLD};'
+                f'letter-spacing:3px;"><span leaf="">{it.get("title","记一下")}</span></p>'
+                f'<p style="margin:0;font-size:13px;color:{POSTER_BODY};line-height:2;">'
+                f'<span leaf="">{p_inline(it["x"])}</span></p></section>')
+    if t == "small":
+        return (f'<p style="margin:0 0 12px;font-size:11px;color:{POSTER_MUTED};line-height:1.9;">'
+                f'<span leaf="">{p_inline(it["x"])}</span></p>')
+    if t == "ol":
+        lis = "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in it["items"])
+        return (f'<p style="margin:0 0 28px;font-size:14.5px;line-height:2.3;color:{POSTER_BODY};">'
+                f'{lis}</p>')
+    if t == "table":
+        # 海报版不用表格：两列对照降级成「问题在上、办法在下」
+        rows = []
+        for i, row in enumerate(it["rows"]):
+            gap = 22 if i < len(it["rows"]) - 1 else 0
+            rows.append(
+                f'  <p style="margin:0 0 5px;font-size:14px;font-weight:700;color:{POSTER_INK};'
+                f'line-height:1.8;"><span leaf="">{p_inline(row[0])}</span></p>'
+                f'  <p style="margin:0 0 {gap}px;font-size:12.5px;color:{POSTER_MUTED};'
+                f'line-height:1.9;"><span leaf="">{p_inline(row[1])}</span></p>')
+        return ('<section style="margin:6px 0 30px;">' + chr(10).join(rows) + '</section>')
+    if t == "steps":
+        rows = []
+        for s in it["items"]:
+            rows.append(
+                f'  <p style="margin:0 0 5px;font-size:10.5px;font-weight:700;color:{POSTER_SUN};'
+                f'letter-spacing:2px;"><span leaf="">{s.get("time","")}</span></p>'
+                f'  <p style="margin:0;font-size:14px;color:{POSTER_INK};line-height:1.8;">'
+                f'<span leaf="">{p_inline(s["what"])}</span></p>'
+                f'  <p style="margin:4px 0 18px;font-size:11px;color:{POSTER_MUTED};line-height:1.7;">'
+                f'<span leaf="">{s.get("cost","") or " "}</span></p>')
+        return '<section style="margin:0;">' + chr(10).join(rows) + '</section>'
+    return ""
+
+
+def p_img(it):
+    """满宽大图：不设边距、不缩进，图注回到版心居中。"""
+    cap = it.get("cap", "")
+    if cap:
+        caphtml = (f'<p style="margin:13px 32px 0;font-size:11px;color:{POSTER_MUTED};'
+                   f'line-height:1.85;letter-spacing:0.3px;text-align:center;">'
+                   f'<span leaf="">{p_inline(cap)}</span></p>')
+    else:
+        caphtml = ""
+    return (f'<section style="margin:34px 0 0;">'
+            f'<img src="{img_src(it["src"])}" style="width:100%;display:block;" alt="{it.get("alt","")}">'
+            f'{caphtml}</section>')
+
+
+def p_items(items):
+    """一段章节内容：文字按版心缩进，图片单独满宽，两者交替不互相牵连。"""
+    blocks, buf = [], []
+
+    def flush():
+        if buf:
+            blocks.append('<section style="margin:26px 32px 0;text-align:center;">'
+                          + chr(10).join(buf) + '</section>')
+            buf.clear()
+
+    for it in items:
+        if it["t"] == "img":
+            flush()
+            blocks.append(p_img(it))
+        else:
+            buf.append(p_item(it))
+    flush()
+    return chr(10).join(blocks)
+
+
+def p_footer(sign):
+    sign = sign or {}
+    lines = sign.get("lines") or []
+    body = "<br>".join(f'<span leaf="">{p_inline(x)}</span>' for x in lines)
+    return f'''<section style="background:{POSTER_SEA};padding:40px 26px 42px;text-align:center;margin:44px 0 0;">
+  <p style="margin:0 0 16px;font-size:26px;font-weight:700;color:#FFFFFF;letter-spacing:5px;line-height:1.5;{SHADOW}">
+    <span leaf="">{sign.get("title","存下来")}</span></p>
+  <p style="margin:0;font-size:12.5px;color:#CFE3E6;line-height:2.1;">{body}</p>
+  <p style="margin:22px 0 0;font-size:10px;color:#7FB3BE;letter-spacing:2px;line-height:1.9;">
+    <span leaf="">{sign.get("note","")}</span></p>
+</section>'''
+
+
+def build_poster(spec):
+    """海报版：色块 → 图 → 色块 → 正文，全篇居中。"""
+    c = spec["cover"]
+    parts = [POSTER_WRAP, p_hero(c)]
+    if c.get("wall"):
+        parts.append(p_wall(c["wall"]))
+    if spec.get("lead"):
+        parts.append(p_lead(spec["lead"].get("lines") or [spec["lead"]["x"]]))
+    if spec.get("card"):
+        parts.append(p_bigcard(spec["card"]))
+    prev_day = None
+    for ch in spec["chapters"]:
+        day = ch.get("day", "")
+        if day and day != prev_day:
+            parts.append(p_day(day, ch.get("dayNote", "")))
+            prev_day = day
+        parts.append(p_chapter(ch))
+        parts.append(p_items(ch["items"]))
+    parts.append(p_footer(spec.get("sign")))
+    parts.append("</section>")
+    return "\n".join(parts) + "\n"
+
 def main():
     global IMG_BASE
-    src, out = Path(sys.argv[1]), Path(sys.argv[2])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    src, out = Path(args[0]), Path(args[1])
     # 线上图片目录 = data/yt-digest/<slug>/img/xxx，slug 就是输出目录名
-    IMG_BASE = f"{SITE}data/yt-digest/{out.parent.name}/"
+    # --local 时用相对路径，方便本地预览还没推上线的图；对外成品必须用绝对地址，
+    # 否则微信粘过去按相对路径抓图，会碎成一堆占位符。
+    IMG_BASE = "" if "--local" in sys.argv else f"{SITE}data/yt-digest/{out.parent.name}/"
     spec = json.loads(src.read_text(encoding="utf-8"))
     # 封面提示词跟文章一起定稿：缺了站内就不会出现「封面提示词」按钮，
     # 这里只提醒不阻断（有的稿子可能确实不需要封面图）。
@@ -674,7 +968,9 @@ def main():
         print("改写成读者视角（不提视频、不提原片、不写时间戳）后重跑。")
         sys.exit(2)
     style = spec.get("style")
-    if style == "guide":
+    if style == "poster":
+        html = build_poster(spec)
+    elif style == "guide":
         html = build_guide(spec)
     elif style == "trip":
         html = build_trip(spec)
