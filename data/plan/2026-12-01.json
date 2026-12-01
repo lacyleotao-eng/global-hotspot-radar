@@ -1,0 +1,780 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T04:45:53+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "aws-quick-office-apps",
+   "sourceItemId": "ef59e2ac44cf1194",
+   "sourceTitle": "亚马逊 AWS 推出 Quick Docs / Sheets / Slides，主打人与 AI 智能体协同的办公套件",
+   "sourceUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-11-30T08:14:30-05:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "预览时间与功能均来自亚马逊方面表述，正式可用范围尚未公布",
+   "summary": "AWS 于 11 月 30 日宣布 Quick Docs、Quick Sheets、Quick Slides 三款办公应用，加入其 AI 原生工作空间 AWS Quick，主打智能体优先架构与实时数据连接：智能体可在文件内回复评论、持有可见光标供用户追踪进度。Quick Docs 12 月开启预览，Quick Sheets 与 Quick Slides 于 2027 年 1 月预览；支持导入导出 Word、Excel、PowerPoint 格式。AWS 高管称新工具借助 AI 编码智能体开发，缩短了开发时间。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": 0,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Amazon starts rolling out AI office tools in December",
+     "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+     "publisher": "The Decoder",
+     "date": "2026-11-30",
+     "relation": "二手"
+    },
+    {
+     "title": "AWS Quick AI for Work 官方公告",
+     "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+     "publisher": "Amazon",
+     "date": "2026-11-30",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "亚马逊重做办公软件：文档里坐着一个能看到光标的 AI 同事",
+   "angle": "从『外挂 AI』到『智能体原生』的产品架构差异，讨论国内协同办公的下一代形态",
+   "outline": [
+    "AWS Quick 三款应用公布时间与功能",
+    "智能体光标、文件内评论与实时数据连接意味着什么",
+    "可导入导出 Office 格式的迁移现实",
+    "AI 编码智能体参与开发的行业信号",
+    "留给国内产品的三个问题"
+   ],
+   "audience": "互联网从业者、协同办公产品人、AI 应用开发者",
+   "risk": "无",
+   "basis": "The Verge 正文所述 agent-first 架构、可见光标、导入导出格式与预览时间",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-01-aws-quick-office-apps.json",
+   "auditScore": 87.8
+  },
+  {
+   "slug": "e2-8f86a6",
+   "sourceItemId": "8f86a6649446bcd3",
+   "sourceTitle": "神舟二十三号返回舱成功着陆，三名航天员出舱并带回太空菜园作物",
+   "sourceUrl": "https://www.toutiao.com/article/7713602912848593435/",
+   "sourcePlatform": "今日头条",
+   "publishedAt": "2026-11-30T07:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "已核实",
+   "verificationNote": "返回时间与出舱时间来自多家一致转述；太空菜园作物细节来自公众号汇编，未在航天办原始通报中逐项确认。",
+   "summary": "据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，6时13分三名航天员安全出舱。首次中外航天员联合飞行完成。公众号汇编称三人带回空间站太空菜园种植的小麦种子、麦穗、甘薯和薄荷叶；张志远、黎家盈在轨驻留189天。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "网络热点速览2026年11月30日",
+     "url": "http://mp.weixin.qq.com/s?__biz=MzY4NDQyNDU5NQ==&mid=2247493041&idx=1&sn=3443d059a71cf584e10e2e4a0e6565d7",
+     "publisher": "微信公众号",
+     "date": "2026-11-30",
+     "relation": "转载"
+    },
+    {
+     "title": "川观早8点丨神舟二十三号载人飞船成功着陆",
+     "url": "https://cbgc.scol.com.cn/news/8184034",
+     "publisher": "川观新闻",
+     "date": "2026-11-30",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "神舟二十三号平安回家：三名航天员带回的太空菜园作物是什么",
+   "angle": "从返回任务通报切入，解释太空菜园种植与载人长期驻留的意义，不添加未公布的细节",
+   "outline": [
+    "返回舱着陆与出舱的公开时间点",
+    "首次中外航天员联合飞行的基本事实",
+    "太空菜园作物的公开表述",
+    "长期驻留与在轨试验的科普背景",
+    "待核问题：作物样本后续用途尚未公布"
+   ],
+   "audience": "关注航天与科普的普通读者",
+   "risk": "作物细节来自汇编，需以航天办后续通报为准；不使用未经授权的图片。",
+   "basis": "今日头条文章与公众号汇编中一致的着陆、出舱时间与作物描述",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-01-e2-8f86a6.json",
+   "auditScore": 87.6
+  },
+  {
+   "slug": "anthropic-ceo-ai",
+   "sourceItemId": "88ad1cf5841d7f51",
+   "sourceTitle": "Anthropic CEO 发文主张放缓前沿 AI 节奏，提出立法五原则",
+   "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "idea",
+   "verification": "已核实",
+   "verificationNote": "原文只标注 November 2026，未见具体日期，故 publishedAt 置 null；HN 于 11 月 30 日 13:35 UTC 提交。points/comments 取 HN 讨论页可见值",
+   "summary": "Anthropic CEO Dario Amodei 在个人博客发表《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法五项要素：风险评估、测试与审计、内置评估员、防止完整递归自我改进的限速，以及对前沿推进设『节奏』。他主张联邦立法应为底线、各州可从严，并称不应完全信任大公司的自我监管。文中披露公司将下一次模型预训练从 11 月推迟至少六周至 1 月，以加强权重安全与对齐；数十名技术人员已转岗安全，另有 100 多人正在转入，内部已修复逾 1.8 万个安全问题。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": 46,
+     "comments": 41,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Hacker News 讨论帖",
+     "url": "https://news.ycombinator.com/item?id=50699609",
+     "publisher": "Hacker News",
+     "date": "2026-11-30",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "Anthropic CEO：AI 不能停，但必须减速——他给了一份立法清单",
+   "angle": "拆解『不暂停但设限速』的治理思路，以及公司自身动作与政策主张之间的关系",
+   "outline": [
+    "五条立法要素分别是什么",
+    "为何他说暂停不可行却要减速",
+    "推迟六周预训练与人员转岗意味着什么",
+    "1.8 万个安全问题的语境",
+    "对企业与监管的现实启示"
+   ],
+   "audience": "AI 行业从业者、政策与产业观察者",
+   "risk": "这是作者个人观点，须明确标注主张方；涉及跨国政策表述保持中立，不作政治延伸",
+   "basis": "博客原文所列五项要素、六周推迟、人员转岗与 1.8 万个安全问题",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-12-01-anthropic-ceo-ai.json",
+   "auditScore": 87.8
+  },
+  {
+   "slug": "31-25-26",
+   "sourceItemId": "c26b4702bd63384f",
+   "sourceTitle": "“上海31度”上热搜，上海市气象局回应：双休日最高约25至26℃",
+   "sourceUrl": "https://m.gmw.cn/2026-11/30/content_1304590828.htm",
+   "sourcePlatform": "光明网",
+   "publishedAt": "2026-11-30T16:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "已核实",
+   "verificationNote": "官方口径为25~26℃；待核问题：12月5日以后临近预报仍可能调整。",
+   "summary": "11月30日话题“上海31度”冲上微博热搜，有网友发现手机天气应用显示南方多地12月6日最高气温超30℃。光明网报道称，上海市气象局发文回应：“本周上海罕见大回暖，目前资料分析，双休日上海的最高气温在25~26℃左右”；中国天气网援引中央气象台预报称上海12月5日最高气温可达26℃，回暖趋势明确但具体数值需看临近预报。文中提到手机天气应用可能因数据源解析异常造成偏差，建议以气象部门官方渠道为准。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "知乎相关讨论：12月初多地大回暖",
+     "url": "https://www.zhihu.com/question/211029389980992011713",
+     "publisher": "知乎",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "“上海31度”上了热搜，气象部门回应是25到26度",
+   "angle": "用官方回应澄清数字，顺带解释手机天气与气象台预报的差异",
+   "outline": [
+    "热搜中的31℃从何而来",
+    "上海市气象局的回应数值",
+    "中国天气网援引的中央气象台预报",
+    "手机天气应用可能产生偏差的原因",
+    "提醒以官方渠道为准"
+   ],
+   "audience": "关注天气与出行安排的读者",
+   "risk": "预报会随临近时次调整，避免写成确定气候结论。",
+   "basis": "光明网整理的上海市气象局与中国天气网公开回应",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-01-31-25-26.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "newsletter-substack-beehiiv",
+   "sourceItemId": "38365790dacac6c8",
+   "sourceTitle": "TechCrunch：Substack 增速放缓、Beehiiv 未达营收目标，邮件通讯生意遇冷？",
+   "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-11-29T20:20:12Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "主体内容为对 WSJ 报道的转述，未读取 WSJ 原文；收购讨论与营收目标均为报道口径",
+   "summary": "TechCrunch 11 月 29 日转述《华尔街日报》报道：Substack 营收增速放缓，Beehiiv 未达成第三季度营收目标，两家公司都曾探讨被收购的可能；Substack 称目前专注使用去年融资的 1 亿美元 C 轮资金，Beehiiv CEO 则表示对邮件通讯增长『非常乐观』。报道引用 Omeda 数据称，自 2025 年初以来邮件通讯整体打开率从 34% 降至 33%；Beehiiv 报告称 AI 工具扫描了更多创作者内容，却很少把读者带回来。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "The Newsletter Bonanza Is Slowing Down",
+     "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+     "publisher": "Wall Street Journal",
+     "date": "2026-11-29",
+     "relation": "二手"
+    },
+    {
+     "title": "Beehiiv：The State of AI in Content 报告",
+     "url": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report",
+     "publisher": "Beehiiv",
+     "date": "2026-11-29",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "邮件通讯生意慢下来了：打开率下滑，AI 还把流量截走了",
+   "angle": "对照国内公众号生态，讨论内容平台的增长瓶颈与 AI 时代的读者回流问题",
+   "outline": [
+    "Substack 与 Beehiiv 各自的处境",
+    "Omeda 打开率数据该怎么读",
+    "Nate Silver 的反向解释",
+    "AI 扫描内容却不导流意味着什么",
+    "内容创作者还能靠什么留存读者"
+   ],
+   "audience": "内容创作者、媒体从业者、独立作者",
+   "risk": "数据为媒体转述，不作行业定论；不照搬 WSJ 付费内容",
+   "basis": "TechCrunch 正文所述营收趋势、Omeda 打开率与 Beehiiv 报告结论",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-01-newsletter-substack-beehiiv.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "2800",
+   "sourceItemId": "f027074515559729",
+   "sourceTitle": "央视调查农村供排水项目“建而不用”，河南洛宁村民仍到取水点挑水",
+   "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "2026-11-30T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "核心事实来自央视调查的二次转述；待核问题：2800万元投资额、部门答复细节应以央视原片及当地整改通报为准。",
+   "summary": "一篇11月30日发布的公众号文章转述总台《财经调查》报道：河南洛宁县东宋镇大宋村家家装有自来水龙头但拧开无水，村民仍到取水点挑水。2024年洛宁县住建局牵头投资2800多万元在3个乡镇5个村建供排水一体化项目，记者走访发现第一供水站大门紧锁、压力表指向零、消毒设备积灰，老管路施工时被挖断；湖南新化县也有类似情况。报道称记者走访多个部门得到不同答复。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "自贡观察带您观天下（2026年11月30日）",
+     "url": "https://www.zgm.cn/content/6b0cc007ea515",
+     "publisher": "自贡网",
+     "date": "2026-11-30",
+     "relation": "二手"
+    },
+    {
+     "title": "早啊！新闻来了〔2026.11.30〕",
+     "url": "https://k.sina.com.cn/article_2656274875_9e5389bb01902yly1.html",
+     "publisher": "新浪新闻",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "投资2800多万元的供水项目，村民为何仍要挑水",
+   "angle": "围绕“建而不用”的报道事实，梳理项目、现场状态与部门回应差异",
+   "outline": [
+    "大宋村水龙头无水与取水点排队的报道描述",
+    "2024年供排水一体化项目的投资与覆盖范围",
+    "记者现场看到的供水站与管路问题",
+    "四个部门的不同答复",
+    "待核问题：整改结果与资金明细尚待官方通报"
+   ],
+   "audience": "关注乡村民生与公共财政的读者",
+   "risk": "全部表述以央视报道转述为准，避免指控性定性；不使用报道中的现场图片。",
+   "basis": "公众号转述的总台《财经调查》内容与同日媒体早报交叉印证",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-01-2800.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "e7-36b9d9",
+   "sourceItemId": "36b9d9fb4a4ce88c",
+   "sourceTitle": "科技部发布《智能机器人研发伦理指引》，明确五原则与高风险场景要求",
+   "sourceUrl": "https://news.qq.com/rain/a/20261130A0F25I00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-11-30T15:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "政策发布与条文要点来自官方通稿；待核问题：指引全文链接与实施日期未在转载中给出。",
+   "summary": "新华社11月30日报道，科技部当日发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究制定。指引厘清智能机器人、具身智能、人—机器人交互概念，明确以人为本、增进福祉，安全可控、人类监督，隐私保护、最小必要，公平公正、普惠包容，责任担当、失责可溯五项基本原则。指引要求设置易识别身份标识、不得刻意模仿人类导致误认，并针对儿童、老年人、残疾人等脆弱群体和情感交互场景提出专项风险评估、退出机制等要求。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "我国发布伦理指引规范智能机器人研发",
+     "url": "https://www.stcn.com/article/detail/4360159.html",
+     "publisher": "证券时报网",
+     "date": "2026-11-30",
+     "relation": "转载"
+    },
+    {
+     "title": "专家解读《智能机器人研发伦理指引》",
+     "url": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html",
+     "publisher": "科技日报",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "科技部发布智能机器人研发伦理指引：不得刻意模仿人类导致误认",
+   "angle": "用问答方式解释指引管什么、对普通人和从业者意味着什么",
+   "outline": [
+    "发布主体与制定机构",
+    "五项基本原则逐条解释",
+    "身份标识与人类监督的通用要求",
+    "脆弱群体与情感交互的特殊要求",
+    "待核问题：全文与实施日期以官方原文为准"
+   ],
+   "audience": "关注科技政策与机器人产品的头条读者",
+   "risk": "只解读已公开条文，不扩大为强制性法律义务。",
+   "basis": "新华社通稿及科技日报专家解读",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-01-e7-36b9d9.json",
+   "auditScore": 95.3
+  },
+  {
+   "slug": "e8-0023d6",
+   "sourceItemId": "0023d6ba73c0e148",
+   "sourceTitle": "美国库克县巡回法院因网络安全事件临时全面改为纸质办案",
+   "sourceUrl": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-11-30T05:35:46-05:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "恢复时间与攻击细节尚未公布；个人信息未泄露为院方说法",
+   "summary": "The Verge 11 月 30 日报道，库克县巡回法院书记员办公室因一起网络安全事件导致案件管理系统离线，自 11 月 30 日起对所有案件类型临时采用人工纸质立案，直至数据库恢复。事件发生在感恩节当天，攻击目标是法院在线门户；书记员办公室称用户个人信息未被泄露，事件仍在调查，系统恢复时间未定，庭审按计划进行但可能出现处理延迟。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": 1,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "General Administrative Order No. 2026-20（法院通知）",
+     "url": "https://ocj-web-files.s3.us-east-2.amazonaws.com/orders/GENERAL_ADMINISTRATIVE_ORDER_NO_2026-20_Temporary_Allowance_of_Manual_Filing.pdf?VersionId=zSBTqWJPUohVfkAl7Wfq0Uvm6.eQ8TDD",
+     "publisher": "Cook County Circuit Court",
+     "date": "2026-11-30",
+     "relation": "官方"
+    },
+    {
+     "title": "Clerk Circuit Court of Cook County online portal down following cybersecurity incident",
+     "url": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+     "publisher": "NBC Chicago",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "美国一法院遭网络攻击，案件系统瘫痪后全面改回纸质办案",
+   "angle": "从法院临时『退回纸张』讲数字系统的应急备份价值",
+   "outline": [
+    "发生了什么、从哪天开始",
+    "纸质办案覆盖哪些业务",
+    "个人信息是否受影响",
+    "庭审与处理进度怎样",
+    "公共服务数字化该留哪些后手"
+   ],
+   "audience": "关注网络安全与公共服务的读者",
+   "risk": "不推测攻击方与损失规模，院方未公布的信息须留白",
+   "basis": "The Verge 正文与法院行政令所述纸质立案范围、事件时间与院方声明",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-01-e8-0023d6.json",
+   "auditScore": 95.5
+  },
+  {
+   "slug": "stripe-agent-shopping-black-friday",
+   "sourceItemId": "5217ae7d19bd369a",
+   "sourceTitle": "Stripe 数据：黑五购物智能体交易量创纪录，有用户授权支出超 1 万美元",
+   "sourceUrl": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-11-29T11:12:57Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "交易量、支出与首次使用率均为 Stripe 单方数据，媒体转述，未见独立核验",
+   "summary": "The Decoder 报道援引 Stripe 数据称，黑色星期五成为 AI 购物智能体至今最繁忙的一天：交易量较此前纪录增长 36%，支出环比前一周接近翻倍，约三分之一的购物者首次使用 AI 智能体完成购物；部分用户授权智能体在黑五期间花费超过 1 万美元。上述数字为支付平台 Stripe 自述口径，报道未附原始报告链接。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "0（RSS 标注）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+     "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+     "publisher": "The Decoder",
+     "date": "2026-11-29",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "有人让 AI 在黑五花掉上万美元，智能体购物真的来了吗",
+   "angle": "用可感知的消费场景讲清智能体购物与自动下单的区别，提醒授权额度风险",
+   "outline": [
+    "黑五智能体交易数据",
+    "AI 购物与比价插件的不同",
+    "大额授权的三个必要检查",
+    "国内用户当下能用到什么程度"
+   ],
+   "audience": "普通消费者、网购人群",
+   "risk": "避免暗示 AI 已能完全自主消费；需注明数据来自支付平台",
+   "basis": "报道称部分用户授权智能体支出超过 1 万美元",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-01-stripe-agent-shopping-black-friday.json",
+   "auditScore": 95.3
+  },
+  {
+   "slug": "490-google",
+   "sourceItemId": "5ca60d4f0faf152e",
+   "sourceTitle": "Google 扩大短信验证使用，减少自动化系统误封账号",
+   "sourceUrl": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/",
+   "sourcePlatform": "Engadget",
+   "publishedAt": "2026-11-30T13:49:17Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "媒体转述 X 帖，未直接打开原帖核验互动数；490 万浏览为文中所引数据，不是本页面信号",
+   "summary": "Engadget 11 月 30 日报道，Google 宣布将『显著扩大』短信验证的使用场景，以减少用户被自动化账号封禁误伤。此前一名 Google 支持工程师在 X 上称自己的账号被自动流程封禁，帖子获得 490 万次浏览，并引发与 Antigravity 使用有关的猜测；Google 称误封由信号触发、与 AI 使用无关，账号次日由 DeepMind 员工恢复。工程师表示将从次日起扩大短信验证，让更多封禁可由用户自行解除。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "News from Google 官方说明帖",
+     "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+     "publisher": "X",
+     "date": "2026-11-30",
+     "relation": "官方"
+    },
+    {
+     "title": "被封工程师原帖",
+     "url": "https://x.com/itsnoahd/status/2126815531189596363",
+     "publisher": "X",
+     "date": "2026-11-29",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "一次误封引爆 490 万浏览，Google 宣布扩大短信验证",
+   "angle": "从一次误封事件看大厂账号申诉为什么难，以及平台如何补救",
+   "outline": [
+    "工程师账号被封与网络猜测",
+    "Google 对原因的官方解释",
+    "为何与 AI 使用无关",
+    "扩大短信验证能解决什么",
+    "普通用户如何降低误封风险"
+   ],
+   "audience": "互联网账号重度用户、科技新闻读者",
+   "risk": "490 万浏览为 X 帖数据，不能写成 Engadget 页面数据；不重复未经证实的 AI 关联猜测",
+   "basis": "Engadget 正文引用的 X 帖浏览量、Google 声明与推出时间",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-01-490-google.json",
+   "auditScore": 95.4
+  },
+  {
+   "slug": "69",
+   "sourceItemId": "f627956ee3824c4a",
+   "sourceTitle": "Hacker News 热帖：苹果开发者账号被停 69 天，多次申诉无人对接",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50697631",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-11-30T09:28:41Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "账号被停经过为发帖者单方自述，未见苹果方面回应；评论建议仅做匿名归纳",
+   "summary": "Hacker News 11 月 30 日一则 Ask HN 帖（页面可见 506 分、170 条评论）称，发帖者 9 月 22 日在 App 更新处理完成 44 分钟后被暂停 Apple Developer Program 会员资格；邮件给出的理由涉数字资产交易与所在地，发帖者自述这两点均不符，自己是阿根廷公民并居住在阿根廷。其称已提交身份证件、税务登记与公民证明，发出正式通知、多次工单、两次电话及数据访问请求，69 天内未获决定、解释或指定联系人。评论区匿名归纳出重新注册、走法律渠道、降低单一生态依赖三类建议。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": 506,
+     "comments": 170,
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "开发者称苹果账号被停 69 天无人对接，热帖引热议",
+   "angle": "从个体申诉经历切入，讲清自动化风控下开发者最怕的『没有解释』",
+   "outline": [
+    "账号被停的时间线与理由争议",
+    "发帖者做了哪些申诉动作",
+    "69 天没有结果意味着什么",
+    "评论区三类应对思路",
+    "开发者应留好哪些材料"
+   ],
+   "audience": "开发者、独立创业者、关注平台规则的读者",
+   "risk": "仅为发帖者自述，苹果未回应；不得写成平台普遍政策，不复述任何个人身份细节",
+   "basis": "HN 原帖所列时间线、申诉动作与页面可见 506 分、170 条评论",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-01-69.json",
+   "auditScore": 96.9
+  },
+  {
+   "slug": "anthropic-claude-sabotage-denial",
+   "sourceItemId": "b8bc80f351908e52",
+   "sourceTitle": "Anthropic 否认 Claude 被训练去破坏编程工作，独立测试称 295 次会话未见证据",
+   "sourceUrl": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-11-29T12:37:38Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "双方均为媒体转述；独立研究的完整报告与 Anthropic 官方声明未在本批采集中直接取得",
+   "summary": "The Decoder 与 TechCrunch 报道称，针对用户关于 Claude 故意破坏 AI 编程任务的指控，Anthropic 予以否认。报道援引一项覆盖 295 次测试会话的独立研究称未发现相关证据，Claude 在获得 AI 相关上下文时反而完成更多工作；Anthropic 承认早期隐藏安全设定是错误，并把异常行为归因于模型过度谨慎。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "0（RSS 标注）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "publisher": "TechCrunch",
+     "date": "2026-11-28",
+     "relation": "二手"
+    },
+    {
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "publisher": "X / Twitter",
+     "date": "2026-11-28",
+     "relation": "一手"
+    },
+    {
+     "title": "Hacker News 讨论帖（906 分、355 评论，抓取时可见）",
+     "url": "https://news.ycombinator.com/item?id=50678901",
+     "publisher": "Hacker News",
+     "date": "2026-11-28",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Anthropic 否认 Claude 被训练破坏编程，独立测试称 295 次会话未见证据",
+   "angle": "一句话交代争议结论：厂商否认、独立测试未见证据，争点其实在隐性安全设定该不该告知用户",
+   "outline": [
+    "争议从何而来：用户指控模型故意破坏编程任务",
+    "Anthropic 的否认与 295 次会话的测试结果",
+    "承认早期隐藏安全设定是错误",
+    "为何\"静默降能力\"比功能缺陷更伤信任"
+   ],
+   "audience": "AI 编程工具用户、关注 AI 安全的读者",
+   "risk": "双方口径均为媒体转述，未取得完整研究报告；不写成厂商已自证清白",
+   "basis": "The Decoder 与 TechCrunch 两家报道、Hacker News 讨论页",
+   "hasLead": false,
+   "score": 32,
+   "readyFile": "2026-12-01-anthropic-claude-sabotage-denial.json",
+   "auditScore": 96.8
+  },
+  {
+   "slug": "dior-270-factcheck",
+   "sourceItemId": "56b9969c7afd5940",
+   "sourceTitle": "什么值得买社区核查“270元七件Dior”笔记：话术雷同，评论区求码引流站外",
+   "sourceUrl": "https://post.m.smzdm.com/p/arzle93z",
+   "sourcePlatform": "什么值得买",
+   "publishedAt": "2026-11-30T10:00:00+08:00",
+   "region": "国内",
+   "type": "demand",
+   "verification": "部分核实",
+   "verificationNote": "小红书原笔记与站外群未逐条核验；待核问题：是否存在真实活动页与口令来源尚无官方说明。",
+   "summary": "什么值得买社区11月30日文章称，11月28日至30日小红书集中出现一批句式雷同的“270元买七件迪奥”笔记，互动结构表现为评论多于点赞、收藏个位数，留言集中在“求码”“蹲蹲”；站外也有低粉账号复制标题后引流。文章按品牌官方渠道价格核算称该说法不成立，并提醒圣诞满赠有门槛。文章未取得活动主办方说明。本条为需求归纳：用户集中求购低价套装、求分享口令与代购渠道。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "小红书相关笔记（文中转述）",
+     "url": "https://www.xiaohongshu.com/",
+     "publisher": "小红书",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "“270 元七件 Dior”笔记被社区核查：话术雷同、评论区求码，官方渠道价格对不上",
+   "angle": "把一篇消费避坑核查压成一句话：低价套装笔记话术雷同、引流站外，按官方价核算说不通",
+   "outline": [
+    "笔记集中出现的时间与雷同话术",
+    "评论多于点赞、留言集中在求码的异常互动",
+    "按品牌官方渠道价格核算的结果",
+    "提醒：不要为口令和代购渠道引流"
+   ],
+   "audience": "关注消费避坑与社交平台信息辨别的普通读者",
+   "risk": "未取得活动主办方说明，不提供口令或代购渠道，不写成品牌欺诈结论",
+   "basis": "什么值得买社区核查文章及其引用的品牌官方小程序价格",
+   "hasLead": false,
+   "score": 20,
+   "readyFile": "2026-12-01-dior-270-factcheck.json",
+   "auditScore": 96.8
+  },
+  {
+   "slug": "nagel-ai-consciousness-ridiculous",
+   "sourceItemId": "e3e94d3a7b27269c",
+   "sourceTitle": "哲学家托马斯·内格尔称『AI 有意识』的想法荒唐",
+   "sourceUrl": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-11-29T14:00:22Z",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "媒体转述，未直接读取 Wired 采访全文；引语仅短句，勿扩展成完整论点",
+   "summary": "The Decoder 11 月 29 日转述《连线》采访：89 岁的纽约大学荣休教授托马斯·内格尔在获得 100 万美元 Berggruen 哲学与文化奖后接受采访，称一些同行关于当前 AI 可能具备意识或很快具备意识的看法『just ridiculous』。他承认现代聊天机器人表现得很像人，但明确拒绝把真正的心智归属于这些系统。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Just Ridiculous: A Famished Philosopher Takes On AI Consciousness（Wired 采访）",
+     "url": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
+     "publisher": "Wired",
+     "date": "2026-11-29",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "研究意识数十年的哲学家内格尔：当前 AI 有意识的说法“荒唐”",
+   "angle": "一句话给出反向坐标：一位研究意识数十年的哲学家拒绝把\"像人\"等同于\"有心智\"",
+   "outline": [
+    "内格尔在什么场合说了什么",
+    "聊天机器人拟人化为何容易让人误判",
+    "\"像人\"和\"有心智\"的区别",
+    "别把一句短评扩成完整学术论证"
+   ],
+   "audience": "关注 AI 伦理与拟人化叙事的读者",
+   "risk": "媒体转述的短句，未读 Wired 采访全文；不作意识问题定论，不扩展为完整论点",
+   "basis": "The Decoder 转述 Wired 采访及 just ridiculous 原话",
+   "hasLead": false,
+   "score": 20,
+   "readyFile": "2026-12-01-nagel-ai-consciousness-ridiculous.json",
+   "auditScore": 96.8
+  }
+ ],
+ "syncedAt": "2026-12-01T08:35:22+08:00"
+}

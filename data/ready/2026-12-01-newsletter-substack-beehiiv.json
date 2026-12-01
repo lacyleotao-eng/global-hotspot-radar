@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "date": "2026-12-01",
+  "slug": "newsletter-substack-beehiiv",
+  "sourceItemId": "38365790dacac6c8",
+  "sourceTitle": "TechCrunch：Substack 增速放缓、Beehiiv 未达营收目标，邮件通讯生意遇冷？",
+  "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "部分核实",
+  "verificationNote": "主体内容为对《华尔街日报》报道的转述，未直接取得WSJ原文；收购讨论、营收目标与Omeda数据均为报道口径，尚未得到官方确认。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "内容生意",
+      "title": "邮件通讯慢下来了：打开率34%到33%，但真相不止这个",
+      "digest": "Substack增速放缓、Beehiiv未达目标，打开率一个百分点的变化被反复引用。数字之外，公司口径与AI导流都值得看。",
+      "images": [
+        {
+          "src": "assets/source/newsletter-substack-beehiiv/raw-3.jpeg",
+          "caption": "The State of Newsletters 2026",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-1.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-2.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-3.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：一部智能手机放在桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-4.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：昏暗桌面上一部智能手机亮着屏幕（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-meta-muse-instagram-db-5.jpeg",
+          "caption": "AI 生成示意图：生活方式摄影：昏暗桌面上一部智能手机亮着屏幕（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "最近TechCrunch转述报道：Substack营收增速放缓，Beehiiv没完成第三季度目标。但打开率从34%降到33%，真能说明邮件通讯不行了吗？"
+        },
+        {
+          "type": "para",
+          "text": "先说两家公司的处境。据报道，Substack营收增速放缓，Beehiiv未达成第三季度营收目标；两家都曾探讨被收购的可能。Substack对员工表示，目前专注使用去年融资的1亿美元C轮资金；Beehiiv CEO则称对增长非常乐观。口径本身就摆在台面上。"
+        },
+        {
+          "type": "para",
+          "text": "再看被转发最多的数字。报道引用Omeda数据称，自2025年初以来，邮件通讯整体打开率与点击率似乎都在下滑，打开率从34%降到33%。一个百分点，方向往下但幅度很小，而且是汇总口径，不等于某一家平台的成绩单。"
+        },
+        {
+          "type": "para",
+          "text": "有人给出反向解释。写 Silver Bulletin 的 Nate Silver 认为，这或许只是受众扩大到更多非核心读者，基数变大、比例被摊薄。这是一种解释，不是被证实的结论；材料也没有给出各家平台的分开数据。"
+        },
+        {
+          "type": "para",
+          "text": "更值得创作者注意的是另一句：Beehiiv报告称，AI工具扫描的出版商内容比以往更多，但带回的读者很少。内容被机器读走了，人却没跟着回来。这句同样来自Beehiiv自己的报告，属于单方口径。"
+        },
+        {
+          "type": "para",
+          "text": "底线：主体内容是对《华尔街日报》报道的转述，尚未直接核对原文，收购讨论与营收目标均为报道口径，未得到官方确认。别把一篇转述写成行业定论。对创作者来说，能握住的仍是留存读者，而不是等平台讲好故事。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}

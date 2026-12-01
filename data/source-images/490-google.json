@@ -1,0 +1,37 @@
+{
+  "slug": "490-google",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/490-google/raw-1.webp",
+      "bytes": 57428,
+      "w": 780,
+      "h": 438,
+      "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/intro-1796046446.webp",
+      "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/",
+      "alt": "Google's sign is shown in a New York office location",
+      "md5": "b10d43da6e17481d9f6b010c07180b59",
+      "status": "drop",
+      "reason": "像素不足 780x438",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/490-google/raw-2.jpeg",
+      "bytes": 421283,
+      "w": 1600,
+      "h": 899,
+      "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/l-intro-1796046446.jpg",
+      "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/",
+      "alt": "",
+      "md5": "ff00227cd42b674a5023a1439c8cdc91",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

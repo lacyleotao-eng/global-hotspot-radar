@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-12-01",
+  "slug": "nagel-ai-consciousness-ridiculous",
+  "sourceItemId": "e3e94d3a7b27269c",
+  "sourceTitle": "哲学家托马斯·内格尔称『AI 有意识』的想法荒唐",
+  "sourceUrl": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+  "sourcePlatform": "The Decoder",
+  "verification": "部分核实",
+  "verificationNote": "媒体转述，未直接读取 Wired 采访全文；引语仅短句，勿扩展成完整论点",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "89岁哲学家说AI有意识荒唐，理由却只有一句？",
+      "images": [
+        {
+          "src": "assets/source/nagel-ai-consciousness-ridiculous/raw-1.webp",
+          "caption": "原文刊发的现场画面（图源：The Decoder）",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，一段采访里的短句被反复引用：89岁的纽约大学荣休教授刚拿到100万美元奖，就把当前AI有意识的说法称为荒唐。"
+        },
+        {
+          "type": "para",
+          "text": "转述来自The Decoder对《连线》采访的报道，本轮没有直接读到采访全文。他说的是一些同行的看法：当前AI可能已经具备意识，或者很快就会具备；他的原话只有短短几个词，不能扩成一整套学术论证。"
+        },
+        {
+          "type": "para",
+          "text": "内格尔研究意识数十年。按报道，他承认现代聊天机器人表现得很像人，但明确拒绝把真正的心智归属于这些系统。像人和有心智，被他划成两件事。按这段转述能看到的，他拒绝的是把表现直接等同于体验。"
+        },
+        {
+          "type": "para",
+          "text": "这正是争论最容易被带偏的地方：对话越顺、语气越像人，就越容易让人把流畅误读成体验。可报道里能确认的只是他的判断，不是意识问题的定论，也没有给出对具体模型的逐项分析或新的实验结果。"
+        },
+        {
+          "type": "para",
+          "text": "奖项是Berggruen哲学与文化奖，金额100万美元；他说的是一些同行的看法，不是对某个模型的检测结论。浏览量、评论数都不可见，热度的具体量级没法核。"
+        },
+        {
+          "type": "para",
+          "text": "一句荒唐不能结束哲学争论，但它提醒我们别把拟人化当证据。你觉得像人这件事，够不够资格算有心智？"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}

@@ -1,81 +1,24 @@
 {
   "results": [
     {
-      "name": "20",
-      "prompt": "体育纪实摄影：乒乓球台前两名运动员正在对打，球拍与球模糊成一道白影，场馆看台虚化，无文字记分牌，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "name": "2800",
+      "prompt": "纪实摄影：乡村院子里一只老式水龙头与铁桶，地面有刚洒出的水痕，背景是质朴的农舍院墙与竹筐，午后自然光，无人，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/20-db-1.jpeg",
-        "assets/images/20-db-2.jpeg",
-        "assets/images/20-db-3.jpeg"
+        "assets/images/2800-db-4.jpeg",
+        "assets/images/2800-db-5.jpeg",
+        "assets/images/2800-db-6.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0adbe3e31cee48baa9569ca1cfcdaa83.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNXJ6dms2ZllVaVI=.png?lk3s=8e244e95&rcl=20261130085054B13E9BCB8807A1D80544&rrcfp=d623987c&x-expires=2112223854&x-signature=yPBkYLLlLo%2FjSB21eaxZ41PUqHo%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/ffecc3905abf47ef9e4b51c9ad6ccb50.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNXJ6dms2ZllVaVI=.png?lk3s=8e244e95&rcl=20261130085054B13E9BCB8807A1D80544&rrcfp=d623987c&x-expires=2112223854&x-signature=reCjAxo2WR7Yzj23q%2FXbGKSZffo%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/eb89378bd9204e978fcd29fd4bd881c6.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNXJ6dms2ZllVaVI=.png?lk3s=8e244e95&rcl=20261130085054B13E9BCB8807A1D80544&rrcfp=d623987c&x-expires=2112223854&x-signature=IiNkjB4qoYWL%2BWJoUW%2B8IBoVLXg%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7e3a690d1fc24ed59a51eccb21d8f322.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=YF7M47XEiU7udzwmhhttisxBx%2FU%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/5e43e4f364a949e8b3fe38d55da2e029.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=ejN3CkZUKGl2ohjEeCDAxckk2sw%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/29207f22d63e4a6f9c3fd914ca3216b3.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=vM9lYrTNJugnaRPu5Xc%2Bu%2BWcGfU%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        2971656,
-        2449635,
-        3165536
-      ]
-    },
-    {
-      "name": "elnino-2026",
-      "prompt": "气象纪实摄影：极端天气下的城市街道，暴雨云层压低，路面积水映出灰蓝天空，行人撑伞成为模糊剪影，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [
-        "assets/images/elnino-2026-db-1.jpeg",
-        "assets/images/elnino-2026-db-2.jpeg",
-        "assets/images/elnino-2026-db-3.jpeg"
-      ],
-      "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/df9eaabe837448eb9d40f8a9a01fe69c.jpeg~tplv-a9rns2rl98-cgen_lwm3_hflow:RGIwMjExTkExSUFBcm5BUFpFMVk=.png?lk3s=8e244e95&rcl=20261130085129A09DBC3594131BD950E6&rrcfp=d623987c&x-expires=2112223889&x-signature=Om1f2XNGjkC829EzqFhte9MIHL4%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b8d52f72ef654b99a91f13c4d89115f6.jpeg~tplv-a9rns2rl98-cgen_lwm3_hflow:RGIwMjExTkExSUFBcm5BUFpFMVk=.png?lk3s=8e244e95&rcl=20261130085129A09DBC3594131BD950E6&rrcfp=d623987c&x-expires=2112223889&x-signature=c10d086kxJevNXvGNToT0L6ii2E%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/22eab8225abc40a495a584a77774bc7f.jpeg~tplv-a9rns2rl98-cgen_lwm3_hflow:RGIwMjExTkExSUFBcm5BUFpFMVk=.png?lk3s=8e244e95&rcl=20261130085129A09DBC3594131BD950E6&rrcfp=d623987c&x-expires=2112223889&x-signature=dvEMXgmUAPChqZn7K7inAAR8egQ%3D"
-      ],
-      "ok": true,
-      "error": null,
-      "bytes": [
-        3301864,
-        3501658,
-        2968181
-      ]
-    },
-    {
-      "name": "e6-4fe5a6",
-      "prompt": "夜市纪实摄影：夜晚街边小吃摊连绵的暖色灯串与蒸汽，摊主在摊后忙碌，顾客背影虚化，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [
-        "assets/images/e6-4fe5a6-db-1.jpeg",
-        "assets/images/e6-4fe5a6-db-2.jpeg",
-        "assets/images/e6-4fe5a6-db-3.jpeg"
-      ],
-      "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/f597006610a3489a878023221727de63.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQ0R0RmZvSXdNb0U=.png?lk3s=8e244e95&rcl=20261130085205E73DACA7657EE5990CB4&rrcfp=d623987c&x-expires=2112223926&x-signature=jF4SjbbIxz%2BVdxpCad9nshePfkM%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/027a6d633e91489cba95f25cb507e5c5.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQ0R0RmZvSXdNb0U=.png?lk3s=8e244e95&rcl=20261130085205E73DACA7657EE5990CB4&rrcfp=d623987c&x-expires=2112223926&x-signature=8MqOWeu3sKMc35e8m04NJW4nZzU%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a34f4758dffb45388f90dc97f9dda7fd.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQ0R0RmZvSXdNb0U=.png?lk3s=8e244e95&rcl=20261130085205E73DACA7657EE5990CB4&rrcfp=d623987c&x-expires=2112223926&x-signature=t7TIqGkEZAy29mLrP3pPKrgP85E%3D"
-      ],
-      "ok": true,
-      "error": null,
-      "bytes": [
-        4225084,
-        4257658,
-        5197071
-      ]
-    },
-    {
-      "name": "appstore-compliance",
-      "prompt": "科技纪实摄影：桌面上放着一部屏幕内容完全模糊的智能手机，旁边是一台打开的笔记本电脑，冷色自然光，暗示应用上架审核场景，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [
-        "assets/images/appstore-compliance-db-1.jpeg"
-      ],
-      "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6d634ad49a4f4fd9b94c0a09b2faaead.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExTEtFd3RyM21lQlY=.png?lk3s=8e244e95&rcl=20261130085246947CF6FE12EEF291E7C7&rrcfp=d623987c&x-expires=2112223966&x-signature=QJ%2FTytonSWYnQM7tyEB5jPgjO10%3D"
-      ],
-      "ok": true,
-      "error": null,
-      "bytes": [
-        2018946
+        4701848,
+        5136849,
+        3914920
       ]
     }
   ]

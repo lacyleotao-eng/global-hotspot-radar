@@ -1,0 +1,55 @@
+{
+  "slug": "e8-0023d6",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e8-0023d6/raw-1.webp",
+      "bytes": 38396,
+      "w": 1200,
+      "h": 675,
+      "url": "https://media.nbcchicago.com/2026/11/web-clerk-circuit-court-cook-county-11-29.png?resize=1200%2C675&quality=85&strip=all",
+      "page": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+      "alt": "",
+      "md5": "8041948d393667993e556f488d7d0c2c",
+      "status": "approved",
+      "reason": "采用 NBC Chicago 原文配图：库克县戴利中心外景，无水印；#2 为通用蓝色图标插画，drop",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e8-0023d6/raw-2.webp",
+      "bytes": 51548,
+      "w": 1200,
+      "h": 624,
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "page": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "alt": "",
+      "md5": "a8c7802516c50167220d53e209c3fa50",
+      "status": "drop",
+      "reason": "人工淘汰：采用 NBC Chicago 原文配图：库克县戴利中心外景，无水印；#2 为通用蓝色图标插画，drop",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e8-0023d6/raw-1.webp",
+      "bytes": 38396,
+      "w": 1200,
+      "h": 675,
+      "url": "https://media.nbcchicago.com/2026/11/web-clerk-circuit-court-cook-county-11-29.png?resize=1200%2C675&quality=85&strip=all",
+      "page": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+      "alt": "",
+      "md5": "8041948d393667993e556f488d7d0c2c",
+      "status": "approved",
+      "reason": "采用 NBC Chicago 原文配图：库克县戴利中心外景，无水印；#2 为通用蓝色图标插画，drop",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-01T04:54:23+08:00"
+}

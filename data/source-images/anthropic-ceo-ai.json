@@ -1,0 +1,40 @@
+{
+  "slug": "anthropic-ceo-ai",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/anthropic-ceo-ai/raw-1.jpeg",
+      "bytes": 62267,
+      "w": 1600,
+      "h": 800,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+      "page": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "alt": "",
+      "md5": "e5a5f536ddf6fb0bd02de01bedda20d7",
+      "status": "approved",
+      "reason": "作者博客原文标题图（Dario Amodei 署名文字卡片），无水印，直接对应本文",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/anthropic-ceo-ai/raw-1.jpeg",
+      "bytes": 62267,
+      "w": 1600,
+      "h": 800,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+      "page": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "alt": "",
+      "md5": "e5a5f536ddf6fb0bd02de01bedda20d7",
+      "status": "approved",
+      "reason": "作者博客原文标题图（Dario Amodei 署名文字卡片），无水印，直接对应本文",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-01T04:54:22+08:00"
+}

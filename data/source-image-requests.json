@@ -1,81 +1,87 @@
 {
-  "builtAt": "2026-11-30T04:49:20+08:00",
+  "builtAt": "2026-12-01T04:47:11+08:00",
   "jobs": [
     {
-      "slug": "01",
+      "slug": "aws-quick-office-apps",
       "urls": [
-        "https://news.qq.com/rain/a/20261129A06RVB00",
-        "https://www.cnwomen.com.cn/2026/11/28/991702681.html",
-        "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261129_4959979.html"
+        "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+        "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+        "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
       ]
     },
     {
-      "slug": "e2-71d6c2",
+      "slug": "e2-8f86a6",
       "urls": [
-        "http://mp.weixin.qq.com/s?__biz=MTk5NjQ0NTAwMQ==&mid=2650966230&idx=1&sn=0b3485ff17faaa6f1a9a70f758caef48&chksm=44fc8160f9c2a1f3c2285e54ea40cbab4f5e786b54555175896f85127bfad677512376fec1b5#rd",
-        "https://news.qq.com/rain/a/20261129A0CXFO00",
-        "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
+        "http://mp.weixin.qq.com/s?__biz=MzY4NDQyNDU5NQ==&mid=2247493041&idx=1&sn=3443d059a71cf584e10e2e4a0e6565d7",
+        "https://cbgc.scol.com.cn/news/8184034",
+        "https://www.toutiao.com/article/7713602912848593435/"
       ]
     },
     {
-      "slug": "webcard-skimmer",
+      "slug": "anthropic-ceo-ai",
       "urls": [
-        "https://news.ycombinator.com/item?id=50668145",
-        "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+        "https://news.ycombinator.com/item?id=50699609",
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
       ]
     },
     {
-      "slug": "gmail",
+      "slug": "31-25-26",
       "urls": [
-        "https://support.google.com/mail/answer/17101213",
-        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "https://news.ycombinator.com/item?id=50681509"
+        "https://m.gmw.cn/2026-11/30/content_1304590828.htm"
       ]
     },
     {
-      "slug": "fengji-ai-essay",
+      "slug": "newsletter-substack-beehiiv",
       "urls": [
-        "https://news.qq.com/rain/a/20261129A08VZE00",
-        "https://www.huxiu.com/article/4909123.html"
+        "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+        "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report",
+        "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
       ]
     },
     {
-      "slug": "e6-4fe5a6",
+      "slug": "2800",
       "urls": [
-        "https://news.qq.com/rain/a/20261129A05QJX00",
-        "https://news.china.com/socialgd/10000169/20261129/49917368.html"
+        "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
+        "https://k.sina.com.cn/article_2656274875_9e5389bb01902yly1.html",
+        "https://www.zgm.cn/content/6b0cc007ea515"
       ]
     },
     {
-      "slug": "gguf-malware",
+      "slug": "e7-36b9d9",
       "urls": [
-        "https://news.ycombinator.com/item?id=50676752",
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "https://www.stcn.com/article/detail/4360159.html",
+        "https://news.qq.com/rain/a/20261130A0F25I00",
+        "https://www.stdaily.com/web/gdxw/2026-11/30/content_621903.html"
       ]
     },
     {
-      "slug": "20",
+      "slug": "e8-0023d6",
       "urls": [
-        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119",
-        "https://news.qq.com/rain/a/20261129A05HPE00",
-        "https://tunbang.com/"
+        "https://ocj-web-files.s3.us-east-2.amazonaws.com/orders/GENERAL_ADMINISTRATIVE_ORDER_NO_2026-20_Temporary_Allowance_of_Manual_Filing.pdf?VersionId=zSBTqWJPUohVfkAl7Wfq0Uvm6.eQ8TDD",
+        "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+        "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
       ]
     },
     {
-      "slug": "kindle-2026",
+      "slug": "stripe-agent-shopping-black-friday",
       "urls": [
-        "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+        "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
       ]
     },
     {
-      "slug": "elnino-2026",
+      "slug": "490-google",
       "urls": [
-        "https://www.hotflashnews.com/trends",
-        "https://www.toutiao.com/article/7713119751391756841/"
+        "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
       ]
     },
     {
-      "slug": "anthropic-claude-denial",
+      "slug": "69",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50697631"
+      ]
+    },
+    {
+      "slug": "anthropic-claude-sabotage-denial",
       "urls": [
         "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
         "https://news.ycombinator.com/item?id=50678901",
@@ -83,9 +89,16 @@
       ]
     },
     {
-      "slug": "22-1808-ai",
+      "slug": "dior-270-factcheck",
       "urls": [
-        "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+        "https://post.m.smzdm.com/p/arzle93z"
+      ]
+    },
+    {
+      "slug": "nagel-ai-consciousness-ridiculous",
+      "urls": [
+        "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
+        "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
       ]
     }
   ]

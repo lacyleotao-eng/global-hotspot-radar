@@ -1,399 +1,308 @@
 {
-  "updatedAt": "2026-11-29T20:55:39.168Z",
+  "updatedAt": "2026-11-30T20:53:19.500Z",
   "items": {
-    "20": [
+    "69": [],
+    "2800": [],
+    "aws-quick-office-apps": [
       {
-        "file": "assets/source/20/raw-1.png",
-        "bytes": 76477,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/image/1005/process/23539f1a555e44ce8c95a36348e79c96.png",
+        "file": "assets/source/aws-quick-office-apps/raw-1.gif",
+        "bytes": 16157122,
+        "url": "https://assets.aboutamazon.com/60/55/c7c3e9854510b8cafa0134a8d5bc/doordash-preview-amazon-news-lj-20261112-doordash-amazonv2.GIF",
+        "w": 2000,
+        "h": 1125,
+        "alt": "How DoorDash is using AWS to teach a delivery robot the rules of the road",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-2.png",
+        "bytes": 1111190,
+        "url": "https://assets.aboutamazon.com/dims4/default/1999d31/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1b%2Fcb%2F8f2f8acb418f95fcc0c6923f7f52%2F20231130-reinvent-drwernervogels-keynote-venetian-amazonnews-cdlt-11202026.png",
+        "w": 1320,
+        "h": 743,
+        "alt": "Amazon CTO Werner Vogels’ 5 tech predictions for 2027 and beyond",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-3.jpeg",
+        "bytes": 129518,
+        "url": "https://assets.aboutamazon.com/dims4/default/41adbc2/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F88%2F56%2F5dba1aef4dbab55b710acc609778%2Faws-fde-investment-hero-v3-lm.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "AWS invests $1 billion to embed AI forward deployed engineers with customers",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-4.jpeg",
+        "bytes": 201831,
+        "url": "https://assets.aboutamazon.com/dims4/default/71e6b8c/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F9f%2F9d%2Fdc10e5f74f4db1cc2821af4a2c95%2Fabout-amazon-hero-riv23-d4general-01708a.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "AWS re:Invent 2026: What to know",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-5.png",
+        "bytes": 964956,
+        "url": "https://assets.aboutamazon.com/dims4/default/185052e/2147483647/strip/true/crop/3200x1800+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F9c%2F4c%2Fb29c6efe48ba981dbc9aa04a18a2%2Fmatt-agents-blog-header-726-ember-modern.png",
+        "w": 1320,
+        "h": 743,
+        "alt": "How we built the agents that built AWS Emulator",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-6.jpeg",
+        "bytes": 175403,
+        "url": "https://assets.aboutamazon.com/dims4/default/b4b1c95/2147483647/strip/true/crop/2000x1126+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F2d%2Fc4%2Fcab235f1481ca35e584b462e732f%2Faws-chile-1.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "AWS to launch first cloud infrastructure region in Chile, investing more than $4 billion",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-7.png",
+        "bytes": 267619,
+        "url": "https://assets.aboutamazon.com/dims4/default/478d983/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fe0%2F1c%2F1910fa0d4089a1d12a5c93bdb07d%2Fanthropic-claude-fable-5-2-aws-amazonnews-11092026.png",
+        "w": 1320,
+        "h": 743,
+        "alt": "Claude Fable 5.2 is now available on AWS",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "file": "assets/source/aws-quick-office-apps/raw-8.png",
+        "bytes": 1285321,
+        "url": "https://assets.aboutamazon.com/dims4/default/7d20b79/2147483647/strip/true/crop/2550x1434+0+0/resize/1320x742!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ff3%2F9b%2F960ee2e04df2b6fad88f898b67a8%2Ftrainium2chip.png",
+        "w": 1320,
+        "h": 742,
+        "alt": "What is physical AI? How Trainium accelerates how robots learn.",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      }
+    ],
+    "e2-8f86a6": [
+      {
+        "file": "assets/source/e2-8f86a6/raw-1.jpeg",
+        "bytes": 119582,
+        "url": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/a641fc5264b34e76aee9e3a773e97224~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1796676495&x-signature=nKxBjePa03Z6MHGk56ZXUXxYwE4%3D",
+        "w": 1200,
+        "h": 676,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.toutiao.com/article/7713602912848593435/"
+      }
+    ],
+    "anthropic-ceo-ai": [
+      {
+        "file": "assets/source/anthropic-ceo-ai/raw-1.png",
+        "bytes": 62267,
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7110820547168206594&channelId=1119"
-      },
-      {
-        "file": "assets/source/20/raw-2.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05HPE00"
-      },
-      {
-        "file": "assets/source/20/raw-3.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05HPE00"
+        "page": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
       }
     ],
-    "01": [
+    "31-25-26": [
       {
-        "file": "assets/source/01/raw-1.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
+        "file": "assets/source/31-25-26/raw-1.jpeg",
+        "bytes": 147089,
+        "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/4579361712331208412.jpg",
+        "w": 778,
+        "h": 677,
+        "alt": "“上海31度”冲上热搜！官方回应",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A06RVB00"
+        "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm"
       },
       {
-        "file": "assets/source/01/raw-2.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A06RVB00"
-      }
-    ],
-    "e2-71d6c2": [
-      {
-        "file": "assets/source/e2-71d6c2/raw-1.jpeg",
-        "bytes": 94467,
-        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Kv1mTKQ45h88zxfIk0Ao0jwBrSmuX8YBs5QmxFDr45E3GckIMjKuKtYOkuGMkEuMdqhzNsdia5hgNQEBCXrU9ibF3FrY9E7wTcbicib44ae1Fsk/0?wx_fmt=jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "http://mp.weixin.qq.com/s?__biz=MTk5NjQ0NTAwMQ==&mid=2650966230&idx=1&sn=0b3485ff17faaa6f1a9a70f758caef48&chksm=44fc8160f9c2a1f3c2285e54ea40cbab4f5e786b54555175896f85127bfad677512376fec1b5#rd"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-2.png",
-        "bytes": 976900,
-        "url": "https://inews.gtimg.com/om_bt/Ozh5PojZ4lxJSaBP3VFk0AJc-z6JXKanjsJtUfz3oyrIQAA/1000",
-        "w": 1000,
-        "h": 1776,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-3.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-4.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-5.png",
-        "bytes": 717833,
-        "url": "https://inews.gtimg.com/om_bt/OZRVYtbmbX5VsAPm10kEi5yARZLg2IhxJF6M1KzRV-ALQAA/641",
-        "w": 960,
-        "h": 530,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-6.png",
-        "bytes": 781848,
-        "url": "https://inews.gtimg.com/om_bt/OqHPhKCIasLG6aNhODqv7bzZltHXzeThSBWBAnifGH-NgAA/641",
-        "w": 919,
-        "h": 478,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-7.jpeg",
-        "bytes": 41648,
-        "url": "https://inews.gtimg.com/om_ls/OSC6xMKvtRESHRYiLdhwLyvRBgsaMeq2Yg6CezzYqEMvkAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261129A0CXFO00"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-8.jpeg",
-        "bytes": 221387,
-        "url": "https://k.sinaimg.cn/n/sinakd20261129s/18/w750h868/20261129/d8d1-f66af13e24abd18d18689b3ac629721c.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
-        "w": 700,
-        "h": 810,
-        "alt": "",
-        "from": "img",
-        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-9.jpeg",
-        "bytes": 269561,
-        "url": "https://k.sinaimg.cn/n/sinakd20261129s/415/w750h465/20261129/727c-75094f6cd2720ecc76a58772b1b02971.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
-        "w": 700,
-        "h": 434,
-        "alt": "",
-        "from": "img",
-        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
-      },
-      {
-        "file": "assets/source/e2-71d6c2/raw-10.jpeg",
-        "bytes": 58894,
-        "url": "http://n.sinaimg.cn/sinakd20261129s/415/w750h465/20261129/727c-75094f6cd2720ecc76a58772b1b02971.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://k.sina.com.cn/article_5328858693_13d9fee4502002mda0.html?subch=onews"
-      }
-    ],
-    "webcard-skimmer": [
-      {
-        "file": "assets/source/webcard-skimmer/raw-1.png",
-        "bytes": 356954,
-        "url": "https://www.infohawk.com/_app/immutable/assets/hero.Bde-_Sb9.png",
-        "w": 1792,
-        "h": 710,
-        "alt": "Illustration: a Black Friday checkout order summary with a Place order button, and a dotted line from the button to a re",
-        "from": "img",
-        "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
-      },
-      {
-        "file": "assets/source/webcard-skimmer/raw-2.png",
-        "bytes": 166832,
-        "url": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
-      }
-    ],
-    "gmail": [
-      {
-        "file": "assets/source/gmail/raw-1.png",
-        "bytes": 223920,
-        "url": "https://emailfa.st/og.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-      }
-    ],
-    "fengji-ai-essay": [
-      {
-        "file": "assets/source/fengji-ai-essay/raw-1.png",
-        "bytes": 316363,
-        "url": "https://inews.gtimg.com/news_bt/Oh_qda099TVeAOK3S06PlUOedkYkgLkZG_VY2vkoUO9ZQAA/641",
-        "w": 960,
-        "h": 853,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
-      },
-      {
-        "file": "assets/source/fengji-ai-essay/raw-2.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
-      },
-      {
-        "file": "assets/source/fengji-ai-essay/raw-3.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
-      },
-      {
-        "file": "assets/source/fengji-ai-essay/raw-4.png",
-        "bytes": 57340,
-        "url": "https://inews.gtimg.com/news_bt/Oro3wihZLHxsUR82CHJaIhHFc1JYu28gM8wPEXoiA6ZDEAA/641",
-        "w": 949,
-        "h": 492,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A08VZE00"
-      }
-    ],
-    "e6-4fe5a6": [
-      {
-        "file": "assets/source/e6-4fe5a6/raw-1.png",
-        "bytes": 733579,
-        "url": "https://inews.gtimg.com/om_bt/OGxInni7arAV-QZPoCH-pJzLdN3nu6vAvuKAS9ERs98xsAA/641",
-        "w": 960,
-        "h": 1659,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-2.png",
-        "bytes": 525633,
-        "url": "https://inews.gtimg.com/om_bt/O5d5i55yxmDpnvD7L6cuP9nuK_JiDGevhXkcPorgRsIasAA/1000",
-        "w": 1000,
-        "h": 604,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-3.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-4.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-5.png",
-        "bytes": 542240,
-        "url": "https://inews.gtimg.com/om_bt/OES1ZDfVA1CKPLk6wfQYkzq2ZOz2vNdyUMfaPcnKHhEdEAA/641",
-        "w": 960,
-        "h": 540,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-6.png",
-        "bytes": 812772,
-        "url": "https://inews.gtimg.com/om_bt/OsaXAE9zyhM7fYeXmx-wTEFEM6xT_piFCyoNfA-Nef3u8AA/641",
-        "w": 886,
+        "file": "assets/source/31-25-26/raw-2.jpeg",
+        "bytes": 97326,
+        "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/3565246230312825537.jpg",
+        "w": 779,
         "h": 582,
-        "alt": "图片",
+        "alt": "“上海31度”冲上热搜！官方回应",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
-      },
-      {
-        "file": "assets/source/e6-4fe5a6/raw-7.jpeg",
-        "bytes": 77277,
-        "url": "https://inews.gtimg.com/om_bt/OLPQ3ksnucuwXeDANO9x2BTL4GwG3Olb2v_uDEawIGdrMAA/641",
-        "w": 960,
-        "h": 484,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261129A05QJX00"
+        "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm"
       }
     ],
-    "gguf-malware": [
+    "newsletter-substack-beehiiv": [
       {
-        "file": "assets/source/gguf-malware/raw-1.webp",
-        "bytes": 160020,
-        "url": "https://malspark.com/_next/static/media/imhex-mir2k-embedded-tor.0vm9x2vyf7_zy.webp",
-        "w": 881,
-        "h": 751,
-        "alt": "Hex view of the ollie binary at offset 0x000E88A0, where miner strings end and the embedded Tor executable's MZ header b",
+        "file": "assets/source/newsletter-substack-beehiiv/raw-1.jpeg",
+        "bytes": 63044,
+        "url": "https://images.wsj.net/im-96838030?width=700&size=1.501&pixel_ratio=3",
+        "w": 700,
+        "h": 466,
+        "alt": "Hamish McKenzie speaks and gestures at a table during the NY Times Dealbook Summit.",
         "from": "img",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "page": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
       },
       {
-        "file": "assets/source/gguf-malware/raw-2.webp",
-        "bytes": 165418,
-        "url": "https://malspark.com/_next/static/media/imhex-gguf-polyglot.0zgq03w03cwl7.webp",
-        "w": 881,
-        "h": 751,
-        "alt": "Hex view of a synthetic GGUF and ZIP polyglot test file, with tensor data ending at 0x59F and a ZIP archive holding audi",
-        "from": "img",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      },
-      {
-        "file": "assets/source/gguf-malware/raw-3.webp",
-        "bytes": 161924,
-        "url": "https://malspark.com/_next/static/media/imhex-gguf-deadblock.1xhn84e1yxph-.webp",
-        "w": 881,
-        "h": 751,
-        "alt": "Hex view of a synthetic GGUF test file with two Q8_0 blocks at 0x160 and 0x182 whose scales are +0.0 and -0.0, carrying ",
-        "from": "img",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      },
-      {
-        "file": "assets/source/gguf-malware/raw-4.webp",
-        "bytes": 376242,
-        "url": "https://malspark.com/_next/static/media/hf-timdedid-template.1eeblfb0bc1gq.webp",
-        "w": 881,
-        "h": 583,
-        "alt": "Hugging Face GGUF metadata viewer for timdedid/qwen3.8-cyber-uncensored with three marked parts: the What is trigger, th",
-        "from": "img",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      },
-      {
-        "file": "assets/source/gguf-malware/raw-5.webp",
-        "bytes": 104844,
-        "url": "https://malspark.com/_next/static/media/vscode-mir2k-deflate.1xk-8vl87e6mn.webp",
-        "w": 881,
-        "h": 467,
-        "alt": "Inkling chat template with the French system message, the read of the last 4.2 MB of the GGUF file, in-memory Deflate de",
-        "from": "img",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      },
-      {
-        "file": "assets/source/gguf-malware/raw-6.png",
-        "bytes": 57255,
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+        "file": "assets/source/newsletter-substack-beehiiv/raw-2.jpeg",
+        "bytes": 25073,
+        "url": "https://images.wsj.net/im-96838030/social",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      }
-    ],
-    "kindle-2026": [
+        "page": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
+      },
       {
-        "file": "assets/source/kindle-2026/raw-1.jpeg",
-        "bytes": 122496,
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
+        "file": "assets/source/newsletter-substack-beehiiv/raw-3.png",
+        "bytes": 2593038,
+        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1e13d4cb-ccdc-492d-8981-6b45f1fb2e0e/emailbanner.png?t=1766168560",
+        "w": 1920,
+        "h": 1008,
+        "alt": "The State of Newsletters 2026",
+        "from": "img",
+        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
+      },
+      {
+        "file": "assets/source/newsletter-substack-beehiiv/raw-4.png",
+        "bytes": 29148,
+        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/f6796652-407c-42c6-81c5-24007f541c8b/1200x630.png?t=1790098688",
+        "w": 1200,
+        "h": 630,
+        "alt": "beehiiv for Enterprise 2026: How Businesses Build Owned Audiences",
+        "from": "img",
+        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
+      },
+      {
+        "file": "assets/source/newsletter-substack-beehiiv/raw-5.png",
+        "bytes": 25692,
+        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/5d99680d-90e6-4a43-9576-301caf69abf3/Frame_1000005391.png?t=1781869258",
+        "w": 1200,
+        "h": 630,
+        "alt": "The State of Paid Newsletters 2026",
+        "from": "img",
+        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
+      },
+      {
+        "file": "assets/source/newsletter-substack-beehiiv/raw-6.png",
+        "bytes": 123097,
+        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/bbac624c-0dee-4f10-acb2-3697a10be773/image__6_.png?t=1794411659",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
-      }
-    ],
-    "elnino-2026": [
+        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
+      },
       {
-        "file": "assets/source/elnino-2026/raw-1.png",
-        "bytes": 180974,
-        "url": "https://hotflashnews.com/og-image.png",
+        "file": "assets/source/newsletter-substack-beehiiv/raw-7.jpeg",
+        "bytes": 56238,
+        "url": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg",
+        "w": 1024,
+        "h": 682,
+        "alt": "A mailbox overflows with mail.",
+        "from": "img",
+        "page": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+      },
+      {
+        "file": "assets/source/newsletter-substack-beehiiv/raw-8.jpeg",
+        "bytes": 96067,
+        "url": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.hotflashnews.com/trends"
+        "page": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
       }
     ],
-    "anthropic-claude-denial": [
+    "e7-36b9d9": [
       {
-        "file": "assets/source/anthropic-claude-denial/raw-1.jpeg",
+        "file": "assets/source/e7-36b9d9/raw-1.jpeg",
+        "bytes": 101646,
+        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b00b7a2000de3981e9f99b42afb01150000008d00004eec?m=1ccd249a9dcfa774de692abede6fc9ce&ck=1ccd249a9dcfa774de692abede6fc9ce&sha256=47cfa117b634ba54374e0e8f036efdf3f570e362625d693c22119f70f922d2b1",
+        "w": 1280,
+        "h": 720,
+        "alt": "Thumbplayer Poster Plugin Image",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
+      },
+      {
+        "file": "assets/source/e7-36b9d9/raw-2.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
+      },
+      {
+        "file": "assets/source/e7-36b9d9/raw-3.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
+      }
+    ],
+    "e8-0023d6": [
+      {
+        "file": "assets/source/e8-0023d6/raw-1.webp",
+        "bytes": 38396,
+        "url": "https://media.nbcchicago.com/2026/11/web-clerk-circuit-court-cook-county-11-29.png?resize=1200%2C675&quality=85&strip=all",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/"
+      },
+      {
+        "file": "assets/source/e8-0023d6/raw-2.webp",
+        "bytes": 51548,
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+      },
+      {
+        "file": "assets/source/e8-0023d6/raw-3.jpeg",
+        "bytes": 410918,
+        "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+        "w": 0,
+        "h": 0,
+        "alt": "Sponsor Logo",
+        "from": "img",
+        "page": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+      }
+    ],
+    "stripe-agent-shopping-black-friday": [],
+    "490-google": [
+      {
+        "file": "assets/source/490-google/raw-1.webp",
+        "bytes": 57428,
+        "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/intro-1796046446.webp",
+        "w": 780,
+        "h": 438,
+        "alt": "Google's sign is shown in a New York office location",
+        "from": "img",
+        "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
+      },
+      {
+        "file": "assets/source/490-google/raw-2.jpeg",
+        "bytes": 421283,
+        "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/l-intro-1796046446.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
+      }
+    ],
+    "anthropic-claude-sabotage-denial": [
+      {
+        "file": "assets/source/anthropic-claude-sabotage-denial/raw-1.jpeg",
         "bytes": 72931,
         "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
         "w": 0,
@@ -403,7 +312,7 @@
         "page": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
       },
       {
-        "file": "assets/source/anthropic-claude-denial/raw-2.png",
+        "file": "assets/source/anthropic-claude-sabotage-denial/raw-2.png",
         "bytes": 834784,
         "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
         "w": 0,
@@ -413,16 +322,78 @@
         "page": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
       }
     ],
-    "22-1808-ai": [
+    "dior-270-factcheck": [
       {
-        "file": "assets/source/22-1808-ai/raw-1.png",
-        "bytes": 2081476,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+        "file": "assets/source/dior-270-factcheck/raw-1.webp",
+        "bytes": 132842,
+        "url": "https://a.zdmimg.com/202611/30/6b0d2f7d14c9d1000.png_e1080.jpg",
+        "w": 1080,
+        "h": 1440,
+        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
+        "from": "img",
+        "page": "https://post.m.smzdm.com/p/arzle93z"
+      },
+      {
+        "file": "assets/source/dior-270-factcheck/raw-2.webp",
+        "bytes": 155736,
+        "url": "https://a.zdmimg.com/202611/30/6b0d2f7da58161000.png_e1080.jpg",
+        "w": 1080,
+        "h": 1440,
+        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
+        "from": "img",
+        "page": "https://post.m.smzdm.com/p/arzle93z"
+      },
+      {
+        "file": "assets/source/dior-270-factcheck/raw-3.webp",
+        "bytes": 65900,
+        "url": "https://a.zdmimg.com/202611/30/6b0d2f7da27681000.png_e1080.jpg",
+        "w": 1080,
+        "h": 1080,
+        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
+        "from": "img",
+        "page": "https://post.m.smzdm.com/p/arzle93z"
+      },
+      {
+        "file": "assets/source/dior-270-factcheck/raw-4.webp",
+        "bytes": 150468,
+        "url": "https://a.zdmimg.com/202611/30/6b0d2f7d1dab31000.png_e1080.jpg",
+        "w": 1080,
+        "h": 1080,
+        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
+        "from": "img",
+        "page": "https://post.m.smzdm.com/p/arzle93z"
+      },
+      {
+        "file": "assets/source/dior-270-factcheck/raw-5.webp",
+        "bytes": 86864,
+        "url": "https://a.zdmimg.com/202611/30/6b0d2f7c2667a6359.png_e1080.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+        "page": "https://post.m.smzdm.com/p/arzle93z"
+      }
+    ],
+    "nagel-ai-consciousness-ridiculous": [
+      {
+        "file": "assets/source/nagel-ai-consciousness-ridiculous/raw-1.webp",
+        "bytes": 39006,
+        "url": "https://media.wired.com/photos/6afcfb207b0def85d03dac43/191:100/w_1280,c_limit/Thomas-Nagel-QandA-Business.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/"
+      },
+      {
+        "file": "assets/source/nagel-ai-consciousness-ridiculous/raw-2.png",
+        "bytes": 1678997,
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness-1200x670.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
       }
     ]
   }

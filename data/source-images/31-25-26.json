@@ -1,0 +1,37 @@
+{
+  "slug": "31-25-26",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/31-25-26/raw-1.jpeg",
+      "bytes": 147089,
+      "w": 778,
+      "h": 677,
+      "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/4579361712331208412.jpg",
+      "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm",
+      "alt": "“上海31度”冲上热搜！官方回应",
+      "md5": "012ca7076d2057085eb824ea153e2eaa",
+      "status": "drop",
+      "reason": "像素不足 778x677",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/31-25-26/raw-2.jpeg",
+      "bytes": 97326,
+      "w": 779,
+      "h": 582,
+      "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/3565246230312825537.jpg",
+      "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm",
+      "alt": "“上海31度”冲上热搜！官方回应",
+      "md5": "a5c0a5d048b100943e1cd822eb4dc8c8",
+      "status": "drop",
+      "reason": "像素不足 779x582",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

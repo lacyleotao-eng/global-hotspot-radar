@@ -1,0 +1,54 @@
+{
+  "slug": "e7-36b9d9",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e7-36b9d9/raw-1.jpeg",
+      "bytes": 101646,
+      "w": 1280,
+      "h": 720,
+      "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b00b7a2000de3981e9f99b42afb01150000008d00004eec?m=1ccd249a9dcfa774de692abede6fc9ce&ck=1ccd249a9dcfa774de692abede6fc9ce&sha256=47cfa117b634ba54374e0e8f036efdf3f570e362625d693c22119f70f922d2b1",
+      "page": "https://news.qq.com/rain/a/20261130A0F25I00",
+      "alt": "Thumbplayer Poster Plugin Image",
+      "md5": "1ccd249a9dcfa774de692abede6fc9ce",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1 中控云推广图，#2/#3 趣玩游戏广告",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e7-36b9d9/raw-2.png",
+      "bytes": 209236,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+      "page": "https://news.qq.com/rain/a/20261130A0F25I00",
+      "alt": "趣玩游戏",
+      "md5": "16b9cd0f51a20bb15529d523713408a9",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1 中控云推广图，#2/#3 趣玩游戏广告",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e7-36b9d9/raw-3.png",
+      "bytes": 180546,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+      "page": "https://news.qq.com/rain/a/20261130A0F25I00",
+      "alt": "趣玩游戏",
+      "md5": "ba4d692490d8dece3cc12a70bd8cb543",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1 中控云推广图，#2/#3 趣玩游戏广告",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-01T04:54:22+08:00"
+}

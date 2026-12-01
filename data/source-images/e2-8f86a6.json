@@ -1,0 +1,24 @@
+{
+  "slug": "e2-8f86a6",
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01T04:53:31+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e2-8f86a6/raw-1.jpeg",
+      "bytes": 119582,
+      "w": 1200,
+      "h": 676,
+      "url": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/a641fc5264b34e76aee9e3a773e97224~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1796676495&x-signature=nKxBjePa03Z6MHGk56ZXUXxYwE4%3D",
+      "page": "https://www.toutiao.com/article/7713602912848593435/",
+      "alt": "",
+      "md5": "c8c2a0e0a3863a7d39909f0e312c83cc",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：唯一候选为「每日新闻 从这里开始」栏目片头模板",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-01T04:54:22+08:00"
+}
