@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-02-深圳-深圳-海洋主题亲子酒店",
+ "videoId": "Crt-ZJZvUxs",
+ "place": "深圳南山 · 华侨城洲际大酒店（InterContinental Shenzhen）",
+ "address": "深圳市南山区华侨城深南大道 9009 号",
+ "checkedAt": "2026-12-02T07:42:00+08:00",
+ "checkedBy": "补给轮 07:30 自动化：IHG 官网酒店页+ 视频描述（确认「深圳洲际華僑城酒店／奇趣烏托邦親子套房」即本条对象）",
+ "tickets": [],
+ "heightRules": [],
+ "ageRules": [],
+ "hours": [],
+ "booking": "客房须通过 IHG 官网/官方客服预订；亲子俱乐部活动、泳池与沙滩开放时段以入住当日酒店公告为准（官网未列时段）。",
+ "transport": {
+  "metro": "地铁 1 号线「华侨城」站（第三方地图口径距 C 口约 135 米；官网未列步行距离）",
+  "note": "酒店紧邻锦绣中华、欢乐谷、益田假日广场，步行可达（官网「周边景点步行即达」表述）",
+  "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+ },
+ "facilities": [
+  {"name": "加勒比海式花园 + 人造沙滩", "detail": "10000 平方米花园，内有人造沙滩；官网明示「白沙细滩与澄澈户外泳池相映成趣」", "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"},
+  {"name": "户外泳池", "detail": "2000 平方米户外泳池，池畔有帆船造型装置与棕榈树", "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"},
+  {"name": "奇趣乌托邦亲子餐厅 & 儿童俱乐部", "detail": "官网列名设施，含手作活动、烹饪课程、互动戏剧；直线电话 0755-33993388 转 8581", "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"},
+  {"name": "其他", "detail": "健身中心、室内恒温泳池、水疗（泰式）、3 家餐厅、行政俱乐部（7 楼）", "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"}
+ ],
+ "misc": {
+  "phone": "0755-33993388（亲子俱乐部 8581 / 行政俱乐部 8155 / 宴会 8337）",
+  "star": "五星级（IHG 洲际品牌）",
+  "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+ },
+ "unknown": [
+  "客房房价与亲子套餐价：官网为实时报价，未取到固定门市价；平台套餐价属预售价，不能当门市价写",
+  "洲趣水乐园 / 户外泳池 / 室内恒温泳池的每日开放时段（官网只写有泳池，未列时段）",
+  "奇趣乌托邦亲子俱乐部的单次票价、是否对非住客开放、儿童年龄分段与身高限制",
+  "儿童早餐收费标准、加床/婴儿床政策与年龄门槛",
+  "停车收费标准（住客是否免费）",
+  "人造沙滩与海盗船泳池是否冬季关闭（12 月是否可下水）"
+ ],
+ "sources": [
+  "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail",
+  "官方公众号：深圳华侨城洲际大酒店（菜单「客房预订 / 亲子套餐」）"
+ ],
+ "conflicts": [
+  {
+   "field": "水乐园与泳池开放时间",
+   "values": [
+    "第三方攻略（2026，shenzhencat）称洲趣水乐园 09:00–19:00、户外泳池 06:00–19:00、室内恒温泳池 24 小时",
+    "IHG 官网未列任何时段"
+   ],
+   "note": "第三方数字不采信，正文一律写「以入住当日酒店公告为准」。"
+  },
+  {
+   "field": "房价",
+   "values": [
+    "平台（美团口径）均价约 1456 元/晚",
+    "平台（同程口径）最低约 2133 元/晚",
+    "第三方攻略（Klook 转述）亲子套餐 HK$1,386 起"
+   ],
+   "note": "三个都是渠道价、口径不同（含早/含票/含玩乐），一律不进正文当门市价；正文只写「房价随日期浮动，以官网实时价为准」。"
+  }
+ ],
+ "riskNote": "本条是酒店，不存在门票与身高线，官方可核的只有设施、地址、电话、星级；房价与时段全部落在 unknown。若 09:00 轮次判定「无官方价可写」，按 §7 产能红线用 gd_claim.py --release 退回，改取队列下一条（日月贝 已有完整事实档）。"
+}
