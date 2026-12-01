@@ -365,30 +365,46 @@ def t_scroller(srcs, cap="", w=72):
 </section>'''
 
 
-def t_big(x):
-    """金句块：米色底 + 居中 + 大号宋体，像杂志的 pull quote。
+def _head_clean(line):
+    """大标题不带标点：行内逗号顿号换成空格（留一口气），句末标点直接去掉。
 
-    字号按最长一行自适应，否则 20 多字的句子会断成「的票。」这种孤字行。
-    spec 里可以用 \n 主动断句，断点自己定，出来的两行更整齐。
+    参考的是地方号那种「上下两条线夹住标题」的横幅，标题一行一个意思，
+    读的时候靠换行断句，不靠逗号句号。
     """
-    lines = [l for l in x.split("\n") if l.strip()]
-    longest = max((len(l) for l in lines), default=0)
+    line = re.sub(r"[，、；：]", " ", line.strip())
+    line = re.sub(r"[。！？!?.,]", "", line)
+    return re.sub(r"\s+", " ", line).strip()
+
+
+def t_big(x):
+    """金句横幅：上下两条细线夹住标题，居中、无标点、按行断句。
+
+    字号按最长一行（不计空格）自适应，避免断出「的票」这种孤字行。
+    spec 里用 \n 指定断点；没写的话就整句一行，超长才由渲染器降字号。
+    """
+    lines = [c for c in (_head_clean(l) for l in x.split("\n")) if c]
+    longest = max((len(l.replace(" ", "")) for l in lines), default=0)
     if longest <= 9:
-        fs, ls = 27, 2
+        fs, ls = 28, 2
     elif longest <= 11:
-        fs, ls = 25, 1.5
-    elif longest <= 13:
-        fs, ls = 22, 1
+        fs, ls = 26, 1.5
+    elif longest <= 12:
+        fs, ls = 23, 1
     else:
         fs, ls = 20, 0.5
     text = "<br>".join(f'<span leaf="">{t_inline(l)}</span>' for l in lines)
-    return (f'<section style="margin:38px 0 34px;padding:32px 18px 30px;background:#F7EFDF;'
+    rule = f"height:2px;background:{TRIP_RULE};"
+    return (f'<section style="margin:38px 0 34px;padding:30px 18px 30px;background:#FAF3E3;'
             f'border-radius:2px;text-align:center;">'
-            f'<span style="display:block;width:30px;height:2px;background:{TRIP_ACCENT};'
-            f'margin:0 auto 18px;"><span leaf=""><br></span></span>'
+            f'<span style="display:block;{rule}margin:0 0 22px;"><span leaf=""><br></span></span>'
             f'<p style="margin:0;font-size:{fs}px;line-height:1.62;font-weight:700;'
             f'color:#1F463C;letter-spacing:{ls}px;{SERIF}'
-            f'text-shadow:0 1px 0 rgba(255,255,255,0.85);">{text}</p></section>')
+            f'text-shadow:0 1px 0 rgba(255,255,255,0.85);">{text}</p>'
+            f'<span style="display:block;{rule}margin:22px 0 0;"><span leaf=""><br></span></span>'
+            f'<span style="display:block;width:0;height:0;border-left:5px solid transparent;'
+            f'border-right:5px solid transparent;border-top:7px solid {TRIP_RULE};'
+            f'margin:0 auto;"><span leaf=""><br></span></span>'
+            f'</section>')
 
 
 def _lead_html(lead):
@@ -708,6 +724,7 @@ def build_guide(spec):
 # 海报版（poster）：大面积色块 + 超大居中标题 + 满宽大图
 # 参考地方文旅那种「一张图一个色块」的排法，但不写宣传腔。
 # ============================================================
+TRIP_RULE = "#4C7A66"
 POSTER_PAPER = "#FDF4E3"
 POSTER_SUN = "#E4703C"
 POSTER_SEA = "#0E4D5C"
