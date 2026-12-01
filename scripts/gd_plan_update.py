@@ -21,6 +21,7 @@ DONE = {
     "sLWh8NBWidg": "2026-11-30-gd-gz-chimelong-2d",
     "uC_uTbXwRkA": "2026-11-30-gd-sz-hotspring",
     "SYc6QeeAvXk": "2026-11-30-gd-foshan-octplus",
+    "DR4A1DL7sZY": "2026-12-01-珠海-横琴-长隆海洋王国-飞船乐园",
 }
 
 # 待拆队列：按「读者最想要 × 官方信息最全」排序。

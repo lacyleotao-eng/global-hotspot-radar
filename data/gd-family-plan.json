@@ -11,30 +11,11 @@
  },
  "counts": {
   "total": 33,
-  "待拆": 19,
+  "待拆": 18,
   "观察": 10,
-  "已拆": 4
+  "已拆": 5
  },
  "items": [
-  {
-   "id": "DR4A1DL7sZY",
-   "url": "https://www.youtube.com/watch?v=DR4A1DL7sZY",
-   "title": "【全球最大水族館豪華遊】1小時直達夢幻水底餐廳與鯨鯊共餐、百萬煙火大秀！珠海長隆雙樂園全攻略",
-   "channel": "十分鐘去旅行 Travel with me in 10 minutes",
-   "duration": 1033,
-   "views": 151726,
-   "region": "珠海",
-   "place": "横琴 · 长隆海洋王国 + 飞船乐园",
-   "form": "单点深度",
-   "angle": "两大乐园一天怎么取舍：鲸鲨馆、三大过山车、5D 影院",
-   "subs": "ok",
-   "photoRisk": 3,
-   "status": "待拆",
-   "note": "官网成人 450；海底餐厅人均 300+",
-   "score": 5,
-   "queue": 1,
-   "queueWhy": "官方票价齐（395/280，1.0 米免票），双乐园取舍是高频搜索"
-  },
   {
    "id": "4sTqFBw1Mek",
    "url": "https://www.youtube.com/watch?v=4sTqFBw1Mek",
@@ -449,6 +430,25 @@
    "note": "无字幕轨",
    "score": 7,
    "watchWhy": "佛山高铁一日，与祖庙条重复"
+  },
+  {
+   "id": "DR4A1DL7sZY",
+   "url": "https://www.youtube.com/watch?v=DR4A1DL7sZY",
+   "title": "【全球最大水族館豪華遊】1小時直達夢幻水底餐廳與鯨鯊共餐、百萬煙火大秀！珠海長隆雙樂園全攻略",
+   "channel": "十分鐘去旅行 Travel with me in 10 minutes",
+   "duration": 1033,
+   "views": 151726,
+   "region": "珠海",
+   "place": "横琴 · 长隆海洋王国 + 飞船乐园",
+   "form": "单点深度",
+   "angle": "两大乐园一天怎么取舍：鲸鲨馆、三大过山车、5D 影院",
+   "subs": "ok",
+   "photoRisk": 3,
+   "status": "已拆",
+   "note": "官网成人 450；海底餐厅人均 300+",
+   "score": 5,
+   "queueWhy": "官方票价齐（395/280，1.0 米免票），双乐园取舍是高频搜索",
+   "slug": "2026-12-01-珠海-横琴-长隆海洋王国-飞船乐园"
   },
   {
    "id": "srfvNCW0Ymg",
