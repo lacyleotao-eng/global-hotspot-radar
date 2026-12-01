@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T10:24:20",
+ "types": [
+  "food",
+  "diy",
+  "home",
+  "create",
+  "tech"
+ ],
+ "candidates": [
+  {
+   "videoId": "wa_S0ZDt_ZU",
+   "url": "https://www.youtube.com/watch?v=wa_S0ZDt_ZU",
+   "title": "How a New Hawai'i Restaurant is Celebrating Island Flavors | On The Line | Bon Appétit",
+   "channel": "Bon Appétit",
+   "duration": 919,
+   "views": 624863,
+   "publishedAt": "",
+   "categoryKey": "food",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "wUtY-gm-9ZI",
+   "url": "https://www.youtube.com/watch?v=wUtY-gm-9ZI",
+   "title": "Where You Should Eat in Lisbon According to a Pro Chef | Where the Chefs Eat | Condé Nast Traveler",
+   "channel": "Condé Nast Traveler",
+   "duration": 964,
+   "views": 572186,
+   "publishedAt": "",
+   "categoryKey": "food",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "ucvDVRyHfVA",
+   "url": "https://www.youtube.com/watch?v=ucvDVRyHfVA",
+   "title": "A Pro Chef's Favorite Places to Eat in Paris | Where the Chefs Eat | Condé Nast Traveler",
+   "channel": "Condé Nast Traveler",
+   "duration": 652,
+   "views": 165572,
+   "publishedAt": "",
+   "categoryKey": "food",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "GrcjDq3PCJ4",
+   "url": "https://www.youtube.com/watch?v=GrcjDq3PCJ4",
+   "title": "How to fix a crack in a wall or ceiling - DIY",
+   "channel": "Billshowto",
+   "duration": 781,
+   "views": 9282569,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "pey697D-rs4",
+   "url": "https://www.youtube.com/watch?v=pey697D-rs4",
+   "title": "THE Best DIY Bodywork and Bumper Repair Guide! Easy, Cheap, Save ££$$",
+   "channel": "CVR POV",
+   "duration": 2211,
+   "views": 1619878,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "6c-hwZ08kZk",
+   "url": "https://www.youtube.com/watch?v=6c-hwZ08kZk",
+   "title": "Intelligent Plastic Repairing Technique That Will Make You Level 100 Master",
+   "channel": "Gaus DIY",
+   "duration": 698,
+   "views": 12051342,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "rhWf3-qNakg",
+   "url": "https://www.youtube.com/watch?v=rhWf3-qNakg",
+   "title": "How Much Our Renovation Has Cost £££",
+   "channel": "Emma Hill",
+   "duration": 926,
+   "views": 72732,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "cCe5CFAxxSM",
+   "url": "https://www.youtube.com/watch?v=cCe5CFAxxSM",
+   "title": "I Renovated a House, Here's What it Cost (Full Breakdown UK)",
+   "channel": "Joe Hiscott",
+   "duration": 542,
+   "views": 45052,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "HiF9xsMRpps",
+   "url": "https://www.youtube.com/watch?v=HiF9xsMRpps",
+   "title": "How much does it cost to renovate in 2025?",
+   "channel": "Chris Keel Carpentry ",
+   "duration": 1135,
+   "views": 31958,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "puLX9Vvxty8",
+   "url": "https://www.youtube.com/watch?v=puLX9Vvxty8",
+   "title": "【詹姆斯】 如何正确曝光？六个你不知道的曝光基础《 风光摄影师 • 第十集》",
+   "channel": "James Photography",
+   "duration": 832,
+   "views": 17358,
+   "publishedAt": "",
+   "categoryKey": "create",
+   "score": 4,
+   "hasSubs": true
+  },
+  {
+   "videoId": "ffkyM_5mXeo",
+   "url": "https://www.youtube.com/watch?v=ffkyM_5mXeo",
+   "title": "iPhone 攝影終極攻略 - 參數 設定 調色 小技巧 適用所有機型",
+   "channel": "藍諾Eleanor Jiang",
+   "duration": 552,
+   "views": 323248,
+   "publishedAt": "",
+   "categoryKey": "create",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "PD0vL7tdl_w",
+   "url": "https://www.youtube.com/watch?v=PD0vL7tdl_w",
+   "title": "【詹姆斯】 职业摄影师如何正确曝光？看懂直方图，十分钟就能掌握的拍摄技巧，搞懂左曝光还是右曝光？《摄影小白教室 • 第二十一集》",
+   "channel": "James Photography",
+   "duration": 705,
+   "views": 99074,
+   "publishedAt": "",
+   "categoryKey": "create",
+   "score": 2,
+   "hasSubs": true
+  }
+ ]
+}

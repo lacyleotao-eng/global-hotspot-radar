@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>照着攻壳机动队48套服装拆解动画制作流程</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e6e3dc; --paper:#fbfaf6; --card:#fff;
+    --accent:#8a5a2b; --accent-soft:#f4ece1; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(24,20,12,.04),0 8px 24px rgba(24,20,12,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(138,90,43,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f4f8f6;border-color:#d9e7e0}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f6f4ee;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  .ts{font-size:12px;color:var(--ink-3);background:#f1efe9;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#f1efe9}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="tag">影视 / 纪录片解读</span>
+    <span>动画制作流程 · 科学猿</span><span>·</span><span>13 节 + 9 张关键帧</span>
+  </div>
+  <h1>照着攻壳机动队48套服装拆解动画制作流程</h1>
+  <p class="lede">一支 21 分钟的幕后纪录片，把《攻壳机动队》新动画从角色设定、色彩、分镜、背景、枪械到合成的流程摊开给你看。本文只写字幕里出现过的数字与做法，帮你把「名作为什么费工」落成可核对的清单。</p>
+  <div class="meta">
+    <span>素材：YouTube 视频 <b>《『攻殻機動隊 THE GHOST IN THE SHELL』制作現場にDIVEせよ！》</b>（频道「Prime Video JP」）</span>
+    <span>时长 <b>21:10</b></span><span>播放 <b>约 205 万</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-color-design-screens.jpg" alt="动画公司的绘图软件界面，窗口里是角色服装与场景设定图" loading="lazy">
+    <figcaption><b>先看对象：颜色与服装设定在软件里同时铺开，这一步决定了后面所有动画师画出来的东西是否一致。</b><span class="ts">视频截帧 00:06:38</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论</h2>
+<div class="grid">
+  <div class="kpi"><div class="n">48 套</div><div class="l">草薙素子的画内服装数<span class="ts">00:04:58</span></div></div>
+  <div class="kpi"><div class="n">约 2 周</div><div class="l">第五集一张背景含修改的工时<span class="ts">00:10:45</span></div></div>
+  <div class="kpi"><div class="n">约 1 个月</div><div class="l">光学迷彩效果的反复测试与调整<span class="ts">00:15:13</span></div></div>
+  <div class="kpi"><div class="n">300–400 人</div><div class="l">每一集参与的创作者数量<span class="ts">00:18:13</span></div></div>
+</div>
+<p>这是一份「制作规格」拆解，不是剧情介绍。片子反复强调一件事：原作越细，动画化时越不能省步骤。</p>
+<p><b>适合你：</b>要做角色设定、背景设定或分镜的动画从业者；想看懂幕后纪录片里那些数字的人。</p>
+<p><b>不适合你：</b>想找剧中武器型号或剧情走向的人——视频里没有给武器型号，也不讲剧情。</p>
+
+<h2><span class="num">1</span>怎么开始</h2>
+<p>先把原作的时间范围与改编对象定清楚。原作从 1989 年开始连载<span class="ts">00:00:16</span>，这次新动画距首作 37 年<span class="ts">00:01:25</span>；纪录片说原作连载是 1989 到 1991 年<span class="ts">00:05:22</span>。</p>
+<p>再把「要重现什么」写成可执行清单。角色设计师的做法是：即使有原作，也要重新设计造型、表情和服装细节<span class="ts">00:03:32</span>。</p>
+<ol>
+  <li>读原作，标出只有一两格出现的服装<span class="ts">00:04:42</span>。</li>
+  <li>把每个角度都画出来，包括仰角、俯视和背面<span class="ts">00:03:52</span>。</li>
+  <li>给动画师一份统一设定表，避免多人画法不一致<span class="ts">00:03:16</span>。</li>
+</ol>
+<p>动画开播前的预告片累计 558 万次观看<span class="ts">00:01:43</span>；制作方是《胆大党》的制作公司科学猿<span class="ts">00:01:59</span>。</p>
+
+<h2><span class="num">2</span>关键决策点</h2>
+<p>五个自己就能对照的决策：省一步，后面的返工就会变多。</p>
+<table>
+<thead><tr><th>决策</th><th>视频里的做法</th><th>数字 / 时间点</th></tr></thead>
+<tbody>
+<tr><td>服装画多少</td><td>原作只出现两格的也画出来，全部重新设计</td><td>共 48 款<span class="ts">00:04:58</span></td></tr>
+<tr><td>设定表画到什么程度</td><td>不只画正面，360 度都要想象</td><td>眼镜背面也要补<span class="ts">00:04:13</span></td></tr>
+<tr><td>背景每天画几张</td><td>从常见的四张降到一到两张</td><td>1–2 张/天<span class="ts">00:11:11</span></td></tr>
+<tr><td>枪械要不要统一</td><td>交给专人做设定图，并有监修人员</td><td>工作室首次画枪<span class="ts">00:13:39</span></td></tr>
+<tr><td>特效要不要重做</td><td>几秒钟的镜头也会改到自己满意</td><td>火焰发光加强<span class="ts">00:15:58</span></td></tr>
+</tbody>
+</table>
+
+<h2><span class="num">3</span>做角色设定：先补原作没画的角度</h2>
+<p>角色设定表是给所有动画师看的「设计图」。片子说，参与的人多，细节画得不一样时就没法指出「这里不对」<span class="ts">00:03:16</span>。</p>
+<figure>
+  <img src="img/02-color-lighting-scene.jpg" alt="绿色灯光下的动画场景，人物轮廓与机械背景层叠呈现" loading="lazy">
+  <figcaption><b>角色与场景的打光由色彩设计统一控制，特殊打光场景比一般校园剧多。</b><span class="ts">视频截帧 00:07:04</span></figcaption>
+</figure>
+<p>草薙素子的眼镜背面在原作里没画出来，但分镜阶段不知道会从哪个角度拍，所以动画里必须补<span class="ts">00:04:13</span>。</p>
+<p>服装数量因此膨胀。纪录片说动画影集中她的设定服装多达 48 款<span class="ts">00:04:58</span>，远多于科学猿其他作品<span class="ts">00:05:10</span>。</p>
+<p>时代感也得重新查。设计师说自己当时还在念幼儿园或小学一年级，没人可请教「泡沫经济时期是什么感觉」，就用「泡沫经济、垫肩」这类词去搜<span class="ts">00:05:50</span>。</p>
+
+<h2><span class="num">4</span>定色彩：蓝色头发不是单纯蓝</h2>
+<p>色彩设计桥本贤说，这部作品特殊打光的场景很多，所以场景数量算多<span class="ts">00:06:38</span>。</p>
+<p>整体色调承担叙事：日常的柔和氛围与战斗的紧张感，都靠颜色表现<span class="ts">00:06:56</span>。</p>
+<figure>
+  <img src="img/05-neon-street-scene.jpg" alt="红色霓虹街道中的动画人物，画面为作品镜头" loading="lazy">
+  <figcaption><b>片中用来说明色彩与场景氛围的动画镜头，已裁掉浮层字幕与角标。</b><span class="ts">视频截帧 00:12:25</span></figcaption>
+</figure>
+<p>素子的蓝发是标志色，但定色时不用纯蓝，要带一点偏白，才能既有生化人的感觉又色彩丰富<span class="ts">00:07:15</span>。这部分花的时间最多<span class="ts">00:07:23</span>。</p>
+
+<h2><span class="num">5</span>画分镜：导演亲自补背景草图</h2>
+<p>首次担任导演的 Mokochan 说，自己非常喜欢这部作品，接手时有很大压力<span class="ts">00:08:01</span>。</p>
+<figure>
+  <img src="img/03-storyboard-sheets.jpg" alt="绘图软件中展开的分镜草图，多格画面描出人物的动作与走位" loading="lazy">
+  <figcaption><b>分镜表在片中被称作动画制作最重要的设计图，全靠手绘注入生命。</b><span class="ts">视频截帧 00:08:16</span></figcaption>
+</figure>
+<p>这版分镜画得比通常更细、更多，片中称「并不寻常」<span class="ts">00:08:24</span>。</p>
+<p>背景设定也没法全做：只出现两三个镜头的场所，就由导演自己画背景草图<span class="ts">00:08:51</span>。</p>
+<p>第五集分镜导演甘先生只有六年动画师经验；为了尽量重现原作绘画，他一个镜头的光背景草图就花了一天<span class="ts">00:09:31</span>。</p>
+
+<h2><span class="num">6</span>做背景：一张两周，一天一到两张</h2>
+<p>背景草图交给美术监督精修。第五集用的一张背景，算上修改约花两周<span class="ts">00:10:45</span>。</p>
+<p>美术监督说，其他作品通常一天画四张背景；这部作品做不到，目标是「一天一到两张」<span class="ts">00:11:11</span>，片中直接对照为花两倍时间<span class="ts">00:11:20</span>。</p>
+<p>导演还要求别做成单纯的机械风景，要加入像植物一样有生命感的元素<span class="ts">00:11:35</span>；整体希望有 1990 年代动画的手绘复古感<span class="ts">00:11:52</span>。</p>
+<p>片子借美术监督的话点出方向：这部作品里，连都市本身都像是一个角色<span class="ts">00:12:02</span>。</p>
+
+<h2><span class="num">7</span>做枪械设定：先统一，再求真实</h2>
+<p>战斗场面里武器与枪械种类很多，设计制作的古山小姐说自己对枪械「毫无头绪」<span class="ts">00:12:32</span>。</p>
+<figure>
+  <img src="img/04-cyber-arm-detail.jpg" alt="动画中机械手臂与枪械的近景设定画面" loading="lazy">
+  <figcaption><b>枪械细节要讲究，片中展示了尺寸、长度与原作的小差异如何被逐项处理。</b><span class="ts">视频截帧 00:10:45</span></figcaption>
+</figure>
+<p>细节、大小和长度与原作有些不同，各处都有小差异；如果让每个人「照漫画做」后各自交稿，后续修改会很辛苦<span class="ts">00:12:50</span>。</p>
+<p>做法是把枪械设定交给专人，并请对方一起制作设定图<span class="ts">00:13:06</span>。科学猿说画枪械大概是第一次，因为有监修人员，才能严谨完成<span class="ts">00:13:47</span>。</p>
+<figure>
+  <img src="img/06-gun-design-sheet.jpg" alt="枪械设定图，标有型号注记与多个角度的结构线稿" loading="lazy">
+  <figcaption><b>统一的枪械设定图：多人作画时，尺寸与配件有同一份依据。</b><span class="ts">视频截帧 00:13:21</span></figcaption>
+</figure>
+<p>为了特写更有说服力，团队还会在枪上标记志<span class="ts">00:13:21</span>，并讨论子弹该是几公分、多大看起来才不奇怪<span class="ts">00:13:28</span>。</p>
+
+<h2><span class="num">8</span>合成：光学迷彩花一个月</h2>
+<p>角色、背景美术等素材会一起送到摄影部做合成，背景与角色分成很多层叠在一起<span class="ts">00:14:05</span>。</p>
+<figure>
+  <img src="img/07-compositing-screen.jpg" alt="合成软件界面，画面中是多层叠加的彩色角色与场景素材" loading="lazy">
+  <figcaption><b>合成部把多层角色与背景素材叠起来，光学迷彩效果也在这里完成。</b><span class="ts">视频截帧 00:14:35</span></figcaption>
+</figure>
+<p>光学迷彩几乎全由伊藤小姐制作。她说这让自己非常苦恼，花了大概一个月<span class="ts">00:14:51</span>。</p>
+<p>它是最早出现的特效之一，几乎是《攻壳机动队》的象征；从一开始就反复测试做法，算上苦恼和调整的时间约一个月<span class="ts">00:15:13</span>。</p>
+
+<h2><span class="num">9</span>重做与实物素材：几秒钟的镜头也改</h2>
+<p>摄影监督说，总导演和单集导演没要求重做，但只要自己想要更好效果，就会重做<span class="ts">00:15:34</span>。</p>
+<p>例子是第一集的战斗戏：重做前后相比，她加了火焰喷出的发光感<span class="ts">00:15:58</span>。在动画里这只是几秒钟的一个镜头<span class="ts">00:16:09</span>。</p>
+<figure>
+  <img src="img/08-flame-effect.jpg" alt="红色战斗画面中一道光焰穿过烟雾状爆炸效果" loading="lazy">
+  <figcaption><b>火焰发光被加强的战斗镜头，片中展示了修改前后的差别。</b><span class="ts">视频截帧 00:15:52</span></figcaption>
+</figure>
+<p>另一个取巧做法是实物素材：办公桌周围闪亮的东西，来自士郎正宗拍摄的实体素材电子化输入后再加工<span class="ts">00:16:36</span>。</p>
+<p>伊藤小姐猜那大概是塑料袋的边缘，于是也拍塑料袋再电子化输入，不完全依赖电子美术<span class="ts">00:17:01</span>。这段素材最后用在第一集攻壳车的电击上<span class="ts">00:17:45</span>。</p>
+<figure>
+  <img src="img/09-handdrawn-effect.jpg" alt="绘图软件画布上一道手绘的淡色特效线稿" loading="lazy">
+  <figcaption><b>把原作画法反映到动画里：画布上的手绘效果线，片中称由伊藤小姐制作。</b><span class="ts">视频截帧 00:17:15</span></figcaption>
+</figure>
+
+<h2><span class="num">10</span>避坑清单</h2>
+<table>
+<thead><tr><th>坑</th><th>怎么避</th></tr></thead>
+<tbody>
+<tr><td>只照原作画一个角度</td><td>补仰角、俯视、背面，连眼镜背面也要设计<span class="ts">00:04:13</span></td></tr>
+<tr><td>多人自由发挥服装与枪械</td><td>先出统一设定表，枪械再交给专人加监修<span class="ts">00:13:06</span></td></tr>
+<tr><td>按常规背景产量排期</td><td>这部作品的目标是每天一到两张，别按四张估<span class="ts">00:11:11</span></td></tr>
+<tr><td>只做机械风景</td><td>加入像植物一样有生命感的元素<span class="ts">00:11:35</span></td></tr>
+<tr><td>几秒镜头就不改了</td><td>片中的做法是几秒镜头也重做到满意<span class="ts">00:16:09</span></td></tr>
+<tr><td>全部依赖纯数字素材</td><td>试试拍实物再电子化输入，片中用的是塑料袋边缘<span class="ts">00:17:01</span></td></tr>
+</tbody>
+</table>
+
+<h2><span class="num">11</span>有争议的说法</h2>
+<div class="box warn">
+<p><b>「一个背景花两周」能不能当行业标准？</b>视频里是第五集那张背景含修改的实绩<span class="ts">00:10:45</span>；同片又说美术监督在其他作品的目标是每天四张<span class="ts">00:11:00</span>。可查的是同一部片子里给出的两个数字，本文不下「行业平均工时」的结论。</p>
+<p><b>「光靠一、两百人办不到」是谁的判断？</b>这是首次执导的导演在片中的自述<span class="ts">00:20:28</span>，不是制作人数统计；同时片中给出的单集参与人数是 300–400 人<span class="ts">00:18:13</span>。两者并列记录，本文不替他推断门槛。</p>
+</div>
+
+<h2><span class="num">12</span>一页速查</h2>
+<ul>
+  <li>原作 1989 年开始连载，这次新动画距首作 37 年<span class="ts">00:00:16</span><span class="ts">00:01:25</span>。</li>
+  <li>预告片累计 558 万次观看；制作方是科学猿<span class="ts">00:01:43</span><span class="ts">00:01:59</span>。</li>
+  <li>角色设定表必须有 360 度，草薙素子服装共 48 款<span class="ts">00:04:13</span><span class="ts">00:04:58</span>。</li>
+  <li>素子的蓝发要偏白，色彩设计在这部分花时最多<span class="ts">00:07:15</span><span class="ts">00:07:23</span>。</li>
+  <li>背景：一张约两周，每天一到两张，是常规的两倍时间<span class="ts">00:10:45</span><span class="ts">00:11:20</span>。</li>
+  <li>枪械设定交给专人，有监修；工作室称首次画枪<span class="ts">00:13:06</span><span class="ts">00:13:39</span>。</li>
+  <li>光学迷彩约一个月；第一集火焰发光被加强<span class="ts">00:15:13</span><span class="ts">00:15:58</span>。</li>
+  <li>塑料袋边缘拍成实物素材，用在第一集攻壳车电击<span class="ts">00:17:01</span><span class="ts">00:17:45</span>。</li>
+  <li>每集参与的创作者约 300–400 人<span class="ts">00:18:13</span>。</li>
+</ul>
+
+<footer>
+<p><b>事实来源</b></p>
+<ul class="src">
+<li>YouTube 视频《『攻殻機動隊 THE GHOST IN THE SHELL』制作現場にDIVEせよ！｜プライムビデオ》，频道「Prime Video JP - プライムビデオ」，时长 21:10，页面标称播放约 205 万。</li>
+<li>事实底稿：本目录 transcript.txt / transcript.json（网页转写面板中文字幕，146 段）。</li>
+</ul>
+<p><b>未采信</b></p>
+<ul class="src">
+<li>「2902 热光学迷彩」只在片中出现，视频没有解释型号含义，本文不据此写设定。</li>
+<li>「足以在历史留名」「世界期盼的作品」等宣传性表述，以及「不想做落入俗套的作品」的主观评价，均不作为事实依据。</li>
+<li>视频没有给出武器具体型号、单集总制作费、完整工期；这些项一律写「视频里没说」。</li>
+</ul>
+<p><b>配图说明</b></p>
+<p>9 张图均为原片截帧，取自角色设定、分镜、背景、枪械设定、合成界面与动画镜头；已裁去画面上的浮层标题、字幕条和频道角标。片中人物为动画作品镜头，不是受访者出镜。原片的烧制字幕与角标不在配图范围内。</p>
+</footer>
+
+</div>
+</body>
+</html>
