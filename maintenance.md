@@ -1069,3 +1069,60 @@ python3 scripts/gzh_build.py data/gzh-spec/<slug>-poster.json data/yt-digest/<sl
 
 抽帧脚本的参数文件是 `/tmp/yt-frames-job-round1.json`，多任务并发时会被覆盖，
 下次重抽要么换文件名、要么先确认没有别的出稿任务在跑。
+
+---
+
+## 游记版 v3：图放大可横滑 + 金句块（2026-12-01 下午，用户指定）
+
+用户两句话：三图文条带「建议放大，也可以左右滑动」；大字句「最好也放大、居中、
+加个底色，变得更艺术字体」。
+
+### 一、多图 → 横滑图集
+
+原来 `row`（双图）和 `strip`（封面三图）都是 `<table>` 等分并排，三图时每张只剩
+108px，手机里要眯眼。现在统一换成横滑：
+
+```html
+<section style="overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;">
+  <section style="white-space:nowrap;font-size:0;padding:0 22px;">
+    <img style="display:inline-block;width:72%;margin-right:9px;border-radius:8px;">
+    ...
+  </section>
+</section>
+```
+
+- 每张占版心 **72%**（封面条带）/ **80%**（章节内双图），右侧固定露出下一张一角，
+  本身就是「可以滑」的视觉提示，图注末尾再补一句 `左右滑动 →`。
+- 390 视口实测：封面 240px、章节 232px，原来是 108px / 165px。
+- **不用 flex + scroll-snap**：微信编辑器会把 `scroll-snap-type`、`gap` 之类剥掉，
+  剥完 flex 容器就塌了。`white-space:nowrap` + `inline-block` 是十年没变的老方案，
+  粘到公众号里 100% 保留滚动能力。
+- 也不用负 margin 做出血：微信对负 margin 的处理跟浏览器不一致，之前满宽图栽过一次。
+
+### 二、金句块（`big`）
+
+原来是「一条绿色短横 + 左对齐 20px 一句话」。现在是：
+
+| 项 | 值 |
+| --- | --- |
+| 底 | 米色 `#F7EFDF` 色块，`padding:32px 18px` |
+| 对齐 | 全居中，短横线也居中（`margin:0 auto 18px`） |
+| 字号 | 27 / 25 / 22 / 20px 四档，按最长一行自适应 |
+| 字距 | 2 / 1.5 / 1 / 0.5px，跟着字号走 |
+| 颜色 | 深墨绿 `#1F463C`，加 `text-shadow:0 1px 0 rgba(255,255,255,.85)` 提亮边缘 |
+
+**为什么要自适应字号**：13 个字的「八十块，买一张往上走的票。」用 26px 在 390 视口
+只能放 10 字，断成「八十块，买一张往上走 / 的票。」，最后一行两个孤字，很难看。
+两个解法一起上——字号按最长行降档，同时 spec 里允许 `\n` 手工断句：
+
+```json
+{"t": "big", "x": "八十块，\n买一张往上走的票。"}
+```
+
+三句都按语义断了行：短句 2 行、长句 3 行，每行 9–11 字，视觉上是海报块不是段落。
+
+### 回退
+
+`article-gzh-trip2.html` 现在是 v3（绝对地址版），`article-gzh.html` 同步。
+要退回「并排小图 + 左对齐金句」，把 `t_scroller()` 的调用换回 `<table>` 那段，
+或 `git revert e127e02`。
