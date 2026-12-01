@@ -537,3 +537,88 @@ python3 scripts/gd_claim.py --slot 2      # 取队首，打印 id/url/slug
 python3 scripts/gd_claim.py --done <id> --slug <目录名>
 python3 scripts/gd_claim.py --release <id>   # 写不出来退回队列
 ```
+
+### 9. 公众号版定稿 v4（2026-12-01 用户拍板，此后一律按这版生成）
+
+用户在四版里选定这一版：「游记骨架 + 横滑大图 + 双线金句横幅」。五篇存量已全部改成
+这版，新稿直接照做，不要再另起样式。
+
+#### 9.1 spec 骨架
+
+```json
+{
+  "style": "trip",
+  "slug": "<目录名>",
+  "cover": {"hero": "img/xx.jpg", "alt": "", "kicker": "两天一夜 · 珠海",
+            "title1": "八十块的缆车", "title2": "加滑车就够了", "lead": "一句留给封面"},
+  "coverPrompt": {"subject": "", "detail": ["", ""], "mood": "", "palette": ""},
+  "strip": {"srcs": ["img/a-sq.jpg", "img/b-sq.jpg", "img/c-sq.jpg"], "cap": "一句图注"},
+  "route": ["起点", "第一站", "第二站", "收尾"],
+  "lead": {"x": "开头一段现场话，从下车那一刻写起"},
+  "chapters": [
+    {"day": "第一天", "dayNote": "可选，色块下面的小字",
+     "time": "12:30", "place": "地点 · 具体位置", "sub": "一句现场话",
+     "items": [{"t": "p", "x": ""}, {"t": "big", "x": "第一行\n第二行"}]}
+  ],
+  "sign": ["核对说明", "暂未确认"]
+}
+```
+
+#### 9.2 内容规矩
+
+| 项 | 规矩 |
+| --- | --- |
+| 章节头 | `day + time + place + sub`。**不写 01/02，不写英文小标**，不写「先看结论」 |
+| 每节第一句 | 必须是画面（「三分钟，玻璃外面整条海湾翻过来」），祈使句和数字往后放 |
+| 目录 | 用一行 `route` 箭头，不做方块目录 |
+| 表格 | 票价 / 身高线 / 班次这类**降级成 `note` 便签**（左标签、右价格、下方灰备注）；只有「坑 / 怎么避」和必须并列对照的留 `table`，两列用 `col: [42, 58]`，三列要试过不挤再用 |
+| 金句 | 用 `big`，**一行 9 到 11 字**，自己在 `x` 里用 `\n` 断行。渲染器会自动去标点，不要手写逗号句号 |
+| 收尾 | `steps` 时间清单（时间 / 做什么 / 花多少）+ 两条 `card` 口诀 |
+| 事实 | 票价、身高线、开放时间必须来自官方页或官方公众号，查不到写「以现场公告为准」，绝不估算 |
+
+#### 9.3 金句字号（不要手调，渲染器按行自动分档）
+
+可用宽度实测 298px（390 视口 − 版心 44 − 块内 padding 36 − 滚动条 12）：
+
+| 最长一行 | 字号 / 字距 |
+| --- | --- |
+| ≤ 9 字 | 28px / 2px |
+| ≤ 10 字 | 26px / 1.5px |
+| ≤ 11 字 | 24px / 1.5px |
+| ≤ 12 字 | 22px / 1px |
+| ≤ 14 字 | 20px / 0.5px |
+
+超过就会断出「的票。」这种孤字行，必须靠 `\n` 主动断句解决，不要靠缩字号硬塞。
+
+#### 9.4 图
+
+- **每篇 ≥ 10 张**，其中封面下 `strip` 三张、章节内 `row` 两组双图，其余单图。
+- 多图一律横滑（`t_scroller`，72% / 80% 宽），**不要用 flex + scroll-snap**（微信会剥样式），
+  也不要用负 margin 做出血。
+- 方图用 `scripts/make_sq.py` 生成 `-sq`：`python3 scripts/make_sq.py data/yt-digest/<slug> img/a.jpg img/b.jpg img/c.jpg`。
+- **从视频抽的帧必须裁两道**：底部烧制字幕条（一般 30 到 50px）、右上频道水印（右边缘 200 到 300px）。
+  裁完拼一张角图核对，确认干净再入库。
+- 弃用：博主出镜 / 正脸 / 自拍 / 第一人称手持 / 画面里有手或手指 / 路人儿童正脸 / 带播放器 UI。
+- 存量老图（早期 1100×450 那批）同样要裁掉字幕条，别直接复用。
+
+#### 9.5 出稿命令
+
+```bash
+# 1) 方图（横滑用）
+python3 scripts/make_sq.py data/yt-digest/<slug> img/a.jpg img/b.jpg img/c.jpg
+
+# 2) 本地看效果（--local 用相对路径，避免还没推上去的图 404）
+python3 scripts/gzh_build.py data/gzh-spec/<slug>-trip.json data/yt-digest/<slug>/article-gzh.html --local
+python3 scripts/gzh_preview.py data/yt-digest/<slug>/article-gzh.html
+
+# 3) 对外成品（绝对地址，微信按 src 抓图，相对路径会碎图）
+python3 scripts/gzh_build.py data/gzh-spec/<slug>-trip.json data/yt-digest/<slug>/article-gzh.html
+```
+
+出稿后必须自检：标签配对、`<img` 数等于 `abs=`（绝对地址数）、视频词 0、金句每行不断字。
+
+#### 9.6 回退
+
+classic 版 spec（`zhuhai-2d.json` / `sz-hotspring.json` / `gd-foshan-octplus.json` /
+`2026-11-30-gd-gz-chimelong-2d.json` / `2026-12-01-珠海-…json`）全部原样保留，
+要退哪篇就用对应旧 spec 重跑同一条命令，`article-gzh.html` 立刻回到编号 + 表格那版。
