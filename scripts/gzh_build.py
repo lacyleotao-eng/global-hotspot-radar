@@ -438,11 +438,13 @@ def chapter_body(ch):
             rows = []
             for r in it["rows"]:
                 label, val = r[0], r[1]
-                extra = (f'<span style="color:#B3AA98;font-size:11px;"> {r[2]}</span>') if len(r) > 2 else ""
+                extra = (f'<br><span style="font-size:10.5px;color:#A99F8D;letter-spacing:0.2px;">'
+                         f'<span leaf="">{r[2]}</span></span>') if len(r) > 2 else ""
                 rows.append(
                     f'    <section style="display:flex;align-items:baseline;justify-content:space-between;'
-                    f'gap:14px;padding:7px 0;border-bottom:1px solid rgba(232,226,214,0.75);">'
-                    f'<span style="font-size:13px;color:{TRIP_MUTED};flex-shrink:0;"><span leaf="">{t_inline(label)}</span></span>'
+                    f'gap:14px;padding:8px 0;border-bottom:1px solid rgba(232,226,214,0.75);">'
+                    f'<span style="font-size:13px;color:{TRIP_MUTED};flex-shrink:0;line-height:1.6;">'
+                    f'<span leaf="">{t_inline(label)}</span></span>'
                     f'<span style="font-size:13.5px;color:{TRIP_INK};text-align:right;line-height:1.6;">'
                     f'<span leaf="">{t_inline(val)}</span>{extra}</span></section>')
             body.append(f'''<section style="background:{TRIP_NOTE};border-radius:12px;padding:16px 18px 8px;margin:0 0 24px;">
@@ -509,6 +511,24 @@ def chapter_body(ch):
                     f'<span style="flex-shrink:0;font-size:11.5px;color:#B3AA98;padding-top:3px;">'
                     f'<span leaf="">{s.get("cost","")}</span></span></section>')
             body.append('<section style="margin:0 0 24px;">\n' + "\n".join(rows) + "\n</section>")
+        elif t == "row":
+            srcs = it["srcs"]
+            n = len(srcs)
+            cells = "".join(
+                f'<td style="width:{100.0 / n:.2f}%;padding:0 {3 if i < n - 1 else 0}px 0 0;'
+                f'vertical-align:top;"><img src="{img_src(src)}" '
+                f'style="width:100%;display:block;border-radius:5px;" alt=""></td>'
+                for i, src in enumerate(srcs))
+            cap = it.get("cap", "")
+            caphtml = (f'<p style="margin:10px 0 0;font-size:11.5px;color:{TRIP_MUTED};line-height:1.7;'
+                       f'letter-spacing:0.3px;text-align:center;">'
+                       f'<span leaf="">— {t_inline(cap)}</span></p>') if cap else ""
+            body.append(f'''<section style="margin:0 0 26px;">
+  <table style="width:100%;border-collapse:collapse;table-layout:fixed;"><tbody><tr>
+    {cells}
+  </tr></tbody></table>
+  {caphtml}
+</section>''')
         elif t == "img":
             cap = it.get("cap", "")
             caphtml = (f'<p style="margin:9px 0 0;font-size:11.5px;color:{TRIP_MUTED};line-height:1.7;'
@@ -592,6 +612,22 @@ def t_footer(sign):
 def build_trip(spec):
     c = spec["cover"]
     parts = [TRIP_WRAP, t_cover(c)]
+    if spec.get("strip"):
+        st = spec["strip"]
+        n = len(st["srcs"])
+        cells = "".join(
+            f'<td style="width:{100.0 / n:.2f}%;padding:0 {3 if i < n - 1 else 0}px 0 0;'
+            f'vertical-align:top;"><img src="{img_src(src)}" '
+            f'style="width:100%;display:block;" alt=""></td>'
+            for i, src in enumerate(st["srcs"]))
+        cap = st.get("cap", "")
+        caphtml = (f'<p style="margin:10px 0 0;font-size:11px;color:{TRIP_MUTED};line-height:1.7;'
+                   f'letter-spacing:0.4px;text-align:center;">'
+                   f'<span leaf="">— {t_inline(cap)}</span></p>') if cap else ""
+        parts.append(f'''<section style="margin:6px 22px 0;">
+  <table style="width:100%;border-collapse:collapse;table-layout:fixed;"><tbody><tr>{cells}</tr></tbody></table>
+  {caphtml}
+</section>''')
     if spec.get("lead"):
         parts.append('<section style="margin:22px 22px 0;">' + t_para(spec["lead"]["x"]) + '</section>')
     parts.append(t_route(c.get("route") or spec.get("route") or []))
