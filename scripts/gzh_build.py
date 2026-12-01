@@ -339,13 +339,56 @@ def t_para(x, mb=20):
             f'<span leaf="">{t_inline(x)}</span></p>')
 
 
+def t_scroller(srcs, cap="", w=72):
+    """横滑图集：每张占版心 72%，比并排大三倍左右，右边露一角提示可以滑。
+
+    微信里横滑只能靠 overflow-x + white-space:nowrap，不能用 flex 的
+    scroll-snap（会被编辑器剥掉），所以这里用最老实的 inline-block 排法。
+    """
+    cells = "".join(
+        f'<img src="{img_src(src)}" style="display:inline-block;vertical-align:top;'
+        f'width:{w}%;max-width:none;margin-right:9px;border-radius:8px;" alt="">'
+        for src in srcs)
+    bits = []
+    if cap:
+        bits.append(t_inline(cap))
+    if len(srcs) > 1:
+        bits.append('<span style="color:#C6BCA8;letter-spacing:0;">左右滑动 →</span>')
+    caphtml = (f'<p style="margin:12px 22px 0;font-size:11.5px;color:{TRIP_MUTED};'
+               f'line-height:1.75;letter-spacing:0.3px;">'
+               f'<span leaf="">— {"　".join(bits)}</span></p>') if bits else ""
+    return f'''<section style="margin:0 0 28px;">
+  <section style="overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:6px;">
+    <section style="white-space:nowrap;font-size:0;padding-left:22px;padding-right:22px;">{cells}</section>
+  </section>
+  {caphtml}
+</section>'''
+
+
 def t_big(x):
-    """呼吸句：整段只有一句话，用宋体放大，给眼睛一块空地。"""
-    return (f'<section style="margin:34px 0 30px;">'
-            f'<span style="display:block;width:26px;height:2px;background:{TRIP_ACCENT};'
-            f'margin-bottom:13px;"><span leaf=""><br></span></span>'
-            f'<p style="margin:0;font-size:20px;line-height:1.68;font-weight:700;'
-            f'color:{TRIP_INK};{SERIF}"><span leaf="">{t_inline(x)}</span></p></section>')
+    """金句块：米色底 + 居中 + 大号宋体，像杂志的 pull quote。
+
+    字号按最长一行自适应，否则 20 多字的句子会断成「的票。」这种孤字行。
+    spec 里可以用 \n 主动断句，断点自己定，出来的两行更整齐。
+    """
+    lines = [l for l in x.split("\n") if l.strip()]
+    longest = max((len(l) for l in lines), default=0)
+    if longest <= 9:
+        fs, ls = 27, 2
+    elif longest <= 11:
+        fs, ls = 25, 1.5
+    elif longest <= 13:
+        fs, ls = 22, 1
+    else:
+        fs, ls = 20, 0.5
+    text = "<br>".join(f'<span leaf="">{t_inline(l)}</span>' for l in lines)
+    return (f'<section style="margin:38px 0 34px;padding:32px 18px 30px;background:#F7EFDF;'
+            f'border-radius:2px;text-align:center;">'
+            f'<span style="display:block;width:30px;height:2px;background:{TRIP_ACCENT};'
+            f'margin:0 auto 18px;"><span leaf=""><br></span></span>'
+            f'<p style="margin:0;font-size:{fs}px;line-height:1.62;font-weight:700;'
+            f'color:#1F463C;letter-spacing:{ls}px;{SERIF}'
+            f'text-shadow:0 1px 0 rgba(255,255,255,0.85);">{text}</p></section>')
 
 
 def _lead_html(lead):
@@ -512,23 +555,8 @@ def chapter_body(ch):
                     f'<span leaf="">{s.get("cost","")}</span></span></section>')
             body.append('<section style="margin:0 0 24px;">\n' + "\n".join(rows) + "\n</section>")
         elif t == "row":
-            srcs = it["srcs"]
-            n = len(srcs)
-            cells = "".join(
-                f'<td style="width:{100.0 / n:.2f}%;padding:0 {3 if i < n - 1 else 0}px 0 0;'
-                f'vertical-align:top;"><img src="{img_src(src)}" '
-                f'style="width:100%;display:block;border-radius:5px;" alt=""></td>'
-                for i, src in enumerate(srcs))
-            cap = it.get("cap", "")
-            caphtml = (f'<p style="margin:10px 0 0;font-size:11.5px;color:{TRIP_MUTED};line-height:1.7;'
-                       f'letter-spacing:0.3px;text-align:center;">'
-                       f'<span leaf="">— {t_inline(cap)}</span></p>') if cap else ""
-            body.append(f'''<section style="margin:0 0 26px;">
-  <table style="width:100%;border-collapse:collapse;table-layout:fixed;"><tbody><tr>
-    {cells}
-  </tr></tbody></table>
-  {caphtml}
-</section>''')
+            # 章节内两侧有版心，图再放一点，接近满宽
+            body.append(t_scroller(it["srcs"], it.get("cap", ""), 80))
         elif t == "img":
             cap = it.get("cap", "")
             caphtml = (f'<p style="margin:9px 0 0;font-size:11.5px;color:{TRIP_MUTED};line-height:1.7;'
@@ -614,20 +642,7 @@ def build_trip(spec):
     parts = [TRIP_WRAP, t_cover(c)]
     if spec.get("strip"):
         st = spec["strip"]
-        n = len(st["srcs"])
-        cells = "".join(
-            f'<td style="width:{100.0 / n:.2f}%;padding:0 {3 if i < n - 1 else 0}px 0 0;'
-            f'vertical-align:top;"><img src="{img_src(src)}" '
-            f'style="width:100%;display:block;" alt=""></td>'
-            for i, src in enumerate(st["srcs"]))
-        cap = st.get("cap", "")
-        caphtml = (f'<p style="margin:10px 0 0;font-size:11px;color:{TRIP_MUTED};line-height:1.7;'
-                   f'letter-spacing:0.4px;text-align:center;">'
-                   f'<span leaf="">— {t_inline(cap)}</span></p>') if cap else ""
-        parts.append(f'''<section style="margin:6px 22px 0;">
-  <table style="width:100%;border-collapse:collapse;table-layout:fixed;"><tbody><tr>{cells}</tr></tbody></table>
-  {caphtml}
-</section>''')
+        parts.append(t_scroller(st["srcs"], st.get("cap", "")))
     if spec.get("lead"):
         parts.append('<section style="margin:22px 22px 0;">' + t_para(spec["lead"]["x"]) + '</section>')
     parts.append(t_route(c.get("route") or spec.get("route") or []))
