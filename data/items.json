@@ -2,6 +2,832 @@
   "version": 2,
   "items": [
     {
+      "title": "亚马逊将于 2027 年 2 月关闭印度 Kindle 电子书商店，停止 Kindle Unlimited 与 UPI 支付",
+      "summary": "TechCrunch 12 月 1 日报道，亚马逊已通过邮件通知印度用户：自 2027 年 2 月 27 日起，印度用户购买 Kindle 电子书须改用美国站，并需支持国际交易的银行卡或 Amazon.com 礼品卡。亚马逊将停止支持印度本地 UPI 支付，同时在印度终止 Kindle Unlimited 订阅与 Prime Reading 权益；1 月 27 日停止新订阅并关闭自动续费，租借书籍到期后移出书架。已购电子书可继续保留， Kindle 设备与阅读 App 仍继续支持。公司发言人未说明原因，也拒绝评论是否会在其他市场推行类似调整。报道同时回顾亚马逊 2023 年关闭中国 Kindle 商店的先例。",
+      "type": "news",
+      "subtype": "商业/数字内容",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "publishedAt": "2026-12-01T13:04:43+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 TechCrunch 原文，并用站点 RSS 的发布时间交叉核对；亚马逊客户邮件与 FAQ 为媒体转述",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "关闭原因与是否扩展到其他市场，公司未回应；印度站价格影响为报道推断"
+      },
+      "citations": [
+        {
+          "title": "Amazon is shutting down its Kindle e-book store in India",
+          "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-01",
+          "relation": "一手"
+        },
+        {
+          "title": "Kindle 印度站 FAQ",
+          "url": "https://www.amazon.in/b?node=222891806031",
+          "publisher": "Amazon India",
+          "date": null,
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "从中国 Kindle 商店关停到印度站收缩，平台数字阅读的『买了不等于永远可读』再次成为现实问题；适合做数字资产所有权讨论，但不要把尚未宣布的市场写进去。",
+        "community": "不可见",
+        "sentiment": "负面",
+        "source": "TechCrunch 报道及亚马逊客户邮件转述"
+      },
+      "tags": [
+        "Kindle",
+        "亚马逊",
+        "数字阅读",
+        "印度",
+        "内容所有权"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "Kindle 印度站即将关闭：买来的电子书，究竟属于谁？",
+          "angle": "以印度站关闭为切口，讨论数字内容的可迁移性与平台依赖，回扣中国用户此前经历。",
+          "outline": [
+            "印度站关闭的具体日期与受影响服务",
+            "已购电子书、订阅内容与本地支付的处置差异",
+            "与中国 Kindle 商店关停的异同",
+            "读者可采取的备份与跨平台迁移办法"
+          ],
+          "audience": "电子书读者、数字内容消费者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "勿写成亚马逊全球退出 Kindle，也勿暗示中国用户账号会受影响",
+          "basis": "TechCrunch 原文：2027 年 2 月 27 日起改用美国站、停止 UPI 与 Kindle Unlimited，已购书籍保留"
+        }
+      ],
+      "id": "521a75107eb15a49"
+    },
+    {
+      "title": "Valve 取消 2027 年 2 月 Steam Next Fest，称投稿量激增需先改进审核流程",
+      "summary": "The Verge 12 月 1 日报道，Valve 宣布取消原定 2027 年 2 月举行的 Steam Next Fest，理由是游戏及相关内容投稿『大幅增加』，公司需要时间改进构建审核流程，并优先保证 2027 年 6 月那届顺利举行。Valve 承认审核延迟已让部分独立开发者错过原定发售窗口，通过 Steam Direct 新注册的合作伙伴入驻时间也『长于正常水平』，未来几周会说明改进措施。报道指出，Valve 并未直接点名 AI 生成游戏，但引用数据称 10 月 Steam 新发行游戏中近一半披露了 AI 生成内容；10 月那届 Next Fest 有超过 8000 个试玩版，接近 2026 年 6 月那届 4300 个的两倍。Valve 表示会增聘人员、开发工具，并改进个性化推荐与探索机制。",
+      "type": "news",
+      "subtype": "社会话题/游戏平台",
+      "region": "海外",
+      "platform": "The Verge",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "publishedAt": "2026-12-01T11:48:00+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "3（页面可见）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 The Verge 原文与发布时间；文中引用 Valve 官方公告链接及第三方数据",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "『近一半披露 AI 内容』为报道引用的社区统计，非 Valve 官方口径；官方公告未逐项复核"
+      },
+      "citations": [
+        {
+          "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+          "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "publisher": "The Verge",
+          "date": "2026-12-01",
+          "relation": "一手"
+        },
+        {
+          "title": "Steamworks 公告",
+          "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392",
+          "publisher": "Valve",
+          "date": null,
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "平台方不是禁 AI，而是先修审核与发现机制；这个区分很适合迁移到国内内容平台的讨论里。",
+        "community": "独立开发者对排期被打乱的不满为报道转述",
+        "sentiment": "争议",
+        "source": "The Verge 报道与 Valve 公告转述"
+      },
+      "tags": [
+        "Steam",
+        "Valve",
+        "AI生成内容",
+        "游戏平台",
+        "内容审核"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "Steam 取消一届新品节：当投稿多到审不过来，平台该怎么办",
+          "angle": "从审核能力而非道德评判切入，讨论 AI 内容泛滥下平台的发现机制。",
+          "outline": [
+            "Valve 取消 2027 年 2 月新品节的官方理由",
+            "审核延迟对独立开发者发售计划的影响",
+            "8000 与 4300 个试玩版的对比数据及口径",
+            "Valve 提出的增员、工具与推荐改进",
+            "对所有 UGC 平台的共同启示"
+          ],
+          "audience": "游戏玩家、内容平台从业者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "Valve 未把取消原因直接归咎于 AI，勿写成『因 AI 游戏而取消』",
+          "basis": "The Verge 原文：官方称投稿大幅增加需改进审核，AI 内容比例为报道引用数据"
+        }
+      ],
+      "id": "95abe77561a150b5"
+    },
+    {
+      "title": "Show HN：DraftMux 把智能体写好的 PR 描述、Slack 消息放进带预览的编辑器",
+      "summary": "开发者在 Hacker News 发布 Show HN 项目 DraftMux（v0.8.0）。项目主页称它是一款编辑器，用于与智能体一起打磨消息：从编码会话中用 /draftmux 命令分叉对话生成初稿，随后在 Markdown 编辑区旁看到 GitHub、Slack、富文本或纯文本的实时预览；选中文字可触发改写、缩短、收紧等动作，也可用自然语言让了解原会话上下文的智能体只修改选中部分；成品可一键复制或交回智能体提交。它还支持以文件为草稿打开。主页提供 Windows、macOS、Linux 安装包与安装脚本。HN Algolia 显示该帖 80 points、17 条评论（抓取时点）。",
+      "type": "resource",
+      "subtype": "开源工具/开发工具",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://draftmux.raine.dev/",
+      "publishedAt": "2026-12-01T11:29:50+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "80 points（HN 页面可见，抓取时点）",
+          "comments": "17（HN 页面可见，抓取时点）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取产品主页与下载入口，HN 时间与分数由 hnrss.org 和 Algolia 接口核对",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "项目自述的功能与版本未做第三方实测"
+      },
+      "citations": [
+        {
+          "title": "Draftmux: polish what your agent writes before it goes out",
+          "url": "https://draftmux.raine.dev/",
+          "publisher": "DraftMux",
+          "date": null,
+          "relation": "官方"
+        },
+        {
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "url": "https://news.ycombinator.com/item?id=50713581",
+          "publisher": "Hacker News",
+          "date": "2026-12-01",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "智能体输出的『最后一公里』正在出现专门工具：不重写内容，只做可审阅的局部编辑，方向清晰但仍是早期项目。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "项目主页与 HN Show HN 帖"
+      },
+      "tags": [
+        "DraftMux",
+        "AI工具",
+        "开发者工具",
+        "Show HN",
+        "智能体"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "8cace2b19e3b15a9"
+    },
+    {
+      "title": "印度政府领投 2700 万美元种子轮，押注本土大模型创业公司 Soket AI",
+      "summary": "TechCrunch 12 月 1 日报道，印度政府通过 IndiaAI Mission 主导了班加罗尔初创公司 Soket AI 的 2700 万美元种子轮，其中约 2100 万美元以算力与存储资源形式提供，600 万美元来自 Bajaj Finserv、Pennant Technologies 和 Finvolve。创始人称政府支持中约 1760 万美元为算力、180 万美元为存储、160 万美元为现金，60% 按下一轮估值折价 30% 转为股权，40% 为补助；公司获 Yotta 提供约 1536 块 H100 一年期使用权。Soket 已开源 263 亿参数模型 Eka-1（Apache 2.0，每 token 激活约 30 亿参数），并计划 2027 年一季度推出 1200 亿参数模型、下半年冲击万亿参数。公司称最终训练花费 200 万至 300 万美元，尚未签下付费客户。",
+      "type": "news",
+      "subtype": "财经商业/AI",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publishedAt": "2026-12-01T08:30:00+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 TechCrunch 原文与 RSS；融资构成、算力数量均来自创始人采访转述",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "在谈的 2 亿美元以上融资与万亿参数计划属公司目标，非既成事实"
+      },
+      "citations": [
+        {
+          "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-01",
+          "relation": "一手"
+        },
+        {
+          "title": "Eka-1 模型权重",
+          "url": "https://huggingface.co/soketlabs/EKA-1",
+          "publisher": "Hugging Face",
+          "date": null,
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "政府以算力代替现金做早期投资，是主权 AI 叙事里很值得拆解的一种工具；与国内算力券、智算中心补贴可对照，但需强调公司尚无付费客户。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "TechCrunch 对创始人 Abhishek Upperwal 的采访"
+      },
+      "tags": [
+        "印度",
+        "AI融资",
+        "主权AI",
+        "开源模型",
+        "算力补贴"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "拿 1536 块 H100 当投资：印度用算力押注本土大模型",
+          "angle": "拆解『政府出算力、创业公司出模型』的新融资形态，对照国内算力补贴实践。",
+          "outline": [
+            "2700 万美元轮次的现金/算力/存储构成",
+            "折价转股与补助的比例设计",
+            "263 亿参数模型 Eka-1 的本地化路线",
+            "尚未签下付费客户带来的不确定性",
+            "对国内 AI 创业融资的启发"
+          ],
+          "audience": "AI 创业者、产业观察者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "万亿参数与 2 亿美元融资只是计划，须写成目标而非已完成",
+          "basis": "TechCrunch 原文：约 2100 万美元政府支持以算力存储为主，1536 块 H100，Eka-1 已开源，尚无付费客户"
+        }
+      ],
+      "id": "b859adca93b39812"
+    },
+    {
+      "title": "固件更新致部分旧款 Eight Sleep 智能床垫『变砖』，公司称将免费维修或更换",
+      "summary": "TechCrunch 11 月 30 日报道，Eight Sleep 向媒体确认，其智能床垫套内置的固件更新导致部分早期 Pod 设备无法响应，且无法再靠远程更新修复。用户投诉最早可追溯到 10 月下旬，多个 Reddit 帖文记录设备发热、无法开机，X 上也有用户发帖反馈。公司声明称，部分早期 Hub 3 和 Hub 4 受固件问题影响，已主动推送变更减少进一步故障，并主动联系受影响用户，提供保修期外的免费维修或更换，其中包括尚未故障的设备。报道称更换到货时间因地区而异，可能需要数天。Eight Sleep 今年 3 月曾以 15 亿美元估值融资 5000 万美元。",
+      "type": "news",
+      "subtype": "科技/智能硬件",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "publishedAt": "2026-12-01T06:54:40+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 TechCrunch 原文并核对 RSS 时间；文中 Reddit、X 用户帖与官方声明均为媒体转述",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "受影响设备数量与故障率未披露；官方声明未直接提供原始链接"
+      },
+      "citations": [
+        {
+          "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+          "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-01",
+          "relation": "一手"
+        },
+        {
+          "title": "用户汇总的 2026 年 11 月 Pod 大规模故障帖",
+          "url": "https://www.reddit.com/r/EightSleep/comments/1y4x3sx/the_november_2026_eight_sleep_mass_bricking/",
+          "publisher": "Reddit r/EightSleep",
+          "date": null,
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "OTA 更新一旦把硬件变砖，云端依赖就从便利变成风险；这是打开智能硬件『离线可用』话题的好案例。",
+        "community": "用户不满集中在更换等待时间；社区评价为匿名归纳",
+        "sentiment": "负面",
+        "source": "TechCrunch 报道，含公司声明与用户帖转述"
+      },
+      "tags": [
+        "智能硬件",
+        "固件更新",
+        "Eight Sleep",
+        "IoT",
+        "消费者权益"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "一次固件更新让智能床垫无法开机：厂商回应免费换新",
+          "angle": "从真实故障讲云端依赖与智能硬件售后，给用户可执行的选购提醒。",
+          "outline": [
+            "故障表现与用户 complaints 时间线",
+            "公司承认固件原因并给出免费维修范围",
+            "无法远程修复意味着什么",
+            "选购联网家电时应问的三个问题"
+          ],
+          "audience": "智能家居用户、数码消费者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不要写成所有型号均受影响；故障规模未公开",
+          "basis": "TechCrunch 原文：早期 Hub 3/4 受固件影响，公司在保修期外也提供免费维修或更换"
+        }
+      ],
+      "id": "fd701a594cf6129a"
+    },
+    {
+      "title": "HN 热议：学者称『写论文已不再是能力信号』，AI 可隔天产出完整 PDF",
+      "summary": "Daniel Lemire 11 月 30 日在个人博客撰文称，他作为一本期刊编辑观察到每周收到的稿件数量显著变化（原文配图给出趋势，未在正文列具体数字）。他写到，过去高产教授一年大约产出 5 篇扎实论文，而现在他会让自己的智能体把困难工作写成带图表、表格和讨论的完整 PDF，『隔天写一篇甚至更多』很容易做到。他的结论是：写一篇看起来严肃的论文不再困难，因此不再构成高能力信号，博士论文同样如此；社会规范不会立刻调整，但研究流程已被扰乱。他主张学者回到解决真实问题。该文在 Hacker News 获得 306 points、55 条评论（抓取时点）。",
+      "type": "discussion",
+      "subtype": "观点/学术",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "publishedAt": "2026-11-30T21:27:13+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "306 points（HN 页面可见，抓取时点）",
+          "comments": "55（HN 页面可见，抓取时点）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取作者原文，HN 时间与分数由 hnrss.org 与 Algolia 接口核对",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "稿件增长为作者个人观察，原文图表未在文本中给出具体数值；观点属作者自述"
+      },
+      "citations": [
+        {
+          "title": "Writing a paper is no longer a signal",
+          "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+          "publisher": "Daniel Lemire's blog",
+          "date": "2026-11-30",
+          "relation": "一手"
+        },
+        {
+          "title": "HN 讨论页",
+          "url": "https://news.ycombinator.com/item?id=50706635",
+          "publisher": "Hacker News",
+          "date": "2026-11-30",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "期刊编辑视角的一手观察，比泛泛谈『AI 写论文』更有抓手；适合做学术评价标准的讨论，注意这只是个人判断。",
+        "community": "HN 评论围绕评价机制如何替代展开，属匿名归纳",
+        "sentiment": "争议",
+        "source": "作者博客原文与 HN 讨论"
+      },
+      "tags": [
+        "AI写作",
+        "学术出版",
+        "论文",
+        "能力信号",
+        "观点"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "期刊编辑：AI 隔天就能写出完整论文，写论文不再是能力信号",
+          "angle": "用编辑的一手观察引出学术评价该看什么，不夸大结论。",
+          "outline": [
+            "作者作为期刊编辑观察到的投稿变化",
+            "过去与现在论文生产方式的对比",
+            "为什么『写得像论文』不再稀缺",
+            "评价标准可能转向解决实际问题",
+            "这一判断的局限：个人观察而非行业统计"
+          ],
+          "audience": "高校师生、科研从业者、教育话题读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "明确标注为作者个人观点，勿写成学术界共识",
+          "basis": "Daniel Lemire 原文：智能体可生成带图表讨论的完整 PDF，论文不再构成高能力信号"
+        }
+      ],
+      "id": "680c581cc5bbf459"
+    },
+    {
+      "title": "SpaceXSI 将 Cursor 并入 Grok Build 品牌，停止使用 8 月以 600 亿美元收购的 Cursor 名称",
+      "summary": "The Decoder 11 月 30 日报道，SpaceXSI 宣布把 Cursor 与既有 AI 编码产品整合到 Grok Build 品牌下：Cursor 变成 Grok Build 桌面应用，原有 Grok Build 终端版作为搭配，运行在 Cursor 的 agent harness 与第三方模型上。团队称重新构建了 Agents Window，启动更快、内存占用更低，并新增多人项目、托管应用与本地/云端虚拟机的 computer use；终端应用支持 Anthropic 与 Google 模型、并行智能体工作流与动态记忆。在 Slack 或 GitHub 中使用 Cursor 的团队须从 12 月 7 日起切换到 Build。公司同时公布 2027 年计划：算力扩展到 10 GW 以上，并发射首颗 Starmind 卫星。文中 600 亿美元收购价为报道口径。",
+      "type": "news",
+      "subtype": "商业/AI产品",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "publishedAt": "2026-11-30T20:00:35+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 The Decoder 原文，文中链接指向 Grok 官方公告页面与下载页",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "600 亿美元收购金额与 10 GW 算力计划均为媒体转述；官方公告页未逐项复核"
+      },
+      "citations": [
+        {
+          "title": "SpaceXSI absorbs Cursor into Grok Build",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+          "publisher": "The Decoder",
+          "date": "2026-11-30",
+          "relation": "一手"
+        },
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "publisher": "Grok",
+          "date": null,
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "大收购之后直接撤掉被收购品牌，在开发者工具里很少见；对国内读者的看点是 AI 编码工具从单点产品变成大平台入口的趋势。",
+        "community": "不可见",
+        "sentiment": "争议",
+        "source": "The Decoder 报道并引用公司公告"
+      },
+      "tags": [
+        "Cursor",
+        "Grok Build",
+        "AI编程",
+        "品牌整合",
+        "SpaceXSI"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "Cursor 品牌被并入 Grok Build：AI 编程工具进入大厂整合期",
+          "angle": "用品牌替换与功能升级两条线，讲清 AI 编码工具正在被平台收编。",
+          "outline": [
+            "Cursor 桌面端变为 Grok Build 及迁移时间点",
+            "重写的 Agents Window 与新增能力",
+            "终端版支持第三方模型与并行智能体",
+            "600 亿美元收购与 10 GW 算力计划的报道口径",
+            "国内开发者工具会否走向类似整合"
+          ],
+          "audience": "开发者、科技行业读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "收购金额与算力规划为报道口径，不宜写成公司已确认的财务数据",
+          "basis": "The Decoder 原文：品牌合并、12 月 7 日切换、Agents Window 重写、2027 年规划"
+        }
+      ],
+      "id": "de37a3f7aec370b1"
+    },
+    {
+      "title": "OpenAI 发文称『宁可不造超级智能，也不能让它夺走人类控制权』",
+      "summary": "OpenAI 11 月 30 日发布文章《People must remain in control of the future》，由 Sam Altman 与 Greg Brockman 署名提出：应为超级智能开发建立共同标准，设置可调的能力上限，并在跨越特定阈值之前提供安全证明。文中明确表示，相比构建一个让人类放弃掌控自身未来的超级智能，公司宁愿不开发它。The Decoder 同日报道指出，这一表态与 Anthropic CEO 此前呼吁立法放缓前沿 AI 形成呼应，但 OpenAI 的方案未提出政府监管角色或强制执行机制。该文在 Hacker News 上引发 284 points、93 条评论的讨论（抓取时点数据）。",
+      "type": "idea",
+      "subtype": "观点/AI治理",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+      "publishedAt": "2026-11-30T19:38:08+00:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "WebFetch 读取 The Decoder 报道；HN 讨论数据由 Algolia 接口核对，官方原文链接随文给出",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "官方原文未逐字复核；『无政府角色』为 The Decoder 的解读"
+      },
+      "citations": [
+        {
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "publisher": "OpenAI",
+          "date": "2026-11-30",
+          "relation": "官方"
+        },
+        {
+          "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+          "publisher": "The Decoder",
+          "date": "2026-11-30",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "继 Anthropic 之后，OpenAI 也把边界写进公开表态；两条路线差异在『谁来执行』，适合做观点对照而非断言行业转向。",
+        "community": "HN 讨论集中在承诺是否有约束力",
+        "sentiment": "争议",
+        "source": "OpenAI 官方文章与 The Decoder 报道"
+      },
+      "tags": [
+        "OpenAI",
+        "超级智能",
+        "AI治理",
+        "Sam Altman",
+        "观点"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "OpenAI 表态：宁可不造超级智能，也不能让人类失去控制权",
+          "angle": "对比 Anthropic 与 OpenAI 两份表态，讲清 AI 公司自我约束的边界。",
+          "outline": [
+            "OpenAI 提出的共同标准与能力上限",
+            "跨越阈值前的安全证明",
+            "与 Anthropic 立法主张的关键差别",
+            "谁来监督：自愿承诺与强制规则的争论"
+          ],
+          "audience": "关注 AI 行业的大众读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不要把公司表态写成已生效的国际规则",
+          "basis": "The Decoder 报道与 OpenAI 官方文章：能力上限、阈值前安全证明、宁愿不开发的表述"
+        }
+      ],
+      "id": "3361857e0b1241b4"
+    },
+    {
+      "title": "Product Hunt 上新 Wrap：Mac 录屏工具同时记录命令与文件操作，交给编码智能体做粗剪",
+      "summary": "Product Hunt 11 月 30 日榜单产品 Wrap 的主页介绍，它可在 Mac 上录制屏幕、摄像头与语音，同时记录录制期间执行的命令、测试运行和打开过的文件。点击 Rough cut 会在本地做第一轮剪辑，去除口头填充、重来、停顿与长等待；用户也可调用 Claude Code、Codex 或 Cursor 读取转录与操作日志，提出剪辑、缩放和字幕建议，但所有改动需用户确认后才生效。开发者称转录在本机完成、视频不离开 Mac，等待段会加速而非删除，并内置缩放跟随代码、字幕与品牌套件。产品免费试用含三次导出，12 月 10 日前授权价 79 美元、之后 99 美元，一次购买含一年更新，需 macOS 26 与 Apple 芯芯片。产品自述数据未经第三方验证。",
+      "type": "resource",
+      "subtype": "产品工具/内容创作",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/wrap-for-mac",
+      "publishedAt": "2026-11-30T13:27:10-08:00",
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 Product Hunt 产品页与官方 Atom feed 的发布时间；产品页未显示 upvote 数",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "功能、价格与本地处理均为开发者自述，未实测；Atom feed 中时间按 -08:00 记录"
+      },
+      "citations": [
+        {
+          "title": "Wrap: The Mac recorder that knows what you did",
+          "url": "https://www.producthunt.com/products/wrap-for-mac",
+          "publisher": "Product Hunt",
+          "date": "2026-11-30",
+          "relation": "一手"
+        },
+        {
+          "title": "Product Hunt 官方 feed",
+          "url": "https://www.producthunt.com/feed",
+          "publisher": "Product Hunt",
+          "date": "2026-11-30",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "把『操作日志』作为剪辑线索是巧思，切中教程视频制作者的痛点；但价格和系统门槛使其更适合作为趋势观察而非推荐清单。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "Product Hunt 产品页与开发者发布说明"
+      },
+      "tags": [
+        "Product Hunt",
+        "录屏工具",
+        "AI剪辑",
+        "内容创作",
+        "Mac"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "录屏时连你敲了什么命令都记得：AI 剪辑开始懂『过程』",
+          "angle": "从教程视频制作痛点讲 AI 剪辑从识别语音走向理解操作上下文。",
+          "outline": [
+            "Wrap 同时记录画面、语音与操作日志",
+            "Rough cut 与智能体二次剪辑的分工",
+            "确认后才生效、本地转录等设计取舍",
+            "79/99 美元定价与 macOS 26 门槛",
+            "对国内课程与演示视频生产的启发"
+          ],
+          "audience": "内容创作者、开发者、教程制作者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "功能与价格均为开发者自述，未实测；不构成购买推荐",
+          "basis": "Product Hunt 产品页：操作日志、Rough cut、需确认、本地转录与定价说明"
+        }
+      ],
+      "id": "8a7c3ddc26d973d8"
+    },
+    {
+      "title": "Hetzner 上线欧洲托管 OpenAI 兼容推理 API，主打开源模型与零数据留存",
+      "summary": "德国云服务商 Hetzner 的 AI 推理 API 页面显示，该服务以 OpenAI 兼容接口提供开源权重模型，运行于其欧洲自有数据中心，宣称符合 GDPR、通过 ISO 27001 认证，不存储聊天记录或生成内容，也不用于训练，并支持提示缓存与用量上限。页面列价（不含增值税，每百万 token）包括：GLM 5.3 Flash 输入 0.10 欧元、缓存 0.025 欧元、输出 0.40 欧元；GLM 5.3 输入 0.63 欧元、输出 2.52 欧元；Kolibri 1 输入 0.07 欧元、输出 0.28 欧元；BGE M3 输入 0.01 欧元、输出免费。该页面于 12 月 1 日在 Hacker News 首页受到关注，Algolia 显示 332 points、118 条评论（抓取时点）。页面未标注上线日期。",
+      "type": "resource",
+      "subtype": "开源工具/AI基础设施",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "publishedAt": null,
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "332 points（HN 页面可见，抓取时点）",
+          "comments": "118（HN 页面可见，抓取时点）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 Hetzner 官方产品页，HN 提交时间与分数由 hnrss.org 与 Algolia 接口核对",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "官方页面无发布日期，publishedAt 置 null；零留存与合规为服务商自述"
+      },
+      "citations": [
+        {
+          "title": "AI Inference API hosted in the EU",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "publisher": "Hetzner",
+          "date": null,
+          "relation": "官方"
+        },
+        {
+          "title": "Hacker News: Hetzner Inference API",
+          "url": "https://news.ycombinator.com/item?id=50712416",
+          "publisher": "Hacker News",
+          "date": "2026-12-01",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "把『欧洲数据不出境』和低价开源模型打包，是对美国云厂商的差异化打法；中国模型出现在欧洲供应商列表里，也是值得国内读者注意的出海信号。",
+        "community": "HN 讨论聚焦价格与数据合规取舍，属匿名归纳",
+        "sentiment": "正面",
+        "source": "Hetzner 官方页面与 HN 讨论"
+      },
+      "tags": [
+        "Hetzner",
+        "推理API",
+        "开源模型",
+        "数据合规",
+        "GLM"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "欧洲云厂商上架中国开源模型：低价、零留存、OpenAI 兼容",
+          "angle": "从 Hetzner 价目表切入，讨论中国开源模型出海与欧洲数据合规的组合优势。",
+          "outline": [
+            "页面列出的四款模型与每百万 token 价格",
+            "零数据留存与欧洲数据中心的卖点",
+            "OpenAI/Anthropic 接口兼容降低迁移成本",
+            "中国模型进入海外云货架意味着什么",
+            "选型时仍需自行验证的指标"
+          ],
+          "audience": "开发者、企业技术选型者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "价格为页面抓取时点数据，不含增值税；合规与零留存为厂商自述",
+          "basis": "Hetzner 官方页面列价与 HN 讨论条目"
+        }
+      ],
+      "id": "eebf0558517b2db8"
+    },
+    {
+      "title": "GitHub 趋势榜：MiniMind 用约 3 元成本、2 小时从零训练 64M 小模型",
+      "summary": "GitHub Trending 日榜显示，开源项目 jingyaogong/minimind 当日新增约 696 star（抓取时点）。项目 README 称其目标是用约 3 元成本、2 小时训练时间从零训练约 64M 参数的超小语言模型；注释说明『2 小时』指单张 NVIDIA 3090 上 SFT 阶段跑完 1 epoch 的实测，『3 元』为对应时段 GPU 租用成本估算。项目以 Apache 2.0 开源，覆盖数据清洗、预训练、SFT、LoRA、DPO、RLAIF、Tool Use、Agentic RL 与蒸馏链路，核心算法用 PyTorch 原生实现；主线模型 minimind-3 为 64M，minimind-3-moe 为 198M-A64M，README 更新日志最新条目为 2026 年 4 月 1 日。成本数字为项目方经验估算。",
+      "type": "resource",
+      "subtype": "开源工具/AI训练",
+      "region": "海外",
+      "platform": "GitHub Trending",
+      "url": "https://github.com/jingyaogong/minimind",
+      "publishedAt": null,
+      "collectedAt": "2026-12-01T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "74115 stars（仓库页面可见，抓取时点）",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "WebFetch 读取 GitHub Trending 日榜与仓库 README，核对 star 增量与项目自述",
+        "verifiedAt": "2026-12-01T22:15:00+08:00",
+        "notes": "仓库未给出本次上线日期，publishedAt 置 null；3 元/2 小时为项目方单卡实测与估算，非独立复现"
+      },
+      "citations": [
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "publisher": "GitHub",
+          "date": null,
+          "relation": "一手"
+        },
+        {
+          "title": "Trending repositories on GitHub today",
+          "url": "https://github.com/trending?since=daily",
+          "publisher": "GitHub",
+          "date": "2026-12-01",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "小模型训练教程在 GitHub 上持续有热度，价值主要在可复现的教学链路；成本口径必须原样写清，不能简化成『3 元造大模型』。",
+        "community": "不可见",
+        "sentiment": "正面",
+        "source": "GitHub 仓库 README 与日榜页面"
+      },
+      "tags": [
+        "GitHub",
+        "MiniMind",
+        "小模型",
+        "开源",
+        "AI训练"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "3 元、2 小时训练一个 64M 小模型：这个开源项目登上 GitHub 热榜",
+          "angle": "用低成本训练切入，解释小模型教学价值与成本数字的准确含义。",
+          "outline": [
+            "项目登上 GitHub 日榜的 star 增量",
+            "64M 模型与 2 小时、3 元的口径说明",
+            "覆盖从预训练到智能体强化学习的完整链路",
+            "Apache 2.0 许可与单人单卡门槛",
+            "成本估算的局限：非独立复现"
+          ],
+          "audience": "程序员、AI 爱好者、技术学习者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "必须写清 2 小时指单卡 3090 上 SFT 一个 epoch，3 元为估算，不可写成训练通用大模型",
+          "basis": "GitHub README 原文与 GitHub Trending 日榜抓取数据"
+        }
+      ],
+      "id": "1f315401dd8f32b2"
+    },
+    {
       "title": "神舟二十三号载人飞行任务圆满成功，三名航天员平安抵京",
       "summary": "据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好。这是我国首次中外航天员联合飞行，张志远、黎家盈在轨驻留189天。新华社消息称三名航天员已于11月30日乘飞机平安抵达北京，将进入隔离恢复期。腾讯新闻报道三人返回后第一餐分别点了饺子凉皮肉夹馍、粥和小菜、大米饭和烤鱼，并带回太空菜园种植的小麦种子、甘薯、薄荷叶等礼物。",
       "type": "news",

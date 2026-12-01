@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T21:05:49+08:00",
-  "total": 275,
+  "updatedAt": "2026-12-01T22:20:35+08:00",
+  "total": 286,
   "byType": {
-    "news": 94,
+    "news": 99,
+    "resource": 55,
+    "discussion": 52,
+    "idea": 23,
     "hotspot": 40,
-    "discussion": 51,
-    "idea": 22,
-    "resource": 51,
     "demand": 17
   },
   "sources": [
@@ -115,10 +115,10 @@
     "豆瓣小组",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 238,
+  "leadsTotal": 248,
   "byTarget": {
-    "公众号": 128,
-    "今日头条": 110
+    "公众号": 133,
+    "今日头条": 115
   },
-  "lastBatch": 12
+  "lastBatch": 11
 }
