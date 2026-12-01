@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T17:36:32+08:00",
+  "updatedAt": "2026-12-01T17:35:32+08:00",
   "rows": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
-      "viralSample": 35,
-      "selfSample": 28,
+      "viralSample": 38,
+      "selfSample": 31,
       "viral": {
-        "wordCount": 2852,
-        "images": 14,
-        "subheads": 1
+        "wordCount": 2854.5,
+        "images": 14.5,
+        "subheads": 0.5
       },
       "mine": {
-        "wordCount": 1626.5,
-        "images": 5.0,
-        "subheads": 6.0
+        "wordCount": 1645,
+        "images": 5,
+        "subheads": 6
       },
       "verdict": "字数明显不足",
       "advice": "同一事件做「第二落点」：隔三五天用新进展再写一次，比跟第一条更省力也更容易出彩"
@@ -23,16 +23,16 @@
       "form": "gzh-poster",
       "formLabel": "微信公众号 · 贴图",
       "viralSample": 7,
-      "selfSample": 28,
+      "selfSample": 31,
       "viral": {
         "wordCount": 400,
         "images": 9,
         "subheads": 0
       },
       "mine": {
-        "wordCount": 424.0,
-        "images": 6.0,
-        "subheads": 0.0
+        "wordCount": 425,
+        "images": 6,
+        "subheads": 0
       },
       "verdict": "字数达标",
       "advice": "贴图封面决定 90% 点击，先定封面再做内容，固定 2-3 类模板形成视觉记忆"
@@ -40,16 +40,16 @@
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
-      "viralSample": 24,
-      "selfSample": 36,
+      "viralSample": 27,
+      "selfSample": 40,
       "viral": {
-        "wordCount": 1612.0,
-        "images": 5.0,
-        "subheads": 0.0
+        "wordCount": 1714,
+        "images": 5,
+        "subheads": 0
       },
       "mine": {
-        "wordCount": 1245.5,
-        "images": 1.0,
+        "wordCount": 1272.5,
+        "images": 2.0,
         "subheads": 5.0
       },
       "verdict": "字数偏少",
@@ -58,15 +58,15 @@
     {
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
-      "viralSample": 16,
-      "selfSample": 36,
+      "viralSample": 18,
+      "selfSample": 40,
       "viral": {
-        "wordCount": 495.0,
+        "wordCount": 545.0,
         "images": 1.0,
         "subheads": 0.0
       },
       "mine": {
-        "wordCount": 383.0,
+        "wordCount": 384.5,
         "images": 1.0,
         "subheads": 0.0
       },
