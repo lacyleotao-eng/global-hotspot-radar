@@ -935,3 +935,35 @@ data/gzh-spec/<slug>.json 的 coverPrompt
 用户确认这篇效果后再批量改余下 4 篇（深圳汤泉、佛山欢乐海岸、广州长隆两日、
 珠海长隆双园）。批量时每篇都要重写内容骨架，不是换模板——`en` / `no` 字段要换成
 `day` / `time` / `place` / `sub`，表格要降级成便签，正文第一句要改成现场句。
+
+### 第二版：按「攻略体」再改一次（2026-12-01 下午）
+
+用户贴了一篇地方文旅的游玩指南（石龙），说参考那种。拆出来的可复用特征只有四条，
+其余是宣传腔，不抄：
+
+1. **一行一句**，每行 8–20 字就换行，段内不连写。
+2. **emoji 做视觉锚点**：`📍 路线` / `🍤 吃` / `✅ 清单` / `📌 存档`，一个模块一个。
+3. **箭头串联路线**：`A → B → C → D`，不用列表。
+4. **`——` 单独一行做分隔**，不用编号、不用大标题。
+
+不抄的部分：`重磅推出`「新鲜出炉」「赶紧来」这一套推广话术，以及整行加粗居中。
+我们是实测攻略，不是政府通稿。
+
+代码上是第三套版式（`style: "guide"`），和 `trip`、`classic` 并存：
+
+- `chapter_body()` 抽出共用，`t_chapter()` / `g_chapter()` 只管各自的章节头。
+- 新 item 类型：`verse`（一句一行，内部 `<br>`，行高 2.05）、`pin`（emoji + 加粗标签 + 箭头串）。
+- 章节头 `🎫 12:30 · 景山公园 · 山脚售票处`，emoji 由 spec 的 `icon` 指定。
+- `g_route()` 路线行，每段 `white-space:nowrap`，否则「日月贝」会被拆成两行。
+- `g_daydiv()` 用 `——` 当分隔，替掉第一版的渐变细线。
+
+三版对照都在 `data/yt-digest/2026-11-30-gd-zhuhai-2d/`：
+
+| 文件 | 版式 | 用什么 spec |
+| --- | --- | --- |
+| `article-gzh-classic.html` | 新闻稿版（编号 + PART + 表格） | `zhuhai-2d.json` |
+| `article-gzh-trip.html` | 游记版（时间轴 + 便签） | `zhuhai-2d-trip.json` |
+| `article-gzh.html` | **当前线上，攻略版（短句 + emoji）** | `zhuhai-2d-guide.json` |
+
+换哪一版就是 `cp` 对应文件到 `article-gzh.html`，或者用对应 spec 重跑
+`python3 scripts/gzh_build.py <spec> <out>`。
