@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水都烧到 100℃，大火为什么还是更快？4 条机制说清</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e4e6e9; --paper:#fafbfc; --card:#fff;
+    --accent:#8a4b2b; --accent-soft:#f7efe9; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(18,24,32,.04),0 8px 24px rgba(18,24,32,.06);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  .src-tag{background:#fdeef0;color:#c0392b;padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 8px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(138,75,43,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box h3{margin-top:0}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f8f5f2;border-color:#e8ddd4}
+  ul,ol{margin:10px 0 10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f6f8;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  td.num-cell{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+  .ts{font-size:12px;color:var(--ink-3);background:#f0f2f4;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .quote{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px;margin:16px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src{font-size:13px;color:var(--ink-2)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#eef0f2}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="src-tag">B 站</span>
+    <span class="tag">烹饪原理</span>
+    <span>·</span>
+    <span>火候 · 炖煮</span>
+  </div>
+  <h1>水都烧到 100℃，大火为什么还是更快？4 条机制说清</h1>
+  <p class="lede">「水开了，火大火小不都一样？」这句厨房常识，被这条片子拆成了两个概念：温度是强度量，热量是过程量。同样是 100℃ 的水，单位时间里递到食材身上的热量可以差出一截。片子里有 4 条机制、一组 100℃／120 分钟的鸡腿肉对照，还顺手把白汤和清汤的分岔点讲明白了。</p>
+  <div class="meta">
+    <span>素材：B 站视频 <b>《烹饪基础问题：大火与小火。都是100度了，那不都一样吗？》</b>（UP 主「硬核料理男子Tiger」）</span>
+    <span>时长 <b>9:35</b></span>
+    <span>发布 <b>2025-03-28</b></span>
+    <span>播放 <b>177.1 万</b></span>
+    <span>弹幕 <b>2639</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-guo-feiteng.jpg" alt="锅中汤汁剧烈沸腾，白色泡沫和气泡翻到液面之上" loading="lazy">
+    <figcaption><b>这就是「滚沸」的样子——液面被气泡顶起来，整锅在翻。</b>片子的起点就是这锅已经烧开的水：温度都是 100℃，翻滚程度不同，往食材身上递热量的速度也不同。<span class="ts">视频截帧 00:06:44</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：差别不在「烧没烧开」，在「每秒递多少热」</h2>
+
+<div class="grid">
+  <div class="kpi"><div class="n">100℃</div><div class="l">沸水温度，大火小火都一样；差的是传热速率</div></div>
+  <div class="kpi"><div class="n">4 条</div><div class="l">大火更快熟的四条机制：湍流、潜热、边界层、油脂</div></div>
+  <div class="kpi"><div class="n">0.28℃</div><div class="l">蒸汽压提高 1000%，沸点才升这么多</div></div>
+  <div class="kpi"><div class="n">120 分钟</div><div class="l">100℃ 炖鸡腿肉的对照时长，用来看肉质差别</div></div>
+</div>
+
+<p><b>适合谁</b>：炖汤总是「说不清为什么自己的汤不白」的人；煎牛排总是外面焦里面生的人；以及想把「大火收汁」「小火慢炖」这些口诀换成可验证理由的人。</p>
+
+<p><b>不适合谁</b>：想直接抄配方的人——这条片子不讲菜谱，讲的是同一道菜里火力选择为什么不同；也不想看推导的人，第 2 节的表格可以直接跳到第 7 节避坑清单。</p>
+
+<p>片子开头给的判断很干脆：<b>同样是沸腾，滚沸比微沸的传热效率更高，能更快煮熟食物</b><span class="ts">00:04:35</span>。但它没有停在「大火就是猛」，而是把「为什么」拆到气泡、边界层和油膜这一层，也因此给了几个反直觉的结论——比如蒸厚肉其实比煮慢，比如大火炖久了肉不是变柴而是变弹。</p>
+
+<h2><span class="num">1</span>水开之前，锅里已经走完三步</h2>
+
+<p><b>结论：沸腾不是开关，是一个过程。理解了这三步，才知道为什么「火再大一点」有时反而更慢。</b></p>
+
+<p>第一步是<b>自然对流</b>：刚开始加热，锅底的液体受热膨胀、密度变小，带着热量往上走<span class="ts">00:00:11</span>。水还没开，热量已经靠这股循环在锅里跑。</p>
+
+<p>第二步是<b>核态沸腾</b>：温度继续升高，锅底的空穴和划痕处最先冒出少量气泡；达到沸点后气泡连成片，这就是沸腾，片子给的判断是<b>此时传热效率最大</b><span class="ts">00:00:22</span>。平常说的「水开了」，对应的就是这一段。</p>
+
+<figure>
+  <img src="img/02-qipao.jpg" alt="大火沸腾时锅中密集上升的气泡与液面翻动" loading="lazy">
+  <figcaption><b>气泡密集到连成一片，才是核态沸腾的峰值。</b>片子在这里转折：气泡不是越多越好——再多一档，锅底会被蒸气膜盖住，进入第三步。<span class="ts">视频截帧 00:03:02</span></figcaption>
+</figure>
+
+<p>第三步是<b>膜态沸腾</b>，也是最容易被忽略的坑：火力继续加大，锅底气泡过多，连成一层蒸气膜贴住锅底。蒸气膜的导热性很差，<b>传热效率反而大大下降，就像被毯子盖住一样</b><span class="ts">00:00:36</span>。片子里点了三种容易踩到的场合——收汁、加土豆这类食材长时间炖煮、炒菜勾芡时还开着最大火<span class="ts">00:00:45</span>。</p>
+
+<figure>
+  <img src="img/03-yedi.jpg" alt="高温表面上方悬着的液滴，下方是一层蒸气垫" loading="lazy">
+  <figcaption><b>液滴被蒸气托住、不直接接触锅面，就是膜态沸腾的直观版本。</b>片子用它解释炒菜不粘锅的原理之一：液体在高温表面形成蒸气膜，把食材和锅面隔开——这就是莱顿弗罗斯特效应<span class="ts">00:00:54</span>。日常炒菜的火力一般到不了这个程度，但收汁和勾芡的时候接近。<span class="ts">视频截帧 00:02:48</span></figcaption>
+</figure>
+
+<h2><span class="num">2</span>滚沸为什么更快：4 条机制，一条比一条具体</h2>
+
+<p><b>结论：不是「大火更热」，是「大火每秒换掉更多贴着食材的凉水」。</b></p>
+
+<p>先把最容易混的两个词分开。片子说，很多人认为「都是 100 度，熟得一样快」，这是<b>混淆了温度和热量</b><span class="ts">00:01:32</span>：温度是强度量，反映分子的平均动能；热量是过程量，等于传热速率乘以时间<span class="ts">00:01:39</span>。他给的两个生活类比很好用——风扇高档吹出来比低档凉快；30℃ 的空气已经有点热，但泡在 30℃ 的水里会觉得凉<span class="ts">00:01:53</span>。</p>
+
+<p>放到锅里就是：食材一进锅，表面那层水立刻被吸热降温，温度掉到 100℃ 以下。大火要做的，是用更快的循环把这层凉水换掉。</p>
+
+<table>
+  <tr><th>机制</th><th>大火时发生什么</th><th>结果</th></tr>
+  <tr><td><b>① 湍流</b></td><td>气泡剧烈上冲带动强对流，单位时间流过食材表面的高温水更多，混合效率更高<span class="ts">00:02:12</span></td><td>食材表面更快被「复位」回 100℃，热量分布也更均匀<span class="ts">00:02:24</span></td></tr>
+  <tr><td><b>② 相变潜热</b></td><td>更多气泡在食材表面生成、脱离，发生相变<span class="ts">00:02:29</span></td><td>传递的潜热更多</td></tr>
+  <tr><td><b>③ 热边界层</b></td><td>湍流冲刷、气泡生长脱离扰动边界层；气泡破裂瞬间形成高速微射流<span class="ts">00:03:08</span></td><td>边界层变薄，热阻下降，传热变快</td></tr>
+  <tr><td><b>④ 油脂</b></td><td>小火时液面结成油膜，压住自然对流；大火把油打散乳化，乳化油滴还产生微尺度涡流<span class="ts">00:03:25</span></td><td>不封住液面，继续破坏边界层</td></tr>
+</table>
+
+<div class="box calm">
+  <h3>为什么「边界层」这条最关键</h3>
+  <p>片子解释：紧贴食材表面的那层水，热量只能靠<b>热传导</b>慢慢过去；离得远一点，靠的是<b>热对流</b>。对水这种介质，对流比传导高效得多<span class="ts">00:02:45</span>。所以边界层越厚，热阻越大、传热越慢；要提效率，就得想办法把这层削薄<span class="ts">00:02:54</span>——大火的湍流和气泡破裂的微射流，干的正是这件事。</p>
+</div>
+
+<h2><span class="num">3</span>两个常见误解：盖盖子提沸点、蒸比煮快</h2>
+
+<p><b>结论：两条都站不住，但数值小到日常可以忽略——知道它小，比知道它对更重要。</b></p>
+
+<p>第一个误解是「大火蒸汽多、锅里压力大，沸点就上去了」。片子的回应很硬：<b>蒸汽压提高 1000%，沸点才提升 0.28℃</b><span class="ts">00:04:16</span>。他还把这 1000% 换成力：对非密封的锅，相当于 30 厘米直径的锅盖上压约 14.4 斤<span class="ts">00:04:20</span>——现实里做不到，所以这个提升可以忽略<span class="ts">00:04:28</span>。</p>
+
+<figure>
+  <img src="img/05-yaliguo.jpg" alt="银色高压锅盖俯视，限压阀与安全阀清晰可见" loading="lazy">
+  <figcaption><b>能把沸点真正抬上去的是这个，不是「多烧一会儿大火」。</b>高压锅是密封加压，跟敞口锅加火是两件事。片子后面讲鸡汤时提到，加压到 115℃ 后风味表现更好<span class="ts">00:07:08</span>。<span class="ts">视频截帧 00:04:18</span></figcaption>
+</figure>
+
+<p>第二个误解更实用：<b>蒸比煮快</b>。片子的答案相反——蒸东西时如果肉很厚，蒸比煮需要更长时间<span class="ts">00:03:56</span>。原因有两层：沸腾时气泡内部的温度只是略高于沸点，而蒸汽的导热系数比水低很多；加上气泡里的蒸汽和食材接触时间极短，那点「过热」几乎传不过去<span class="ts">00:04:00</span>。</p>
+
+<figure>
+  <img src="img/04-zhenglong.jpg" alt="不锈钢蒸屉里铺着蒸纸，上面是待蒸的食材，屉底有水珠" loading="lazy">
+  <figcaption><b>蒸屉里靠的是蒸汽放热，不是「100℃ 的水在泡着」。</b>厚块食材在蒸屉里受热更慢，这也是为什么同样厚度，蒸要比煮多留时间。<span class="ts">视频截帧 00:03:56</span></figcaption>
+</figure>
+
+<h2><span class="num">4</span>炖肉：大火出来是软而弹，小火是紧而实</h2>
+
+<p><b>结论：短时间煎，小火更均匀；长时间炖，两者的水分损失差不多，但口感走向相反。</b></p>
+
+<p>先说短时间。煎肉时小火让里外熟度更均匀、水分流失更少<span class="ts">00:04:47</span>。时间一拉长就殊途同归——不论大火小火，最后水分流失都很多，而且损失率基本一致<span class="ts">00:04:54</span>。</p>
+
+<figure>
+  <img src="img/06-niupai.jpg" alt="煎好的牛排切面，外层是深色焦壳，内里呈粉红色" loading="lazy">
+  <figcaption><b>外层焦壳和内里粉红之间那条过渡带，就是火力决定的。</b>片子讲的是短时间加热：小火能把这条过渡带拉宽、让里外更均匀；但如果是长时间炖，就是另一套逻辑了。<span class="ts">视频截帧 00:04:48</span></figcaption>
+</figure>
+
+<p>长时间炖的差别，片子用<b>100℃ 加热 120 分钟的鸡腿肉</b>做对照<span class="ts">00:05:06</span>，把肉的硬度弹性拆成三个变量：肌纤维收缩、肌纤维降解、胶原蛋白降解。大火时，湍流和气泡会冲刷、剪切肌纤维，同时递进去更多热量，所以肌纤维和胶原蛋白的降解程度都更大；胶原蛋白降解产生的明胶和凝胶网络，会<b>增加肉的弹性</b><span class="ts">00:05:21</span>。</p>
+
+<div class="quote">大火：硬度低、弹性好。小火：肌纤维收缩程度和大火差不多，但降解很小，结果硬度大、弹性不足。<span class="ts">00:05:30</span></div>
+
+<p>这句结论有个前提得说清：片子自己补了一句「不能一概而论」，因为肉的种类和部位不同、结缔组织比例不同<span class="ts">00:05:42</span>。他还顺手扩大到所有食材——在大火下，食材都更容易被湍流和气泡剪切，形状和质地都会受影响<span class="ts">00:05:52</span>。</p>
+
+<h2><span class="num">5</span>炖汤：白汤和清汤，在乳化这一步分岔</h2>
+
+<p><b>结论：汤白不白，取决于油有没有被打散成微粒——这件事只有大火干得成。</b></p>
+
+<p>片子给的机制是：大火下，油脂被蛋白质和卵磷脂辅助，形成稳定悬浮的油脂微粒，也就是乳化；分散后的油滴尺寸比光的波长还大，发生米氏散射，看起来就是灰白色，也就是白汤<span class="ts">00:06:08</span>。小火则相反，油浮在表面成膜，汤保持清澈——清汤<span class="ts">00:06:31</span>。</p>
+
+<figure>
+  <img src="img/07-baitang.jpg" alt="锅中乳白色的汤正在滚沸，汤里有深色的食材块" loading="lazy">
+  <figcaption><b>白汤的「白」不是熬出来的颜色，是乳化后的油滴在散射光。</b>所以用搅拌机把汤打一遍也会变白——但片子提醒，风味物的数量和种类、脂肪的氧化程度，都和长时间炖出来的不一样<span class="ts">00:06:46</span>。<span class="ts">视频截帧 00:03:30</span></figcaption>
+</figure>
+
+<p>但白不等于好。片子把「炖汤」拆成<b>风味物析出和散失的平衡</b><span class="ts">00:06:22</span>：大火提高析出效率，同时也加剧小分子风味物挥发；平时在小火下不容易散失的大分子风味物，在大火的剧烈沸腾下会被水蒸气夹带，或者形成共沸物进一步散失<span class="ts">00:06:31</span>。还有一条容易忽略——大火一直冲着汤面和空气的接触面，脂肪氧化加深，可能带来负面风味<span class="ts">00:06:40</span>。</p>
+
+<figure>
+  <img src="img/08-qingtang.jpg" alt="锅中清亮的汤，浮着几片肉，汤色偏淡" loading="lazy">
+  <figcaption><b>清汤的路线是「少搅动、少乳化」。</b>片子总结：清汤风味更干净清稀、口感更薄更清爽，氨基酸的甜味更直接；白汤则更复杂厚重、脂香明显、粘度略增<span class="ts">00:08:31</span>。<span class="ts">视频截帧 00:05:20</span></figcaption>
+</figure>
+
+<p>哪种更好？片子明确说<b>没有高低，和饮食文化相关</b><span class="ts">00:08:37</span>。他给的选择路径是：牛肉汤可以低温慢炖，或者像涮牛肉那样轻烫，既有嫩肉又有清汤；鸡汤则用沸腾下的小火慢炖，或者高压锅<span class="ts">00:08:43</span>。要厚重脂香和卖相，就反过来——日式猪骨高汤、鸡白汤，中式家常鲫鱼汤、东台鱼汤，都是全程大火滚沸<span class="ts">00:09:04</span>。</p>
+
+<h2><span class="num">6</span>现实里的温度，没有你以为的那么准</h2>
+
+<p><b>结论：小火微沸时，锅里很多地方其实不到 100℃——这不是缺陷，是做某些菜的资本。</b></p>
+
+<p>片子的推理很朴素：小火微沸时热流通量本来就小，再加上敞口和开盖的散热，<b>平均水温很可能达不到 100℃</b>；外圈液面、敞开的表面、大块食物的中心死角，都可能略低于 100℃<span class="ts">00:07:29</span>。</p>
+
+<p>由此得出一个有意思的判断：<b>白切鸡、白切鸭这类用虾眼水浸煮的菜，实际上就是不精确控温的低温慢煮</b><span class="ts">00:07:40</span>。</p>
+
+<figure>
+  <img src="img/09-guodi-wendu.jpg" alt="锅底区域的红外热成像，颜色从深蓝过渡到黄红，显示温度分布不均" loading="lazy">
+  <figcaption><b>一锅汤底部的温度分布并不均匀，边缘和中心差得出来。</b>片子用这张热成像说明「平均水温」和「某一处水温」是两回事——大块食材的中心，往往就落在偏冷的区域。<span class="ts">视频截帧 00:07:50</span></figcaption>
+</figure>
+
+<p>反过来，大火也有它的现实问题：汤汁变稠后无法形成通畅的对流，底部有烧焦风险；中途需要反复补水，温度一波动就影响肉质<span class="ts">00:07:47</span>。</p>
+
+<h2><span class="num">7</span>避坑清单</h2>
+
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>「水都开了，火大火小一个样」</td><td>滚沸比微沸传热效率高，熟得更快<span class="ts">00:04:35</span>；差别在速率，不在温度</td></tr>
+  <tr><td>炖煮、收汁、勾芡时一直开最大火</td><td>锅底可能被蒸气膜盖住，进入膜态沸腾，传热反而下降<span class="ts">00:00:45</span></td></tr>
+  <tr><td>指望「盖着盖子大火烧」把沸点顶上去</td><td>蒸汽压提高 1000% 才 +0.28℃，日常可忽略<span class="ts">00:04:16</span></td></tr>
+  <tr><td>厚肉想靠蒸省时间</td><td>蒸比煮慢，蒸汽导热系数低、接触时间短<span class="ts">00:03:56</span></td></tr>
+  <tr><td>小火慢炖还想要白汤</td><td>白汤靠大火湍流把油打散乳化，小火只会清<span class="ts">00:06:08</span></td></tr>
+  <tr><td>大火炖汤中途反复补水</td><td>温度波动会影响肉质，尽量一次加够<span class="ts">00:07:47</span></td></tr>
+  <tr><td>浓汤收尾时人离开灶台</td><td>汤稠后对流不畅，底部烧焦的风险明显上升<span class="ts">00:07:47</span></td></tr>
+  <tr><td>觉得白汤比清汤高级</td><td>片子明确说没有高低，只看菜系和你要的口感<span class="ts">00:08:37</span></td></tr>
+</table>
+
+<h2><span class="num">8</span>弹幕里观众在问什么</h2>
+
+<p><b>这一节的每一句都来自弹幕，不是视频作者说的，也没有经过验证。</b>选进来的只有三类：补手法的、指正错误的、问视频没讲的。</p>
+
+<table>
+  <tr><th>弹幕在说什么</th><th>出现在</th><th>值不值得听</th></tr>
+  <tr><td>「盖盖子更多是为了减少热量流失」</td><td>00:04:23</td><td><b>指正得对</b>。视频算的是盖盖子对沸点的贡献（+0.28℃），弹幕点出盖子在实际烹饪里的真正作用是保温、少散热，两件事别混</td></tr>
+  <tr><td>「是为了减少水流水，大火煮没一会水跑光了」</td><td>00:04:28</td><td>补手法。和视频后面「大火中途要反复补水、温度波动影响肉质」对得上<span class="ts">00:07:47</span>，可以当加水的理由</td></tr>
+  <tr><td>「慢熟比较容易入味，大块的肉最好慢熟，要不然里面没有咸味」</td><td>00:01:42</td><td>视频完全没讲入味和盐分扩散。方向可信，但属个人经验，<b>未验证</b></td></tr>
+  <tr><td>「大火肉柴小火肉嫩」</td><td>全片高频</td><td>和视频结论正相反：片子说 100℃／120 分钟的鸡腿肉，大火是硬度低、弹性好<span class="ts">00:05:30</span>。「柴」多半指短时间煎或水分流失，别拿它套长时间炖</td></tr>
+  <tr><td>「所以高压锅炖鸡汤更好喝」</td><td>00:07:19</td><td>和视频对得上：鸡汤在 100℃ 沸腾优于 85／95℃，加压到 115℃ 表现更好<span class="ts">00:07:08</span></td></tr>
+  <tr><td>「嘌呤警告」</td><td>全片高频</td><td>问的是视频没讲的：长时间滚沸的肉汤嘌呤问题。这条片子一个字没提，别把它当营养建议（<b>未验证</b>）</td></tr>
+</table>
+
+<p>另外两个能看出来的信号：一是高频词里「浓汤大火，清汤小火」出现了多次，说明这一节最被记住的就是这句口诀；二是「说人话」「听困了」「睡着了」也不少——推导部分（理想气泡模型、热平衡力平衡）确实劝退，跳过不影响后面用。</p>
+
+<h2><span class="num">9</span>一页速查</h2>
+
+<div class="box calm">
+  <ul>
+    <li><b>先分清概念</b>：温度是强度量，热量是过程量；同样 100℃，每秒递的热量可以差一截<span class="ts">00:01:39</span>。</li>
+    <li><b>要快熟</b>：滚沸优于微沸，靠的是湍流、潜热、削薄边界层、油脂乳化四条<span class="ts">00:02:12</span>。</li>
+    <li><b>别过头</b>：气泡多到锅底结出蒸气膜，传热反而下降——收汁、勾芡、加土豆长炖时尤其注意<span class="ts">00:00:45</span>。</li>
+    <li><b>短时间煎肉</b>：小火，里外均匀、失水少<span class="ts">00:04:47</span>。</li>
+    <li><b>长时间炖肉</b>：水分损失差不多，要软弹用大火，要紧实用小火<span class="ts">00:04:54</span>。</li>
+    <li><b>要白汤</b>：全程大火滚沸，靠乳化<span class="ts">00:06:08</span>。</li>
+    <li><b>要清汤</b>：小火微沸、少搅动；白切鸡那类「虾眼水」就是这条路<span class="ts">00:07:40</span>。</li>
+    <li><b>厚肉别指望蒸</b>：蒸比煮慢<span class="ts">00:03:56</span>。</li>
+    <li><b>一句话</b>：火候不是在调温度，是在调「单位时间递多少热」。</li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>事实来源</b>：本文全部机制、数值与结论，均来自 B 站视频《烹饪基础问题：大火与小火。都是100度了，那不都一样吗？》（UP 主「硬核料理男子Tiger」，2025-03-28 发布，时长 9:35，播放 177.1 万，弹幕 2639）的<b>本地语音转写</b>；括号里的时间戳可直接回原片对应位置核对。</p>
+  <p><b>为什么用本地转写而不是平台字幕</b>：B 站接口返回的 AI 字幕地址不稳定，实测约 40% 会指向另一条视频的字幕文件。本稿事实源为片内音轨的本地 ASR（faster-whisper small），平台字幕一律未采用。</p>
+  <p><b>转写已知错字</b>：ASR 把「核态沸腾」听成「合态沸腾」、「膜态沸腾」听成「魔态沸腾」、「湍流」听成「吞流／汤流」、「热阻」听成「热煮」、「肌纤维」听成「鸡纤维」、「明胶」听成「明焦」、「卵磷脂」听成「零质」、「米氏散射」听成「米式散射」、「氨基酸」听成「胺脊酸」、「虾眼水」听成「虾掩水」、「沸点」听成「费点」、「微沸」听成「威废／喂费」、「滚沸」听成「滚肺」、「降解」听成「酱解」、「脂溶性」听成「滋荣性」，本文按上下文统一修正；涉及「理想气泡模型推导」的部分视频本身讲得很快，本文没有展开，也没有替他补公式。</p>
+  <p><b>未采信的部分</b>：弹幕里的「慢熟更容易入味」「嘌呤警告」「火大汽顶的足」属个人经验或未展开的话题，视频没讲、本文也未验证，只作为观众说法并列；「大火肉柴小火肉嫩」与视频结论冲突，本文按视频的时间前提（100℃／120 分钟）标注，不替任何一方下结论。</p>
+  <p><b>配图说明</b>：全部 9 张配图均为原片截帧，从 1280×720 画面裁切后压缩（单张 ≤ 64KB）；<b>已裁掉片内烧制字幕条与顶部知识小标题，且不含 UP 主出镜、正脸、自拍、第一人称手持、手部特写</b>。每张图注都标了截帧时间，可回原片核对。</p>
+  <p><b>安全提示</b>：本文是视频内容拆解，不是菜谱。大火滚沸、热油、压力锅都有烫伤和溢锅风险，操作时别离人；压力锅按说明书使用，不要自行改造限压阀。</p>
+</footer>
+
+</div>
+</body>
+</html>
