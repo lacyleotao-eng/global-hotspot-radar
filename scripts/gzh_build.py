@@ -348,6 +348,12 @@ def t_big(x):
             f'color:{TRIP_INK};{SERIF}"><span leaf="">{t_inline(x)}</span></p></section>')
 
 
+def _lead_html(lead):
+    if isinstance(lead, list):
+        return "<br>".join(f'<span leaf="">{t_inline(x)}</span>' for x in lead)
+    return f'<span leaf="">{t_inline(lead)}</span>'
+
+
 def t_cover(c):
     hero = ""
     if c.get("hero"):
@@ -372,8 +378,8 @@ def t_cover(c):
     <p style="margin:2px 0 0;font-size:27px;font-weight:700;color:{TRIP_ACCENT};line-height:1.32;{SERIF}">
       <span leaf="">{c.get("title2","")}</span>
     </p>
-    <p style="margin:16px 0 0;font-size:13.5px;color:{TRIP_BODY};line-height:1.85;">
-      <span leaf="">{t_inline(c.get("lead",""))}</span>
+    <p style="margin:16px 0 0;font-size:13.5px;color:{TRIP_BODY};line-height:1.9;">
+      {_lead_html(c.get("lead",""))}
     </p>
     {route_html}
   </section>
@@ -407,30 +413,25 @@ def t_daydiv(label, note):
 </section>'''
 
 
-def t_chapter(ch, first=False):
-    """章节头 = 时间 ─ 地点 + 一句现场。没有 01/02，没有英文小标。"""
-    mt = 20 if first else 44
-    day = ch.get("day", "")
-    segs = []
-    if ch.get("time"):
-        segs.append(f'<span style="color:{TRIP_ACCENT};font-weight:700;letter-spacing:1.5px;">'
-                    f'<span leaf="">{ch["time"]}</span></span>')
-    if ch.get("mark"):
-        segs.append(f'<span style="font-size:11px;font-weight:700;color:#B3AA98;letter-spacing:2px;">'
-                    f'<span leaf="">{ch["mark"]}</span></span>')
-    time_html = ('<span style="display:inline-block;width:18px;height:1px;background:#D6CFC0;'
-                 'vertical-align:middle;margin:0 9px;"><span leaf=""><br></span></span>').join(segs)
-    sub = ""
-    if ch.get("sub"):
-        sub = (f'<p style="margin:7px 0 0;font-size:13px;color:{TRIP_MUTED};line-height:1.8;">'
-               f'<span leaf="">{ch["sub"]}</span></p>')
-    time_line = (f'<p style="margin:0 0 4px;font-size:12px;">{time_html}</p>'
-                 if time_html else "")
+def chapter_body(ch):
+    """章节内容，trip / guide 两种版式共用。"""
     body = []
     for it in ch["items"]:
         t = it["t"]
         if t == "p":
             body.append(t_para(it["x"], it.get("mb", 20)))
+        elif t == "verse":
+            lines = "<br>".join(f'<span leaf="">{t_inline(x)}</span>' for x in it["lines"])
+            body.append(f'<p style="margin:0 0 {it.get("mb", 22)}px;font-size:15px;'
+                        f'line-height:2.05;color:{TRIP_BODY};">{lines}</p>')
+        elif t == "pin":
+            body.append(
+                f'<p style="margin:0 0 7px;">'
+                f'<span style="font-size:14px;margin-right:5px;">{it.get("icon","")}</span>'
+                f'<span style="font-size:12.5px;font-weight:700;color:{TRIP_WARM};letter-spacing:1.5px;">'
+                f'<span leaf="">{it.get("label","")}</span></span></p>'
+                f'<p style="margin:0 0 22px;font-size:14.5px;font-weight:700;color:{TRIP_INK};'
+                f'line-height:1.9;"><span leaf="">{t_inline(it["x"])}</span></p>')
         elif t == "big":
             body.append(t_big(it["x"]))
         elif t == "note":
@@ -522,13 +523,54 @@ def t_chapter(ch, first=False):
                         f'<p style="margin:0;font-size:17px;font-weight:700;color:{TRIP_INK};{SERIF}">'
                         f'<span style="border-bottom:3px solid #F3DDBB;padding-bottom:3px;"><span leaf="">{it["x"]}</span></span></p>'
                         f'</section>')
+    return chr(10).join(body)
+
+
+def _ch_sub(ch):
+    if not ch.get("sub"):
+        return ""
+    return (f'<p style="margin:7px 0 0;font-size:13px;color:{TRIP_MUTED};line-height:1.8;">'
+            f'<span leaf="">{ch["sub"]}</span></p>')
+
+
+def t_chapter(ch, first=False):
+    """游记版章节头：时间 ─ 地点 + 一句现场。没有 01/02，没有英文小标。"""
+    mt = 20 if first else 44
+    segs = []
+    if ch.get("time"):
+        segs.append(f'<span style="color:{TRIP_ACCENT};font-weight:700;letter-spacing:1.5px;">'
+                    f'<span leaf="">{ch["time"]}</span></span>')
+    if ch.get("mark"):
+        segs.append(f'<span style="font-size:11px;font-weight:700;color:#B3AA98;letter-spacing:2px;">'
+                    f'<span leaf="">{ch["mark"]}</span></span>')
+    time_html = ('<span style="display:inline-block;width:18px;height:1px;background:#D6CFC0;'
+                 'vertical-align:middle;margin:0 9px;"><span leaf=""><br></span></span>').join(segs)
+    time_line = (f'<p style="margin:0 0 4px;font-size:12px;">{time_html}</p>'
+                 if time_html else "")
     return f'''<section style="margin:{mt}px 22px 0;">
   {time_line}
   <p style="margin:0;font-size:20px;font-weight:700;color:{TRIP_INK};line-height:1.45;{SERIF}">
     <span leaf="">{ch.get("place","")}</span>
   </p>
-  {sub}
-{chr(10).join(body)}
+  {_ch_sub(ch)}
+{chapter_body(ch)}
+</section>'''
+
+
+def g_chapter(ch, first=False):
+    """轻快版章节头：📍 12:30 · 景山公园售票处。"""
+    mt = 24 if first else 52
+    icon = ch.get("icon", "📍")
+    timebit = ""
+    if ch.get("time"):
+        timebit = (f'<span style="color:{TRIP_ACCENT};font-weight:700;letter-spacing:1px;">'
+                   f'<span leaf="">{ch["time"]}</span></span>'
+                   f'<span style="color:#D6CFC0;margin:0 7px;">·</span>')
+    return f'''<section style="margin:{mt}px 22px 0;">
+  <p style="margin:0;font-size:19px;font-weight:700;color:{TRIP_INK};line-height:1.55;{SERIF}"><span style="font-size:16px;margin-right:8px;vertical-align:-1px;">{icon}</span>{timebit}<span leaf="">{ch.get("place","")}</span></p>
+  {_ch_sub(ch)}
+  <section style="height:12px;"><span leaf=""><br></span></section>
+{chapter_body(ch)}
 </section>'''
 
 
@@ -565,6 +607,52 @@ def build_trip(spec):
     return "\n".join(parts) + "\n"
 
 
+def g_route(items):
+    """一行箭头路线，加粗，像攻略里的「怎么走」。"""
+    if not items:
+        return ""
+    chain = " → ".join(f'<span style="white-space:nowrap;">{x}</span>' for x in items)
+    return f'''<section style="margin:26px 22px 4px;">
+  <p style="margin:0 0 8px;">
+    <span style="font-size:14px;margin-right:5px;">📍</span>
+    <span style="font-size:12.5px;font-weight:700;color:{TRIP_WARM};letter-spacing:1.5px;"><span leaf="">这一路怎么走</span></span>
+  </p>
+  <p style="margin:0;font-size:14.5px;font-weight:700;color:{TRIP_INK};line-height:1.95;"><span leaf="">{chain}</span></p>
+</section>'''
+
+
+def g_daydiv(label, note):
+    return f'''<section style="margin:54px 22px 0;">
+  <p style="margin:0 0 8px;font-size:13px;color:#D6CFC0;letter-spacing:3px;"><span leaf="">——</span></p>
+  <p style="margin:0;font-size:12.5px;font-weight:700;color:{TRIP_WARM};letter-spacing:2.5px;"><span leaf="">{label}</span></p>
+  <p style="margin:6px 0 0;font-size:13px;color:{TRIP_MUTED};line-height:1.8;"><span leaf="">{note}</span></p>
+</section>'''
+
+
+def build_guide(spec):
+    """轻快版：短句一行一句 + emoji 锚点 + 箭头路线。
+    参考「石龙游玩指南」那种公众号攻略的阅读节奏，但没有宣传腔。"""
+    c = spec["cover"]
+    parts = [TRIP_WRAP, t_cover(c)]
+    if spec.get("lead"):
+        lines = spec["lead"].get("lines") or [spec["lead"]["x"]]
+        parts.append('<section style="margin:24px 22px 0;">'
+                     '<p style="margin:0;font-size:15px;line-height:2.05;color:' + TRIP_BODY + ';">'
+                     + "<br>".join(f'<span leaf="">{t_inline(x)}</span>' for x in lines)
+                     + '</p></section>')
+    parts.append(g_route(c.get("route") or spec.get("route") or []))
+    prev_day = None
+    for ch in spec["chapters"]:
+        day = ch.get("day", "")
+        if day and day != prev_day:
+            parts.append(g_daydiv(day, ch.get("dayNote", "")))
+            prev_day = day
+        parts.append(g_chapter(ch))
+    parts.append(t_footer(spec.get("sign")))
+    parts.append("</section>")
+    return "\n".join(parts) + "\n"
+
+
 def main():
     global IMG_BASE
     src, out = Path(sys.argv[1]), Path(sys.argv[2])
@@ -585,8 +673,14 @@ def main():
             print(f"  - {path}  含「{word}」：{txt}")
         print("改写成读者视角（不提视频、不提原片、不写时间戳）后重跑。")
         sys.exit(2)
-    out.write_text(build_trip(spec) if spec.get("style") == "trip" else build(spec), encoding="utf-8")
-    style = "trip" if spec.get("style") == "trip" else "classic"
+    style = spec.get("style")
+    if style == "guide":
+        html = build_guide(spec)
+    elif style == "trip":
+        html = build_trip(spec)
+    else:
+        style, html = "classic", build(spec)
+    out.write_text(html, encoding="utf-8")
     print(f"wrote {out} ({out.stat().st_size} bytes) style={style} img-base={IMG_BASE}")
 
 
