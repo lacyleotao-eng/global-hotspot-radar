@@ -101,7 +101,7 @@ await page.evaluate(() => {
 
 const out = [];
 async function clearAd() {
-  for (let i = 0; i < 40; i++) {
+  for (let i = 0; i < 10; i++) {
     const ad = await page.evaluate(() => {
       const p = document.querySelector(".html5-video-player");
       const showing = !!(p && p.classList.contains("ad-showing"));
@@ -110,7 +110,7 @@ async function clearAd() {
       return showing;
     }).catch(() => false);
     if (!ad) return;
-    await page.waitForTimeout(3000);
+    await page.waitForTimeout(1000);
   }
 }
 for (const t of TIMES) {

@@ -208,7 +208,7 @@
    "score": 2,
    "hasSubs": true,
    "slug": "2026-12-01-the-best-diy-bodywork-and-bump",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0
   },
@@ -224,8 +224,8 @@
    "score": 0,
    "hasSubs": true,
    "slug": "2026-12-01-where-you-should-eat-in-lisbon",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "全片博主出镜+手持食物，48帧中客观镜头仅4张（街景/招牌），配图凑不到8张铁律",
    "buffer": 0
   },
   {
@@ -272,8 +272,8 @@
    "score": 0,
    "hasSubs": true,
    "slug": "2026-12-01-intelligent-plastic-repairing",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "11分钟仅29段字幕且多为互动话术，无实质步骤与参数，信息密度不足",
    "buffer": 1
   },
   {
@@ -288,8 +288,8 @@
    "score": 0,
    "hasSubs": true,
    "slug": "2026-12-01-a-pro-chef-s-favorite-places-t",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "全片博主正脸出镜且烧制字幕条，28帧客观镜头不足4张，配图凑不到8张",
    "buffer": 1
   },
   {
@@ -304,7 +304,7 @@
    "score": 2,
    "hasSubs": true,
    "slug": "2026-12-01-how-much-does-it-cost-to-renov",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1
   },
