@@ -305,6 +305,12 @@ def main():
     # 线上图片目录 = data/yt-digest/<slug>/img/xxx，slug 就是输出目录名
     IMG_BASE = f"{SITE}data/yt-digest/{out.parent.name}/"
     spec = json.loads(src.read_text(encoding="utf-8"))
+    # 封面提示词跟文章一起定稿：缺了站内就不会出现「封面提示词」按钮，
+    # 这里只提醒不阻断（有的稿子可能确实不需要封面图）。
+    if not spec.get("coverPrompt"):
+        print(f"[warn] {src.name} 缺 coverPrompt，站内不会显示「封面提示词」按钮")
+    if not spec.get("slug"):
+        print(f"[warn] {src.name} 缺 slug，封面提示词要靠文件名末段匹配目录名")
     spec = walk_str(spec, scrub)
     bad = check_video_free(spec)
     if bad:

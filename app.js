@@ -349,6 +349,9 @@
     document.getElementById('ytCopyGzh').onclick = function () {
       copyGzh(state.ytDoc, document.getElementById('ytCopyGzh'));
     };
+    document.getElementById('ytCoverPrompt').onclick = function () {
+      copyCoverPrompt(state.ytDoc, document.getElementById('ytCoverPrompt'));
+    };
     document.getElementById('viralCopy').onclick = function () {
       if (state.viralOpen) copyText(viralFullText(state.viralOpen), document.getElementById('viralCopy'));
     };
@@ -1626,6 +1629,55 @@
     });
   }
 
+  // 封面提示词：文章写稿时按画面写好（data/gzh-spec/*.json 的 coverPrompt），
+  // 由 cover_prompt.py 装配成带「2.35:1 + 正中 1:1 安全区」的完整提示词，
+  // 点一下复制，粘到豆包 / ChatGPT 就能出封面图。
+  var COVER_BTN = {
+    idle: '<span class="lbl-long">封面提示词</span><span class="lbl-short">封面词</span>',
+    busy: '复制中…',
+    done: '已复制 ✓',
+    fail: '复制失败'
+  };
+  var toastTimer = null;
+
+  function toast(msg) {
+    var el = document.getElementById('ytToast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.hidden = true; }, 3800);
+  }
+
+  function copyCoverPrompt(doc, btn) {
+    if (!doc || !doc.coverPrompt) return;
+    var text = doc.coverPrompt;
+    var reset = function (state) {
+      btn.innerHTML = COVER_BTN[state];
+      setTimeout(function () { btn.innerHTML = COVER_BTN.idle; btn.disabled = false; }, 2400);
+    };
+    btn.disabled = true;
+    btn.innerHTML = COVER_BTN.busy;
+    var ok = function () {
+      reset('done');
+      toast('封面提示词已复制（含 2.35:1 与正中 1:1 安全区）· 去豆包 / ChatGPT 粘贴即出图');
+    };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); ok(); }
+      catch (e) { reset('fail'); toast('复制失败，请手动选中复制'); }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok).catch(fallback);
+    } else fallback();
+  }
+
   function setYtMode(mode) {
     var doc = state.ytDoc;
     if (!doc) return;
@@ -1648,6 +1700,8 @@
     state.ytDoc = doc;
     document.getElementById('ytSeg').hidden = !doc.gzhUrl;
     document.getElementById('ytCopyGzh').hidden = !doc.gzhUrl;
+    // 封面提示词独立判断：老稿没写 coverPrompt 就不显示，避免点了没反应
+    document.getElementById('ytCoverPrompt').hidden = !doc.coverPrompt;
     setYtMode('web');
     if (!doc.gzhUrl) frame.src = doc.url;
     mask.hidden = false;
@@ -1659,6 +1713,7 @@
     if (!mask || mask.hidden) return;
     mask.hidden = true;
     state.ytDoc = null;
+    document.getElementById('ytToast').hidden = true;
     document.getElementById('ytFrame').src = 'about:blank';
     document.body.style.overflow = '';
   }

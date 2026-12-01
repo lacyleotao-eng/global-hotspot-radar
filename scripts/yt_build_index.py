@@ -14,11 +14,15 @@
 """
 import json
 import re
+import sys
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIGEST = ROOT / "data" / "yt-digest"
+SPEC_DIR = ROOT / "data" / "gzh-spec"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from cover_prompt import build_prompt  # noqa: E402  封面提示词模板只在这里维护一份
 
 # 每天要发的篇数（写进 index.json，前端读，不在 JS 里再写死一遍）
 DAILY_TARGET = 10
@@ -33,6 +37,45 @@ def count_images(html: str) -> int:
     return len(re.findall(r"<img\s", html))
 
 
+def load_cover_prompts():
+    """spec 里的 coverPrompt → 可直接粘贴的封面提示词，按 slug 索引。
+
+    spec 自带 slug 就用它；老 spec 没写 slug 时按「目录名以 -<文件名> 结尾」兜底，
+    免得改名一次就悄悄丢按钮。
+    """
+    out = {}
+    if not SPEC_DIR.exists():
+        return out
+    for p in sorted(SPEC_DIR.glob("*.json")):
+        try:
+            spec = json.loads(p.read_text("utf-8"))
+        except Exception as e:
+            print(f"[warn] {p.name} 解析失败：{e}")
+            continue
+        prompt = build_prompt(spec.get("coverPrompt"))
+        if not prompt:
+            continue
+        slug = spec.get("slug") or ""
+        if slug:
+            out[slug] = prompt
+        else:
+            out[f"~{p.stem}"] = prompt
+    return out
+
+
+def pick_prompt(prompts, dirname):
+    if dirname in prompts:
+        return prompts[dirname]
+    for k, v in prompts.items():
+        if not k.startswith("~"):
+            continue
+        stem = k[1:]
+        # 新稿的 spec 文件名直接用目录名，老稿是短名，两种都认
+        if dirname == stem or dirname.endswith("-" + stem):
+            return v
+    return ""
+
+
 def parse_title(html: str) -> str:
     m = re.search(r"<title>(.*?)</title>", html, re.S)
     return re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
@@ -40,6 +83,7 @@ def parse_title(html: str) -> str:
 
 def build():
     docs = []
+    prompts = load_cover_prompts()
     for d in sorted(DIGEST.iterdir()):
         if not d.is_dir():
             continue
@@ -66,6 +110,8 @@ def build():
             # 有公众号排版版才给按钮：前端据此显示「公众号版 / 复制到公众号」
             "gzhUrl": (f"data/yt-digest/{d.name}/article-gzh.html"
                        if (d / "article-gzh.html").exists() else ""),
+            # 封面提示词：站内「封面提示词」按钮直接复制这段，粘到豆包/ChatGPT 出 2.35:1 封面
+            "coverPrompt": pick_prompt(prompts, d.name),
             "title": meta.get("guideTitle") or parse_title(html) or d.name,
             "dek": meta.get("dek", ""),
             "category": meta.get("category", "未分类"),
