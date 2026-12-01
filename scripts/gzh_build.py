@@ -372,7 +372,8 @@ def _head_clean(line):
     读的时候靠换行断句，不靠逗号句号。
     """
     line = re.sub(r"[，、；：]", " ", line.strip())
-    line = re.sub(r"[。！？!?.,]", "", line)
+    line = re.sub(r"[。！？!?.,]+$", "", line)          # 行末标点全删，含「省 180。」这种
+    line = re.sub(r"(?<!\d)[.,](?!\d)", "", line)      # 行内英文标点，但别动 1.32 的小数点
     return re.sub(r"\s+", " ", line).strip()
 
 
@@ -384,14 +385,20 @@ def t_big(x):
     """
     lines = [c for c in (_head_clean(l) for l in x.split("\n")) if c]
     longest = max((len(l.replace(" ", "")) for l in lines), default=0)
+    # 可用宽度实测 298px（390 视口 - 版心 44 - 块内 padding 36 - 滚动条 12），
+    # 按「字数 × (字号 + 字距) ≤ 296」留一点余量分档，保证一行不断。
     if longest <= 9:
         fs, ls = 28, 2
-    elif longest <= 11:
+    elif longest <= 10:
         fs, ls = 26, 1.5
+    elif longest <= 11:
+        fs, ls = 24, 1.5
     elif longest <= 12:
-        fs, ls = 23, 1
-    else:
+        fs, ls = 22, 1
+    elif longest <= 14:
         fs, ls = 20, 0.5
+    else:
+        fs, ls = 19, 0
     text = "<br>".join(f'<span leaf="">{t_inline(l)}</span>' for l in lines)
     rule = f"height:2px;background:{TRIP_RULE};"
     return (f'<section style="margin:38px 0 34px;padding:30px 18px 30px;background:#FAF3E3;'
@@ -524,9 +531,10 @@ def chapter_body(ch):
                     f'font-size:13.5px;color:{TRIP_BODY};line-height:1.65;vertical-align:top;">'
                     f'<span leaf="">{t_inline(c)}</span></td>' for c in row)
                 rows.append(f'      <tr>{cells}</tr>')
+            cw = it.get("col") or [38, 62]
             body.append(f'''<section style="margin:12px 0 24px;overflow-x:auto;">
   <table style="width:100%;border-collapse:collapse;table-layout:fixed;">
-    <colgroup><col style="width:38%;"><col></colgroup>
+    <colgroup><col style="width:{cw[0]}%;"><col style="width:{cw[1]}%;"></colgroup>
     <thead><tr>{head}</tr></thead>
     <tbody>
 {chr(10).join(rows)}
