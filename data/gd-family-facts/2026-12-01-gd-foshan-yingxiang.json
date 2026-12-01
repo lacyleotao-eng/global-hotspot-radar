@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-01-gd-foshan-yingxiang",
+ "place": "佛山高明 · 盈香心动乐园（原盈香生态园）",
+ "checkedAt": "2026-12-01T20:45:00+08:00",
+ "address": "广东省佛山市高明区荷城街道西安冼村",
+ "officialSite": "https://www.yxsty.com/",
+ "tickets": [
+  {
+   "name": "B 欢乐成人套票",
+   "price": 138,
+   "note": "门市价。含入园一次 + 玻璃桥 1 次；官网票务页 SKU 名为「欢乐成人B套票 机动游乐园丨玻璃桥丨童话牧场等」",
+   "source": "https://m.mafengwo.cn/gl/poi.php?id=5428733；https://fs.bendibao.com/tour/2026814/141295.shtm"
+  },
+  {
+   "name": "B 欢乐优待套票（儿童 / 长者）",
+   "price": 98,
+   "note": "门市价。儿童 1.2–1.49 米；长者 60–69 岁",
+   "source": "https://m.mafengwo.cn/gl/poi.php?id=5428733；https://fs.bendibao.com/tour/2026814/141295.shtm"
+  },
+  {
+   "name": "C 心动单项套票（大小通用）",
+   "price": 168,
+   "note": "门市价。入园 + 粉红飞车 / 树上漂流二选一 1 次 + 玻璃桥 1 次",
+   "source": "https://m.mafengwo.cn/gl/poi.php?id=5428733；https://www.yxsty.com/TicketsOrder/index.aspx（SKU 名）"
+  },
+  {
+   "name": "D 心动双项套票（大小通用）",
+   "price": 198,
+   "note": "门市价。入园 + 粉红飞车 1 次 + 树上漂流 1 次，官方票务页写明赠送玻璃桥 1 次、骑鹿上山 2 次、登山飞毯 2 次",
+   "source": "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585；https://fs.bendibao.com/tour/2026814/141295.shtm"
+  },
+  {
+   "name": "平台预售（同档票）",
+   "price": 119,
+   "note": "B 套 119 单人 / 198 双人；C 套 158 单人 / 298 双人；D 套 198 单人 / 368 双人。属平台预售价，与门市价并存，不是官网价",
+   "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"
+  }
+ ],
+ "ticketIncludes": {
+  "A": "盈香心动乐园入园一次（多主题园区通玩）。官网线上票务不挂 A 票，只在现场售",
+  "B": "入园一次（多主题通玩）+ 玻璃桥 1 次",
+  "C": "入园一次（多主题通玩）+ 粉红飞车 / 树上漂流二选一 1 次 + 玻璃桥 1 次",
+  "D": "入园一次 + 粉红飞车 1 次 + 树上漂流 1 次；赠送骑鹿上山 2 次、登山飞毯 2 次、玻璃桥 1 次",
+  "notIncluded": "花田小火车、卡丁车、骑马等属现金项目，任何一档票都不含",
+  "source": "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585；https://fs.bendibao.com/tour/2026814/141295.shtm"
+ },
+ "heightRules": [
+  {"max": 1.2, "rule": "1.2 米以下儿童由 1 名购票成人一对一陪同免大门票；现金项目不免", "source": "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585"},
+  {"from": 1.2, "to": 1.49, "rule": "儿童票（B 优待 98 元）", "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"},
+  {"min": 1.5, "rule": "按成人票计", "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"},
+  {"max": 1.4, "rule": "1.4 米以下玩粉红飞车、树上漂流、玻璃桥，必须成人一带一陪同", "source": "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585"},
+  {"min": 1.4, "rule": "粉红飞车单独驾驶须 1.4 米以上且年满 10 周岁，且能熟练控制车辆；家长自行评估", "source": "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585"}
+ ],
+ "ageRules": [
+  {"from": 60, "to": 69, "rule": "长者票（B 优待 98 元），凭有效证件", "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"},
+  {"min": 70, "rule": "70 周岁以上凭身份证免大门票，1 名购票成人限带 1 名免票人员", "source": "https://sight.qunar.com/187229"}
+ ],
+ "hours": [
+  {"date": "全年常规", "open": "08:30", "close": "17:30", "note": "园区营业时间", "source": "https://www.yxsty.com/"},
+  {"date": "机动乐园、玻璃桥", "open": "09:00", "close": "17:15", "note": "设备开放时间，比园区晚半小时开、早一刻钟关", "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"},
+  {"date": "换票窗口", "open": "08:30", "close": "17:00", "note": "正门售票处换票", "source": "https://fs.bendibao.com/tour/201568/105873.shtm"},
+  {"date": "水上乐园（九寨水城）", "open": "10:00", "close": "18:00", "note": "仅 5、6、9 月开放；7–8 月 12:00–20:00。12 月不开放", "source": "https://fs.bendibao.com/tour/2026814/141295.shtm"}
+ ],
+ "stopEntry": "停止入园 16:30 与 17:00 两种口径并存，按 16:30 安排更安全",
+ "booking": "线上购票后扫二维码入园，或凭手机号/取票码到正门售票处换票；官方未要求单独预约入园时段。OTA 页面写「需提前预约，公众号点击预约入园」，两说并存，节假日出发前在小程序确认是否限流",
+ "parking": "园区 3 个停车场，P2 离入口最近。收费两个口径：一说免费（3000 车位），一说 30 分钟内免费、4 小时内 10 元/辆、4–12 小时 20 元/辆、超 12 小时 50 元/日，以现场闸口公示为准",
+ "transport": [
+  {"mode": "自驾", "detail": "S5 广明高速「西安杨梅」出口下，往冼村方向约 1 公里；导航「盈香心动乐园」", "source": "https://www.yxsty.com/TrafficGuidelines/index.aspx"},
+  {"mode": "公交", "detail": "507、510、529 路直达「盈香生态园」站", "source": "https://www.yxsty.com/TrafficGuidelines/index.aspx"}
+ ],
+ "phone": ["400-800-2332", "0757-88863883"],
+ "facilities": [
+  {"name": "代步车（园区电动观光车）", "detail": "首小时 69.9 元/辆，不足 1 小时按 1 小时计；超 1 小时后 6.9 元/5 分钟/辆；每日单笔封顶 300 元/辆；每车预交 300 元，押金从预交款中扣", "source": "现场价目牌（园区代步车服务站，画面可读）"},
+  {"name": "玻璃桥（凌云飞渡）", "detail": "全长 288 米、宽 3.6 米、高 80 米", "source": "https://www.dahepiao.com/lvyounews1/20251113537467.html"}
+ ],
+ "unknown": [
+  "A 票（只入园）门市价——官网线上不售，只在现场卖",
+  "停车费确数（免费与分段收费两种说法）",
+  "12 月是否有夜场 / 冬季限定项目",
+  "母婴室位置与数量",
+  "婴儿车能否入园、有无租借",
+  "粉红飞车、树上漂流赛道精确长度（多来源 1100–2000 米打架，本文不写）"
+ ],
+ "sources": [
+  "https://www.yxsty.com/TicketsOrder/index.aspx",
+  "https://www.yxsty.com/TicketsOrder/info.aspx?itemid=585",
+  "https://www.yxsty.com/TrafficGuidelines/index.aspx",
+  "https://fs.bendibao.com/tour/2026814/141295.shtm",
+  "https://m.mafengwo.cn/gl/poi.php?id=5428733",
+  "https://sight.qunar.com/187229"
+ ],
+ "conflicts": [
+  {"item": "停车费", "a": "免费，3000 车位（同程景点页）", "b": "30 分钟内免费，4 小时内 10 元，4–12 小时 20 元，超 12 小时 50 元（2026 年自驾攻略实测）"},
+  {"item": "停止入园时间", "a": "16:30（同程、去哪儿）", "b": "17:00（星岛、hopetrip 攻略）"},
+  {"item": "B 档票价", "a": "门市 138（马蜂窝 2026-04、本地宝 2026-08）", "b": "平台预售 119 单人（本地宝同页）"}
+ ]
+}
