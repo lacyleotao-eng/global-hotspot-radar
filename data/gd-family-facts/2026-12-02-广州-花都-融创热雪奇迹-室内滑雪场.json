@@ -1,0 +1,76 @@
+{
+ "slug": "2026-12-02-广州-花都-融创热雪奇迹-室内滑雪场",
+ "checkedAt": "2026-12-02T20:35:00+08:00",
+ "place": {
+  "name": "广州热雪奇迹（原广州融创雪世界）",
+  "address": "广州市花都区凤凰北路 63 号 广州融创茂 F1",
+  "phone": "400-895-9888",
+  "note": "华南最大室内滑雪场，建筑面积约 7.5 万㎡，场内常年 -4 至 -6℃；5 条雪道，最大落差 66 米；中级道与双板练习道中段连通，组成约 460 米长雪道"
+ },
+ "tickets": [
+  {"name": "2 小时娱雪票", "price": 138, "priceHigh": 198, "note": "线上官方店 138 元起；广之旅同票种挂 196 元；含雪服+雪地鞋+头盔+储物柜，不含滑雪权益", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "初级道 3 小时滑雪票", "price": 228, "priceHigh": 298, "note": "含雪服、雪鞋、头盔、雪板、雪杖（双板）、储物柜，可用魔毯与缆车；不含娱雪区", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "初级道不限时滑雪票", "price": 268, "note": "当日营业时间内不限时，只限初级道区域", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "中级道不限时滑雪票", "price": 308, "note": "中级道当日不限时", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "中级道 4 小时滑雪 + 娱雪通玩", "price": 398, "priceHigh": 406, "note": "滑雪与娱雪两区都能玩，适合第一次带娃、想两样都试的家庭", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "高级道 4 小时滑雪票", "price": 428, "note": "高级道（麋鹿道 / 老虎道）", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"name": "初级道下午场 3 小时 + 1 小时零基础教学", "price": 528, "note": "含 1 小时教学，适合完全没滑过的大孩子", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"}
+ ],
+ "priceNote": "同一票种在官方店（同程「商家：官方」、广之旅、本地宝）之间有 20–60 元差，线上价随时段浮动；门市挂牌价比线上高一截，现场补差、超时费按售票处公示。",
+ "heightRules": [
+  {"max": 1.0, "rule": "冰上碰碰车：身高 1 米以下须成人陪同才能玩", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"min": 1.0, "rule": "冰上自行车：限身高 1 米以上", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"min": 1.2, "rule": "花海雪圈：限身高 1.2 米以上且体重 110 公斤以下；50 周岁以上、心脏病高血压等不宜", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"min": 1.2, "rule": "玫瑰冰川滑道：限身高 1.2 米以上", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"min": 1.4, "rule": "探险步道：限身高 1.4 米以上且体重 100 公斤以下，恐高勿玩", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"},
+  {"min": 0, "rule": "梦幻飘雪区：无身高、年龄、体重限制，幼儿也能进", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"}
+ ],
+ "ageRules": [
+  {"rule": "门票大小同价，没有儿童票、免票和优待票，抱在手上的孩子也要买票", "source": "https://www.klook.com/zh-HK/activity/23416-sunac-snow-park-admission-ticket-guang-zhou"},
+  {"rule": "未成年人须由成年人陪同入场；不建议老人与孕妇参与激烈冰雪项目", "source": "https://www.17u.cn/scenery/BookSceneryTicket_672298.html"}
+ ],
+ "gear": [
+  {"item": "雪服", "size": "70–200cm（官方店另标最大到 220cm）", "note": "门票含，不需另租"},
+  {"item": "双板鞋", "size": "23–49 码", "note": "3 岁左右可穿"},
+  {"item": "单板鞋", "size": "27–49 码", "note": "脚小的孩子只能选双板"},
+  {"item": "娱雪鞋", "size": "20–45 码", "note": "娱雪区专用，穿滑雪鞋不能进娱雪区"},
+  {"item": "不含", "size": "—", "note": "手套、袜子、护脸、雪镜需自备，现场可买但价高"}
+ ],
+ "hours": [
+  {"date": "平日（12/1–4、12/7–11、12/14–18、12/28–30）", "open": "10:30", "close": "20:30", "note": "18:30 停止换票与入园；娱雪区 18:00 关闭、16:00 停止出娱雪票"},
+  {"date": "周末（12/5–6、12/12–13、12/19–27 圣诞周）", "open": "10:00", "close": "21:30", "note": "19:30 停止换票与入园；娱雪区仍 18:00 关闭、16:00 停止出票"},
+  {"date": "法定节假日（旺季）", "open": "09:30", "close": "22:00", "note": "以官方小程序当日公告为准"}
+ ],
+ "booking": "实名制，一人一证，下单时填游玩人证件号；当日凭本人身份证原件 + 取票串码到自助机或窗口换雪卡，证件不符不能入园且不退不改。建议至少提前 1 天线上预约。",
+ "skiClass": "3 小时滑雪票含 30 分钟平地公开课，场次 11:00、12:00、15:00、16:00（至 12 月 31 日，法定节假日不开课），冷区公开教学区集合，不限人数。",
+ "overtime": "入闸刷卡开始计时，出闸结束。超时 30 分钟内不收费，超过后按每半小时补差（淡季 30 元、平季 40 元、旺季 50 元一线，两处口径相差 10 元，按售票处公示）。",
+ "transport": [
+  {"mode": "地铁", "detail": "9 号线【花都广场】或【马鞍山公园】站 C 口出，换乘花 19 短线 / 花 76A 短线接驳公交到融创文旅城；或 9 号线【广州北站】换广州东环城际 1 站到【花城街】D 口", "source": "https://www.tuniu.com/menpiao/4396177"},
+  {"mode": "公交", "detail": "花 76A、花 6、花 19 到【融创文旅城】总站，站内转免费接驳车；花 75A、花 8 到【融创乐园】站", "source": "https://www.tuniu.com/menpiao/4396177"},
+  {"mode": "自驾", "detail": "机场高速东湖出口或太成出口 → 三东大道 / 迎宾大道 → 凤凰北路；导航搜「广州融创文旅城」", "source": "https://www.tuniu.com/menpiao/4396177"},
+  {"mode": "高铁", "detail": "广州北站出站步行 5 分钟换东环城际 1 站到花城街 D 口，或打车约 10 分钟", "source": "https://www.klook.com/zh-HK/activity/23416-sunac-snow-park-admission-ticket-guang-zhou"}
+ ],
+ "parking": "融创茂停车场：扫码加入融创家庭会员并绑车牌，当日首次进场免费 1 小时；超出按 4 元 / 30 分钟，24 小时封顶 64 元。",
+ "food": "雪场在融创茂 F1，商场内有餐饮；场内可带婴幼儿食品，其他外带食品饮料入场前吃完。",
+ "unknown": [
+  "停车场到雪场入口的具体步行时间",
+  "储物柜尺寸与是否支持多人共用一个柜",
+  "雪场是否提供儿童专用的最小号头盔",
+  "现场手套、雪镜售价"
+ ],
+ "sources": [
+  "https://www.17u.cn/scenery/BookSceneryTicket_672298.html",
+  "https://www.klook.com/zh-HK/activity/23416-sunac-snow-park-admission-ticket-guang-zhou",
+  "https://www.tuniu.com/menpiao/4396177",
+  "https://sight.qunar.com/472028",
+  "https://bj.gzl.com.cn/tickets/402880236a6474e6016aa09d8f761966.html",
+  "官方客服 400-895-9888"
+ ],
+ "conflicts": [
+  "门市挂牌价口径不一：娱雪 2 小时 298 元（同程划线价）、初级 3 小时 468 元（同程划线价）与 378 元（本地宝）、297 元（广之旅）并存，线上预售价普遍 138–298 元，正文只写线上价区间并注明以当日购票页为准",
+  "超时费：旅划算写娱雪 40/50/60 元每半小时，永安写 30/40/50 元每半小时，差 10 元",
+  "雪服最大尺码：官方店一处写 220cm，另一处写 200cm",
+  "营业时间：腾讯地图商户页写 10:00–22:00，与官方 12 月公告（平日 10:30–20:30）不符，以官方公告为准"
+ ],
+ "videoNote": "素材 512 秒，2026-11 实拍；用于核对现场画面（冰道、雪道、价目屏、门头），不引口播数字"
+}
