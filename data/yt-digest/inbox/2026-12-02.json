@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T10:43:53",
+ "types": [
+  "film",
+  "parenting"
+ ],
+ "candidates": [
+  {
+   "videoId": "Oc2uuziqPM8",
+   "url": "https://www.youtube.com/watch?v=Oc2uuziqPM8",
+   "title": "解讀習近平：紀錄片The Xi Factor 上篇",
+   "channel": "BBC News 中文",
+   "duration": 867,
+   "views": 6215870,
+   "publishedAt": "",
+   "categoryKey": "film",
+   "score": 0
+  },
+  {
+   "videoId": "5Wmg2xn87Gs",
+   "url": "https://www.youtube.com/watch?v=5Wmg2xn87Gs",
+   "title": "中國牆內禁播！不容錯過的8部紀錄片，每一部都很炸裂丨翻牆必看丨牆內禁片",
+   "channel": "墻外音",
+   "duration": 483,
+   "views": 1003029,
+   "publishedAt": "",
+   "categoryKey": "film",
+   "score": 0
+  },
+  {
+   "videoId": "R70NLXSNRbE",
+   "url": "https://www.youtube.com/watch?v=R70NLXSNRbE",
+   "title": "豆瓣8.9，央视都不要的纪录片，却比大多数片子都淳朴",
+   "channel": "何止电影",
+   "duration": 376,
+   "views": 17004,
+   "publishedAt": "",
+   "categoryKey": "film",
+   "score": 0
+  },
+  {
+   "videoId": "CtdbGv_J5Tg",
+   "url": "https://www.youtube.com/watch?v=CtdbGv_J5Tg",
+   "title": "我也想和孩子好好說話｜親子正念溝通，讓關係變輕鬆｜郭葉珍｜人文講堂｜完整版 20250614",
+   "channel": "大愛人文講堂",
+   "duration": 1441,
+   "views": 125714,
+   "publishedAt": "",
+   "categoryKey": "parenting",
+   "score": 0
+  },
+  {
+   "videoId": "7iVjEy6KpEs",
+   "url": "https://www.youtube.com/watch?v=7iVjEy6KpEs",
+   "title": "個性無敵堅持的孩子，該用什麼教養方式？2-12歲分齡溝通法 | 腦科學教養研究所 ep.16 | 王宏哲教養育兒寶典",
+   "channel": "王宏哲教養育兒寶典",
+   "duration": 2191,
+   "views": 79658,
+   "publishedAt": "",
+   "categoryKey": "parenting",
+   "score": 0
+  },
+  {
+   "videoId": "BnM7u2WA3qs",
+   "url": "https://www.youtube.com/watch?v=BnM7u2WA3qs",
+   "title": "【直播精華】發現孩子說謊，不同年齡的正確教法 | 王宏哲教養育兒寶典",
+   "channel": "王宏哲教養育兒寶典",
+   "duration": 859,
+   "views": 18645,
+   "publishedAt": "",
+   "categoryKey": "parenting",
+   "score": -3
+  }
+ ]
+}
