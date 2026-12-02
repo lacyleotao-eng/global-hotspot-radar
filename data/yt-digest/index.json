@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T18:01:09",
- "total": 69,
+ "updatedAt": "2026-12-02T18:12:01",
+ "total": 70,
  "targetDaily": 10,
  "biliDaily": 1,
  "docs": [
@@ -177,6 +177,31 @@
    "digestAt": "2026-12-02",
    "series": "",
    "region": "",
+   "kidsAge": ""
+  },
+  {
+   "slug": "2026-12-02-beginner-wild-camping-kit-guid",
+   "url": "data/yt-digest/2026-12-02-beginner-wild-camping-kit-guid/article.html",
+   "gzhUrl": "",
+   "coverPrompt": "",
+   "title": "苏格兰野营新手清单：70 镑帐篷配 R2.2 睡垫",
+   "dek": "两天一夜的苏格兰野外露营装备，从 70 镑两公斤的帐篷到 R 值 2.2 的泡沫垫，价格、温标与打包顺序都来自原片。",
+   "category": "户外 / 露营装备",
+   "categoryKey": "outdoor",
+   "place": "",
+   "source": "youtube",
+   "channel": "Wild Camping Adam",
+   "videoId": "F-yg3Zi48iQ",
+   "videoUrl": "https://www.youtube.com/watch?v=F-yg3Zi48iQ",
+   "duration": 825,
+   "views": 279627,
+   "publishedAt": "20250330",
+   "steps": 13,
+   "images": 8,
+   "cover": "data/yt-digest/2026-12-02-beginner-wild-camping-kit-guid/img/01-tent-side.jpg",
+   "digestAt": "2026-12-02",
+   "series": "",
+   "region": "苏格兰 · 英国",
    "kidsAge": ""
   },
   {
