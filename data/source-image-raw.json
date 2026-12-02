@@ -1,399 +1,318 @@
 {
-  "updatedAt": "2026-11-30T20:53:19.500Z",
+  "updatedAt": "2026-12-01T20:51:50.992Z",
   "items": {
-    "69": [],
-    "2800": [],
-    "aws-quick-office-apps": [
+    "12": [
       {
-        "file": "assets/source/aws-quick-office-apps/raw-1.gif",
-        "bytes": 16157122,
-        "url": "https://assets.aboutamazon.com/60/55/c7c3e9854510b8cafa0134a8d5bc/doordash-preview-amazon-news-lj-20261112-doordash-amazonv2.GIF",
-        "w": 2000,
-        "h": 1125,
-        "alt": "How DoorDash is using AWS to teach a delivery robot the rules of the road",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-2.png",
-        "bytes": 1111190,
-        "url": "https://assets.aboutamazon.com/dims4/default/1999d31/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1b%2Fcb%2F8f2f8acb418f95fcc0c6923f7f52%2F20231130-reinvent-drwernervogels-keynote-venetian-amazonnews-cdlt-11202026.png",
-        "w": 1320,
-        "h": 743,
-        "alt": "Amazon CTO Werner Vogels’ 5 tech predictions for 2027 and beyond",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-3.jpeg",
-        "bytes": 129518,
-        "url": "https://assets.aboutamazon.com/dims4/default/41adbc2/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F88%2F56%2F5dba1aef4dbab55b710acc609778%2Faws-fde-investment-hero-v3-lm.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "AWS invests $1 billion to embed AI forward deployed engineers with customers",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-4.jpeg",
-        "bytes": 201831,
-        "url": "https://assets.aboutamazon.com/dims4/default/71e6b8c/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F9f%2F9d%2Fdc10e5f74f4db1cc2821af4a2c95%2Fabout-amazon-hero-riv23-d4general-01708a.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "AWS re:Invent 2026: What to know",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-5.png",
-        "bytes": 964956,
-        "url": "https://assets.aboutamazon.com/dims4/default/185052e/2147483647/strip/true/crop/3200x1800+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F9c%2F4c%2Fb29c6efe48ba981dbc9aa04a18a2%2Fmatt-agents-blog-header-726-ember-modern.png",
-        "w": 1320,
-        "h": 743,
-        "alt": "How we built the agents that built AWS Emulator",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-6.jpeg",
-        "bytes": 175403,
-        "url": "https://assets.aboutamazon.com/dims4/default/b4b1c95/2147483647/strip/true/crop/2000x1126+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F2d%2Fc4%2Fcab235f1481ca35e584b462e732f%2Faws-chile-1.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "AWS to launch first cloud infrastructure region in Chile, investing more than $4 billion",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-7.png",
-        "bytes": 267619,
-        "url": "https://assets.aboutamazon.com/dims4/default/478d983/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fe0%2F1c%2F1910fa0d4089a1d12a5c93bdb07d%2Fanthropic-claude-fable-5-2-aws-amazonnews-11092026.png",
-        "w": 1320,
-        "h": 743,
-        "alt": "Claude Fable 5.2 is now available on AWS",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      },
-      {
-        "file": "assets/source/aws-quick-office-apps/raw-8.png",
-        "bytes": 1285321,
-        "url": "https://assets.aboutamazon.com/dims4/default/7d20b79/2147483647/strip/true/crop/2550x1434+0+0/resize/1320x742!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ff3%2F9b%2F960ee2e04df2b6fad88f898b67a8%2Ftrainium2chip.png",
-        "w": 1320,
-        "h": 742,
-        "alt": "What is physical AI? How Trainium accelerates how robots learn.",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-      }
-    ],
-    "e2-8f86a6": [
-      {
-        "file": "assets/source/e2-8f86a6/raw-1.jpeg",
-        "bytes": 119582,
-        "url": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/a641fc5264b34e76aee9e3a773e97224~tplv-tt-origin-web:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1796676495&x-signature=nKxBjePa03Z6MHGk56ZXUXxYwE4%3D",
-        "w": 1200,
-        "h": 676,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.toutiao.com/article/7713602912848593435/"
-      }
-    ],
-    "anthropic-ceo-ai": [
-      {
-        "file": "assets/source/anthropic-ceo-ai/raw-1.png",
-        "bytes": 62267,
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+        "file": "assets/source/12/raw-1.jpeg",
+        "bytes": 90606,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/ic0UvF5pvqtwnNxvmrwZickgLX3ibDZwBibXDFynH6KTHeAEld0AJalm8Qgj4ctW10aU4WadQQgHo85I87UgODAyLUXgcWZFoeBR6gzk9x9iaTDg/0?wx_fmt=jpeg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-      }
-    ],
-    "31-25-26": [
-      {
-        "file": "assets/source/31-25-26/raw-1.jpeg",
-        "bytes": 147089,
-        "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/4579361712331208412.jpg",
-        "w": 778,
-        "h": 677,
-        "alt": "“上海31度”冲上热搜！官方回应",
-        "from": "img",
-        "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm"
+        "page": "http://mp.weixin.qq.com/s?__biz=MzYzNzc2ODg2Mw==&mid=2247484297&idx=1&sn=e0ee58a8c371b3167d1611938125fa2e&chksm=f151bfea39dfd6c4288a8c7415e3da0f4c495353df370a021277732cb1e55f3514534cf61307#rd"
       },
       {
-        "file": "assets/source/31-25-26/raw-2.jpeg",
-        "bytes": 97326,
-        "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261130/3565246230312825537.jpg",
-        "w": 779,
-        "h": 582,
-        "alt": "“上海31度”冲上热搜！官方回应",
+        "file": "assets/source/12/raw-2.png",
+        "bytes": 829053,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
+        "w": 1080,
+        "h": 460,
+        "alt": "",
         "from": "img",
-        "page": "https://m.gmw.cn/2026-11/30/content_1304590828.htm"
-      }
-    ],
-    "newsletter-substack-beehiiv": [
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-1.jpeg",
-        "bytes": 63044,
-        "url": "https://images.wsj.net/im-96838030?width=700&size=1.501&pixel_ratio=3",
-        "w": 700,
-        "h": 466,
-        "alt": "Hamish McKenzie speaks and gestures at a table during the NY Times Dealbook Summit.",
-        "from": "img",
-        "page": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
       },
       {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-2.jpeg",
-        "bytes": 25073,
-        "url": "https://images.wsj.net/im-96838030/social",
+        "file": "assets/source/12/raw-3.png",
+        "bytes": 497300,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
       },
       {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-3.png",
-        "bytes": 2593038,
-        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1e13d4cb-ccdc-492d-8981-6b45f1fb2e0e/emailbanner.png?t=1766168560",
-        "w": 1920,
-        "h": 1008,
-        "alt": "The State of Newsletters 2026",
-        "from": "img",
-        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
-      },
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-4.png",
-        "bytes": 29148,
-        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/f6796652-407c-42c6-81c5-24007f541c8b/1200x630.png?t=1790098688",
-        "w": 1200,
-        "h": 630,
-        "alt": "beehiiv for Enterprise 2026: How Businesses Build Owned Audiences",
-        "from": "img",
-        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
-      },
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-5.png",
-        "bytes": 25692,
-        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/5d99680d-90e6-4a43-9576-301caf69abf3/Frame_1000005391.png?t=1781869258",
-        "w": 1200,
-        "h": 630,
-        "alt": "The State of Paid Newsletters 2026",
-        "from": "img",
-        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
-      },
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-6.png",
-        "bytes": 123097,
-        "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/bbac624c-0dee-4f10-acb2-3697a10be773/image__6_.png?t=1794411659",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.beehiiv.com/blog/the-state-of-ai-in-content-report"
-      },
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-7.jpeg",
-        "bytes": 56238,
-        "url": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg",
-        "w": 1024,
-        "h": 682,
-        "alt": "A mailbox overflows with mail.",
-        "from": "img",
-        "page": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
-      },
-      {
-        "file": "assets/source/newsletter-substack-beehiiv/raw-8.jpeg",
-        "bytes": 96067,
-        "url": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
-      }
-    ],
-    "e7-36b9d9": [
-      {
-        "file": "assets/source/e7-36b9d9/raw-1.jpeg",
-        "bytes": 101646,
-        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b00b7a2000de3981e9f99b42afb01150000008d00004eec?m=1ccd249a9dcfa774de692abede6fc9ce&ck=1ccd249a9dcfa774de692abede6fc9ce&sha256=47cfa117b634ba54374e0e8f036efdf3f570e362625d693c22119f70f922d2b1",
-        "w": 1280,
-        "h": 720,
-        "alt": "Thumbplayer Poster Plugin Image",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
-      },
-      {
-        "file": "assets/source/e7-36b9d9/raw-2.png",
+        "file": "assets/source/12/raw-4.png",
         "bytes": 209236,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
+        "page": "https://news.qq.com/rain/a/20261201A051EF00"
       },
       {
-        "file": "assets/source/e7-36b9d9/raw-3.png",
+        "file": "assets/source/12/raw-5.png",
         "bytes": 180546,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261130A0F25I00"
+        "page": "https://news.qq.com/rain/a/20261201A051EF00"
       }
     ],
-    "e8-0023d6": [
+    "46": [
       {
-        "file": "assets/source/e8-0023d6/raw-1.webp",
-        "bytes": 38396,
-        "url": "https://media.nbcchicago.com/2026/11/web-clerk-circuit-court-cook-county-11-29.png?resize=1200%2C675&quality=85&strip=all",
+        "file": "assets/source/46/raw-1.png",
+        "bytes": 829053,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
+        "w": 1080,
+        "h": 460,
+        "alt": "",
+        "from": "img",
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+      },
+      {
+        "file": "assets/source/46/raw-2.png",
+        "bytes": 497300,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/"
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
       },
       {
-        "file": "assets/source/e8-0023d6/raw-2.webp",
-        "bytes": 51548,
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "file": "assets/source/46/raw-3.png",
+        "bytes": 114135,
+        "url": "https://whatshot.top/brand/whatshot-flame.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+        "page": "https://www.whatshot.top/"
+      }
+    ],
+    "e1-df5e5f": [
+      {
+        "file": "assets/source/e1-df5e5f/raw-1.png",
+        "bytes": 829053,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
+        "w": 1080,
+        "h": 460,
+        "alt": "",
+        "from": "img",
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
       },
       {
-        "file": "assets/source/e8-0023d6/raw-3.jpeg",
-        "bytes": 410918,
-        "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+        "file": "assets/source/e1-df5e5f/raw-2.png",
+        "bytes": 497300,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+      },
+      {
+        "file": "assets/source/e1-df5e5f/raw-3.jpeg",
+        "bytes": 73843,
+        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b0d5a0f000949c42b6755721b7676150000008d00004eec?m=00dd895dcea8153551b353499ea42017&ck=00dd895dcea8153551b353499ea42017&sha256=76d2a3264b3793ce1216843f35676e212daa2ab3c8acaf9fdc78c1f8382e841b",
+        "w": 1280,
+        "h": 720,
+        "alt": "Thumbplayer Poster Plugin Image",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
+      },
+      {
+        "file": "assets/source/e1-df5e5f/raw-4.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
+      },
+      {
+        "file": "assets/source/e1-df5e5f/raw-5.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
+      }
+    ],
+    "2026-ai": [
+      {
+        "file": "assets/source/2026-ai/raw-1.jpeg",
+        "bytes": 87623,
+        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/7mWsINAU4U9HJSoOibo2CaqPFaolJN56YqDC2oLXZemoEJSs8GWAzGdHcSWuOmsI5Xaib1F116dTjtpdeYibSmU7HibhTz78n3hyqx77fYaWBMI/0?wx_fmt=jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "http://mp.weixin.qq.com/s?__biz=MjM5NzM0MzQ4MQ==&mid=2654980454&idx=1&sn=244ca2e1c9091895b5f5d576ce00cf5a&chksm=bcee3049137fc22e998b9aa44c7cea7b44e6ff22ca88f6217f1143ff973dd0184fdf1a7d24dd#rd"
+      },
+      {
+        "file": "assets/source/2026-ai/raw-2.jpeg",
+        "bytes": 181085,
+        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b0cf0e4000b4b8c2f854c3793c097150000008d00004eec?ck=9ff70de6cdd48cbbb797bf43b0acf875&m=9ff70de6cdd48cbbb797bf43b0acf875&sha256=f25b18dd1fd6d6daf005489f3f946093b376c71696d3c15390b2e497cf36b54b",
+        "w": 1280,
+        "h": 720,
+        "alt": "Thumbplayer Poster Plugin Image",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
+      },
+      {
+        "file": "assets/source/2026-ai/raw-3.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
+      },
+      {
+        "file": "assets/source/2026-ai/raw-4.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
+      },
+      {
+        "file": "assets/source/2026-ai/raw-5.jpeg",
+        "bytes": 72970,
+        "url": "https://www.stdaily.com/web/gdxw/pic/2026-12/01/622432_94f1ceb6-8393-421d-a94d-a1596c4ae58fcopy.jpg",
+        "w": 1035,
+        "h": 582,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622432.html"
+      }
+    ],
+    "shanghai-housing-quality-plan": [
+      {
+        "file": "assets/source/shanghai-housing-quality-plan/raw-1.jpeg",
+        "bytes": 129084,
+        "url": "https://imgpai.thepaper.cn/pph/newpai/image/20261201/f14acb9a-ccaf-47e9-9982-0336fd5a9994.jpg?pph_editor=1796113959863",
+        "w": 1080,
+        "h": 717,
+        "alt": "物业提质 旧梯换新 管护老小 青岛多举措办好三项民生关键事",
+        "from": "img",
+        "page": "https://www.thepaper.cn/newsDetail_forward_34601026"
+      },
+      {
+        "file": "assets/source/shanghai-housing-quality-plan/raw-2.png",
+        "bytes": 143108,
+        "url": "https://imgpai.thepaper.cn/pph/newpai/image/1796114004994_2eGcyX_1796114005200.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.thepaper.cn/newsDetail_forward_34601026"
+      },
+      {
+        "file": "assets/source/shanghai-housing-quality-plan/raw-3.png",
+        "bytes": 38935,
+        "url": "https://file.thepaper.cn/clt/img/gov_small.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.thepaper.cn/newsDetail_forward_34597400"
+      }
+    ],
+    "kindle": [
+      {
+        "file": "assets/source/kindle/raw-1.jpeg",
+        "bytes": 244875,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-store-india.jpg?resize=1200,800",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/"
+      }
+    ],
+    "steam": [
+      {
+        "file": "assets/source/steam/raw-1.jpeg",
+        "bytes": 411038,
+        "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
         "w": 0,
         "h": 0,
         "alt": "Sponsor Logo",
         "from": "img",
-        "page": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+        "page": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
       }
     ],
-    "stripe-agent-shopping-black-friday": [],
-    "490-google": [
+    "cursor-grok-build-ai": [
       {
-        "file": "assets/source/490-google/raw-1.webp",
-        "bytes": 57428,
-        "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/intro-1796046446.webp",
-        "w": 780,
-        "h": 438,
-        "alt": "Google's sign is shown in a New York office location",
-        "from": "img",
-        "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
-      },
-      {
-        "file": "assets/source/490-google/raw-2.jpeg",
-        "bytes": 421283,
-        "url": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/l-intro-1796046446.jpg",
+        "file": "assets/source/cursor-grok-build-ai/raw-1.png",
+        "bytes": 30387,
+        "url": "https://grok.com/grok-marketing-site/images/news-covers/grok/cursor-is-now-grok-build-3eebf200.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
+        "page": "https://grok.com/news/cursor-is-now-grok-build"
       }
     ],
-    "anthropic-claude-sabotage-denial": [
+    "openai": [
       {
-        "file": "assets/source/anthropic-claude-sabotage-denial/raw-1.jpeg",
-        "bytes": 72931,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+        "file": "assets/source/openai/raw-1.png",
+        "bytes": 1480562,
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-      },
-      {
-        "file": "assets/source/anthropic-claude-sabotage-denial/raw-2.png",
-        "bytes": 834784,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+        "page": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
       }
     ],
-    "dior-270-factcheck": [
+    "e10-fd701a": [
       {
-        "file": "assets/source/dior-270-factcheck/raw-1.webp",
-        "bytes": 132842,
-        "url": "https://a.zdmimg.com/202611/30/6b0d2f7d14c9d1000.png_e1080.jpg",
-        "w": 1080,
-        "h": 1440,
-        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
-        "from": "img",
-        "page": "https://post.m.smzdm.com/p/arzle93z"
-      },
-      {
-        "file": "assets/source/dior-270-factcheck/raw-2.webp",
-        "bytes": 155736,
-        "url": "https://a.zdmimg.com/202611/30/6b0d2f7da58161000.png_e1080.jpg",
-        "w": 1080,
-        "h": 1440,
-        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
-        "from": "img",
-        "page": "https://post.m.smzdm.com/p/arzle93z"
-      },
-      {
-        "file": "assets/source/dior-270-factcheck/raw-3.webp",
-        "bytes": 65900,
-        "url": "https://a.zdmimg.com/202611/30/6b0d2f7da27681000.png_e1080.jpg",
-        "w": 1080,
-        "h": 1080,
-        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
-        "from": "img",
-        "page": "https://post.m.smzdm.com/p/arzle93z"
-      },
-      {
-        "file": "assets/source/dior-270-factcheck/raw-4.webp",
-        "bytes": 150468,
-        "url": "https://a.zdmimg.com/202611/30/6b0d2f7d1dab31000.png_e1080.jpg",
-        "w": 1080,
-        "h": 1080,
-        "alt": "刷屏的“270块七件Dior”，迪奥的账不是这么算的",
-        "from": "img",
-        "page": "https://post.m.smzdm.com/p/arzle93z"
-      },
-      {
-        "file": "assets/source/dior-270-factcheck/raw-5.webp",
-        "bytes": 86864,
-        "url": "https://a.zdmimg.com/202611/30/6b0d2f7c2667a6359.png_e1080.jpg",
+        "file": "assets/source/e10-fd701a/raw-1.png",
+        "bytes": 224378,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/03/Eight-Sleep-Pod-5-Hero-1.png?resize=1200,674",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://post.m.smzdm.com/p/arzle93z"
+        "page": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
       }
     ],
-    "nagel-ai-consciousness-ridiculous": [
+    "ai": [
       {
-        "file": "assets/source/nagel-ai-consciousness-ridiculous/raw-1.webp",
-        "bytes": 39006,
-        "url": "https://media.wired.com/photos/6afcfb207b0def85d03dac43/191:100/w_1280,c_limit/Thomas-Nagel-QandA-Business.jpg",
+        "file": "assets/source/ai/raw-1.webp",
+        "bytes": 39548,
+        "url": "https://lemire.me/blog/wp-content/uploads/2026/11/manuscripts-feature-1024x683.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/"
+        "page": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
+      }
+    ],
+    "amazon-trainium-direct-sales": [
+      {
+        "file": "assets/source/amazon-trainium-direct-sales/raw-1.jpeg",
+        "bytes": 144626,
+        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iKwUmz3RZCT4/v1/1200x800.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
       },
       {
-        "file": "assets/source/nagel-ai-consciousness-ridiculous/raw-2.png",
-        "bytes": 1678997,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness-1200x670.png",
+        "file": "assets/source/amazon-trainium-direct-sales/raw-2.png",
+        "bytes": 688014,
+        "url": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot-1200x675.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+        "page": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
       }
     ]
   }

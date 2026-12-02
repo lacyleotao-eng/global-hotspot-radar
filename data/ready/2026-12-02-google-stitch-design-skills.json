@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "slug": "google-stitch-design-skills",
+  "sourceItemId": "30ac328d2dff3ecd",
+  "sourceTitle": "GitHub 趋势榜：Google Labs 的 Stitch Design Skills 当日新增约 571 star",
+  "sourceUrl": "https://github.com/google-labs-code/stitch-skills",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "已核实",
+  "verificationNote": "571 为榜单页面显示的当日新增 star，属抓取时点数据；榜单页无发布时间，故 publishedAt 置 null；likes 字段用于承载 star 增量",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "571星一天冲上热榜，但这技能包并非谷歌官方出品？",
+      "images": [
+        {
+          "src": "assets/images/diagram-design-db-1.jpeg",
+          "caption": "AI 生成示意图：抽象视觉：深色背景上由发光线条和几何节点组成的流程图结构（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天 GitHub 日榜上冒出一个仓库：google-labs-code/stitch-skills 当日新增约 571 star，抓取时点是 11 月 30 日晚上。它卖的东西很具体，给设计工具配一套智能体技能包。"
+        },
+        {
+          "type": "para",
+          "text": "先把名字说清：仓库挂在 google-labs-code 名下，但 README 明确写着，这不是谷歌官方支持的产品，也不在开源漏洞奖励计划范围内。写成谷歌官方发布就错了。"
+        },
+        {
+          "type": "para",
+          "text": "它是一组遵循 Agent Skills 开放标准的技能，要配合 Stitch MCP 服务用，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 这些编码智能体。能力包括代码转设计、用文字或图片生成界面、提取设计系统、产出 React 和 React Native 组件并接上 shadcn/ui。"
+        },
+        {
+          "type": "para",
+          "text": "仓库列出的新增技能候选也透露了方向：把 Stitch 生成的 HTML 转成别的界面框架并校验语法，把静态设计内容抽成外部模拟数据文件，再按给定的数据反向生成新的设计屏幕。想补的是设计到代码之间那些重复的手工活。"
+        },
+        {
+          "type": "para",
+          "text": "这类包火起来，说明设计到代码的链路正在被切成可复用的小技能：与其等一个全能工具，不如把每一步做成能被智能体调用的标准件。但技能包再标准，也需要人来判断哪些设计该留、哪些该改，README 自己也说它不参与漏洞奖励计划。"
+        },
+        {
+          "type": "para",
+          "text": "榜单星数只是抓取时点的数据，热度能不能留下来还不可见。让智能体包办界面初稿，你敢直接用吗？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

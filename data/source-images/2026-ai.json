@@ -1,0 +1,100 @@
+{
+  "slug": "2026-ai",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/2026-ai/raw-1.jpeg",
+      "bytes": 87623,
+      "w": 1279,
+      "h": 544,
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/7mWsINAU4U9HJSoOibo2CaqPFaolJN56YqDC2oLXZemoEJSs8GWAzGdHcSWuOmsI5Xaib1F116dTjtpdeYibSmU7HibhTz78n3hyqx77fYaWBMI/0?wx_fmt=jpeg",
+      "page": "http://mp.weixin.qq.com/s?__biz=MjM5NzM0MzQ4MQ==&mid=2654980454&idx=1&sn=244ca2e1c9091895b5f5d576ce00cf5a&chksm=bcee3049137fc22e998b9aa44c7cea7b44e6ff22ca88f6217f1143ff973dd0184fdf1a7d24dd#rd",
+      "alt": "",
+      "md5": "7ad259252de7a9c7c2ab5126e677366e",
+      "status": "approved",
+      "reason": "采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/2026-ai/raw-2.jpeg",
+      "bytes": 181085,
+      "w": 1280,
+      "h": 720,
+      "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b0cf0e4000b4b8c2f854c3793c097150000008d00004eec?ck=9ff70de6cdd48cbbb797bf43b0acf875&m=9ff70de6cdd48cbbb797bf43b0acf875&sha256=f25b18dd1fd6d6daf005489f3f946093b376c71696d3c15390b2e497cf36b54b",
+      "page": "https://news.qq.com/rain/a/20261201A09W4U00",
+      "alt": "Thumbplayer Poster Plugin Image",
+      "md5": "9ff70de6cdd48cbbb797bf43b0acf875",
+      "status": "drop",
+      "reason": "人工淘汰：采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/2026-ai/raw-3.png",
+      "bytes": 209236,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+      "page": "https://news.qq.com/rain/a/20261201A09W4U00",
+      "alt": "趣玩游戏",
+      "md5": "16b9cd0f51a20bb15529d523713408a9",
+      "status": "drop",
+      "reason": "人工淘汰：采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/2026-ai/raw-4.png",
+      "bytes": 180546,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+      "page": "https://news.qq.com/rain/a/20261201A09W4U00",
+      "alt": "趣玩游戏",
+      "md5": "ba4d692490d8dece3cc12a70bd8cb543",
+      "status": "drop",
+      "reason": "人工淘汰：采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 5,
+      "file": "assets/source/2026-ai/raw-5.jpeg",
+      "bytes": 72970,
+      "w": 1035,
+      "h": 582,
+      "url": "https://www.stdaily.com/web/gdxw/pic/2026-12/01/622432_94f1ceb6-8393-421d-a94d-a1596c4ae58fcopy.jpg",
+      "page": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622432.html",
+      "alt": "",
+      "md5": "32bf9c37d8a8c62a6ad702e75a097899",
+      "status": "drop",
+      "reason": "人工淘汰：采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/2026-ai/raw-1.jpeg",
+      "bytes": 87623,
+      "w": 1279,
+      "h": 544,
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/7mWsINAU4U9HJSoOibo2CaqPFaolJN56YqDC2oLXZemoEJSs8GWAzGdHcSWuOmsI5Xaib1F116dTjtpdeYibSmU7HibhTz78n3hyqx77fYaWBMI/0?wx_fmt=jpeg",
+      "page": "http://mp.weixin.qq.com/s?__biz=MjM5NzM0MzQ4MQ==&mid=2654980454&idx=1&sn=244ca2e1c9091895b5f5d576ce00cf5a&chksm=bcee3049137fc22e998b9aa44c7cea7b44e6ff22ca88f6217f1143ff973dd0184fdf1a7d24dd#rd",
+      "alt": "",
+      "md5": "7ad259252de7a9c7c2ab5126e677366e",
+      "status": "approved",
+      "reason": "采用公众号原文十大流行语榜单图；#2网游截图、#3/#4游戏广告、#5与#1近重复",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-02T04:52:42+08:00"
+}

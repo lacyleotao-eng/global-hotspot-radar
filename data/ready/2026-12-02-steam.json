@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "slug": "steam",
+  "sourceItemId": "95abe77561a150b5",
+  "sourceTitle": "Valve 取消 2027 年 2 月 Steam Next Fest，称投稿量激增需先改进审核流程",
+  "sourceUrl": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+  "sourcePlatform": "The Verge",
+  "verification": "部分核实",
+  "verificationNote": "『近一半披露 AI 内容』为报道引用的社区统计，非 Valve 官方口径；官方公告全文未逐项复核，正文已标明口径。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "游戏",
+      "title": "8000个试玩版对4300个：一届新品节取消，真相却在审核流程",
+      "digest": "Valve取消2027年2月Steam新品节，官方理由是投稿大幅增加、审核流程要改进；AI内容比例是报道引用数据，不能混为一谈。",
+      "images": [
+        {
+          "src": "assets/images/steam-db-1.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影：昏暗房间里一台游戏电脑显示器只显示抽象模糊的色块界面（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/steam-db-2.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影：昏暗房间里一台游戏电脑显示器只显示抽象模糊的色块界面（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/steam-db-3.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影：昏暗房间里一台游戏电脑显示器只显示抽象模糊的色块界面（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-claude-ship-db-1.jpeg",
+          "caption": "AI 生成示意图：软件工程团队协作办公场景（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-claude-ship-db-2.jpeg",
+          "caption": "AI 生成示意图：软件工程团队协作办公场景（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ai-claude-ship-db-3.jpeg",
+          "caption": "AI 生成示意图：软件工程团队协作办公场景（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，独立游戏圈收到一条坏消息：Valve宣布取消原定2027年2月举行的Steam Next Fest，理由是游戏及相关内容投稿“大幅增加”，需要时间改进构建审核流程。"
+        },
+        {
+          "type": "para",
+          "text": "公司说，会优先保证2027年6月那届新品节顺利举行，并在未来几周说明具体改进措施；这意味着受影响的不只是一场活动，还有押着发售窗口的开发者。"
+        },
+        {
+          "type": "para",
+          "text": "Valve承认审核延迟让部分独立开发者错过原定发售窗口，通过Steam Direct新注册的合作伙伴，入驻时间也“长于正常水平”。"
+        },
+        {
+          "type": "para",
+          "text": "报道给出一组对比：10月那届Next Fest有超过8000个试玩版，接近2026年6月那届4300个的两倍；另称10月新发行游戏中近一半披露了AI生成内容。"
+        },
+        {
+          "type": "para",
+          "text": "这里要分清口径：Valve并未直接点名AI生成游戏，“近一半”是报道引用的社区统计，不是官方表态，不能写成“因AI游戏取消”。"
+        },
+        {
+          "type": "para",
+          "text": "Valve在公告里说，这些因素既影响在Steam上发布的试玩版和游戏，也影响开发者与玩家的体验；为了保持平台生态，他们需要更多时间做改进，而这些改进赶不上2月。公司对取消决定致歉，特别提到知道这会给许多开发者的发售计划带来扰动。"
+        },
+        {
+          "type": "para",
+          "text": "Valve提出会增聘人员、开发工具，并改进个性化推荐与探索机制。投稿变多之后，审核和发现能力能否跟上，才是所有UGC平台共同面对的题。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成6 张"
+    }
+  ]
+}

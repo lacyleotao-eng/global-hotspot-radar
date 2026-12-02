@@ -1,24 +1,84 @@
 {
   "results": [
     {
-      "name": "2800",
-      "prompt": "纪实摄影：乡村院子里一只老式水龙头与铁桶，地面有刚洒出的水痕，背景是质朴的农舍院墙与竹筐，午后自然光，无人，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "name": "12",
+      "prompt": "纪实摄影：超市冷藏货架上一排无字空白标签的食品包装盒，一名穿便装的店员背影在整理货架，冷白灯光，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/2800-db-4.jpeg",
-        "assets/images/2800-db-5.jpeg",
-        "assets/images/2800-db-6.jpeg"
+        "assets/images/12-db-1.jpeg",
+        "assets/images/12-db-2.jpeg",
+        "assets/images/12-db-3.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7e3a690d1fc24ed59a51eccb21d8f322.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=YF7M47XEiU7udzwmhhttisxBx%2FU%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/5e43e4f364a949e8b3fe38d55da2e029.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=ejN3CkZUKGl2ohjEeCDAxckk2sw%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/29207f22d63e4a6f9c3fd914ca3216b3.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW1rT2NsTkxhWmg=.png?lk3s=8e244e95&rcl=202612010833159C1A577D69A3CA32DC79&rrcfp=d623987c&x-expires=2112309195&x-signature=vM9lYrTNJugnaRPu5Xc%2Bu%2BWcGfU%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/3dc95aa19e6d46ccadf22471e1236e23.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVo2bEtVQW51Y2I=.png?lk3s=8e244e95&rcl=20261202082303B1841D427D9676ABAE20&rrcfp=d623987c&x-expires=2112394983&x-signature=xro%2BOB0zUwldnOBxObGv9C%2BB0BU%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/d722fc7009924289bce2cdd630276454.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVo2bEtVQW51Y2I=.png?lk3s=8e244e95&rcl=20261202082303B1841D427D9676ABAE20&rrcfp=d623987c&x-expires=2112394983&x-signature=idhvnlKSmk%2FYEnHoUUnvURBDM8s%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/d2ae9c96fa4743ac94cc215e9ebffb66.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVo2bEtVQW51Y2I=.png?lk3s=8e244e95&rcl=20261202082303B1841D427D9676ABAE20&rrcfp=d623987c&x-expires=2112394983&x-signature=tnwPDnYn6DWlucrsNdsJEH4BmM0%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        4701848,
-        5136849,
-        3914920
+        4870404,
+        4849607,
+        4694725
+      ]
+    },
+    {
+      "name": "12",
+      "prompt": "纪实摄影：住宅小区楼下的电动自行车充电桩与一排空着的充电车位，旁边停着一辆没有牌照的白色小客车，午间柔和自然光，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/12-db-4.jpeg",
+        "assets/images/12-db-5.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/01e0f5126e294ae3afeb1de5afbc96b7.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRzBZb0lmazVMVEQ=.png?lk3s=8e244e95&rcl=202612020823374153E18D7B49CCAE4E6D&rrcfp=d623987c&x-expires=2112395017&x-signature=PYb%2B3AH4xOyk6t0idx8BnGy%2FsWA%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/f08d28acf6994b2787e043a0549d2ddd.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRzBZb0lmazVMVEQ=.png?lk3s=8e244e95&rcl=202612020823374153E18D7B49CCAE4E6D&rrcfp=d623987c&x-expires=2112395017&x-signature=Q3re1Y8a1jEdEAdk68V7LK96%2Fac%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        4688388,
+        4845574
+      ]
+    },
+    {
+      "name": "steam",
+      "prompt": "科技纪实摄影：昏暗房间里一台游戏电脑显示器只显示抽象模糊的色块界面，手柄与键鼠放在桌面上，屏幕内容不可读，冷蓝紫色调，画面中没有任何文字、字母、数字、标识与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/steam-db-1.jpeg",
+        "assets/images/steam-db-2.jpeg",
+        "assets/images/steam-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/c3971a3cd58847c187ae5afda6572f13.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRXB3Ulc4cFBBT1M=.png?lk3s=8e244e95&rcl=20261202082408E719EE04074423A48D96&rrcfp=d623987c&x-expires=2112395048&x-signature=zgCqsXV3KXT0kET80TGyoa6A7Q4%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b48ff6cc67b9414493392b2f8ab3c1fb.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRXB3Ulc4cFBBT1M=.png?lk3s=8e244e95&rcl=20261202082408E719EE04074423A48D96&rrcfp=d623987c&x-expires=2112395048&x-signature=uFs%2F%2FbWCO20l4HdoJsFAHLg%2BPIg%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/28d09d469901456cb637681929c81947.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRXB3Ulc4cFBBT1M=.png?lk3s=8e244e95&rcl=20261202082408E719EE04074423A48D96&rrcfp=d623987c&x-expires=2112395048&x-signature=DAMUCt2CGFQMsMyi7WQFAnRFFII%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2317663,
+        2318013,
+        2218744
+      ]
+    },
+    {
+      "name": "e10-fd701a",
+      "prompt": "家居纪实摄影：清晨卧室里一张整洁的智能床垫，床头柜上放着一个无标识的黑色控制盒与充电线，被子半掀开，柔和窗光，无人，画面中没有任何文字、字母、数字、品牌与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/e10-fd701a-db-1.jpeg",
+        "assets/images/e10-fd701a-db-2.jpeg",
+        "assets/images/e10-fd701a-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/005424f831a041ebb572d9a6ad8e6f3c.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVdKeXNueWd5RHU=.png?lk3s=8e244e95&rcl=20261202082436020E48FC5F52F9AD62E1&rrcfp=d623987c&x-expires=2112395076&x-signature=hKA%2Bfybr9RV%2BZWmp2nLsTJUkYsQ%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b6f6f8d7a3e74029896b68a32be2ae9a.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVdKeXNueWd5RHU=.png?lk3s=8e244e95&rcl=20261202082436020E48FC5F52F9AD62E1&rrcfp=d623987c&x-expires=2112395076&x-signature=InPjf6HmCF8ZVUX3rCisbx8cpaA%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/083c67b7ed05426483f9c39c0eda35ce.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNVdKeXNueWd5RHU=.png?lk3s=8e244e95&rcl=20261202082436020E48FC5F52F9AD62E1&rrcfp=d623987c&x-expires=2112395076&x-signature=TrbCrQFBaGs%2FHbfRdOrDGC2Wr%2BY%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3186714,
+        2872757,
+        3205506
       ]
     }
   ]

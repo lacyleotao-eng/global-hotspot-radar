@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "slug": "3-2-64m-github",
+  "sourceItemId": "1f315401dd8f32b2",
+  "sourceTitle": "GitHub 趋势榜：MiniMind 用约 3 元成本、2 小时从零训练 64M 小模型",
+  "sourceUrl": "https://github.com/jingyaogong/minimind",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "部分核实",
+  "verificationNote": "仓库未给出本次上线日期，publishedAt 置 null；3 元/2 小时为项目方单卡实测与估算，非独立复现",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "3元2小时训出64M模型，但前提写得很清楚",
+      "images": [
+        {
+          "src": "assets/images/linux-3-6mb-wasm-db-1.jpeg",
+          "caption": "AI 生成示意图：科技概念摄影：深色房间里的电脑显示器（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天 GitHub 热榜上有个项目很扎眼：jingyaogong/minimind 当天新增约 696 star，README 第一行写着两小时从 0 训出 64M 大模型，成本 3 块钱。"
+        },
+        {
+          "type": "para",
+          "text": "标题得拆开看。项目方在注释里写明：2 小时指的是 SFT 阶段在单张 NVIDIA 3090 上跑完 1 epoch 的实测，3 块钱是对应时段的租卡估算，不是训练一个通用大模型的总价。"
+        },
+        {
+          "type": "para",
+          "text": "README 自己给过更细的账：3090 租卡约每小时 1.3 元，预训练这一段约 1.21 小时、1.57 元，监督微调约 1.10 小时、1.43 元，两段合起来约 2.31 小时、3 元，刚好对上标题里的 3 块钱。这只是项目方的实测加估算，不是第三方独立复现。"
+        },
+        {
+          "type": "para",
+          "text": "项目方还列了 MoE 版本：198M 参数、激活 64M，同样单卡 3090 跑一轮约 3.23 小时、4.2 元。README 说如果换成 8 张 H100 这样的多卡环境，总时长还能压到分钟级。换句话说，便宜和快都是特定硬件条件下的结果。"
+        },
+        {
+          "type": "para",
+          "text": "它真正的价值可能在教学：代码覆盖数据清洗、预训练、SFT、LoRA、DPO、RLAIF、工具调用、智能体强化学习和蒸馏全链路，用 PyTorch 原生实现，按 Apache 2.0 完全开源，还提供分词器训练和支持工具调用标记的数据集。主线模型 64M，README 更新日志最新一条停在 2026 年 4 月 1 日。"
+        },
+        {
+          "type": "para",
+          "text": "所以别把 3 元 2 小时读成造通用大模型的成本，它更像一张单卡教学实验的价签。星数是抓取时点数据，热度能否留住还不可见。这个门槛低到人人可试，你愿意拿它入门吗？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

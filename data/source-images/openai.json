@@ -1,0 +1,22 @@
+{
+  "slug": "openai",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/openai/raw-1.png",
+      "bytes": 1480562,
+      "w": 1600,
+      "h": 900,
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "page": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "alt": "",
+      "md5": "158d4193848607fc666d609c915a2bf0",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

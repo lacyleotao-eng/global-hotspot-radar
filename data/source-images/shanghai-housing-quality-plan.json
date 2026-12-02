@@ -1,0 +1,54 @@
+{
+  "slug": "shanghai-housing-quality-plan",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/shanghai-housing-quality-plan/raw-1.jpeg",
+      "bytes": 129084,
+      "w": 1080,
+      "h": 717,
+      "url": "https://imgpai.thepaper.cn/pph/newpai/image/20261201/f14acb9a-ccaf-47e9-9982-0336fd5a9994.jpg?pph_editor=1796113959863",
+      "page": "https://www.thepaper.cn/newsDetail_forward_34601026",
+      "alt": "物业提质 旧梯换新 管护老小 青岛多举措办好三项民生关键事",
+      "md5": "6c5ef450adf6cac3c386791a122b9d97",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：#1实为青岛民生现场且带澎湃中间水印、#2近重复、#3为澎湃号政务角标",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/shanghai-housing-quality-plan/raw-2.png",
+      "bytes": 143108,
+      "w": 717,
+      "h": 717,
+      "url": "https://imgpai.thepaper.cn/pph/newpai/image/1796114004994_2eGcyX_1796114005200.png",
+      "page": "https://www.thepaper.cn/newsDetail_forward_34601026",
+      "alt": "",
+      "md5": "b55204151607785f07d2af8105ff1d1f",
+      "status": "drop",
+      "reason": "像素不足 717x717",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/shanghai-housing-quality-plan/raw-3.png",
+      "bytes": 38935,
+      "w": 210,
+      "h": 210,
+      "url": "https://file.thepaper.cn/clt/img/gov_small.png",
+      "page": "https://www.thepaper.cn/newsDetail_forward_34597400",
+      "alt": "",
+      "md5": "0c71138d4a3d72803b34fee2858b9bb8",
+      "status": "drop",
+      "reason": "像素不足 210x210",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-02T04:52:43+08:00"
+}

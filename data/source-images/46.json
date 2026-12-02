@@ -1,0 +1,54 @@
+{
+  "slug": "46",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/46/raw-1.png",
+      "bytes": 829053,
+      "w": 1080,
+      "h": 460,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
+      "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119",
+      "alt": "",
+      "md5": "0fba3f2fcbf0a6094593b2c8fb72ee99",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：新闻来了栏目片头与聚合站 flame 角标，均与中餐申遗无关",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/46/raw-2.png",
+      "bytes": 497300,
+      "w": 600,
+      "h": 600,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
+      "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119",
+      "alt": "",
+      "md5": "143381ad18bb3f003b4f956d96ed777f",
+      "status": "drop",
+      "reason": "像素不足 600x600",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/46/raw-3.png",
+      "bytes": 114135,
+      "w": 512,
+      "h": 512,
+      "url": "https://whatshot.top/brand/whatshot-flame.png",
+      "page": "https://www.whatshot.top/",
+      "alt": "",
+      "md5": "caeae43a1733bd6f2f3f4cc95f2bc3e4",
+      "status": "drop",
+      "reason": "像素不足 512x512",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-02T04:52:43+08:00"
+}

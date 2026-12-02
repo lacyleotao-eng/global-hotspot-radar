@@ -1,0 +1,37 @@
+{
+  "slug": "amazon-trainium-direct-sales",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:02+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/amazon-trainium-direct-sales/raw-1.jpeg",
+      "bytes": 144626,
+      "w": 1200,
+      "h": 800,
+      "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iKwUmz3RZCT4/v1/1200x800.jpg",
+      "page": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "alt": "",
+      "md5": "fade4f822f6e896ed6f7583569118d3d",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/amazon-trainium-direct-sales/raw-2.png",
+      "bytes": 688014,
+      "w": 1200,
+      "h": 675,
+      "url": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot-1200x675.png",
+      "page": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "alt": "",
+      "md5": "e73541342b818263324115f602873cee",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

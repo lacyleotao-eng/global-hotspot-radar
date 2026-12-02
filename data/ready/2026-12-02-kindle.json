@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "slug": "kindle",
+  "sourceItemId": "521a75107eb15a49",
+  "sourceTitle": "亚马逊将于 2027 年 2 月关闭印度 Kindle 电子书商店，停止 Kindle Unlimited 与 UPI 支付",
+  "sourceUrl": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "部分核实",
+  "verificationNote": "关闭原因与是否扩展到其他市场，公司未回应；印度站价格影响为报道推断，正文已按报道口径标注。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "阅读",
+      "title": "2027年2月印度Kindle商店关闭：已购电子书却还能留下",
+      "digest": "亚马逊邮件通知印度用户：2027年2月27日起改用美国站购书，UPI、Kindle Unlimited与Prime Reading将停止，已购电子书保留。",
+      "images": [
+        {
+          "src": "assets/source/kindle/raw-1.jpeg",
+          "caption": "原文刊发的现场画面（图源：TechCrunch）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/kindle-db-1.jpeg",
+          "caption": "AI 生成示意图：产品摄影：一台无标识的电子墨水屏阅读器放在木桌上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-db-2.jpeg",
+          "caption": "AI 生成示意图：产品摄影：一台无标识的电子墨水屏阅读器放在木桌上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-db-3.jpeg",
+          "caption": "AI 生成示意图：产品摄影：一台无标识的电子墨水屏阅读器放在木桌上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "最近，印度 Kindle 用户收到亚马逊邮件：自2027年2月27日起，在印度购买 Kindle 电子书须改用美国站，并使用支持国际交易的银行卡或 Amazon.com 礼品卡。"
+        },
+        {
+          "type": "para",
+          "text": "变化不止在付款方式。亚马逊将停止支持印度本地 UPI 支付，并终止当地的 Kindle Unlimited 订阅和 Prime Reading 权益；1月27日起停止新订阅、关闭自动续费。"
+        },
+        {
+          "type": "para",
+          "text": "租借书籍在访问权限到期后会移出书架；已经买下的电子书则可继续保留，账户无需迁移。Kindle 设备和阅读 App 仍继续支持，印度也会继续销售和推出新设备。"
+        },
+        {
+          "type": "para",
+          "text": "价格方面，亚马逊在常见问题中称预期大部分书目价格不变，但 TechCrunch 指出，出版社和作者可对不同地区定价，银行也可能收取国际交易或货币转换费用，部分书可能更贵。"
+        },
+        {
+          "type": "para",
+          "text": "公司发言人没有说明关闭原因，也拒绝评论是否会在其他市场推行类似调整。这不是全球退出：报道同时回顾了2023年6月亚马逊关闭中国 Kindle 商店的先例。"
+        },
+        {
+          "type": "para",
+          "text": "还有一处细节值得留意：亚马逊在印度多年收窄Kindle硬件产品线，2024款Paperwhite在美国的发布时间比印度上市早了半年多；公司同时说，会继续在当地销售新设备并支持现有阅读器和App。"
+        },
+        {
+          "type": "para",
+          "text": "对读者的提醒很朴素：买来的数字内容，能读多久取决于平台仍支持多久。重要书目尽量留下自己的备份渠道；具体到印度站的价格变化，目前仍是报道推断，尚未得到官方确认。"
+        }
+      ],
+      "imageNote": "4 张配图：原文图1 张、豆包生成3 张"
+    }
+  ]
+}

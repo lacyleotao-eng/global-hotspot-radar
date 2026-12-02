@@ -1,0 +1,22 @@
+{
+  "slug": "cursor-grok-build-ai",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/cursor-grok-build-ai/raw-1.png",
+      "bytes": 30387,
+      "w": 2400,
+      "h": 1260,
+      "url": "https://grok.com/grok-marketing-site/images/news-covers/grok/cursor-is-now-grok-build-3eebf200.png",
+      "page": "https://grok.com/news/cursor-is-now-grok-build",
+      "alt": "",
+      "md5": "b1b4a2ebd8572427fa5c9cd40693dd9d",
+      "status": "drop",
+      "reason": "体积过小（缩略图）",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

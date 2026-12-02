@@ -1,8 +1,40 @@
 {
   "slug": "kindle",
-  "date": "2026-11-29",
-  "builtAt": "2026-11-29T04:49:21+08:00",
-  "candidates": [],
-  "approved": [],
-  "approvedAt": "2026-11-29T04:49:59+08:00"
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02T04:52:01+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/kindle/raw-1.jpeg",
+      "bytes": 244875,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-store-india.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "alt": "",
+      "md5": "2f873ec05f17b0da2e01f39a6d61af36",
+      "status": "approved",
+      "reason": "TechCrunch原文印度Kindle商店截图，无水印，直接对应印度站关闭话题",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/kindle/raw-1.jpeg",
+      "bytes": 244875,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-store-india.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "alt": "",
+      "md5": "2f873ec05f17b0da2e01f39a6d61af36",
+      "status": "approved",
+      "reason": "TechCrunch原文印度Kindle商店截图，无水印，直接对应印度站关闭话题",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-02T04:52:43+08:00"
 }

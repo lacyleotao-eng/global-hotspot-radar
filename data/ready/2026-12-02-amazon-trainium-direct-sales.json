@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "slug": "amazon-trainium-direct-sales",
+  "sourceItemId": "93fd3bd0bec5038d",
+  "sourceTitle": "亚马逊计划 2027 年末起向外部数据中心直卖 Trainium AI 芯片",
+  "sourceUrl": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+  "sourcePlatform": "The Decoder",
+  "verification": "部分核实",
+  "verificationNote": "属媒体转述，未见亚马逊官方公告原文；500 亿/1000 亿美元为 CEO 估算，75 亿美元收购与 2027 年时间表均据该报道",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "500亿美元芯片生意，亚马逊却想卖给外人？",
+      "images": [
+        {
+          "src": "assets/images/gpu-db-1.jpeg",
+          "caption": "AI 生成示意图：数据中心摄影：深色机房里成排服务器机柜与散热风扇（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天一条海外报道很受关注：亚马逊计划从 2027 年末开始，把自研 Trainium 芯片直接卖给外部数据中心，此前它只通过 AWS 出租算力。注意，这是媒体转述，尚未看到亚马逊官方公告原文。"
+        },
+        {
+          "type": "para",
+          "text": "钱是怎么算的？报道引 CEO Jassy 的说法：若把卖给 AWS 内部的也算上，这块业务约 500 亿美元规模，年增速超过 100%，到 2027 年末可能翻倍到 1000 亿美元。这是他的估算，不是已确认的财务数据。"
+        },
+        {
+          "type": "para",
+          "text": "要撬动英伟达的 CUDA，光有芯片不够。报道说亚马逊用 AI 编码智能体做了两套控制工具：一套能精确控制硬件，一套自动把 PyTorch 代码翻译成 Trainium 能跑的版本。它还在以 75 亿美元收购创业公司 Decart AI 的技术和团队，补齐软件这一侧。"
+        },
+        {
+          "type": "para",
+          "text": "客户名单里已有 Pinterest、Uber 和纳斯达克，但内部仍高度依赖 Anthropic 与 OpenAI。芯片负责人 Peter DeSantis 说，代工方台积电的产能仍是主要瓶颈，更多细节要等 AWS 的 re:Invent 大会公布。"
+        },
+        {
+          "type": "para",
+          "text": "从出租算力到卖芯片，商业模式的变化是清楚的，软件生态和产能这两道坎却还没绕开。以上金额和时间都来自媒体转述，尚未看到亚马逊官方公告原文，目前尚未得到官方确认。对客户来说，买得到芯片和跑得顺代码是两回事。你觉得自研芯片真能撼动英伟达的位置吗？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}
