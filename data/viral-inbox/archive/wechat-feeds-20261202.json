@@ -1,0 +1,2102 @@
+[
+  {
+    "title": "夜里，我偷偷用“千问AI小剧场”演了十五部短剧。。。",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "浅黑科技",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDEwMTc1MA==&mid=2247526850&idx=1&sn=2cd3c1e530e59266149c1873fa9f1852",
+    "publishedAt": "2025-12-16T19:29:00+08:00",
+    "collectedAt": "2026-12-02T17:30:36+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "一晚上，四大名著被我演完了。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2025-12-16T19:29:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2625,
+      "paragraphs": 127,
+      "subheads": 0,
+      "images": 21,
+      "titlePattern": "第一人称经历",
+      "hook": "一晚上，四大名著被我演完了。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "字节新模型，终于能让AI 做声音后期了",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "夕小瑶科技说",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247623912&idx=1&sn=7731addebbf8769f75bc7663fc009828",
+    "publishedAt": "2026-12-01T19:37:00+08:00",
+    "collectedAt": "2026-12-02T17:30:37+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "原创 夕小瑶编辑部 2026-12-01 19:37 北京\n\n\n\n\n\n\n\n\n \n \n\n \n 这两天，字节发了两个新的音频模型。\n一个是Seed Audio 1.5，音频模型的六边形战士；\n另一个是Seed TTS 3.0，AI届的配音演员，专攻人声；\n\n先说Seed Audio 1.5，它是一个全模态的音频模型，输入同时支持文字、音频和视频。\n是Seed A",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T19:37:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2978,
+      "paragraphs": 113,
+      "subheads": 6,
+      "images": 7,
+      "titlePattern": "热点借势+观点判断",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "黎曼猜想那份1740万行的证明，被砍掉了99.5%！",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "夕小瑶科技说",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247623769&idx=1&sn=794e09d3a6a4ad72d905c0e2b5aaab57",
+    "publishedAt": "2026-11-26T10:45:00+08:00",
+    "collectedAt": "2026-12-02T17:30:37+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "原创 阿雅 2026-11-26 10:45 北京\n\n\n\n\n\n\n\n\n \n \n\n \n 1740万行，砍到了7.6万行！\n还记得上周那份让整个数学圈看傻眼的黎曼猜想证明吗，它被重写了。\n今天早上，Anthropic 研究员 Luke Sernau 在 GitHub 放出新版本，最短的一版只剩7.6万行代码。\n\n链接：https://github.com/lser",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 9,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 6,
+          "note": "发布于 2026-11-26T10:45:00+08:00，距采集 6 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 1581,
+      "paragraphs": 59,
+      "subheads": 4,
+      "images": 8,
+      "titlePattern": "数字+结果",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "一手体验豆包 Personal Agent「小豆」：比价购物、代打电话，它开始真的办事了",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "夕小瑶科技说",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247623739&idx=1&sn=e790d9a3ae7ead26b1da3ca971e05b2b",
+    "publishedAt": "2026-11-25T11:28:00+08:00",
+    "collectedAt": "2026-12-02T17:30:37+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "原创 夕小瑶编辑部 2026-11-25 11:28 北京\n\n\n\n\n\n\n\n\n \n \n\n \n 最近这段时间，Personal Agent（个人智能体）开始频繁出现在大家的讨论里，它能记住你的习惯、打通你的应用、替你处理琐事。\n在开启的 Personal Agent 竞赛中，也已经出现多个产品，Muse、Cue、灵光、千问Go！等。如果把「能替你操作手机」也算上",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 9,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 6,
+          "note": "发布于 2026-11-25T11:28:00+08:00，距采集 6 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 3677,
+      "paragraphs": 111,
+      "subheads": 5,
+      "images": 18,
+      "titlePattern": "热点借势+观点判断",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "莫言：高明的作家都有一个强大的“本我”",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "莫言读书会",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU0MDk5NTI3OA==&mid=2247495736&idx=1&sn=82335ffef2cb51b9e2524172c376c21a",
+    "publishedAt": "2026-11-07T18:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "我们要学习和借鉴的是属于艺术的共通性的东西，我们要赋予的，是属于艺术个性的东西。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-11-07T18:00:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 3806,
+      "paragraphs": 68,
+      "subheads": 0,
+      "images": 11,
+      "titlePattern": "第一人称经历",
+      "hook": "我们要学习和借鉴的是属于艺术的共通性的东西，我们要赋予的，是属于艺术个性的东西。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "莫言：我几乎尝遍了田野里的百草百虫",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "莫言读书会",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU0MDk5NTI3OA==&mid=2247495725&idx=1&sn=ebfb144df22da593680f813d065c86b3",
+    "publishedAt": "2026-10-17T18:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "莫言 2026-10-17 18:00 上海\n\n\n\n\n\n\n\n \n \n\n \n \n\n草木虫鱼\n莫言 | 文\n好多文章把三年困难时期写得一团漆黑、毫无乐趣，我认为是不对的。在那个特殊的时期里，也还是有欢乐，尽管几乎所有的欢乐都与得到食物有关。\n那时候，我六七八岁，与村中的孩子们一起，四处游荡着觅食，活似一群小精灵。\n我们像传说中的神农一样，几乎尝遍了田野里的百草百",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-10-17T18:00:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2829,
+      "paragraphs": 62,
+      "subheads": 0,
+      "images": 25,
+      "titlePattern": "第一人称经历",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "莫言：我只是把古人和现代人之间的障碍拆除了",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "莫言读书会",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU0MDk5NTI3OA==&mid=2247495717&idx=1&sn=4f15ef01692c9b5e3c0f63422bd8fdf9",
+    "publishedAt": "2026-10-11T18:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "我想，所谓古人，从根本上看，跟我们没有什么差别。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-10-11T18:00:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2129,
+      "paragraphs": 52,
+      "subheads": 0,
+      "images": 62,
+      "titlePattern": "第一人称经历",
+      "hook": "我想，所谓古人，从根本上看，跟我们没有什么差别。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "2026年6月长赢投资计划（四）（卖出部分）",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "长赢指数投资",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&mid=2653412874&idx=1&sn=cb15a63f24e34c97339834acb1b1ccab",
+    "publishedAt": "2026-06-25T19:16:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "150计划：\n\n卖出一份建信500（场外000478）\n\n卖出一份证券公司（场外502010）\n\n\nS计划：\n\n卖出一份建信500（场外000478）\n\n卖出一份证券公司（场外502010）\n\n\n\n\n今天卖出的这份建信500，且慢平台跟车的朋友平均收益率是87.11%。\n\n卖出的这份证券公司，且慢平台跟车的朋友平均收益率是30.01%。\n\n（收益率计算方式：各位卖出该份拿回的资金，与当初买入时候的",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-06-25T19:16:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 575,
+      "paragraphs": 20,
+      "subheads": 0,
+      "images": 2,
+      "titlePattern": "数字+结果",
+      "hook": "150计划：\n\n卖出一份建信500（场外000478）\n\n卖出一份证券公司（场外502010）\n\n\nS计划：\n\n卖出一份建信500（场外000478）\n\n卖出一份证券公司（场外502010）\n\n\n\n\n今天卖出的这份建信500，且慢平台跟车的",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "2026年6月长赢投资计划（二）（卖出部分）",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "长赢指数投资",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&mid=2653412822&idx=1&sn=c4a29e8e877e7d65ba1ff8e57c025a5f",
+    "publishedAt": "2026-06-05T20:49:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "150计划：\n\n卖出一份富国中证红利（100032）\n\nS计划：\n\n卖出一份富国中证红利（100032）\n\n\n与昨天建信500卖出的朋友非常多不同，本次卖出富国红利的人少了很多很多。\n\n但各位的收益率是非常好：平均收益率高达82%。\n\n原因很简单，因为这份我们买的太早了，建立大仓位是2018年。最重要的是，买入后就几乎没有机会补仓上车。这与建信500完全不同——中证500一直到去年都没涨。\n\n这也",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-06-05T20:49:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 496,
+      "paragraphs": 15,
+      "subheads": 0,
+      "images": 1,
+      "titlePattern": "数字+结果",
+      "hook": "150计划：\n\n卖出一份富国中证红利（100032）\n\nS计划：\n\n卖出一份富国中证红利（100032）\n\n\n与昨天建信500卖出的朋友非常多不同，本次卖出富国红利的人少了很多很多。\n\n但各位的收益率是非常好：平均收益率高达82%。\n\n原因",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "2026年5月长赢投资计划(二)（卖出部分）",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "长赢指数投资",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTIzNDMwNA==&mid=2653412810&idx=1&sn=6516c0799b21993c86d414b6652ac60e",
+    "publishedAt": "2026-05-27T21:21:00+08:00",
+    "collectedAt": "2026-12-02T17:30:38+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "150计划：\n\n卖出一份华夏中证500（001052）\n\n卖出一份建信中证500（000478）\n\n\nS计划：\n\n卖出一份华夏中证500（001052）\n\n\n本次几万位在且慢跟车卖出的朋友，平均收益率在80%左右（平均每份收回的金额与每份买入金额之比）。\n\n此次此刻我的心情非常复杂。\n\n中证500这个品种，时间短的朋友是2024年补仓拿到，时间长的朋友已经拿了5-6年。这几年起起伏伏，一路走来，只",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2026-05-27T21:21:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 567,
+      "paragraphs": 21,
+      "subheads": 0,
+      "images": 3,
+      "titlePattern": "数字+结果",
+      "hook": "150计划：\n\n卖出一份华夏中证500（001052）\n\n卖出一份建信中证500（000478）\n\n\nS计划：\n\n卖出一份华夏中证500（001052）\n\n\n本次几万位在且慢跟车卖出的朋友，平均收益率在80%左右（平均每份收回的金额与每份买",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "从《我看见的世界》里品出的育儿经",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "思想花火",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5Mjc0MDU1MQ==&mid=2452314046&idx=1&sn=5ccc37c3e90e66f928be68f2a0fa11df",
+    "publishedAt": "2025-10-09T07:02:00+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "强烈推荐每一位家长都去阅读此书，无论你懂不懂 AI，你都应该去了解一下李飞飞的成长过程，一定会让你受益良多。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2025-10-09T07:02:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 1630,
+      "paragraphs": 16,
+      "subheads": 0,
+      "images": 2,
+      "titlePattern": "第一人称经历",
+      "hook": "强烈推荐每一位家长都去阅读此书，无论你懂不懂 AI，你都应该去了解一下李飞飞的成长过程，一定会让你受益良多。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "Garak-大语言模型脆弱性扫描器",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "思想花火",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5Mjc0MDU1MQ==&mid=2452314038&idx=1&sn=7e1abbb07e76b5277b66851dc6518eba",
+    "publishedAt": "2025-06-30T19:52:07+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "Garak - 是英伟达开源的大语言模型脆弱性扫描器，今天让我们来学习他。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2025-06-30T19:52:07+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 913,
+      "paragraphs": 34,
+      "subheads": 0,
+      "images": 11,
+      "titlePattern": "热点借势+观点判断",
+      "hook": "Garak - 是英伟达开源的大语言模型脆弱性扫描器，今天让我们来学习他。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "招聘｜小米招聘安全合规工程师",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "思想花火",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5Mjc0MDU1MQ==&mid=2452314013&idx=1&sn=35c28fa8cda208efb50a9a5ce749f163",
+    "publishedAt": "2025-03-13T20:38:00+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "2025-03-13 20:38 北京\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJD如下，感兴趣的朋友速速应聘，简历投递方式在最下方，领导不光专业一流，而且人美心善😄\n岗位职责：产品安全BP1. 根据监管要求及信息安全相关法律法规，开展内部自查，发现并推进整改，消除合规风险；2. 将法规要求结合公司的业务情况，沉淀为内部规范，与相关部门协作并推进落地；3. 完善内部",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 5,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 2,
+          "note": "发布于 2025-03-13T20:38:00+08:00，距采集 2 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 563,
+      "paragraphs": 12,
+      "subheads": 0,
+      "images": 3,
+      "titlePattern": "热点借势+观点判断",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "刚刚，DeepSeek开源！国产芯片扛起AI推理",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "机器之心",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077466&idx=1&sn=64b030e7cc4b7fddb26fc361f5f2b81d",
+    "publishedAt": "2026-12-01T23:28:00+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "刚刚，DeepSeek 正式开源高性能推理框架 DeepInfer 在华为昇腾平台上的全套生产级推理代码（采用 Apache 2.0 协议）。\n\n该方案已在真实业务中承接 DeepSeek-V4.1-Flash 的大规模用户流量，标志着新一代国产算力按高标准提供大模型线上推理服务的能力通过实战验证。\n\n官方披露的 12 月 1 日 16:00—18:00 线上实测数据显示，在华为昇腾 950DT-",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T23:28:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 880,
+      "paragraphs": 15,
+      "subheads": 0,
+      "images": 5,
+      "titlePattern": "强情绪判断",
+      "hook": "刚刚，DeepSeek 正式开源高性能推理框架 DeepInfer 在华为昇腾平台上的全套生产级推理代码（采用 Apache 2.0 协议）。\n\n该方案已在真实业务中承接 DeepSeek-V4.1-Flash 的大规模用户流量，标志着新一",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "机器之心",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe",
+    "publishedAt": "2026-12-01T11:36:00+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "让草稿与验证并行，突破推理瓶颈。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T11:36:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 4629,
+      "paragraphs": 53,
+      "subheads": 0,
+      "images": 10,
+      "titlePattern": "数字+结果",
+      "hook": "让草稿与验证并行，突破推理瓶颈。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "线性注意力大「瘦身」！循环状态无损压到6-bit",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "机器之心",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44",
+    "publishedAt": "2026-11-30T12:05:00+08:00",
+    "collectedAt": "2026-12-02T17:30:39+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "一个面向Delta规则循环状态的时空联合后训练量化框架",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 9,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 6,
+          "note": "发布于 2026-11-30T12:05:00+08:00，距采集 6 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 3095,
+      "paragraphs": 85,
+      "subheads": 0,
+      "images": 7,
+      "titlePattern": "数字+结果",
+      "hook": "一个面向Delta规则循环状态的时空联合后训练量化框架",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "MEET2027最新嘉宾阵容及议程公布！",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "量子位",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247958000&idx=4&sn=dcaa379ca4f55f93c7da653f6bf877fe",
+    "publishedAt": "2026-12-02T10:45:00+08:00",
+    "collectedAt": "2026-12-02T17:30:40+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "叮！您有一份MEET2027大会议程请查收",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T10:45:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 412,
+      "paragraphs": 27,
+      "subheads": 1,
+      "images": 9,
+      "titlePattern": "数字+结果",
+      "hook": "叮！您有一份MEET2027大会议程请查收",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "啥？连影视飓风也开始做benchmark了？",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "量子位",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247958000&idx=3&sn=dd90db1374a3c577dbd1c54a1c32d8b9",
+    "publishedAt": "2026-12-02T10:45:00+08:00",
+    "collectedAt": "2026-12-02T17:30:40+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "勇闯AI学术圈。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T10:45:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2786,
+      "paragraphs": 70,
+      "subheads": 2,
+      "images": 8,
+      "titlePattern": "痛点+反问",
+      "hook": "勇闯AI学术圈。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "量子位",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247958000&idx=2&sn=df0be4b725a0b1e77e355de00a1ad614",
+    "publishedAt": "2026-12-02T10:45:00+08:00",
+    "collectedAt": "2026-12-02T17:30:40+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "一次性看懂中国人工智能的全貌",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T10:45:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 628,
+      "paragraphs": 34,
+      "subheads": 3,
+      "images": 8,
+      "titlePattern": "数字+结果",
+      "hook": "一次性看懂中国人工智能的全貌",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "中国版马斯克太空梦！穿越者要造自己的「太空班车」",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "新智元",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746280&idx=2&sn=104d918b85502d9cdaa1fe7c5b7dd235",
+    "publishedAt": "2026-12-01T16:22:00+08:00",
+    "collectedAt": "2026-12-02T17:30:41+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "ASI启示录 2026-12-01 16:22 北京\n\n\n\n\n\n\n\n\n \n \n\n \n \n新智元报道  \n\n11 月 25 日，本着「飞船大总体、火箭竞争择优」的开放策略，北京穿越者载人航天科技有限公司（以下简称「穿越者」）与微光启航完成采购意向签约，并同步发布新一轮 30 次商业载人发射服务采购及一级超重型运载火箭遴选计划。\n双方在第二届商业载人航天船箭技术",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T16:22:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 1706,
+      "paragraphs": 42,
+      "subheads": 2,
+      "images": 8,
+      "titlePattern": "强情绪判断",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "新智元",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=3&sn=736dea3b8723e2efcdbf6d87ac3872a3",
+    "publishedAt": "2026-11-30T12:39:00+08:00",
+    "collectedAt": "2026-12-02T17:30:41+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "新智元 2026-11-30 12:39 北京\n\n\n\n\n\n\n\n\n \n \n\n \n \n新智元报道  \n\n1764年，珍妮纺纱机的出现，让一名工人可以同时驱动多个纱锭，完成过去需要多人才能完成的工作。\n随着机器不断发展，生产开始从分散的手工作坊走向规模化的工厂，新的分工、协作和生产组织方式逐渐形成。工业革命最终改变的，不是一道工序，而是整个社会创造价值的方式。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 9,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 6,
+          "note": "发布于 2026-11-30T12:39:00+08:00，距采集 6 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 3552,
+      "paragraphs": 68,
+      "subheads": 2,
+      "images": 13,
+      "titlePattern": "强情绪判断",
+      "hook": "",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "悬案告破！HungerG真身曝光：阶跃Step 5",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "新智元",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=2&sn=1bc55009c5868d106d62df6a709f4f48",
+    "publishedAt": "2026-11-30T12:39:00+08:00",
+    "collectedAt": "2026-12-02T17:30:41+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "全网猜了一周的「AI 圈最大悬案」，今天，终于破案了。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 9,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 6,
+          "note": "发布于 2026-11-30T12:39:00+08:00，距采集 6 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2046,
+      "paragraphs": 65,
+      "subheads": 3,
+      "images": 16,
+      "titlePattern": "数字+结果",
+      "hook": "全网猜了一周的「AI 圈最大悬案」，今天，终于破案了。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "传明年国补将调整，今年十大流行语出炉，传英伟达董事会考虑扩容或换人，Anthropic下代模型预训练至少推迟六周，这是今天的其他大新闻！",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "差评X.PIN",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&mid=2654711762&idx=6&sn=9c5f7d8fde0f5af9e5da6350560549d9",
+    "publishedAt": "2026-12-02T00:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "今天是 12 月 1 日，农历十月廿三。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T00:00:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 1082,
+      "paragraphs": 47,
+      "subheads": 0,
+      "images": 18,
+      "titlePattern": "强情绪判断",
+      "hook": "今天是 12 月 1 日，农历十月廿三。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "起猛了，游戏手机开始测《2077》了。。。",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "差评X.PIN",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&mid=2654711762&idx=3&sn=16911ea016e1ea66c3c9ed553e88d58d",
+    "publishedAt": "2026-12-02T00:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "能玩2077的手机？",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T00:00:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2803,
+      "paragraphs": 87,
+      "subheads": 0,
+      "images": 32,
+      "titlePattern": "数字+结果",
+      "hook": "能玩2077的手机？",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "都2026年了，美国人还在用1959年的代码取钱。",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "差评X.PIN",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&mid=2654711762&idx=2&sn=3ae4fe66305d78eb5479b34d32aa2604",
+    "publishedAt": "2026-12-02T00:00:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "老头代码后继有AI",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T00:00:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 2609,
+      "paragraphs": 81,
+      "subheads": 0,
+      "images": 28,
+      "titlePattern": "数字+结果",
+      "hook": "老头代码后继有AI",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "极客公园",
+    "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117758&idx=1&sn=4336f137dd91c44e12b9ce7c084d74f0",
+    "publishedAt": "2026-12-02T08:25:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "亚马逊发布开放权重模型 Ergo 及新一代 AI 芯片；谷歌 Antigravity 重置 Gemini 额度；小鹏回应机器人出口管制：IRON 全球交付计划不变；谷歌将允许用户拒绝将搜索历史用于 AI 训练",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-02T08:25:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 4569,
+      "paragraphs": 69,
+      "subheads": 13,
+      "images": 22,
+      "titlePattern": "热点借势+观点判断",
+      "hook": "亚马逊发布开放权重模型 Ergo 及新一代 AI 芯片；谷歌 Antigravity 重置 Gemini 额度；小鹏回应机器人出口管制：IRON 全球交付计划不变；谷歌将允许用户拒绝将搜索历史用于 AI 训练",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "极客公园",
+    "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117739&idx=1&sn=feb95221e417b0e3c8552984585b23fa",
+    "publishedAt": "2026-12-01T18:30:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "AI 视频可以是一件很轻的事。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T18:30:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 3812,
+      "paragraphs": 102,
+      "subheads": 0,
+      "images": 16,
+      "titlePattern": "第一人称经历",
+      "hook": "AI 视频可以是一件很轻的事。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  },
+  {
+    "title": "机器人开始求签了，年轻人还想让它干点什么？",
+    "form": "gzh-article",
+    "platform": "微信公众号",
+    "account": "极客公园",
+    "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117721&idx=1&sn=0bee15df25cd6901d7230210b23eddf3",
+    "publishedAt": "2026-12-01T17:06:00+08:00",
+    "collectedAt": "2026-12-02T17:30:42+08:00",
+    "category": "综合",
+    "region": "国内",
+    "summary": "具身智能正在从「少数人的玩具」，走向大众应用。",
+    "signals": {
+      "views": "不可见",
+      "likes": "不可见",
+      "comments": "不可见",
+      "shares": "不可见",
+      "favorites": "不可见",
+      "wow": "不可见",
+      "source": "不可见"
+    },
+    "ranking": null,
+    "viralScore": {
+      "total": 13,
+      "tier": "C",
+      "breakdown": [
+        {
+          "label": "阅读信号",
+          "points": 0,
+          "note": "微信外部页面无阅读数，不可见，不编造"
+        },
+        {
+          "label": "互动信号",
+          "points": 0,
+          "note": "无可见点赞/在看/评论计数"
+        },
+        {
+          "label": "榜单信号",
+          "points": 0,
+          "note": "未取得该文上榜证据"
+        },
+        {
+          "label": "传播广度",
+          "points": 3,
+          "note": "被 Wechat2RSS 收录为公开 feed，单一来源"
+        },
+        {
+          "label": "时效性",
+          "points": 10,
+          "note": "发布于 2026-12-01T17:06:00+08:00，距采集 10 分档"
+        }
+      ],
+      "method": "五维加权：阅读30+互动25+榜单20+传播15+时效10，逐项见 breakdown"
+    },
+    "anatomy": {
+      "wordCount": 4768,
+      "paragraphs": 90,
+      "subheads": 0,
+      "images": 13,
+      "titlePattern": "痛点+反问",
+      "hook": "具身智能正在从「少数人的玩具」，走向大众应用。",
+      "structure": [],
+      "highlightSkills": [],
+      "lessons": []
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "Wechat2RSS 公开 RSS（源项目 ttttmr/Wechat2RSS）",
+      "notes": "原文为 mp.weixin.qq.com 真实直链，正文/字数/图数来自 RSS 全文；阅读与互动数外部不可见，未取得上榜证据；仅作公众号文章形态基准，不冒充爆款。"
+    },
+    "tags": [
+      "微信文章",
+      "feed采集",
+      "形态基准"
+    ]
+  }
+]
