@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T22:20:35+08:00",
-  "total": 286,
+  "updatedAt": "2026-12-02T21:03:46+08:00",
+  "total": 298,
   "byType": {
-    "news": 99,
-    "resource": 55,
-    "discussion": 52,
-    "idea": 23,
-    "hotspot": 40,
-    "demand": 17
+    "news": 102,
+    "idea": 25,
+    "hotspot": 43,
+    "discussion": 54,
+    "resource": 56,
+    "demand": 18
   },
   "sources": [
     "12306 / 自贡网",
@@ -113,12 +113,13 @@
     "虎嗅",
     "虎扑",
     "豆瓣小组",
+    "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 248,
+  "leadsTotal": 260,
   "byTarget": {
-    "公众号": 133,
-    "今日头条": 115
+    "公众号": 139,
+    "今日头条": 121
   },
-  "lastBatch": 11
+  "lastBatch": 12
 }
