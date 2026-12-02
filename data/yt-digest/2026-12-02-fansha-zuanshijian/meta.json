@@ -1,0 +1,30 @@
+{
+  "id": "BV1q3ZnYuE2C",
+  "bvid": "BV1q3ZnYuE2C",
+  "source": "bilibili",
+  "aid": 114256179692511,
+  "cid": 29163847945,
+  "title": "老大南团队挑战用古老的翻砂工艺制作我的世界钻石剑",
+  "channel": "老大南",
+  "duration": 515,
+  "viewCount": 4732648,
+  "uploadDate": "2025-03-31",
+  "webpage": "https://www.bilibili.com/video/BV1q3ZnYuE2C",
+  "category": "翻砂铸造 / 金属手工",
+  "categoryKey": "diy",
+  "guideTitle": "灭火器当坩埚，8 分半铸出一把铝剑：翻砂卡住的 3 个地方",
+  "dek": "一条 8 分半的片子把翻砂铸造走完整：木板做模、木框做砂箱、灭火器改坩埚、废铝化水浇型。中途断了三次——脱模崩坏、气瓶没气、坩埚烧穿，附三次失败的原因与避坑清单。",
+  "city": "工坊 · 翻砂与熔炼",
+  "steps": 10,
+  "images": 8,
+  "cover": "img/01-sha-xiang.jpg",
+  "digestAt": "2026-12-02",
+  "stats": {
+    "view": 4732648,
+    "like": 38582,
+    "favorite": 34422,
+    "danmaku": 1622
+  },
+  "transcriptSource": "local-asr:faster-whisper-small",
+  "note": "B 站 x/player/v2 的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为本地 ASR；ASR 对「模具、翻砂、坩埚、灭火器、滑石粉、捣实、浇注」等术语错字较多（魔剧/翻杀/干锅/灭火气/滑鼠粉/焊实/胶做），已在正文页脚列对照"
+}
