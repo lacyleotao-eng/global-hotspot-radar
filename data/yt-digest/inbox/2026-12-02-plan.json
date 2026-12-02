@@ -191,7 +191,7 @@
    "categoryKey": "food",
    "score": 2,
    "slug": "2026-12-02-10-must-eat-restaurants-in-det",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 0,
    "hasSubs": true
@@ -271,8 +271,8 @@
    "categoryKey": "diy",
    "score": 0,
    "slug": "2026-12-02-厨房水龙头-维修-更换-自己动手diy-家里-水龙头滴水-修",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "字幕轨严重残缺（16分53秒仅27段282字，网页面板9段，英语轨无字幕）且storyboard显示几乎全程手部操作，客观镜头不足8张",
    "buffer": 0,
    "hasSubs": true
   },
@@ -287,7 +287,7 @@
    "categoryKey": "gadget",
    "score": 2,
    "slug": "2026-12-02-i-tested-tiktok-shop-vs-temu-k",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1,
    "hasSubs": true
