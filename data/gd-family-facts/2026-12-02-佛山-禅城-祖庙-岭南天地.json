@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-02-佛山-禅城-祖庙-岭南天地",
+ "checkedAt": "2026-12-02T17:25:00+08:00",
+ "tickets": [
+  {"name": "祖庙 全票", "price": 20, "note": "官网「现时票价」全票 20 元/人", "source": "https://www.fszumiao.cn/dl"},
+  {"name": "祖庙 半票", "price": 10, "note": "身高 1.2 米（含）至 1.5 米（不含）儿童；1.5 米以上未满 18 周岁；60–64 周岁；全日制本科及以下学生；重度残疾人 1 名陪护", "source": "https://www.fszumiao.cn/dl + https://content.foshanplus.com/newsDetails.html?newsId=1048710"},
+  {"name": "祖庙 免票", "price": 0, "note": "6 周岁（含）以下或身高 1.2 米（不含）以下儿童；65 周岁（含）以上；在职退休残疾消防救援人员及消防救援院校学员", "source": "https://content.foshanplus.com/newsDetails.html?newsId=1048710"},
+  {"name": "南风古灶 日间全票", "price": 25, "note": "禅城区 A 级旅游景区页：日间全票 25 元/人", "source": "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184"},
+  {"name": "南风古灶 夜间", "price": 0, "note": "夜间入园免费，只逛街区不用买日场票", "source": "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184"},
+  {"name": "南风古灶 优待票", "price": 12.5, "note": "学生、60–69 岁老人半价 12.5 元；65 岁以上、1.2 米以下免票（禅城融媒体中心稿）", "source": "https://new.qq.com/rain/a/20260629A077FG00"},
+  {"name": "岭南天地 街区", "price": 0, "note": "开放式街区，免费，无门票", "source": "https://m.ly.com/trip/detail/5123724"},
+  {"name": "梁园（备选加站）", "price": 10, "note": "正价 10 元/张，逢周六免费；9:00–17:00（16:40 停止进园）", "source": "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184"}
+ ],
+ "heightRules": [
+  {"max": 1.2, "rule": "祖庙：身高 1.2 米（不含）以下儿童免票，需 1 名购票成人陪同入园"},
+  {"from": 1.2, "to": 1.5, "rule": "祖庙：身高 1.2 米（含）至 1.5 米（不含）买半票 10 元"},
+  {"max": 1.2, "rule": "南风古灶：1.2 米以下儿童免票（禅城融媒体中心口径）"}
+ ],
+ "ageRules": [
+  {"to": 6, "rule": "祖庙：6 周岁（含）以下儿童免票"},
+  {"from": 60, "to": 64, "rule": "祖庙：60–64 周岁半票 10 元"},
+  {"from": 65, "rule": "祖庙：65 周岁（含）以上免票"},
+  {"from": 0, "to": 17, "rule": "祖庙：1.5 米以上未满 18 周岁买半票 10 元"}
+ ],
+ "hours": [
+  {"place": "祖庙", "date": "全年", "open": "08:30", "close": "18:00", "note": "17:30 停止售票、停止进馆；官方口径全年开放、无闭馆日"},
+  {"place": "南风古灶", "date": "日间", "open": "08:30", "close": "17:30", "note": "17:00 停止售票/停止检票入园"},
+  {"place": "南风古灶", "date": "夜间（工作日）", "open": "17:30", "close": "21:00", "note": "夜间免费开放"},
+  {"place": "南风古灶", "date": "夜间（非工作日）", "open": "18:00", "close": "21:00", "note": "夜间免费开放"},
+  {"place": "岭南天地", "date": "街区", "open": "00:00", "close": "24:00", "note": "街区全天开放，商户多为 10:00–22:00（OTA 口径）"}
+ ],
+ "shows": [
+  {"place": "祖庙", "name": "武术、醒狮表演", "times": ["10:00", "10:40", "14:15", "14:55", "15:30", "16:10"], "note": "官网「表演时间」列出六个场次；如遇雨天演出取消；现场按观演人数限流", "source": "https://www.fszumiao.cn/dl"},
+  {"place": "祖庙 万福台", "name": "粤剧表演", "times": ["14:00", "15:30"], "note": "仅逢周六日、农历初一和十五", "source": "https://www.fszumiao.cn/dl"}
+ ],
+ "transit": [
+  {"mode": "地铁", "detail": "广佛线「祖庙」站 C/D 口，步行 3–5 分钟到祖庙正门；C 口出站即到岭南天地", "source": "https://content.foshanplus.com/newsDetails.html?newsId=1048710"},
+  {"mode": "高铁+地铁", "detail": "高铁到广州南站，转佛山地铁 2 号线到「魁奇路」，换广佛线到「祖庙」站", "source": "https://online-beta.foshanplus.com/FS_PLUS/300423434.html"},
+  {"mode": "公交", "detail": "祖庙 A 站 / 祖庙 B 站 / 祖庙路站，101、105、106、116、117、118、121、122、123、126、128、134、137 等", "source": "https://www.fszumiao.cn/dl"},
+  {"mode": "自驾", "detail": "导航「祖庙博物馆」，景区对面有停车场；岭南天地有 P1、P3、P4 三个停车区，P4 为祖庙停车场。节假日车位紧张", "source": "https://content.foshanplus.com/newsDetails.html?newsId=1048710 + https://m.ly.com/trip/detail/5123724"}
+ ],
+ "booking": "祖庙可现场购票，也可通过「佛山市祖庙博物馆」微信公众号线上预约购票，门票当天一次使用有效；南风古灶现场购票，日间 17:00 停止售票；岭南天地无需门票、无需预约",
+ "address": [
+  {"place": "祖庙", "addr": "佛山市禅城区祖庙街道祖庙路 21 号", "source": "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184"},
+  {"place": "南风古灶", "addr": "佛山市禅城区石湾镇街道高庙路 6 号", "source": "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184"},
+  {"place": "岭南天地", "addr": "佛山市禅城区祖庙大街 2 号（祖庙东侧，步行可达）", "source": "https://m.ly.com/trip/detail/5123724"}
+ ],
+ "unknown": [
+  "祖庙与岭南天地的停车费率（官网无口径，写「以现场公示为准」）",
+  "祖庙内母婴室与第三卫生间位置",
+  "儿童推车能否进祖庙展馆（殿内台阶多，官方未明文）",
+  "醒狮表演是否每天六个场次全演（官网列六场，本地攻略只写 10:00 / 14:15 / 15:30）",
+  "黄飞鸿纪念馆是否已恢复开放（本地媒体报道 2026-05-26 起临时休馆）",
+  "南风古灶陶艺 DIY 体验价（现场作坊自定价，非景区官方口径）"
+ ],
+ "conflicts": [
+  "南风古灶夜场：佛山市政府门户写「工作日 17:30–21:00、非工作日 18:00–21:00 免费开放」；禅城融媒体中心稿写「夜场仅周五、周六、周日 18:30–21:00」。正文按政府门户写，并注明以景区当日公告为准",
+  "祖庙醒狮场次：官网列 10:00、10:40、14:15、14:55、15:30、16:10 六场；本地攻略只写 10:00、14:15、15:30 三场。正文并列写「官网六场，现场以当日公告为准」"
+ ],
+ "sources": [
+  "https://www.fszumiao.cn/dl",
+  "https://www.foshan.gov.cn/zsk/?kCode=CCC00006184",
+  "https://content.foshanplus.com/newsDetails.html?newsId=1048710",
+  "https://online-beta.foshanplus.com/FS_PLUS/300423434.html",
+  "https://new.qq.com/rain/a/20260629A077FG00",
+  "https://m.ly.com/trip/detail/5123724"
+ ]
+}
