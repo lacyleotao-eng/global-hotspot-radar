@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:24:47.635Z",
+  "updatedAt": "2026-12-02T09:54:02.802Z",
   "items": {
     "9": [
       {
@@ -2101,6 +2101,27 @@
         "src": "assets/images/e10-fd701a-db-3.jpeg",
         "prompt": "家居纪实摄影：清晨卧室里一张整洁的智能床垫，床头柜上放着一个无标识的黑色控制盒与充电线，被子半掀开，柔和窗光，无人，画面中没有任何文字、字母、数字、品牌与 logo，16:9 横构图。",
         "bytes": 3205506
+      }
+    ],
+    "gadget-citrus": [
+      {
+        "src": "data/yt-digest/2026-12-02-i-tried-every-1-star-kitchen-g/img/12-citrus-sprayer.jpg",
+        "prompt": "产品静物摄影：浅色厨房台面上放着一只不锈钢柠檬喷雾器，旁边是一颗切开的柠檬，白色墙面背景，柔和自然光，无人物、无手、无文字、无品牌标识，16:9 横构图。",
+        "bytes": 1917788
+      }
+    ],
+    "bag-sealer": [
+      {
+        "src": "data/yt-digest/2026-12-02-i-tried-every-1-star-kitchen-g/img/14-bag-sealer.jpg",
+        "prompt": "产品静物摄影：浅色厨房台面上放着一台小型手持封口机，旁边是几只密封好的透明食品袋，白色墙面背景，柔和自然光，无人物、无手、无文字、无品牌标识，16:9 横构图。",
+        "bytes": 2465109
+      }
+    ],
+    "corn-stripper": [
+      {
+        "src": "data/yt-digest/2026-12-02-i-tried-every-1-star-kitchen-g/img/13-corn-stripper.jpg",
+        "prompt": "产品静物摄影：浅色木质台面上放着一只不锈钢玉米脱粒器，旁边是两根剥了皮的玉米和一盘玉米粒，白色墙面背景，柔和自然光，无人物、无手、无文字、无品牌标识，16:9 横构图。",
+        "bytes": 2034800
       }
     ]
   }

@@ -367,7 +367,7 @@
    "categoryKey": "travel",
    "score": 2,
    "slug": "2026-12-02-tsuyama-japanese-garden-syurak",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1,
    "hasSubs": true
@@ -415,7 +415,7 @@
    "categoryKey": "gadget",
    "score": 0,
    "slug": "2026-12-02-i-tried-every-1-star-kitchen-g",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1,
    "hasSubs": true
@@ -447,8 +447,8 @@
    "categoryKey": "outdoor",
    "score": 4,
    "slug": "2026-12-02-beginner-wild-camping-kit-guid",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "两轮共抽 32 帧，客观镜头仅帐篷/睡袋/营火 3 张（其余均为博主手持装备口播），凑不出 8 张",
    "buffer": 1,
    "hasSubs": true
   },
