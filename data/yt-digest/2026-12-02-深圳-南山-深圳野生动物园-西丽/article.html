@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深圳野生动物园：门票按 1.2 米算，园内小火车按 1.5 米算</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e6e3dc; --paper:#fbfaf6; --card:#fff;
+    --accent:#1f6b73; --accent-soft:#e8f2f2; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(24,20,12,.04),0 8px 24px rgba(24,20,12,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--accent);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:9px;vertical-align:2px;font-weight:700}
+  h3{font-size:17px;margin:26px 0 8px;font-weight:700}
+  p{margin:0 0 14px}
+  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0 10px}
+  .kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 12px;box-shadow:var(--shadow)}
+  .kpi span{display:block;font-size:11.5px;color:var(--ink-3);margin-bottom:3px}
+  .kpi b{display:block;font-size:19px;letter-spacing:-.01em}
+  .kpi i{display:block;font-style:normal;font-size:10.5px;color:var(--ink-3);margin-top:2px}
+  figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  figure img{display:block;width:100%;height:auto}
+  figcaption{padding:9px 13px;font-size:12px;color:var(--ink-3);border-top:1px solid var(--line);line-height:1.6}
+  .ts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:var(--accent);
+    background:var(--accent-soft);padding:1px 5px;border-radius:4px;white-space:nowrap}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f2ec;font-weight:650;font-size:13px;color:var(--ink-2)}
+  tr:last-child td{border-bottom:0}
+  td b{font-weight:700}
+  .callout{background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;
+    padding:13px 16px;margin:20px 0;font-size:14.5px}
+  .warn{background:#fdf3ec;border-left:3px solid #b04a2f;border-radius:0 10px 10px 0;padding:13px 16px;margin:20px 0;font-size:14.5px}
+  ul,ol{padding-left:22px;margin:0 0 14px}
+  li{margin-bottom:6px}
+  .checklist{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:var(--shadow)}
+  .checklist li{margin-bottom:8px}
+  footer{margin-top:50px;padding-top:22px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3);line-height:1.9}
+  footer b{color:var(--ink-2)}
+  @media(max-width:640px){
+    h1{font-size:25px}
+    .kpi{grid-template-columns:repeat(2,1fr)}
+    .wrap{padding:0 16px 60px}
+    table{font-size:13px}
+    th,td{padding:8px 9px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="tag">广东周边亲子</span><span class="tag">深圳 · 南山</span><span>一天 · 单点深度</span>
+  </div>
+  <h1>深圳野生动物园：门票按 1.2 米算，园内小火车按 1.5 米算</h1>
+  <p class="lede">官方票价、身高线、开园时间一次说清，附三条动线排法、投喂车时段和一份避坑清单。门票价格与免票规则来自官网，小火车与代步车价格来自园区售票处公示牌。</p>
+  <div class="meta">
+    <span>核对时间 <b>2026-12-02</b></span>
+    <span>官方站 <b>szzoo.net</b></span>
+    <span>开园 <b>09:30–18:00</b></span>
+  </div>
+</header>
+
+<div class="kpi">
+  <div><span>门市全票</span><b>¥240</b><i>含海洋天地</i></div>
+  <div><span>儿童票</span><b>¥140</b><i>1.2–1.5 米</i></div>
+  <div><span>小火车</span><b>¥40</b><i>当日不限次</i></div>
+  <div><span>投喂车</span><b>¥50</b><i>11:00–16:00</i></div>
+</div>
+
+<div class="callout">
+<b>这篇的边界。</b>价格、身高线、开放时间来自深圳野生动物园官网（szzoo.net）的「入园须知 / 优惠信息 / 营业时间 / 常见问题」四页，小火车与代步车价格来自园区售票处当场公示牌，核对时间为 2026 年 12 月 2 日。表演场次、母婴室、行李寄存收费这几项目前没有权威口径，正文一律写「以现场公告为准」，不估算。
+</div>
+
+<h2><span class="num">0</span>先看结论：1.2 米是这条线的分水岭</h2>
+
+<p><b>适合：</b>3 岁以上、能自己走 3 小时以上的孩子。园区占地 60 多万平方米，官方给的游园路线有 50 个点位，全程走完大约 4 到 5 小时，中途靠小火车代步。<b>不适合：</b>1 岁多、全靠抱的婴儿——园区多处是山路和坡道，推车能进但推起来费劲。</p>
+
+<p>决定花多少钱的，是孩子身高。==1.2 米以下免票，1.2 到 1.5 米买儿童票 140 元，超过 1.5 米就要买全票 240 元==。同一趟里还有一个坑：园内小火车的优惠线是 1.5 米，不是 1.2 米，两个标准不一样。</p>
+
+<table>
+  <tr><th>你想要的</th><th>这里给不给</th></tr>
+  <tr><td>一天看完陆生 + 海洋动物</td><td>给。门票是套票，含海洋天地</td></tr>
+  <tr><td>近距离投喂</td><td>给，但要另外买。投喂车 50 元，11:00–16:00 开</td></tr>
+  <tr><td>自带干粮在园里吃</td><td>不行。官方明文禁止携带食品入园</td></tr>
+  <tr><td>雨天备选</td><td>一般。展区大多是露天的，只有少数馆是室内</td></tr>
+</table>
+
+<div class="warn">
+<b>带娃注意：</b>官方入园须知第 12 条写得很硬——<b>禁止携带任何食品和酒精饮料进园，非酒精饮料不得超过 600ml</b>。带娃的家庭通常会在包里塞饼干，这一条会被安检拦下，进园前先吃掉。
+</div>
+
+<h2><span class="num">1</span>怎么去：地铁 B 口出来走 500 米</h2>
+
+<p>地铁 7 号线坐到 <b>西丽湖站</b>，B 口出来步行约 500 米到园区，这是最省事的方式，不用找车位。公交的话，<b>动物园站</b>有 36、49、66、101、104、M203、226、240、B736、B796、B797 十一条线路。</p>
+
+<p>自驾导航「深圳野生动物园停车场」，停车费约 20 元一天。这个数字官网没有公示，是多方游记一致的标注，<b>以现场公示为准</b>。</p>
+
+<figure>
+  <img src="img/01-entrance-canopy.jpg" alt="深圳野生动物园门前的白色雨棚长廊">
+  <figcaption>园区门前这段白色雨棚长廊一路连到售票处，下雨天走这段不至于全身湿透 <span class="ts">截帧 05:00</span></figcaption>
+</figure>
+
+<p>售票窗口 09:15 开，检票 09:30 开始，17:00 停止入园，18:00 闭园，18:30 左右开始清园。想一天玩透，<b>09:30 那一批进</b>是最划算的——上午动物活跃，下午很多展区就只剩睡觉的。</p>
+
+<div class="callout">
+<b>订票时点：</b>官网写的是「9:00 前可预订当日票，9:00 后只能预订次日开始的门票」。临时起意当天去，只能到现场窗口买；想用平台预售价，得提前一天下单。
+</div>
+
+<h2><span class="num">2</span>买票：三档价，按身高分</h2>
+
+<p>官方优惠信息页把票价列得很清楚，孩子只看身高，不看年龄（唯一例外是 1.5 米以上、未满 18 岁的青少年票）：</p>
+
+<table>
+  <tr><th>票种</th><th>价格</th><th>谁买</th></tr>
+  <tr><td><b>全票</b>（含海洋天地）</td><td><b>¥240</b></td><td>成人，以及身高超过 1.5 米的孩子</td></tr>
+  <tr><td>儿童票</td><td>¥140</td><td>身高 1.2–1.5 米（含 1.5 米）</td></tr>
+  <tr><td>长者票</td><td>¥140</td><td>65–69 周岁，凭身份证</td></tr>
+  <tr><td>青少年 / 学生票</td><td>¥190</td><td>1.5 米以上、未满 18 周岁，凭学生证或身份证</td></tr>
+  <tr><td>生日票</td><td>¥120</td><td>身份证出生日期当天入园</td></tr>
+</table>
+
+<p class="ts" style="background:none;padding:0;color:#7c7c88;font-family:inherit;font-size:12.5px">票价出处：官网「优惠信息」页 https://www.szzoo.net/channels/3684.html ｜ 门市全票价 240 元见官网票务页与百科词条，官网票务页本身未标数字</p>
+
+<p><b>免票只有两种人：</b>身高 1.2 米（含）以下的儿童，和 70 周岁（含）以上的长者。前者有数量限制——<b>一名购票成人只能带一名</b>，多出来的孩子要买 140 元的儿童票。这是官方 FAQ 里被问得最多的一条。</p>
+
+<div class="warn">
+<b>别只看平台价：</b>同程、携程上成人票预售价 199 元，门市全票 240 元，差 41 元。但平台特惠票多数<b>需要预约</b>，部分「不可退改」，行程没定就先别下单。官网没有对所有票种强制实名预约，现场窗口可以用微信、支付宝付款。
+</div>
+
+<h2><span class="num">3</span>进园第一件事：先把小火车票买了</h2>
+
+<p>小火车售票处就在进园后的主路边，做成一台长颈鹿花纹的火车头，很好认。价格挂在旁边的绿牌上，一共四档：</p>
+
+<table>
+  <tr><th>票种</th><th>价格</th><th>说明</th></tr>
+  <tr><td><b>全价票（多次）</b></td><td><b>¥40 / 人</b></td><td>成人及 1.5 米以上儿童，当日不限次数上下</td></tr>
+  <tr><td>优惠票（多次）</td><td>¥20 / 人</td><td>1.5 米（含）以下儿童、65 周岁以上长者</td></tr>
+  <tr><td>全价票（单次）</td><td>¥30 / 人</td><td>限乘一次</td></tr>
+  <tr><td>优惠票（单次）</td><td>¥15 / 人</td><td>限乘一次</td></tr>
+</table>
+
+<p class="ts" style="background:none;padding:0;color:#7c7c88;font-family:inherit;font-size:12.5px">价格出处：园区「观光小火车乘车须知」公示牌（售票处旁）<span class="ts">截帧 05:40</span></p>
+
+<p><b>买 40 元那档。</b>单次 30 元、多次 40 元，只差 10 元，而园区是环形路线，一天至少要坐两三段。1.2 到 1.5 米的孩子在这里只花 20 元，比门票的儿童票便宜得多。</p>
+
+<figure>
+  <img src="img/02-train-ticket-office.jpg" alt="长颈鹿花纹的观光小火车售票处">
+  <figcaption>小火车售票处就在进园主路边，做成火车头的样子，旁边立着价目牌 <span class="ts">截帧 05:10</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/03-train-fare-board.jpg" alt="观光小火车乘车须知价目牌">
+  <figcaption>四档价挂在牌子上：多次 40 / 20 元，单次 30 / 15 元，优惠线是 1.5 米和 65 周岁 <span class="ts">截帧 05:40</span></figcaption>
+</figure>
+
+<div class="callout">
+<b>要不要租代步车？</b>园内还有扫码租的智能伴游车，平日 100 元 / 60 分钟，之后 50 元 / 30 分钟；周六日和法定节假日 120 元 / 60 分钟，之后 60 元 / 30 分钟，要押金。带一个能走的孩子，<b>40 元的小火车就够了</b>；有两个走不动的老人再加小孩，才轮到代步车。
+</div>
+
+<h2><span class="num">4</span>动线：官方 50 个点位，拆成三段走</h2>
+
+<p>官网「路线推荐」列了从入口到出口的完整点位，一共 50 个：入口 → 湿地园 → 游览车站 → 长臂猿群岛 → 雉鸡一条街 → 金丝猴岛 → 孔雀园 → 袋鼠园 → 非洲猴园 → 小黇鹿 → 大食蚁兽 → 鸸鹋园 → 非洲之角 → 美洲鸵鸟园 → 双峰骆驼 → 梅花鹿 → 白犀 → 斑马园 → 野象谷 → 大羚羊 → 白长角羚 → 河马园 → 白天鹅湖 → 黑天鹅湖 → 龟蛇岛 → 羊驼 → 鳄鱼湾 → 麦哲伦企鹅 → 雨林剧场 → 小熊猫 → 雨林鸟谷 → 两爬馆 → 红毛猩猩馆 → 猿猴村 → 马戏馆 → 熊猫庄园 → 猿猴二村 → 水母王国 → 海洋天地 → 海兽馆 → 百兽盛会 → 北极狐 → 珍惜鸟径 → 冰雪世界 → 中型猛兽馆 → 猛兽谷 → 游乐园 → 动物学科普馆 → 宝宝乐园 → 恐龙世界 → 出口。</p>
+
+<p>带娃不可能按这个顺序全走完，按体力拆成三段更实际：</p>
+
+<ol>
+  <li><b>上午（09:30–11:30）北段：</b>湿地园 → 孔雀园 → 袋鼠园 → 非洲之角 → 野象谷。这一段平路多，动物离得近，适合刚进园体力最好的时候推着车走。</li>
+  <li><b>中午（11:30–14:00）中段：</b>坐小火车到熊猫庄园、猿猴村一带，顺便吃午饭。熊猫上午更活跃，想看就把它放在这一段的最前面。</li>
+  <li><b>下午（14:00–17:00）南段：</b>猛兽谷 → 海洋天地 → 百兽盛会。这一段是全园的高潮，也是最费体力的，小火车坐到最近的一站再下车。</li>
+</ol>
+
+<figure>
+  <img src="img/06-elephant.jpg" alt="园区道路上行走的大象">
+  <figcaption>野象谷附近的路段，象群会沿着园区道路走过去，两侧有工作人员跟着 <span class="ts">截帧 07:15</span></figcaption>
+</figure>
+
+<div class="warn">
+<b>表演时间不要照抄攻略。</b>百兽盛会、欢乐的海洋、马戏小镇的场次，不同攻略写的完全不一样（有说 15:00 的，也有说平日 16:30、周末 17:00 的）。进园第一件事是<b>在入口电子屏拍一张当天的场次表</b>，按它倒排行程。园方也写明恶劣天气可能临时取消演出。
+</div>
+
+<h2><span class="num">5</span>猛兽谷：投喂车 50 元，只开到 16:00</h2>
+
+<p>猛兽谷是步行长廊，隔着沟和矮墙看虎、狮、熊，不用另外买票。要更近一步，就得坐投喂车：<b>50 元一个人，11:00 到 16:00 之间开</b>，其它时间停运。</p>
+
+<figure>
+  <img src="img/04-tigers.jpg" alt="猛兽区步道旁草地上的两只老虎">
+  <figcaption>猛兽区就在步道旁边，隔着一道沟和矮墙，不用买票也能看 <span class="ts">截帧 06:45</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/05-feeding-sign.jpg" alt="园区动物互动时间与收费告示牌">
+  <figcaption>牌子立在猛兽区入口：动物互动 11:00–16:00，其它时间「请移步猛兽车参观」 <span class="ts">截帧 06:30</span></figcaption>
+</figure>
+
+<p>这条时间线决定了排法：<b>投喂车只能排在上午 11 点之后、下午 4 点之前</b>。想坐，就别把它留到最后一站。官方入园须知第 9 条也写了，各投喂体验点不是全天开放，遇恶劣天气或动物状态不好会临时关闭。</p>
+
+<div class="warn">
+<b>带娃注意：</b>官方明文规定<b>严禁自带食物、饲料投喂动物</b>，园内饲料要现场买。想让孩子喂，预算里先留出这笔钱；投喂点分散在各展区，价格不一，以现场标价为准。
+</div>
+
+<h2><span class="num">6</span>吃与喂：园内有小吃档，饲料 3 元一包</h2>
+
+<p>「禁止带食品入园」不等于园内没吃的。园区中段有一排小吃档，煎饼、烤面筋、饮料都有，价格比园外贵，按景区价预期就行。官方餐饮指南里另外提到两家餐厅：一家做手工面和大骨汤，一家是海洋餐厅，现点现炒，位置在游览正路线的最后一站。</p>
+
+<figure>
+  <img src="img/08-food-street.jpg" alt="园区内的小吃档与喂鱼喂龟的饲料摊">
+  <figcaption>园区中段的小吃档一排连着一排；旁边那块纸板是喂鱼喂龟的饲料价，按包卖 <span class="ts">截帧 04:35</span></figcaption>
+</figure>
+
+<p>想省钱又不想违规，办法是<b>进园前在门口把早饭吃扎实</b>，园内只买水和少量小吃。带 600ml 以内的水壶没问题，超了会被拦。</p>
+
+<div class="callout">
+<b>带娃注意：</b>官方入园须知第 6 条——禁止携带「非成人推扶类」的儿童车、滑板车、自行车入园。<b>普通儿童推车可以带</b>，但园区山路坡陡，轻便伞车比大轮推车好用。
+</div>
+
+<h2><span class="num">7</span>避坑清单</h2>
+
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>包里带了饼干、面包</td><td>官方禁止带食品入园，饮料限 600ml 以内。进园前吃掉，或留在车里</td></tr>
+  <tr><td>按 1.2 米算小火车票</td><td>小火车优惠线是 1.5 米，门票才是 1.2 米。孩子 1.3 米，门票买儿童票，小火车只花 20 元</td></tr>
+  <tr><td>下午才去坐投喂车</td><td>投喂车 11:00–16:00，16:00 后停运，务必排在上午后半段</td></tr>
+  <tr><td>照抄网上的表演时间</td><td>场次天天变，进园先拍入口电子屏，按当天表倒排</td></tr>
+  <tr><td>一进门就租代步车</td><td>平日 100 元/小时起，一天下来比门票贵。先买 40 元小火车，走不动再补</td></tr>
+  <tr><td>当天 9 点后才想网购票</td><td>9:00 后官网只能订次日的票，当天只能现场窗口买</td></tr>
+  <tr><td>推大轮推车走山路</td><td>园内坡道多，轻便伞车更省力，上下小火车也好搬</td></tr>
+</table>
+
+<figure>
+  <img src="img/07-cart-fare-board.jpg" alt="智能伴游车租赁收费规则牌">
+  <figcaption>代步车的收费牌：平日 100 元 / 60 分钟，之后 50 元 / 30 分钟；节假日起步 120 元 <span class="ts">截帧 05:50</span></figcaption>
+</figure>
+
+<h2><span class="num">8</span>一页速查</h2>
+
+<div class="checklist">
+<ol>
+  <li><b>09:15</b> 到门口，现场买票或提前一天在平台下单（平台成人票 199 元，门市 240 元）</li>
+  <li><b>09:30</b> 检票进园，先在入口电子屏拍当天的表演场次表</li>
+  <li><b>09:40</b> 买小火车票：全价多次 40 元，1.5 米以下 20 元</li>
+  <li><b>09:50–11:30</b> 北段步行：湿地园、孔雀园、袋鼠园、非洲之角、野象谷</li>
+  <li><b>11:00–12:00</b> 猛兽谷投喂车，50 元一人，16:00 停运</li>
+  <li><b>12:00–13:30</b> 小火车转到熊猫庄园一带，园内小吃档吃午饭</li>
+  <li><b>13:30–15:00</b> 海洋天地、水母王国，按当天场次表安排表演</li>
+  <li><b>15:00–17:00</b> 百兽盛会（场次看当天表）→ 出口</li>
+  <li><b>预算</b>：两大一小（孩子 1.3 米）门票 240×2 + 140 = 620 元，小火车 40×2 + 20 = 100 元，投喂车看人数另算</li>
+</ol>
+</div>
+
+<footer>
+<p><b>事实来源</b>：票价、身高线、开放时间、入园规定来自深圳野生动物园官网 szzoo.net 的「入园须知」「优惠信息」「营业时间」「路线推荐」「常见问题」五个页面（https://www.szzoo.net/channels/3683.html 、3684 、3685 、3686 、3689），核对时间 2026-12-02。小火车四档价、投喂车 11:00–16:00 与 50 元、代步车收费规则来自园区售票处与展区入口的公示牌。门市全票价 240 元在官网票务页未标数字，取自百科词条与各平台标注的原价。</p>
+<p><b>没写的</b>：各表演的确切场次（多个来源互相打架）、母婴室位置、行李寄存是否收费、机械游乐项目是否含在门票内、餐厅人均——这几项没有权威口径，正文写「以现场公告为准」。出发前可打园区电话 0755-26622888 确认。</p>
+<p><b>配图说明</b>：8 张现场实景，均裁掉了画面边缘的水印与标识，画面内人物仅为远景，无可辨识的特写正脸；价目牌类图片的字可直接核对。</p>
+</footer>
+
+</div>
+</body>
+</html>

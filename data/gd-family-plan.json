@@ -11,9 +11,9 @@
  },
  "counts": {
   "total": 37,
-  "待拆": 20,
+  "待拆": 19,
   "观察": 10,
-  "已拆": 7
+  "已拆": 8
  },
  "items": [
   {
@@ -55,25 +55,6 @@
    "queueWhy": "免费地标串联 + 公交/接驳，适合澳门来客与深圳客"
   },
   {
-   "id": "hNlyTPvT6tM",
-   "url": "https://www.youtube.com/watch?v=hNlyTPvT6tM",
-   "title": "「兩日一夜遊記」深圳野生動物園#住宿#遊園｜西麗全攻略",
-   "channel": "泰神的敗家生活",
-   "duration": 555,
-   "views": 40793,
-   "region": "深圳",
-   "place": "南山 · 深圳野生动物园（西丽）",
-   "form": "单点深度",
-   "angle": "一天刷完动物园：入园时间、路线、投喂点",
-   "subs": "none",
-   "photoRisk": 2,
-   "status": "待拆",
-   "note": "有字幕轨但网页转写拿不到，需换同题材可拆片",
-   "score": 6,
-   "queue": 6,
-   "queueWhy": "野生动物园身高线与投喂时间官方可查"
-  },
-  {
    "id": "GyK1PH78Kvg",
    "url": "https://www.youtube.com/watch?v=GyK1PH78Kvg",
    "title": "[珠海好去處] 2日1夜 一日遊！金悦軒、夏灣夜市勁多珠海美食！300蚊珠海情侶路亞朵酒店好住？珠海親子遊景山公園滑道落山超好玩｜野狸島珠海大劇院觀光｜正方優和匯城市陽台 Shopping！",
@@ -89,7 +70,7 @@
    "status": "待拆",
    "note": "与 vb6m 同城不同路线，可做酒店版",
    "score": 5,
-   "queue": 7,
+   "queue": 6,
    "queueWhy": "300 元住海边，价格型选题"
   },
   {
@@ -108,7 +89,7 @@
    "status": "待拆",
    "note": "无字幕轨",
    "score": null,
-   "queue": 8,
+   "queue": 7,
    "queueWhy": "四大乐园怎么选，广州亲子第一问"
   },
   {
@@ -127,7 +108,7 @@
    "status": "待拆",
    "note": "",
    "score": null,
-   "queue": 9,
+   "queue": 8,
    "queueWhy": "温泉 + 水乐园，冬季旺季"
   },
   {
@@ -146,7 +127,7 @@
    "status": "待拆",
    "note": "同上",
    "score": 6,
-   "queue": 10,
+   "queue": 9,
    "queueWhy": "光明两日：马术 + 科技馆，官方预约规则能核"
   },
   {
@@ -165,7 +146,7 @@
    "status": "待拆",
    "note": "",
    "score": 2,
-   "queue": 11,
+   "queue": 10,
    "queueWhy": "自驾清远，酒店官方价可核"
   },
   {
@@ -184,7 +165,7 @@
    "status": "待拆",
    "note": "36 分钟，超上限",
    "score": 4,
-   "queue": 12,
+   "queue": 11,
    "queueWhy": "双月湾酒店集群，住哪个湾"
   },
   {
@@ -203,7 +184,7 @@
    "status": "待拆",
    "note": "",
    "score": 2,
-   "queue": 13,
+   "queue": 12,
    "queueWhy": "佛山高铁一日，祖庙票价公开"
   },
   {
@@ -222,7 +203,7 @@
    "status": "待拆",
    "note": "2026-11 新片，字幕拿不到",
    "score": 6,
-   "queue": 14,
+   "queue": 13,
    "queueWhy": "雨天备选，横琴室内乐园"
   },
   {
@@ -241,7 +222,7 @@
    "status": "待拆",
    "note": "无字幕轨",
    "score": null,
-   "queue": 15,
+   "queue": 14,
    "queueWhy": "飞船酒店 + 新室内乐园，套票可核"
   },
   {
@@ -261,7 +242,7 @@
    "note": "¥398 一大一小 + 成人 ¥100；不可离场超 15 分钟；三楼玩水区要自带泳衣",
    "score": 5,
    "slug": "2026-11-30-gd-sz-neobio",
-   "queue": 16,
+   "queue": 15,
    "queueWhy": "深圳奈尔宝：11-30 只落了字幕、没成稿，退回队列补写"
   },
   {
@@ -468,6 +449,25 @@
    "note": "无字幕轨",
    "score": 7,
    "watchWhy": "佛山高铁一日，与祖庙条重复"
+  },
+  {
+   "id": "hNlyTPvT6tM",
+   "url": "https://www.youtube.com/watch?v=hNlyTPvT6tM",
+   "title": "「兩日一夜遊記」深圳野生動物園#住宿#遊園｜西麗全攻略",
+   "channel": "泰神的敗家生活",
+   "duration": 555,
+   "views": 40793,
+   "region": "深圳",
+   "place": "南山 · 深圳野生动物园（西丽）",
+   "form": "单点深度",
+   "angle": "一天刷完动物园：入园时间、路线、投喂点",
+   "subs": "none",
+   "photoRisk": 2,
+   "status": "已拆",
+   "note": "有字幕轨但网页转写拿不到，需换同题材可拆片",
+   "score": 6,
+   "queueWhy": "野生动物园身高线与投喂时间官方可查",
+   "slug": "2026-12-02-深圳-南山-深圳野生动物园-西丽"
   },
   {
    "id": "5DZH1RXd7gY",
