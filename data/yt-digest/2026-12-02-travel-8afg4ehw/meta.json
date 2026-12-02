@@ -15,5 +15,14 @@
  "usedSubtitle": "web-transcript-panel",
  "series": "",
  "region": "",
- "fetchedAt": "2026-12-02T17:50:21"
+ "fetchedAt": "2026-12-02T17:50:21",
+ "category": "城市攻略 / 旅行",
+ "categoryKey": "travel",
+ "guideTitle": "东京两条散步线：你花450日元走完一天",
+ "dek": "从神乐坂的巷弄走到吉祥寺的商店街，两个街区、十个停点，价格和走法都按视频里说的写。",
+ "city": "日本 · 东京 · 神乐坂 + 吉祥寺",
+ "steps": 11,
+ "images": 10,
+ "cover": "img/01-kagurazaka-banner.jpg",
+ "digestAt": "2026-12-02"
 }
