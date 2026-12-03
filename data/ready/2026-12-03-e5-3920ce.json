@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "slug": "e5-3920ce",
+  "sourceItemId": "3920ce78398a931c",
+  "sourceTitle": "液冷行业早报：艺康拟收购 CoolIT，国内企业加码液冷产能",
+  "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzY4OTQ1NTU0NA==&mid=2247484547&idx=1&sn=e541e96b812f2c19d271e19adba5bbdd&chksm=f2d91930c86fb04dc482a0e22dba16ad9d79380cb6002754f8e0021fca486d270a67598cf68f#rd",
+  "sourcePlatform": "微信公众号",
+  "verification": "部分核实",
+  "verificationNote": "行业简报为二次整理，交易金额与项目投资需回看公司公告与外媒原文；文中含展会推广信息，未采用",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "产业早报",
+      "title": "47.5亿美元收购、20亿元建基地：液冷一天三条消息，但性质完全不同",
+      "digest": "12月2日行业早报汇总艺康收购CoolIT、申菱环境扩产、华勤技术募资三条液冷消息。并购、扩产、融资是三种不同动作，金额均为二次整理需核公告。",
+      "images": [
+        {
+          "src": "assets/images/ais-a-1.jpeg",
+          "caption": "AI 生成示意图：深夜数据中心机房（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ais-a-2.jpeg",
+          "caption": "AI 生成示意图：深夜数据中心机房（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ais-a-3.jpeg",
+          "caption": "AI 生成示意图：深夜数据中心机房（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ais-b-1.jpeg",
+          "caption": "AI 生成示意图：服务器主板上密集的 GPU 加速卡与散热鳍片（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ais-b-2.jpeg",
+          "caption": "AI 生成示意图：服务器主板上密集的 GPU 加速卡与散热鳍片（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/ais-b-3.jpeg",
+          "caption": "AI 生成示意图：服务器主板上密集的 GPU 加速卡与散热鳍片（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "12月2日一份公开微信公众号行业早报里，液冷赛道集中出现了几条消息：艺康拟收购CoolIT，申菱环境要在佛山投不低于20亿元，华勤技术拟募资不超过50亿元。三件事放在同一天，容易让人以为行业突然转向，但它们其实指向不同的动作。"
+        },
+        {
+          "type": "para",
+          "text": "第一条是并购。早报称艺康宣布以约47.5亿美元现金，从KKR管理的基金手中收购液冷标的CoolIT Systems。这是一笔股权交易，买的是一家已经成型的液冷公司。"
+        },
+        {
+          "type": "para",
+          "text": "第二条是扩产。申菱环境12月1日晚公告，拟在佛山顺德投资不少于20亿元建设液冷算力基础设施智造基地。这是产能端投入，说的是要造更多。"
+        },
+        {
+          "type": "para",
+          "text": "第三条是融资。华勤技术同日披露拟募资不超过50亿元，其中25亿元投向大规模AI集群算力基础设施。这是拿钱建基础设施，和前两者又不相同。"
+        },
+        {
+          "type": "para",
+          "text": "早报还提到英伟达在GTC宣布富士康采用DSX POD参考设计，量产模块化AI工厂集装箱。这条指向交付方式的变化——把算力基础设施做成可批量生产的模块。"
+        },
+        {
+          "type": "para",
+          "text": "把四条放一起看，能读出三种变化：产业整合在发生（收购）、产能在扩张（投基地）、交付形态在标准化（模块化集装箱）。但它们来自一份行业简报的二次整理，交易金额和项目投资都要回看公司公告与外媒原文，这里不做投资建议。"
+        },
+        {
+          "type": "para",
+          "text": "还要注意，早报里含有展会推广信息，本稿没有采用。行业简报的价值在于把分散消息摆到一页上，它不等于逐条核实过的事实清单。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成6 张"
+    }
+  ]
+}

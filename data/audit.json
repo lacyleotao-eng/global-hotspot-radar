@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T08:25:23+08:00",
+  "updatedAt": "2026-12-03T09:50:15+08:00",
   "coverage": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "total": 14,
     "covered": 14,
     "ok": true,
@@ -21,40 +21,43 @@
     ]
   },
   "fulltext": {
-    "have": 9,
+    "have": 6,
     "total": 14,
     "missing": [
-      "2026-12-02-3-2-64m-github.json",
-      "2026-12-02-ai.json",
-      "2026-12-02-amazon-trainium-direct-sales.json",
-      "2026-12-02-e1-df5e5f.json",
-      "2026-12-02-google-stitch-design-skills.json"
+      "2026-12-03-1000-2000.json",
+      "2026-12-03-11-mlf-2000.json",
+      "2026-12-03-deepseek.json",
+      "2026-12-03-e13-0749ff.json",
+      "2026-12-03-e7-875249.json",
+      "2026-12-03-low-entropy-friends.json",
+      "2026-12-03-reverse-daigou.json",
+      "2026-12-03-v2ex.json"
     ]
   },
   "duplicates": [],
-  "benchmarkUpdatedAt": "2026-12-01T17:35:32+08:00",
-  "total": 156,
-  "avgScore": 89.6,
+  "benchmarkUpdatedAt": "2026-12-02T17:35:56+08:00",
+  "total": 170,
+  "avgScore": 89.9,
   "grades": {
-    "达标": 118,
-    "接近": 36,
+    "达标": 134,
+    "接近": 34,
     "不达标": 2
   },
   "byForm": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
-      "count": 34,
-      "avgScore": 81.6,
-      "min": 64.1,
-      "max": 87.3,
+      "count": 37,
+      "avgScore": 82.4,
+      "min": 64.7,
+      "max": 87.8,
       "grade": "接近"
     },
     {
       "form": "gzh-poster",
       "formLabel": "微信公众号 · 贴图",
-      "count": 34,
-      "avgScore": 96.7,
+      "count": 37,
+      "avgScore": 96.5,
       "min": 85.8,
       "max": 100,
       "grade": "达标"
@@ -62,17 +65,17 @@
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
-      "count": 44,
-      "avgScore": 85.7,
-      "min": 75.4,
-      "max": 94.2,
+      "count": 48,
+      "avgScore": 86.2,
+      "min": 75.3,
+      "max": 94.1,
       "grade": "达标"
     },
     {
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
-      "count": 44,
-      "avgScore": 94.1,
+      "count": 48,
+      "avgScore": 94.4,
       "min": 86.4,
       "max": 100,
       "grade": "达标"
@@ -86,14 +89,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "277 户只约 100 家交物业费：900 元车位费卡住的，不只是道闸",
-      "score": 64.1,
+      "score": 64.7,
       "grade": "不达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1522,
@@ -114,23 +117,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 14.8,
+          "score": 14.9,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1522,
           "notes": [
-            "为基准的 53%"
+            "为基准的 54%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -138,7 +141,7 @@
           "label": "结构",
           "score": 15.0,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 8,
           "notes": [
             "小标题 8 个，分节清晰",
@@ -177,8 +180,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1522 字 / 基准 2854 字，差 1332 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1522 字 / 基准 2829 字，差 1307 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -194,14 +197,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "合同签了、货没到，价格涨了 45%：这轮 AI 服务器涨价涨在哪",
-      "score": 68.2,
+      "score": 68.8,
       "grade": "不达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1426,
@@ -222,9 +225,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 13.9,
+          "score": 14.0,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1426,
           "notes": [
             "为基准的 50%"
@@ -233,12 +236,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -246,7 +249,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -285,8 +288,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1426 字 / 基准 2854 字，差 1428 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1426 字 / 基准 2829 字，差 1403 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -302,14 +305,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "1740 万行 Lean 代码之后：黎曼猜想到底被证明了没有？",
-      "score": 74.6,
+      "score": 75.2,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1259,
@@ -330,23 +333,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 12.3,
+          "score": 12.4,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1259,
           "notes": [
-            "为基准的 44%"
+            "为基准的 45%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -354,7 +357,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -393,8 +396,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1259 字 / 基准 2854 字，差 1596 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1259 字 / 基准 2829 字，差 1570 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -410,14 +413,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "439亿美元买一张AI入场券：CrowdStrike这步棋，其实在赌什么",
-      "score": 74.9,
+      "score": 75.3,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1540,
@@ -438,9 +441,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.0,
+          "score": 15.1,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1540,
           "notes": [
             "为基准的 54%"
@@ -449,12 +452,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 9.9,
+          "score": 10.2,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 4,
           "notes": [
-            "为基准的 28%"
+            "为基准的 29%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -462,7 +465,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -501,8 +504,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1540 字 / 基准 2854 字，差 1314 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1540 字 / 基准 2829 字，差 1289 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -518,14 +521,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "羽绒服售价529元、进货价476.6元：胖东来把成本印上吊牌，但不是清仓",
-      "score": 75.5,
+      "score": 75.9,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1599,
@@ -546,23 +549,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.6,
+          "score": 15.7,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1599,
           "notes": [
-            "为基准的 56%"
+            "为基准的 57%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 9.9,
+          "score": 10.2,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 4,
           "notes": [
-            "为基准的 28%"
+            "为基准的 29%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -570,7 +573,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -609,8 +612,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1599 字 / 基准 2854 字，差 1256 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1599 字 / 基准 2829 字，差 1230 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -626,14 +629,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "四部门发文：幼儿园可办2岁托班，但家长最关心的3件事还没答案",
-      "score": 75.9,
+      "score": 76.4,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1645,
@@ -654,9 +657,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 16.0,
+          "score": 16.2,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1645,
           "notes": [
             "为基准的 58%"
@@ -665,12 +668,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 9.9,
+          "score": 10.2,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 4,
           "notes": [
-            "为基准的 28%"
+            "为基准的 29%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -678,7 +681,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -717,8 +720,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1645 字 / 基准 2854 字，差 1210 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1645 字 / 基准 2829 字，差 1184 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -734,14 +737,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "439亿美元买下零信任：但真正落地，其实要等到2028年",
-      "score": 77.8,
+      "score": 78.4,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1590,
@@ -762,9 +765,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.5,
+          "score": 15.6,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1590,
           "notes": [
             "为基准的 56%"
@@ -773,12 +776,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -786,7 +789,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -825,8 +828,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1590 字 / 基准 2854 字，差 1264 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1590 字 / 基准 2829 字，差 1239 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -842,14 +845,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "流感进入流行季：56.2%是H1N1，但免费接种名单你得先看",
-      "score": 77.8,
+      "score": 78.4,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1592,
@@ -870,9 +873,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.5,
+          "score": 15.6,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1592,
           "notes": [
             "为基准的 56%"
@@ -881,12 +884,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -894,7 +897,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -933,8 +936,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1592 字 / 基准 2854 字，差 1262 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1592 字 / 基准 2829 字，差 1237 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -950,14 +953,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "6到9月PR翻倍？Claude Ship先让AI签字，但真相在回滚率",
-      "score": 77.9,
+      "score": 78.5,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1601,
@@ -978,23 +981,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.6,
+          "score": 15.7,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1601,
           "notes": [
-            "为基准的 56%"
+            "为基准的 57%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1002,7 +1005,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1041,8 +1044,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1601 字 / 基准 2854 字，差 1254 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1601 字 / 基准 2829 字，差 1228 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1058,14 +1061,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "5个市场先上线：Muse住进私信，但功能却少了",
-      "score": 78.0,
+      "score": 78.6,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1609,
@@ -1086,23 +1089,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.7,
+          "score": 15.8,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1609,
           "notes": [
-            "为基准的 56%"
+            "为基准的 57%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1110,7 +1113,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1149,8 +1152,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1609 字 / 基准 2854 字，差 1246 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1609 字 / 基准 2829 字，差 1220 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1166,14 +1169,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "4家厂商开源固件，为什么Elektron却先说“不”？",
-      "score": 78.0,
+      "score": 78.7,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1618,
@@ -1194,9 +1197,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.7,
+          "score": 15.9,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1618,
           "notes": [
             "为基准的 57%"
@@ -1205,12 +1208,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1218,7 +1221,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1257,8 +1260,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1618 字 / 基准 2854 字，差 1236 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1618 字 / 基准 2829 字，差 1211 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1274,14 +1277,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "第9次太空会师，原来多了一位外籍同行",
-      "score": 78.2,
+      "score": 78.9,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1635,
@@ -1302,23 +1305,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.9,
+          "score": 16.1,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1635,
           "notes": [
-            "为基准的 57%"
+            "为基准的 58%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1326,7 +1329,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1365,8 +1368,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1635 字 / 基准 2854 字，差 1220 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1635 字 / 基准 2829 字，差 1194 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1382,14 +1385,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "「不保留数据」的标签说撤就撤：AI 服务的隐私承诺怎么验证？",
-      "score": 78.6,
+      "score": 79.2,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1418,
@@ -1410,9 +1413,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 13.8,
+          "score": 13.9,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1418,
           "notes": [
             "为基准的 50%"
@@ -1421,12 +1424,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 14.8,
+          "score": 15.3,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 6,
           "notes": [
-            "为基准的 41%"
+            "为基准的 43%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1434,7 +1437,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1473,8 +1476,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1418 字 / 基准 2854 字，差 1436 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1418 字 / 基准 2829 字，差 1411 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1490,14 +1493,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "AI 证明了黎曼猜想？先别急，这件事还差最关键一步",
-      "score": 78.8,
+      "score": 79.4,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1436,
@@ -1518,23 +1521,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 14.0,
+          "score": 14.1,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1436,
           "notes": [
-            "为基准的 50%"
+            "为基准的 51%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 14.8,
+          "score": 15.3,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 6,
           "notes": [
-            "为基准的 41%"
+            "为基准的 43%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1542,7 +1545,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -1581,8 +1584,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1436 字 / 基准 2854 字，差 1418 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1436 字 / 基准 2829 字，差 1393 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1598,14 +1601,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "2 小时、3 元训练一个小模型？先把这句话的前提读完整",
-      "score": 79.3,
+      "score": 80.0,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1493,
@@ -1626,23 +1629,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 14.5,
+          "score": 14.7,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1493,
           "notes": [
-            "为基准的 52%"
+            "为基准的 53%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 14.8,
+          "score": 15.3,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 6,
           "notes": [
-            "为基准的 41%"
+            "为基准的 43%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1650,7 +1653,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1689,8 +1692,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1493 字 / 基准 2854 字，差 1362 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1493 字 / 基准 2829 字，差 1336 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1706,14 +1709,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "羽绒服清库存：今年买之前，先算清这 3 笔账",
-      "score": 80.0,
+      "score": 80.6,
       "grade": "接近",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 1557,
@@ -1734,9 +1737,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 15.2,
+          "score": 15.3,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 1557,
           "notes": [
             "为基准的 55%"
@@ -1745,12 +1748,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 14.8,
+          "score": 15.3,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 6,
           "notes": [
-            "为基准的 41%"
+            "为基准的 43%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1758,7 +1761,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -1797,8 +1800,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1557 字 / 基准 2854 字，差 1298 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1557 字 / 基准 2829 字，差 1272 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1814,14 +1817,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "42 位检察长出手，聊天记录拍卖前先问三个问题？",
-      "score": 84.5,
-      "grade": "接近",
-      "viralSample": 38,
+      "score": 85.2,
+      "grade": "达标",
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2282,
@@ -1842,23 +1845,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.2,
+          "score": 22.4,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2282,
           "notes": [
-            "为基准的 80%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1866,7 +1869,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -1905,8 +1908,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2282 字 / 基准 2854 字，差 572 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2282 字 / 基准 2829 字，差 547 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -1922,14 +1925,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "FCC 批了 100 万颗 AI 卫星，但先别当成已上天",
-      "score": 84.6,
-      "grade": "接近",
-      "viralSample": 38,
+      "score": 85.3,
+      "grade": "达标",
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2296,
@@ -1950,23 +1953,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.3,
+          "score": 22.5,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2296,
           "notes": [
-            "为基准的 80%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -1974,7 +1977,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -2013,8 +2016,332 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2296 字 / 基准 2854 字，差 558 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2296 字 / 基准 2829 字，差 533 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 14 张",
+          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-1536-h100.json",
+      "date": "2026-12-03",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "2700万美元融资里，2100万不是现金：印度押注本土大模型，但客户还没签下",
+      "score": 85.3,
+      "grade": "达标",
+      "viralSample": 41,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 2293,
+        "images": 5,
+        "subheads": 10,
+        "paragraphs": 26,
+        "lists": 3,
+        "quotes": 0,
+        "numbers": 79,
+        "firstParaLen": 78,
+        "firstParaAnchor": true,
+        "titleLen": 27,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 88,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 22.5,
+          "weight": 25,
+          "target": 2829,
+          "value": 2293,
+          "notes": [
+            "为基准的 81%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 12.8,
+          "weight": 25,
+          "target": 14,
+          "value": 5,
+          "notes": [
+            "为基准的 36%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 10,
+          "notes": [
+            "小标题 10 个，分节清晰",
+            "段落 26 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "2700万美元融资里，2100万不是现金：印度押注本土大模型，但客户还没签下",
+          "notes": [
+            "标题 27 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 78,
+          "notes": [
+            "首段 78 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "2293 字 / 基准 2829 字，差 536 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 14 张",
+          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-college-tech-school.json",
+      "date": "2026-12-03",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "130人抢60个名额：大学生回炉读技校，但账要这样算",
+      "score": 85.3,
+      "grade": "达标",
+      "viralSample": 41,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 2497,
+        "images": 5,
+        "subheads": 9,
+        "paragraphs": 25,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 22,
+        "firstParaLen": 123,
+        "firstParaAnchor": true,
+        "titleLen": 19,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 100,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 24.5,
+          "weight": 25,
+          "target": 2829,
+          "value": 2497,
+          "notes": [
+            "为基准的 88%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 12.8,
+          "weight": 25,
+          "target": 14,
+          "value": 5,
+          "notes": [
+            "为基准的 36%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 9,
+          "notes": [
+            "小标题 9 个，分节清晰",
+            "段落 25 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "130人抢60个名额：大学生回炉读技校，但账要这样算",
+          "notes": [
+            "标题 19 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 13.0,
+          "weight": 15,
+          "target": null,
+          "value": 123,
+          "notes": [
+            "首段 123 字，稍长但可接受",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "2497 字 / 基准 2829 字，差 332 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 14 张",
+          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-openai.json",
+      "date": "2026-12-03",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "0.1欧元每百万token，但真正的卖点不是便宜：欧洲云货架上摆着中国模型",
+      "score": 85.5,
+      "grade": "达标",
+      "viralSample": 41,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 2310,
+        "images": 5,
+        "subheads": 10,
+        "paragraphs": 30,
+        "lists": 3,
+        "quotes": 0,
+        "numbers": 81,
+        "firstParaLen": 84,
+        "firstParaAnchor": true,
+        "titleLen": 27,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 77,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 22.7,
+          "weight": 25,
+          "target": 2829,
+          "value": 2310,
+          "notes": [
+            "为基准的 82%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 12.8,
+          "weight": 25,
+          "target": 14,
+          "value": 5,
+          "notes": [
+            "为基准的 36%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 10,
+          "notes": [
+            "小标题 10 个，分节清晰",
+            "段落 30 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "0.1欧元每百万token，但真正的卖点不是便宜：欧洲云货架上摆着中国模型",
+          "notes": [
+            "标题 27 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 84,
+          "notes": [
+            "首段 84 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "2310 字 / 基准 2829 字，差 519 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2030,14 +2357,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "50余人摘橘只留10元？警方通报后，真相多了三个时间点",
-      "score": 85.1,
+      "score": 85.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2342,
@@ -2058,23 +2385,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.8,
+          "score": 23.0,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2342,
           "notes": [
-            "为基准的 82%"
+            "为基准的 83%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2082,7 +2409,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -2121,8 +2448,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2342 字 / 基准 2854 字，差 512 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2342 字 / 基准 2829 字，差 487 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2138,14 +2465,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "纽约给 AI 玩具按下五年暂停键，但禁令边界在哪？",
-      "score": 85.4,
+      "score": 86.1,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2370,
@@ -2166,23 +2493,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 23.1,
+          "score": 23.3,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2370,
           "notes": [
-            "为基准的 83%"
+            "为基准的 84%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2190,7 +2517,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -2229,8 +2556,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2370 字 / 基准 2854 字，差 484 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2370 字 / 基准 2829 字，差 459 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2246,14 +2573,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "5家购物网站被植入盗卡脚本：只在手机结算页动手，但检测有盲区",
-      "score": 85.5,
+      "score": 86.3,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2389,
@@ -2274,9 +2601,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 23.2,
+          "score": 23.5,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2389,
           "notes": [
             "为基准的 84%"
@@ -2285,12 +2612,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2298,7 +2625,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -2337,116 +2664,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2389 字 / 基准 2854 字，差 466 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "5 张 / 基准 14 张",
-          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-11-30-01.json",
-      "date": "2026-11-30",
-      "form": "gzh-article",
-      "formLabel": "微信公众号 · 文章",
-      "target": "公众号",
-      "title": "25000TOPS算力上了天：试验平台开门，但商业账先别算",
-      "score": 85.6,
-      "grade": "达标",
-      "viralSample": 38,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
-      },
-      "metrics": {
-        "wordCount": 2399,
-        "images": 5,
-        "subheads": 7,
-        "paragraphs": 20,
-        "lists": 2,
-        "quotes": 0,
-        "numbers": 62,
-        "firstParaLen": 73,
-        "firstParaAnchor": true,
-        "titleLen": 18,
-        "titleHasNumber": true,
-        "titleHasQuestion": false,
-        "avgParaLen": 120,
-        "imageCaptions": 5
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 23.3,
-          "weight": 25,
-          "target": 2854.5,
-          "value": 2399,
-          "notes": [
-            "为基准的 84%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 12.3,
-          "weight": 25,
-          "target": 14.5,
-          "value": 5,
-          "notes": [
-            "为基准的 34%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 0.5,
-          "value": 7,
-          "notes": [
-            "小标题 7 个，分节清晰",
-            "段落 20 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "25000TOPS算力上了天：试验平台开门，但商业账先别算",
-          "notes": [
-            "标题 18 字，长度合适",
-            "标题带具体数字，有确定感",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 73,
-          "notes": [
-            "首段 73 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "2399 字 / 基准 2854 字，差 456 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2389 字 / 基准 2829 字，差 440 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2462,14 +2681,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "189天后平安回家：三名航天员带回的礼物，原来不止种子",
-      "score": 85.6,
+      "score": 86.3,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2396,
@@ -2490,23 +2709,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 23.3,
+          "score": 23.5,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2396,
           "notes": [
-            "为基准的 84%"
+            "为基准的 85%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2514,7 +2733,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 8,
           "notes": [
             "小标题 8 个，分节清晰",
@@ -2553,8 +2772,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2396 字 / 基准 2854 字，差 458 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2396 字 / 基准 2829 字，差 433 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 14 张",
+          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-11-30-01.json",
+      "date": "2026-11-30",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "25000TOPS算力上了天：试验平台开门，但商业账先别算",
+      "score": 86.4,
+      "grade": "达标",
+      "viralSample": 41,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 2399,
+        "images": 5,
+        "subheads": 7,
+        "paragraphs": 20,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 62,
+        "firstParaLen": 73,
+        "firstParaAnchor": true,
+        "titleLen": 18,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 120,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 23.6,
+          "weight": 25,
+          "target": 2829,
+          "value": 2399,
+          "notes": [
+            "为基准的 85%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 12.8,
+          "weight": 25,
+          "target": 14,
+          "value": 5,
+          "notes": [
+            "为基准的 36%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 7,
+          "notes": [
+            "小标题 7 个，分节清晰",
+            "段落 20 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "25000TOPS算力上了天：试验平台开门，但商业账先别算",
+          "notes": [
+            "标题 18 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 73,
+          "notes": [
+            "首段 73 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "2399 字 / 基准 2829 字，差 430 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2570,14 +2897,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "2030年四大体系要建成：上海住房新方案，却先盯上隔声渗漏",
-      "score": 86.7,
+      "score": 87.4,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2505,
@@ -2598,23 +2925,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 24.4,
+          "score": 24.6,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2505,
           "notes": [
-            "为基准的 88%"
+            "为基准的 89%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2622,7 +2949,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -2661,8 +2988,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2505 字 / 基准 2854 字，差 350 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2505 字 / 基准 2829 字，差 324 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2678,14 +3005,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "10个流行语里5个与AI有关：手搓火起来，其实是个反差",
-      "score": 87.0,
+      "score": 87.7,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2536,
@@ -2706,23 +3033,23 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 24.7,
+          "score": 24.9,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2536,
           "notes": [
-            "为基准的 89%"
+            "为基准的 90%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2730,7 +3057,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -2769,116 +3096,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "2536 字 / 基准 2854 字，差 318 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "5 张 / 基准 14 张",
-          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-12-01-e2-8f86a6.json",
-      "date": "2026-12-01",
-      "form": "gzh-article",
-      "formLabel": "微信公众号 · 文章",
-      "target": "公众号",
-      "title": "神舟二十三号回家：5时21分着陆，但带回的东西更动人？",
-      "score": 87.1,
-      "grade": "达标",
-      "viralSample": 38,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
-      },
-      "metrics": {
-        "wordCount": 2550,
-        "images": 5,
-        "subheads": 7,
-        "paragraphs": 24,
-        "lists": 2,
-        "quotes": 0,
-        "numbers": 34,
-        "firstParaLen": 61,
-        "firstParaAnchor": true,
-        "titleLen": 21,
-        "titleHasNumber": true,
-        "titleHasQuestion": true,
-        "avgParaLen": 106,
-        "imageCaptions": 5
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 24.8,
-          "weight": 25,
-          "target": 2854.5,
-          "value": 2550,
-          "notes": [
-            "为基准的 89%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 12.3,
-          "weight": 25,
-          "target": 14.5,
-          "value": 5,
-          "notes": [
-            "为基准的 34%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 0.5,
-          "value": 7,
-          "notes": [
-            "小标题 7 个，分节清晰",
-            "段落 24 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "神舟二十三号回家：5时21分着陆，但带回的东西更动人？",
-          "notes": [
-            "标题 21 字，长度合适",
-            "标题带疑问，制造信息缺口",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 61,
-          "notes": [
-            "首段 61 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "2550 字 / 基准 2854 字，差 304 字",
-          "fix": "补到 2711–3568 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "2536 字 / 基准 2829 字，差 293 字",
+          "fix": "补到 2687–3536 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -2894,14 +3113,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "1Password确认被入侵：密码没泄露，但这几类信息被复制了",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2680,
@@ -2924,21 +3143,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2680,
           "notes": [
-            "为基准的 94%"
+            "为基准的 95%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -2946,7 +3165,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -2997,14 +3216,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "8台机器人上岗车展：从展台到工位，2027时间表有个前提",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2756,
@@ -3027,7 +3246,7 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2756,
           "notes": [
             "为基准的 97%"
@@ -3036,12 +3255,12 @@
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3049,7 +3268,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -3100,14 +3319,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "英伟达暂停向四国发货：24%算力估算，前提要看清",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2579,
@@ -3130,21 +3349,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2579,
           "notes": [
-            "为基准的 90%"
+            "为基准的 91%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3152,7 +3371,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -3203,14 +3422,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "4 年写成的教材被撤下：真相并不是书有问题",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 3233,
@@ -3233,21 +3452,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 3233,
           "notes": [
-            "为基准的 113%"
+            "为基准的 114%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3255,7 +3474,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -3306,14 +3525,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "5 家知名网站被植入盗卡脚本：真相藏在手机结算页",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 3112,
@@ -3336,21 +3555,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 3112,
           "notes": [
-            "为基准的 109%"
+            "为基准的 110%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3358,7 +3577,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -3409,14 +3628,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "65 亿美元收购之后：OpenAI 反诉苹果，真相还没判",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 3127,
@@ -3439,21 +3658,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 3127,
           "notes": [
-            "为基准的 110%"
+            "为基准的 111%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3461,7 +3680,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -3512,14 +3731,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "Anthropic CEO 列出5条立法前提：不暂停，却要先限速",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2817,
@@ -3542,21 +3761,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2817,
           "notes": [
-            "为基准的 99%"
+            "为基准的 100%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3564,7 +3783,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 8,
           "notes": [
             "小标题 8 个，分节清晰",
@@ -3615,14 +3834,14 @@
       "formLabel": "微信公众号 · 文章",
       "target": "公众号",
       "title": "亚马逊新出3款办公软件，但AI同事有自己的光标？",
-      "score": 87.3,
+      "score": 87.8,
       "grade": "达标",
-      "viralSample": 38,
+      "viralSample": 41,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 2854.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
       },
       "metrics": {
         "wordCount": 2652,
@@ -3645,21 +3864,21 @@
           "label": "字数",
           "score": 25,
           "weight": 25,
-          "target": 2854.5,
+          "target": 2829,
           "value": 2652,
           "notes": [
-            "为基准的 93%"
+            "为基准的 94%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
         "images": {
           "label": "配图",
-          "score": 12.3,
+          "score": 12.8,
           "weight": 25,
-          "target": 14.5,
+          "target": 14,
           "value": 5,
           "notes": [
-            "为基准的 34%"
+            "为基准的 36%"
           ],
           "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
         },
@@ -3667,7 +3886,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0.5,
+          "target": 0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -3697,6 +3916,109 @@
           "value": 45,
           "notes": [
             "首段 45 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 14 张",
+          "fix": "补到 14 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-01-e2-8f86a6.json",
+      "date": "2026-12-01",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "神舟二十三号回家：5时21分着陆，但带回的东西更动人？",
+      "score": 87.8,
+      "grade": "达标",
+      "viralSample": 41,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2829,
+        "images": 14,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 2550,
+        "images": 5,
+        "subheads": 7,
+        "paragraphs": 24,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 34,
+        "firstParaLen": 61,
+        "firstParaAnchor": true,
+        "titleLen": 21,
+        "titleHasNumber": true,
+        "titleHasQuestion": true,
+        "avgParaLen": 106,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 2829,
+          "value": 2550,
+          "notes": [
+            "为基准的 90%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 12.8,
+          "weight": 25,
+          "target": 14,
+          "value": 5,
+          "notes": [
+            "为基准的 36%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 7,
+          "notes": [
+            "小标题 7 个，分节清晰",
+            "段落 24 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "神舟二十三号回家：5时21分着陆，但带回的东西更动人？",
+          "notes": [
+            "标题 21 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 61,
+          "notes": [
+            "首段 61 字，开场利落",
             "首段有具体事实/数字锚点",
             "首段有时间锚，贴近热点"
           ],
@@ -4433,6 +4755,222 @@
       ]
     },
     {
+      "file": "2026-12-03-e4-a18d6d.json",
+      "date": "2026-12-03",
+      "form": "gzh-poster",
+      "formLabel": "微信公众号 · 贴图",
+      "target": "公众号",
+      "title": "小米发布新模型，一句话能同时改三个视角，但“首个”还要打个问号",
+      "score": 93.8,
+      "grade": "达标",
+      "viralSample": 7,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 400,
+        "images": 9,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 546,
+        "images": 6,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 4,
+        "firstParaLen": 69,
+        "firstParaAnchor": true,
+        "titleLen": 27,
+        "titleHasNumber": false,
+        "titleHasQuestion": false,
+        "avgParaLen": 78,
+        "imageCaptions": 6
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 400,
+          "value": 546,
+          "notes": [
+            "为基准的 136%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 23.8,
+          "weight": 25,
+          "target": 9,
+          "value": 6,
+          "notes": [
+            "为基准的 67%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 0,
+          "notes": [
+            "配图 6 张，符合贴图多图形态",
+            "段落 7 段，节奏合适",
+            "平均每段 78 字，适合截图阅读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 10.0,
+          "weight": 15,
+          "target": null,
+          "value": "小米发布新模型，一句话能同时改三个视角，但“首个”还要打个问号",
+          "notes": [
+            "标题 27 字，长度合适",
+            "标题既无数字也无疑问，缺钩子",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 69,
+          "notes": [
+            "首段 69 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "6 张 / 基准 9 张",
+          "fix": "补到 9 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        },
+        {
+          "dim": "标题",
+          "gap": "标题既无数字也无疑问，缺钩子",
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-zhuanzhuan-apology.json",
+      "date": "2026-12-03",
+      "form": "gzh-poster",
+      "formLabel": "微信公众号 · 贴图",
+      "target": "公众号",
+      "title": "转转给B站用户写了一封信，回应三件事，但“剪线”结论仍是企业自述",
+      "score": 93.8,
+      "grade": "达标",
+      "viralSample": 7,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 400,
+        "images": 9,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 470,
+        "images": 6,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 7,
+        "firstParaLen": 74,
+        "firstParaAnchor": true,
+        "titleLen": 27,
+        "titleHasNumber": false,
+        "titleHasQuestion": false,
+        "avgParaLen": 67,
+        "imageCaptions": 6
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 400,
+          "value": 470,
+          "notes": [
+            "为基准的 118%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 23.8,
+          "weight": 25,
+          "target": 9,
+          "value": 6,
+          "notes": [
+            "为基准的 67%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 0,
+          "notes": [
+            "配图 6 张，符合贴图多图形态",
+            "段落 7 段，节奏合适",
+            "平均每段 67 字，适合截图阅读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 10.0,
+          "weight": 15,
+          "target": null,
+          "value": "转转给B站用户写了一封信，回应三件事，但“剪线”结论仍是企业自述",
+          "notes": [
+            "标题 27 字，长度合适",
+            "标题既无数字也无疑问，缺钩子",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 74,
+          "notes": [
+            "首段 74 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "6 张 / 基准 9 张",
+          "fix": "补到 9 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        },
+        {
+          "dim": "标题",
+          "gap": "标题既无数字也无疑问，缺钩子",
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        }
+      ]
+    },
+    {
       "file": "2026-11-23-orchard-livestream.json",
       "date": "2026-11-23",
       "form": "gzh-poster",
@@ -4521,6 +5059,109 @@
           "value": 82,
           "notes": [
             "首段 82 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段无时间锚，时效感弱"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "6 张 / 基准 9 张",
+          "fix": "补到 9 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-e5-3920ce.json",
+      "date": "2026-12-03",
+      "form": "gzh-poster",
+      "formLabel": "微信公众号 · 贴图",
+      "target": "公众号",
+      "title": "47.5亿美元收购、20亿元建基地：液冷一天三条消息，但性质完全不同",
+      "score": 94.8,
+      "grade": "达标",
+      "viralSample": 7,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 400,
+        "images": 9,
+        "subheads": 0
+      },
+      "metrics": {
+        "wordCount": 463,
+        "images": 6,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 10,
+        "firstParaLen": 92,
+        "firstParaAnchor": true,
+        "titleLen": 25,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 66,
+        "imageCaptions": 6
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 400,
+          "value": 463,
+          "notes": [
+            "为基准的 116%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 23.8,
+          "weight": 25,
+          "target": 9,
+          "value": 6,
+          "notes": [
+            "为基准的 67%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0,
+          "value": 0,
+          "notes": [
+            "配图 6 张，符合贴图多图形态",
+            "段落 7 段，节奏合适",
+            "平均每段 66 字，适合截图阅读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "47.5亿美元收购、20亿元建基地：液冷一天三条消息，但性质完全不同",
+          "notes": [
+            "标题 25 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 11.0,
+          "weight": 15,
+          "target": null,
+          "value": 92,
+          "notes": [
+            "首段 92 字，开场利落",
             "首段有具体事实/数字锚点",
             "首段无时间锚，时效感弱"
           ],
@@ -7196,14 +7837,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "5414万热度背后：黎曼猜想到底算不算被证明？",
-      "score": 75.4,
+      "score": 75.3,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1129,
@@ -7224,9 +7865,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 18.3,
+          "score": 18.2,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1129,
           "notes": [
             "为基准的 66%"
@@ -7237,7 +7878,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7248,7 +7889,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -7287,8 +7928,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1129 字 / 基准 1714 字，差 585 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1129 字 / 基准 1720 字，差 591 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7306,12 +7947,12 @@
       "title": "125个AI接口被撤销隐私标记，问题到底出在哪一跳？",
       "score": 75.4,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1132,
@@ -7334,7 +7975,7 @@
           "label": "字数",
           "score": 18.3,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1132,
           "notes": [
             "为基准的 66%"
@@ -7345,7 +7986,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7356,7 +7997,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 4,
           "notes": [
             "小标题 4 个，分节清晰",
@@ -7395,8 +8036,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1132 字 / 基准 1714 字，差 582 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1132 字 / 基准 1720 字，差 588 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7414,12 +8055,12 @@
       "title": "羽绒服市场从抢货转向清库存，500元以下到底能不能买？",
       "score": 75.8,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1155,
@@ -7442,7 +8083,7 @@
           "label": "字数",
           "score": 18.7,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1155,
           "notes": [
             "为基准的 67%"
@@ -7453,7 +8094,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7464,7 +8105,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 4,
           "notes": [
             "小标题 4 个，分节清晰",
@@ -7503,8 +8144,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1155 字 / 基准 1714 字，差 559 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1155 字 / 基准 1720 字，差 565 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7522,12 +8163,12 @@
       "title": "12999元没涨，但华为Mate X8这3个细节要先看",
       "score": 75.8,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1156,
@@ -7550,7 +8191,7 @@
           "label": "字数",
           "score": 18.7,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1156,
           "notes": [
             "为基准的 67%"
@@ -7561,7 +8202,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7572,7 +8213,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -7611,8 +8252,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1156 字 / 基准 1714 字，差 558 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1156 字 / 基准 1720 字，差 564 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7630,12 +8271,12 @@
       "title": "AI 订阅拆成四份：几十万行代码的活，到底该怎么分工？",
       "score": 75.9,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1163,
@@ -7658,7 +8299,7 @@
           "label": "字数",
           "score": 18.8,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1163,
           "notes": [
             "为基准的 68%"
@@ -7669,7 +8310,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7680,7 +8321,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 8,
           "notes": [
             "小标题 8 个，分节清晰",
@@ -7719,8 +8360,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1163 字 / 基准 1714 字，差 551 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1163 字 / 基准 1720 字，差 557 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7738,12 +8379,12 @@
       "title": "60 多个功能、还能完全离线，这个开源教学平台真敢让学校用？",
       "score": 75.9,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1162,
@@ -7766,7 +8407,7 @@
           "label": "字数",
           "score": 18.8,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1162,
           "notes": [
             "为基准的 68%"
@@ -7777,7 +8418,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7788,7 +8429,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -7827,8 +8468,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1162 字 / 基准 1714 字，差 552 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1162 字 / 基准 1720 字，差 558 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -7844,14 +8485,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "17748 星的安全技能包：把漏洞挖掘塞进 Claude Code，真能挖洞吗？",
-      "score": 76.3,
+      "score": 76.2,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1184,
@@ -7872,9 +8513,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 19.2,
+          "score": 19.1,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1184,
           "notes": [
             "为基准的 69%"
@@ -7885,7 +8526,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -7896,7 +8537,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 9,
           "notes": [
             "小标题 9 个，分节清晰",
@@ -7935,116 +8576,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1184 字 / 基准 1714 字，差 530 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "1 张 / 基准 5 张",
-          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-11-24-xnu-linux.json",
-      "date": "2026-11-24",
-      "form": "tt-article",
-      "formLabel": "今日头条 · 文章",
-      "target": "今日头条",
-      "title": "31秒启动完整macOS，这个项目却劝你别装在工作机上",
-      "score": 76.4,
-      "grade": "接近",
-      "viralSample": 27,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
-      },
-      "metrics": {
-        "wordCount": 1193,
-        "images": 1,
-        "subheads": 7,
-        "paragraphs": 18,
-        "lists": 2,
-        "quotes": 0,
-        "numbers": 28,
-        "firstParaLen": 36,
-        "firstParaAnchor": true,
-        "titleLen": 19,
-        "titleHasNumber": true,
-        "titleHasQuestion": false,
-        "avgParaLen": 66,
-        "imageCaptions": 1
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 19.3,
-          "weight": 25,
-          "target": 1714,
-          "value": 1193,
-          "notes": [
-            "为基准的 70%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 7.1,
-          "weight": 25,
-          "target": 5,
-          "value": 1,
-          "notes": [
-            "为基准的 20%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 0,
-          "value": 7,
-          "notes": [
-            "小标题 7 个，分节清晰",
-            "段落 18 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "31秒启动完整macOS，这个项目却劝你别装在工作机上",
-          "notes": [
-            "标题 19 字，长度合适",
-            "标题带具体数字，有确定感",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 36,
-          "notes": [
-            "首段 36 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1193 字 / 基准 1714 字，差 521 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1184 字 / 基准 1720 字，差 536 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8060,14 +8593,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "22时53分最圆，但这次超级月亮真正稀罕的是啥？",
-      "score": 76.4,
+      "score": 76.3,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1191,
@@ -8088,9 +8621,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 19.3,
+          "score": 19.2,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1191,
           "notes": [
             "为基准的 69%"
@@ -8101,7 +8634,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8112,7 +8645,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 4,
           "notes": [
             "小标题 4 个，分节清晰",
@@ -8151,8 +8684,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1191 字 / 基准 1714 字，差 523 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1191 字 / 基准 1720 字，差 529 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8168,14 +8701,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "一句“免费摘甘蔗”换来行拘7日，但很多人还不知道错在哪？",
-      "score": 76.4,
+      "score": 76.3,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1188,
@@ -8196,9 +8729,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 19.3,
+          "score": 19.2,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1188,
           "notes": [
             "为基准的 69%"
@@ -8209,7 +8742,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8220,7 +8753,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 4,
           "notes": [
             "小标题 4 个，分节清晰",
@@ -8259,8 +8792,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1188 字 / 基准 1714 字，差 526 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1188 字 / 基准 1720 字，差 532 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "1 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-11-24-xnu-linux.json",
+      "date": "2026-11-24",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "31秒启动完整macOS，这个项目却劝你别装在工作机上",
+      "score": 76.4,
+      "grade": "接近",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1193,
+        "images": 1,
+        "subheads": 7,
+        "paragraphs": 18,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 28,
+        "firstParaLen": 36,
+        "firstParaAnchor": true,
+        "titleLen": 19,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 66,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 19.3,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1193,
+          "notes": [
+            "为基准的 69%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 7.1,
+          "weight": 25,
+          "target": 5.0,
+          "value": 1,
+          "notes": [
+            "为基准的 20%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 7,
+          "notes": [
+            "小标题 7 个，分节清晰",
+            "段落 18 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "31秒启动完整macOS，这个项目却劝你别装在工作机上",
+          "notes": [
+            "标题 19 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 36,
+          "notes": [
+            "首段 36 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1193 字 / 基准 1720 字，差 527 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8278,12 +8919,12 @@
       "title": "Anthropic跌破83美元发行价，但AI高估值故事没完？",
       "score": 76.9,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1224,
@@ -8306,7 +8947,7 @@
           "label": "字数",
           "score": 19.8,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1224,
           "notes": [
             "为基准的 71%"
@@ -8317,7 +8958,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8328,7 +8969,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -8367,116 +9008,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1224 字 / 基准 1714 字，差 490 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "1 张 / 基准 5 张",
-          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-11-26-650.json",
-      "date": "2026-11-26",
-      "form": "tt-article",
-      "formLabel": "今日头条 · 文章",
-      "target": "今日头条",
-      "title": "魔力擦磨损1克释放650万个微塑料？别急，专家这样说",
-      "score": 77.1,
-      "grade": "接近",
-      "viralSample": 27,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
-      },
-      "metrics": {
-        "wordCount": 1237,
-        "images": 1,
-        "subheads": 5,
-        "paragraphs": 12,
-        "lists": 1,
-        "quotes": 0,
-        "numbers": 12,
-        "firstParaLen": 58,
-        "firstParaAnchor": true,
-        "titleLen": 20,
-        "titleHasNumber": true,
-        "titleHasQuestion": true,
-        "avgParaLen": 103,
-        "imageCaptions": 1
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 20.0,
-          "weight": 25,
-          "target": 1714,
-          "value": 1237,
-          "notes": [
-            "为基准的 72%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 7.1,
-          "weight": 25,
-          "target": 5,
-          "value": 1,
-          "notes": [
-            "为基准的 20%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 0,
-          "value": 5,
-          "notes": [
-            "小标题 5 个，分节清晰",
-            "段落 12 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "魔力擦磨损1克释放650万个微塑料？别急，专家这样说",
-          "notes": [
-            "标题 20 字，长度合适",
-            "标题带疑问，制造信息缺口",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 58,
-          "notes": [
-            "首段 58 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1237 字 / 基准 1714 字，差 477 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1224 字 / 基准 1720 字，差 496 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8492,14 +9025,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "一篇综述从选题到录用：AI 用在五个环节，哪一步绝不能交出去？",
-      "score": 77.2,
+      "score": 77.1,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1240,
@@ -8520,9 +9053,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.1,
+          "score": 20.0,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1240,
           "notes": [
             "为基准的 72%"
@@ -8533,7 +9066,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8544,7 +9077,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 11,
           "notes": [
             "小标题 11 个，分节清晰",
@@ -8583,8 +9116,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1240 字 / 基准 1714 字，差 474 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1240 字 / 基准 1720 字，差 480 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "1 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-11-26-650.json",
+      "date": "2026-11-26",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "魔力擦磨损1克释放650万个微塑料？别急，专家这样说",
+      "score": 77.1,
+      "grade": "接近",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1237,
+        "images": 1,
+        "subheads": 5,
+        "paragraphs": 12,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 12,
+        "firstParaLen": 58,
+        "firstParaAnchor": true,
+        "titleLen": 20,
+        "titleHasNumber": true,
+        "titleHasQuestion": true,
+        "avgParaLen": 103,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 20.0,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1237,
+          "notes": [
+            "为基准的 72%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 7.1,
+          "weight": 25,
+          "target": 5.0,
+          "value": 1,
+          "notes": [
+            "为基准的 20%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 12 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "魔力擦磨损1克释放650万个微塑料？别急，专家这样说",
+          "notes": [
+            "标题 20 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 58,
+          "notes": [
+            "首段 58 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1237 字 / 基准 1720 字，差 483 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8600,14 +9241,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "关不掉的弹窗被点名：23款App和SDK，整改之后呢？",
-      "score": 77.3,
+      "score": 77.2,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1247,
@@ -8628,12 +9269,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.2,
+          "score": 20.1,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1247,
           "notes": [
-            "为基准的 73%"
+            "为基准的 72%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -8641,7 +9282,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8652,7 +9293,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -8691,8 +9332,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1247 字 / 基准 1714 字，差 467 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1247 字 / 基准 1720 字，差 473 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8708,14 +9349,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "一天涨1133星，这个开源项目却专治AI图表丑？",
-      "score": 77.3,
+      "score": 77.2,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1244,
@@ -8736,12 +9377,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.2,
+          "score": 20.1,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1244,
           "notes": [
-            "为基准的 73%"
+            "为基准的 72%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -8749,7 +9390,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8760,7 +9401,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -8799,8 +9440,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1244 字 / 基准 1714 字，差 470 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1244 字 / 基准 1720 字，差 476 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8816,14 +9457,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "GitHub 热榜项目称 2 小时、3 元训小模型，原文限定条件是什么？",
-      "score": 77.6,
+      "score": 77.5,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1263,
@@ -8844,12 +9485,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.5,
+          "score": 20.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1263,
           "notes": [
-            "为基准的 74%"
+            "为基准的 73%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -8857,7 +9498,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8868,7 +9509,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -8907,8 +9548,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1263 字 / 基准 1714 字，差 451 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1263 字 / 基准 1720 字，差 457 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -8924,14 +9565,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "自费7.3万刷了对面楼的墙，这笔钱到底该谁出？",
-      "score": 77.9,
+      "score": 77.8,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1282,
@@ -8952,9 +9593,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.8,
+          "score": 20.7,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1282,
           "notes": [
             "为基准的 75%"
@@ -8965,7 +9606,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -8976,7 +9617,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -9015,8 +9656,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1282 字 / 基准 1714 字，差 432 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1282 字 / 基准 1720 字，差 438 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9032,14 +9673,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "3分钟卖空一天备货，这对夫妻却贴出停业通知",
-      "score": 77.9,
+      "score": 77.8,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1283,
@@ -9060,9 +9701,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.8,
+          "score": 20.7,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1283,
           "notes": [
             "为基准的 75%"
@@ -9073,7 +9714,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -9084,7 +9725,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 7,
           "notes": [
             "小标题 7 个，分节清晰",
@@ -9123,8 +9764,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1283 字 / 基准 1714 字，差 431 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1283 字 / 基准 1720 字，差 437 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9142,12 +9783,12 @@
       "title": "11月23日AI开始替人逛沃尔玛，但3个前提要先看清",
       "score": 78.1,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1298,
@@ -9170,10 +9811,10 @@
           "label": "字数",
           "score": 21.0,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1298,
           "notes": [
-            "为基准的 76%"
+            "为基准的 75%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -9181,7 +9822,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -9192,7 +9833,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9231,8 +9872,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1298 字 / 基准 1714 字，差 416 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1298 字 / 基准 1720 字，差 422 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9248,14 +9889,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "数百万首AI歌要被下架？12月9日执行，但有个例外",
-      "score": 78.4,
+      "score": 78.3,
       "grade": "接近",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1313,
@@ -9276,12 +9917,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 21.3,
+          "score": 21.2,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1313,
           "notes": [
-            "为基准的 77%"
+            "为基准的 76%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -9289,7 +9930,7 @@
           "label": "配图",
           "score": 7.1,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 1,
           "notes": [
             "为基准的 20%"
@@ -9300,7 +9941,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9339,8 +9980,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1313 字 / 基准 1714 字，差 401 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1313 字 / 基准 1720 字，差 407 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9350,46 +9991,46 @@
       ]
     },
     {
-      "file": "2026-11-27-anthropic-free-will.json",
-      "date": "2026-11-27",
+      "file": "2026-12-03-e7-875249.json",
+      "date": "2026-12-03",
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
-      "title": "1000词长文否认交出自由意志：自动化却不等于让渡治理权",
-      "score": 90.2,
+      "title": "广电总局部署微短剧治理，“霸总”“重生”要降占比，但两个下线数字别急着引用",
+      "score": 89.6,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
-        "wordCount": 1163,
+        "wordCount": 1437,
         "images": 3,
-        "subheads": 5,
-        "paragraphs": 14,
+        "subheads": 8,
+        "paragraphs": 18,
         "lists": 1,
         "quotes": 0,
-        "numbers": 4,
-        "firstParaLen": 37,
+        "numbers": 8,
+        "firstParaLen": 76,
         "firstParaAnchor": true,
-        "titleLen": 23,
-        "titleHasNumber": true,
+        "titleLen": 31,
+        "titleHasNumber": false,
         "titleHasQuestion": false,
-        "avgParaLen": 83,
+        "avgParaLen": 80,
         "imageCaptions": 3
       },
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 18.8,
+          "score": 23.2,
           "weight": 25,
-          "target": 1714,
-          "value": 1163,
+          "target": 1720.0,
+          "value": 1437,
           "notes": [
-            "为基准的 68%"
+            "为基准的 84%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -9397,7 +10038,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9408,24 +10049,24 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
-          "value": 5,
+          "target": 1.0,
+          "value": 8,
           "notes": [
-            "小标题 5 个，分节清晰",
-            "段落 14 段，节奏可读",
+            "小标题 8 个，分节清晰",
+            "段落 18 段，节奏可读",
             "有列表/引用块，信息可扫读"
           ],
           "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
         },
         "title": {
           "label": "标题",
-          "score": 15,
+          "score": 10.0,
           "weight": 15,
           "target": null,
-          "value": "1000词长文否认交出自由意志：自动化却不等于让渡治理权",
+          "value": "广电总局部署微短剧治理，“霸总”“重生”要降占比，但两个下线数字别急着引用",
           "notes": [
-            "标题 23 字，长度合适",
-            "标题带具体数字，有确定感",
+            "标题 31 字，长度合适",
+            "标题既无数字也无疑问，缺钩子",
             "标题有转折/悬念词"
           ],
           "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
@@ -9435,9 +10076,9 @@
           "score": 15,
           "weight": 15,
           "target": null,
-          "value": 37,
+          "value": 76,
           "notes": [
-            "首段 37 字，开场利落",
+            "首段 76 字，开场利落",
             "首段有具体事实/数字锚点",
             "首段有时间锚，贴近热点"
           ],
@@ -9447,13 +10088,18 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1163 字 / 基准 1714 字，差 551 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1437 字 / 基准 1720 字，差 283 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
           "gap": "3 张 / 基准 5 张",
           "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        },
+        {
+          "dim": "标题",
+          "gap": "标题既无数字也无疑问，缺钩子",
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
         }
       ]
     },
@@ -9464,14 +10110,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "58家公司调查：19%没价值，AI的卡点却在审核环节",
-      "score": 90.3,
+      "score": 90.2,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1166,
@@ -9492,9 +10138,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 18.9,
+          "score": 18.8,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1166,
           "notes": [
             "为基准的 68%"
@@ -9505,7 +10151,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9516,7 +10162,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9555,8 +10201,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1166 字 / 基准 1714 字，差 548 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1166 字 / 基准 1720 字，差 554 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "3 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-11-27-anthropic-free-will.json",
+      "date": "2026-11-27",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "1000词长文否认交出自由意志：自动化却不等于让渡治理权",
+      "score": 90.2,
+      "grade": "达标",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1163,
+        "images": 3,
+        "subheads": 5,
+        "paragraphs": 14,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 4,
+        "firstParaLen": 37,
+        "firstParaAnchor": true,
+        "titleLen": 23,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 83,
+        "imageCaptions": 3
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 18.8,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1163,
+          "notes": [
+            "为基准的 68%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 21.4,
+          "weight": 25,
+          "target": 5.0,
+          "value": 3,
+          "notes": [
+            "为基准的 60%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 14 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "1000词长文否认交出自由意志：自动化却不等于让渡治理权",
+          "notes": [
+            "标题 23 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 37,
+          "notes": [
+            "首段 37 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1163 字 / 基准 1720 字，差 557 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9574,12 +10328,12 @@
       "title": "亚马逊与Meta谈解封Muse：2个月僵局却卡在广告",
       "score": 90.3,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1168,
@@ -9602,7 +10356,7 @@
           "label": "字数",
           "score": 18.9,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1168,
           "notes": [
             "为基准的 68%"
@@ -9613,7 +10367,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9624,7 +10378,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9663,8 +10417,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1168 字 / 基准 1714 字，差 546 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1168 字 / 基准 1720 字，差 552 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "3 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-1000-2000.json",
+      "date": "2026-12-03",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "给父母选手机，预算1000到2000只是起点：这几个细节才是关键",
+      "score": 90.7,
+      "grade": "达标",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1440,
+        "images": 3,
+        "subheads": 8,
+        "paragraphs": 19,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 15,
+        "firstParaLen": 69,
+        "firstParaAnchor": true,
+        "titleLen": 22,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 76,
+        "imageCaptions": 3
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 23.3,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1440,
+          "notes": [
+            "为基准的 84%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 21.4,
+          "weight": 25,
+          "target": 5.0,
+          "value": 3,
+          "notes": [
+            "为基准的 60%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 8,
+          "notes": [
+            "小标题 8 个，分节清晰",
+            "段落 19 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 11.0,
+          "weight": 15,
+          "target": null,
+          "value": "给父母选手机，预算1000到2000只是起点：这几个细节才是关键",
+          "notes": [
+            "标题 22 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题缺少转折或悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 69,
+          "notes": [
+            "首段 69 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1440 字 / 基准 1720 字，差 280 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9680,14 +10542,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "1Password确认被入侵：密码没事，但这6类信息被复制了",
-      "score": 91.5,
+      "score": 91.4,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1239,
@@ -9708,9 +10570,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 20.1,
+          "score": 20.0,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1239,
           "notes": [
             "为基准的 72%"
@@ -9721,7 +10583,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9732,7 +10594,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9771,8 +10633,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1239 字 / 基准 1714 字，差 475 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1239 字 / 基准 1720 字，差 481 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9788,14 +10650,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "8比0赢斐济却只是小组第三：U17国足这回该看什么？",
-      "score": 92.5,
+      "score": 92.4,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1302,
@@ -9816,9 +10678,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 21.1,
+          "score": 21.0,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1302,
           "notes": [
             "为基准的 76%"
@@ -9829,7 +10691,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9840,7 +10702,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9879,8 +10741,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1302 字 / 基准 1714 字，差 412 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1302 字 / 基准 1720 字，差 418 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -9896,14 +10758,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "浏览器里启动真Linux内核：3.6MB文件背后，但别当成云电脑",
-      "score": 92.9,
+      "score": 92.8,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1327,
@@ -9924,9 +10786,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 21.5,
+          "score": 21.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1327,
           "notes": [
             "为基准的 77%"
@@ -9937,7 +10799,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -9948,7 +10810,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -9987,116 +10849,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1327 字 / 基准 1714 字，差 387 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "3 张 / 基准 5 张",
-          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-11-28-android-create-my-widget.json",
-      "date": "2026-11-28",
-      "form": "tt-article",
-      "formLabel": "今日头条 · 文章",
-      "target": "今日头条",
-      "title": "20秒就能做个AI小组件，但实时公交却查不了？",
-      "score": 93.1,
-      "grade": "达标",
-      "viralSample": 27,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
-      },
-      "metrics": {
-        "wordCount": 1342,
-        "images": 3,
-        "subheads": 5,
-        "paragraphs": 13,
-        "lists": 1,
-        "quotes": 0,
-        "numbers": 5,
-        "firstParaLen": 33,
-        "firstParaAnchor": true,
-        "titleLen": 17,
-        "titleHasNumber": true,
-        "titleHasQuestion": true,
-        "avgParaLen": 103,
-        "imageCaptions": 3
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 21.7,
-          "weight": 25,
-          "target": 1714,
-          "value": 1342,
-          "notes": [
-            "为基准的 78%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 21.4,
-          "weight": 25,
-          "target": 5,
-          "value": 3,
-          "notes": [
-            "为基准的 60%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 0,
-          "value": 5,
-          "notes": [
-            "小标题 5 个，分节清晰",
-            "段落 13 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "20秒就能做个AI小组件，但实时公交却查不了？",
-          "notes": [
-            "标题 17 字，长度合适",
-            "标题带疑问，制造信息缺口",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 33,
-          "notes": [
-            "首段 33 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1342 字 / 基准 1714 字，差 372 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1327 字 / 基准 1720 字，差 393 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10112,14 +10866,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "2026款Kindle翻页键终于回来：但要多掏80美元买个套",
-      "score": 93.1,
+      "score": 93.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1340,
@@ -10140,9 +10894,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 21.7,
+          "score": 21.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1340,
           "notes": [
             "为基准的 78%"
@@ -10153,7 +10907,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10164,7 +10918,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10203,8 +10957,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1340 字 / 基准 1714 字，差 374 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1340 字 / 基准 1720 字，差 380 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "3 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-11-28-android-create-my-widget.json",
+      "date": "2026-11-28",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "20秒就能做个AI小组件，但实时公交却查不了？",
+      "score": 93.1,
+      "grade": "达标",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1342,
+        "images": 3,
+        "subheads": 5,
+        "paragraphs": 13,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 5,
+        "firstParaLen": 33,
+        "firstParaAnchor": true,
+        "titleLen": 17,
+        "titleHasNumber": true,
+        "titleHasQuestion": true,
+        "avgParaLen": 103,
+        "imageCaptions": 3
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 21.7,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1342,
+          "notes": [
+            "为基准的 78%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 21.4,
+          "weight": 25,
+          "target": 5.0,
+          "value": 3,
+          "notes": [
+            "为基准的 60%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 13 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "20秒就能做个AI小组件，但实时公交却查不了？",
+          "notes": [
+            "标题 17 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 33,
+          "notes": [
+            "首段 33 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1342 字 / 基准 1720 字，差 378 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10220,14 +11082,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "90美元的磁轴鼠标：触发点能调，手感却对不上？",
-      "score": 93.3,
+      "score": 93.2,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1352,
@@ -10248,9 +11110,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 21.9,
+          "score": 21.8,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1352,
           "notes": [
             "为基准的 79%"
@@ -10261,7 +11123,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10272,7 +11134,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10311,8 +11173,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1352 字 / 基准 1714 字，差 362 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1352 字 / 基准 1720 字，差 368 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "3 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-11-mlf-2000.json",
+      "date": "2026-12-03",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "MLF净回笼2000亿元，但另外四项都在投放：别只看一个数字",
+      "score": 93.5,
+      "grade": "达标",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1368,
+        "images": 3,
+        "subheads": 8,
+        "paragraphs": 19,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 22,
+        "firstParaLen": 73,
+        "firstParaAnchor": true,
+        "titleLen": 21,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 72,
+        "imageCaptions": 3
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 22.1,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1368,
+          "notes": [
+            "为基准的 80%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 21.4,
+          "weight": 25,
+          "target": 5.0,
+          "value": 3,
+          "notes": [
+            "为基准的 60%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 8,
+          "notes": [
+            "小标题 8 个，分节清晰",
+            "段落 19 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "MLF净回笼2000亿元，但另外四项都在投放：别只看一个数字",
+          "notes": [
+            "标题 21 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 73,
+          "notes": [
+            "首段 73 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1368 字 / 基准 1720 字，差 352 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10328,14 +11298,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "284点热议的OpenAI承诺：宁可不造超级智能，但谁来监督？",
-      "score": 93.8,
+      "score": 93.7,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1380,
@@ -10356,12 +11326,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.4,
+          "score": 22.3,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1380,
           "notes": [
-            "为基准的 81%"
+            "为基准的 80%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -10369,7 +11339,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10380,7 +11350,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10419,8 +11389,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1380 字 / 基准 1714 字，差 334 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1380 字 / 基准 1720 字，差 340 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10436,14 +11406,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "20支队伍参赛、国乒一日双赛，但混团世界杯该怎么看？",
-      "score": 93.9,
+      "score": 93.8,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1386,
@@ -10464,9 +11434,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.5,
+          "score": 22.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1386,
           "notes": [
             "为基准的 81%"
@@ -10477,7 +11447,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10488,7 +11458,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10527,8 +11497,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1386 字 / 基准 1714 字，差 328 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1386 字 / 基准 1720 字，差 334 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10544,14 +11514,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "翻页键终于回来了，但要多花80美元：2026款Kindle五款怎么选",
-      "score": 93.9,
+      "score": 93.8,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1390,
@@ -10572,9 +11542,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.5,
+          "score": 22.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1390,
           "notes": [
             "为基准的 81%"
@@ -10585,7 +11555,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10596,7 +11566,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10635,8 +11605,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1390 字 / 基准 1714 字，差 324 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1390 字 / 基准 1720 字，差 330 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10652,14 +11622,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "机器人要亮身份？5条伦理原则，但哪条和你有关？",
-      "score": 93.9,
+      "score": 93.8,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1389,
@@ -10680,9 +11650,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.5,
+          "score": 22.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1389,
           "notes": [
             "为基准的 81%"
@@ -10693,7 +11663,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10704,7 +11674,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -10743,8 +11713,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1389 字 / 基准 1714 字，差 325 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1389 字 / 基准 1720 字，差 331 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10760,14 +11730,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "有人让AI在黑五花超1万美元，但数字来自Stripe自己？",
-      "score": 93.9,
+      "score": 93.8,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1388,
@@ -10788,9 +11758,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.5,
+          "score": 22.4,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1388,
           "notes": [
             "为基准的 81%"
@@ -10801,7 +11771,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10812,7 +11782,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10851,8 +11821,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1388 字 / 基准 1714 字，差 326 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1388 字 / 基准 1720 字，差 332 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10868,14 +11838,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "327万个仓库扫出5个带毒模型：但2428次下载不等于受害者",
-      "score": 94.0,
+      "score": 93.9,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1393,
@@ -10896,9 +11866,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.6,
+          "score": 22.5,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1393,
           "notes": [
             "为基准的 81%"
@@ -10909,7 +11879,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -10920,7 +11890,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -10959,8 +11929,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1393 字 / 基准 1714 字，差 321 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1393 字 / 基准 1720 字，差 327 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -10976,14 +11946,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "90美元的磁轴鼠标却对不上手感：调触发点反而更难受",
-      "score": 94.0,
+      "score": 93.9,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1396,
@@ -11004,9 +11974,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.6,
+          "score": 22.5,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1396,
           "notes": [
             "为基准的 81%"
@@ -11017,7 +11987,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11028,7 +11998,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -11067,8 +12037,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1396 字 / 基准 1714 字，差 318 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1396 字 / 基准 1720 字，差 324 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11084,14 +12054,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "一次误封引来490万浏览，Google扩大短信验证，但原因不是AI？",
-      "score": 94.0,
+      "score": 93.9,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1395,
@@ -11112,9 +12082,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.6,
+          "score": 22.5,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1395,
           "notes": [
             "为基准的 81%"
@@ -11125,7 +12095,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11136,7 +12106,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -11175,8 +12145,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1395 字 / 基准 1714 字，差 319 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1395 字 / 基准 1720 字，差 325 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11192,14 +12162,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "今冬偏暖但寒潮偏多，2027年汛期风险怎么看？",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1400,
@@ -11220,12 +12190,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1400,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11233,7 +12203,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11244,7 +12214,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -11283,8 +12253,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1400 字 / 基准 1714 字，差 314 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1400 字 / 基准 1720 字，差 320 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11300,14 +12270,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "327万个模型里揪出5个带毒文件，但别急着照抄命令",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1400,
@@ -11328,12 +12298,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1400,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11341,7 +12311,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11352,7 +12322,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -11391,8 +12361,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1400 字 / 基准 1714 字，差 314 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1400 字 / 基准 1720 字，差 320 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11408,14 +12378,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "法院被攻击后全改纸质办案：11月30日起，但庭审照常",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1398,
@@ -11436,12 +12406,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1398,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11449,7 +12419,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11460,7 +12430,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -11499,8 +12469,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1398 字 / 基准 1714 字，差 316 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1398 字 / 基准 1720 字，差 322 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11516,14 +12486,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "46项、中餐申遗成功，但最该看懂的不是菜名",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1400,
@@ -11544,12 +12514,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1400,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11557,7 +12527,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11568,7 +12538,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 4,
           "notes": [
             "小标题 4 个，分节清晰",
@@ -11607,8 +12577,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1400 字 / 基准 1714 字，差 314 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1400 字 / 基准 1720 字，差 320 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11624,14 +12594,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "Cursor并入Grok Build：12月7日要切换，但600亿美元只是报道口径",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1399,
@@ -11652,12 +12622,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1399,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11665,7 +12635,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11676,7 +12646,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -11715,8 +12685,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1399 字 / 基准 1714 字，差 315 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1399 字 / 基准 1720 字，差 321 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11732,14 +12702,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "一次更新让床垫变砖，免费换新却要等数天：3个问题先问清",
-      "score": 94.1,
+      "score": 94.0,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1399,
@@ -11760,12 +12730,12 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.7,
+          "score": 22.6,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1399,
           "notes": [
-            "为基准的 82%"
+            "为基准的 81%"
           ],
           "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
         },
@@ -11773,7 +12743,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11784,7 +12754,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 5,
           "notes": [
             "小标题 5 个，分节清晰",
@@ -11823,8 +12793,8 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1399 字 / 基准 1714 字，差 315 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1399 字 / 基准 1720 字，差 321 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11840,14 +12810,14 @@
       "formLabel": "今日头条 · 文章",
       "target": "今日头条",
       "title": "出货差了30%以上：磷化铟为何卡住AI光模块，却扩不出产？",
-      "score": 94.2,
+      "score": 94.1,
       "grade": "达标",
-      "viralSample": 27,
+      "viralSample": 30,
       "benchmarkReliable": true,
       "bench": {
-        "wordCount": 1714,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
       },
       "metrics": {
         "wordCount": 1408,
@@ -11868,9 +12838,9 @@
       "checks": {
         "wordCount": {
           "label": "字数",
-          "score": 22.8,
+          "score": 22.7,
           "weight": 25,
-          "target": 1714,
+          "target": 1720.0,
           "value": 1408,
           "notes": [
             "为基准的 82%"
@@ -11881,7 +12851,7 @@
           "label": "配图",
           "score": 21.4,
           "weight": 25,
-          "target": 5,
+          "target": 5.0,
           "value": 3,
           "notes": [
             "为基准的 60%"
@@ -11892,7 +12862,7 @@
           "label": "结构",
           "score": 20,
           "weight": 20,
-          "target": 0,
+          "target": 1.0,
           "value": 6,
           "notes": [
             "小标题 6 个，分节清晰",
@@ -11931,8 +12901,116 @@
       "gaps": [
         {
           "dim": "字数",
-          "gap": "1408 字 / 基准 1714 字，差 306 字",
-          "fix": "补到 1628–2142 字：优先加具体案例、逐条解释、反方观点与回应"
+          "gap": "1408 字 / 基准 1720 字，差 312 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
+        },
+        {
+          "dim": "配图",
+          "gap": "3 张 / 基准 5 张",
+          "fix": "补到 5 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-deepseek.json",
+      "date": "2026-12-03",
+      "form": "tt-article",
+      "formLabel": "今日头条 · 文章",
+      "target": "今日头条",
+      "title": "DeepSeek开源昇腾推理代码上了热榜，但那个“每卡118元”先别信",
+      "score": 94.1,
+      "grade": "达标",
+      "viralSample": 30,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 1720.0,
+        "images": 5.0,
+        "subheads": 1.0
+      },
+      "metrics": {
+        "wordCount": 1403,
+        "images": 3,
+        "subheads": 8,
+        "paragraphs": 19,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 3,
+        "firstParaLen": 74,
+        "firstParaAnchor": true,
+        "titleLen": 21,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 74,
+        "imageCaptions": 3
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 22.7,
+          "weight": 25,
+          "target": 1720.0,
+          "value": 1403,
+          "notes": [
+            "为基准的 82%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 21.4,
+          "weight": 25,
+          "target": 5.0,
+          "value": 3,
+          "notes": [
+            "为基准的 60%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1.0,
+          "value": 8,
+          "notes": [
+            "小标题 8 个，分节清晰",
+            "段落 19 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "DeepSeek开源昇腾推理代码上了热榜，但那个“每卡118元”先别信",
+          "notes": [
+            "标题 21 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 74,
+          "notes": [
+            "首段 74 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "1403 字 / 基准 1720 字，差 317 字",
+          "fix": "补到 1634–2150 字：优先加具体案例、逐条解释、反方观点与回应"
         },
         {
           "dim": "配图",
@@ -11950,7 +13028,7 @@
       "title": "神舟二十四号完成最后一次全区合练：离点火还差哪几步？",
       "score": 86.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12058,7 +13136,7 @@
       "title": "录屏套进 3D 手机还免注册：Mockreel 上了 Product Hunt，能活多久？",
       "score": 90.0,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12161,7 +13239,7 @@
       "title": "羽绒服从抢货变清库存了，500元以下的到底能不能买？说说我的看法",
       "score": 90.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12264,7 +13342,7 @@
       "title": "AI 说它证明了黎曼猜想，热榜 5414 万，但数学界还没点头",
       "score": 91.1,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12367,7 +13445,7 @@
       "title": "脑机接口企业从 800 家涨到 1175 家，这波增长能落到产品上吗？",
       "score": 91.1,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12470,7 +13548,7 @@
       "title": "718 家公司、72 万人：AI 编程的瓶颈真是代码审查吗？",
       "score": 91.1,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12573,7 +13651,7 @@
       "title": "125 个 AI 接口的「不保留数据」标签说撤就撤，问题出在哪？",
       "score": 91.3,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12676,7 +13754,7 @@
       "title": "热搜第 7 位的中戏同学，为什么没人说清他是谁？",
       "score": 91.3,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12779,7 +13857,7 @@
       "title": "单日涨 1716 星登顶：82 个技能的包，真能帮人挖漏洞？",
       "score": 91.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12882,7 +13960,7 @@
       "title": "750B 基座没加参数，GLM-5.4 却把 28 层跑了两遍",
       "score": 91.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -12985,7 +14063,7 @@
       "title": "2 小时、3 元训一个小模型？GitHub 热榜这个项目，原文其实写清了前提",
       "score": 91.7,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13088,7 +14166,7 @@
       "title": "效力 8 年就该挂穹顶？詹姆斯球衣退役卡在一把尺子上",
       "score": 92.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13191,7 +14269,7 @@
       "title": "App上架总被拒？这个仓库的125条真相",
       "score": 94.3,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13294,7 +14372,7 @@
       "title": "开机广告真没了吗？2.84亿用户的真相",
       "score": 94.3,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13397,7 +14475,7 @@
       "title": "8.7万热度追问相册权限，但官方入口才是答案",
       "score": 94.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13500,7 +14578,7 @@
       "title": "500亿美元芯片生意，亚马逊却想卖给外人？",
       "score": 94.4,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13603,7 +14681,7 @@
       "title": "周大福门店跌破5000家？但这个数字先别急着信",
       "score": 94.5,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13706,7 +14784,7 @@
       "title": "十余家机器人公司出清，但融资额超千亿，真相在哪？",
       "score": 94.5,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13809,7 +14887,7 @@
       "title": "超市羽绒服卖空，499元的真相是什么？",
       "score": 94.5,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -13912,7 +14990,7 @@
       "title": "295次会话没查出破坏，但Claude为什么还是慢了？",
       "score": 94.5,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14015,7 +15093,7 @@
       "title": "央行同日投放5000亿和8000亿，别急着当涨跌信号？",
       "score": 94.6,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14118,7 +15196,7 @@
       "title": "安卓AI小组件能玩？但别指望实时公交",
       "score": 94.6,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14221,7 +15299,7 @@
       "title": "571星一天冲上热榜，但这技能包并非谷歌官方出品？",
       "score": 94.6,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14324,7 +15402,7 @@
       "title": "华兴资本换帅，其实先要分清哪块收入降了20.7%",
       "score": 94.7,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14427,7 +15505,7 @@
       "title": "编造“1900万名表送房”被刑拘，边界到底在哪？",
       "score": 94.7,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14530,7 +15608,7 @@
       "title": "“转人工”热度781万，但真正的问题不是客服态度？",
       "score": 94.7,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14633,7 +15711,7 @@
       "title": "2万星背后：Cursor把插件做成市场，但Gmail能直接用吗？",
       "score": 94.7,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14736,7 +15814,7 @@
       "title": "10个工作日答复投诉，但电视开机广告真能说没就没？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14839,7 +15917,7 @@
       "title": "13到17岁默认保护，但家长看不到私信，这算管吗？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -14942,7 +16020,7 @@
       "title": "22分钟认出1808年画作者，但历史学的“数学时刻”来了吗？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15045,7 +16123,7 @@
       "title": "907星一天冲榜，但这仓库说128条拒审它也不能保过？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15148,7 +16226,7 @@
       "title": "295次会话没查出破坏，但隐藏设定真有过？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15251,7 +16329,7 @@
       "title": "270元七件迪奥？先算完这笔账再说",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15354,7 +16432,7 @@
       "title": "89岁哲学家说AI有意识荒唐，理由却只有一句？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15457,7 +16535,7 @@
       "title": "3元2小时训出64M模型，但前提写得很清楚",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15560,7 +16638,7 @@
       "title": "高产教授一年5篇论文，AI却能隔天写1篇？",
       "score": 94.8,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15663,7 +16741,7 @@
       "title": "通勤6小时工资不到5000，峨眉山这份工作真相是什么？",
       "score": 94.9,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15766,7 +16844,7 @@
       "title": "499元羽绒服被抢空，但真正被比较的是参数",
       "score": 94.9,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15869,7 +16947,7 @@
       "title": "十余家机器人公司出清，但热搜说的近30家别急着信",
       "score": 94.9,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -15972,7 +17050,7 @@
       "title": "账号停了69天，苹果却没人接电话？",
       "score": 94.9,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -16067,6 +17145,206 @@
       ]
     },
     {
+      "file": "2026-12-03-low-entropy-friends.json",
+      "date": "2026-12-03",
+      "form": "tt-micro",
+      "formLabel": "今日头条 · 微头条",
+      "target": "今日头条",
+      "title": "“多交低熵体朋友”上了热搜第一，但这词到底在说什么？",
+      "score": 95.1,
+      "grade": "达标",
+      "viralSample": 20,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 545.0,
+        "images": 1.0,
+        "subheads": 0.0
+      },
+      "metrics": {
+        "wordCount": 473,
+        "images": 1,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 5,
+        "firstParaLen": 61,
+        "firstParaAnchor": true,
+        "titleLen": 22,
+        "titleHasNumber": false,
+        "titleHasQuestion": true,
+        "avgParaLen": 68,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 24.1,
+          "weight": 25,
+          "target": 545.0,
+          "value": 473,
+          "notes": [
+            "为基准的 87%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 25,
+          "weight": 25,
+          "target": 1.0,
+          "value": 1,
+          "notes": [
+            "为基准的 100%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0.0,
+          "value": 0,
+          "notes": [
+            "段落 7 段，符合短讯节奏",
+            "首段 61 字，开口干脆",
+            "有配图"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "“多交低熵体朋友”上了热搜第一，但这词到底在说什么？",
+          "notes": [
+            "标题 22 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 11.0,
+          "weight": 15,
+          "target": null,
+          "value": 61,
+          "notes": [
+            "首段 61 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段无时间锚，时效感弱"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "字数",
+          "gap": "473 字 / 基准 545 字，差 72 字",
+          "fix": "补到 517–681 字：优先加具体案例、逐条解释、反方观点与回应"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-03-v2ex.json",
+      "date": "2026-12-03",
+      "form": "tt-micro",
+      "formLabel": "今日头条 · 微头条",
+      "target": "今日头条",
+      "title": "把笔记本当台式机用，V2EX讨论里最常提到的是这三个坑",
+      "score": 96.0,
+      "grade": "达标",
+      "viralSample": 20,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 545.0,
+        "images": 1.0,
+        "subheads": 0.0
+      },
+      "metrics": {
+        "wordCount": 492,
+        "images": 1,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 1,
+        "firstParaLen": 83,
+        "firstParaAnchor": true,
+        "titleLen": 22,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 70,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 545.0,
+          "value": 492,
+          "notes": [
+            "为基准的 90%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 25,
+          "weight": 25,
+          "target": 1.0,
+          "value": 1,
+          "notes": [
+            "为基准的 100%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0.0,
+          "value": 0,
+          "notes": [
+            "段落 7 段，符合短讯节奏",
+            "首段 83 字，开口干脆",
+            "有配图"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 11.0,
+          "weight": 15,
+          "target": null,
+          "value": "把笔记本当台式机用，V2EX讨论里最常提到的是这三个坑",
+          "notes": [
+            "标题 22 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题缺少转折或悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 83,
+          "notes": [
+            "首段 83 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": []
+    },
+    {
       "file": "2026-11-25-29-6-50-22.json",
       "date": "2026-11-25",
       "form": "tt-micro",
@@ -16075,7 +17353,7 @@
       "title": "29岁女教师在校超15小时，工亡认定了，但那句好累谁接住？",
       "score": 100,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -16172,7 +17450,7 @@
       "title": "55岁公交司机发车后不适，4车受损，但谁在管他们的身体？",
       "score": 100,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -16269,7 +17547,7 @@
       "title": "停了九年的中英教育磋商重启，一次列9个领域，但关键条款没公开",
       "score": 100,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -16366,7 +17644,7 @@
       "title": "2:0领先却被2:2绝平，U17国足这1分该怎么看？",
       "score": 100,
       "grade": "达标",
-      "viralSample": 18,
+      "viralSample": 20,
       "benchmarkReliable": true,
       "bench": {
         "wordCount": 545.0,
@@ -16453,7 +17731,201 @@
         }
       },
       "gaps": []
+    },
+    {
+      "file": "2026-12-03-e13-0749ff.json",
+      "date": "2026-12-03",
+      "form": "tt-micro",
+      "formLabel": "今日头条 · 微头条",
+      "target": "今日头条",
+      "title": "小红书旅行拍照话题热度947万，但出片的关键可能不是姿势",
+      "score": 100,
+      "grade": "达标",
+      "viralSample": 20,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 545.0,
+        "images": 1.0,
+        "subheads": 0.0
+      },
+      "metrics": {
+        "wordCount": 511,
+        "images": 1,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 1,
+        "firstParaLen": 81,
+        "firstParaAnchor": true,
+        "titleLen": 24,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 73,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 545.0,
+          "value": 511,
+          "notes": [
+            "为基准的 94%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 25,
+          "weight": 25,
+          "target": 1.0,
+          "value": 1,
+          "notes": [
+            "为基准的 100%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0.0,
+          "value": 0,
+          "notes": [
+            "段落 7 段，符合短讯节奏",
+            "首段 81 字，开口干脆",
+            "有配图"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "小红书旅行拍照话题热度947万，但出片的关键可能不是姿势",
+          "notes": [
+            "标题 24 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 81,
+          "notes": [
+            "首段 81 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": []
+    },
+    {
+      "file": "2026-12-03-reverse-daigou.json",
+      "date": "2026-12-03",
+      "form": "tt-micro",
+      "formLabel": "今日头条 · 微头条",
+      "target": "今日头条",
+      "title": "义乌05后女生做反向代购上热搜，但月入6万只是当事人自述",
+      "score": 100,
+      "grade": "达标",
+      "viralSample": 20,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 545.0,
+        "images": 1.0,
+        "subheads": 0.0
+      },
+      "metrics": {
+        "wordCount": 520,
+        "images": 1,
+        "subheads": 0,
+        "paragraphs": 7,
+        "lists": 0,
+        "quotes": 0,
+        "numbers": 7,
+        "firstParaLen": 84,
+        "firstParaAnchor": true,
+        "titleLen": 24,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 74,
+        "imageCaptions": 1
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 545.0,
+          "value": 520,
+          "notes": [
+            "为基准的 95%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 25,
+          "weight": 25,
+          "target": 1.0,
+          "value": 1,
+          "notes": [
+            "为基准的 100%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 0.0,
+          "value": 0,
+          "notes": [
+            "段落 7 段，符合短讯节奏",
+            "首段 84 字，开口干脆",
+            "有配图"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "义乌05后女生做反向代购上热搜，但月入6万只是当事人自述",
+          "notes": [
+            "标题 24 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 84,
+          "notes": [
+            "首段 84 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": []
     }
   ],
-  "viralTotal": 90
+  "viralTotal": 98
 }

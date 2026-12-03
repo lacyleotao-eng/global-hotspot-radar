@@ -1,0 +1,15 @@
+{
+ "slug": "openai",
+ "url": "https://www.hetzner.com/ai/inference-api/",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 788,
+ "paras": 158,
+ "subheads": 0,
+ "images": 29,
+ "mdChars": 4965,
+ "title": "OpenAI-compatible\nAI inference",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-03T01:43:35.792Z"
+}

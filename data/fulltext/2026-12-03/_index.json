@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T01:45:04.093Z",
+ "rows": [
+  {
+   "slug": "college-tech-school",
+   "url": "https://whatshot.top/news/toutiao?view=detail",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 1071,
+   "words": 22,
+   "paras": 192,
+   "subheads": 0,
+   "images": 97,
+   "mdChars": 2163,
+   "title": "今日头条 ·\n实时热榜",
+   "fetchedAt": "2026-12-03T01:43:07.504Z"
+  },
+  {
+   "slug": "1536-h100",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 0,
+   "words": 1314,
+   "paras": 135,
+   "subheads": 0,
+   "images": 6,
+   "mdChars": 9152,
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "fetchedAt": "2026-12-03T01:43:15.037Z"
+  },
+  {
+   "slug": "openai",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 0,
+   "words": 788,
+   "paras": 158,
+   "subheads": 0,
+   "images": 29,
+   "mdChars": 4965,
+   "title": "OpenAI-compatible\nAI inference",
+   "fetchedAt": "2026-12-03T01:43:35.792Z"
+  },
+  {
+   "slug": "e4-a18d6d",
+   "url": "https://36kr.com/newsflashes",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 3358,
+   "words": 84,
+   "paras": 135,
+   "subheads": 0,
+   "images": 24,
+   "mdChars": 4884,
+   "title": "快讯_融资_互联网_资本_科技_合并_最新快讯_36氪",
+   "fetchedAt": "2026-12-03T01:43:43.124Z"
+  },
+  {
+   "slug": "e5-3920ce",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzY4OTQ1NTU0NA==&mid=2247484547&idx=1&sn=e541e96b812f2c19d271e19adba5bbdd&chksm=f2d91930c86fb04dc482a0e22dba16ad9d79380cb6002754f8e0021fca486d270a67598cf68f#rd",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 3098,
+   "words": 144,
+   "paras": 31,
+   "subheads": 0,
+   "images": 4,
+   "mdChars": 5132,
+   "title": "液冷行业早报｜2026年12月2日",
+   "fetchedAt": "2026-12-03T01:43:54.497Z"
+  },
+  {
+   "slug": "zhuanzhuan-apology",
+   "url": "https://mp.weixin.qq.com/s?__biz=MTE3MzE4MTAyMQ==&mid=2651427205&idx=2&sn=5b3af40a33210240a29d5ff1dfe4c3d2&chksm=77c562c7420d09d2de9086abcaeac8a05f565f5bfd08df5781422024a03cbdd18645af3d6d1e#rd",
+   "ok": true,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "source": "ego",
+   "cjk": 883,
+   "words": 9,
+   "paras": 17,
+   "subheads": 0,
+   "images": 5,
+   "mdChars": 1079,
+   "title": "转转致歉B站网友",
+   "fetchedAt": "2026-12-03T01:44:03.286Z"
+  },
+  {
+   "slug": "e7-875249",
+   "url": "https://www.cls.cn/detail/2550236",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "1000-2000",
+   "url": "https://www.v2ex.com/t/1261641",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "11-mlf-2000",
+   "url": "https://36kr.com/newsflashes",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "deepseek",
+   "url": "https://www.zhihu.com/question/21111952905691318372",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "reverse-daigou",
+   "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "low-entropy-friends",
+   "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "e13-0749ff",
+   "url": "https://tunbang.com/",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  },
+  {
+   "slug": "v2ex",
+   "url": "https://www.v2ex.com/t/1261219",
+   "ok": false,
+   "note": "ego 出错：A browser permission prompt for notifications has appeared.\nThe user now control"
+  }
+ ],
+ "egoRetryAt": "2026-12-03T01:45:04.093Z"
+}

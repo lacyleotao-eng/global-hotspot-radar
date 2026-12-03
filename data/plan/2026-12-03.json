@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T09:40:25+08:00",
+ "windowHours": 48,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "college-tech-school",
+   "sourceItemId": "47e71b2fd7ccc791",
+   "sourceTitle": "大学生扎堆回炉读技校，“十五五”技工教育目标毕业去向落实率97%以上",
+   "sourceUrl": "https://whatshot.top/news/toutiao?view=detail",
+   "sourcePlatform": "今日头条",
+   "publishedAt": "2026-12-01T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得原链接；原政策文件全文未直接查阅，招生数字为媒体转述，成稿需以人社部原文复核",
+   "summary": "今日头条实时热榜当日出现“大学生扎堆回炉读技校”话题（榜单快照、未取得原链接）。据腾讯新闻与澎湃新闻报道，人社部等五部门联合印发《关于推进技工教育高质量特色发展的意见》，提出“十五五”期间技工院校毕业生毕业去向落实率97%以上、累计培养培训高技能人才200万人以上。河南技师学院首次成建制开设大学生预备技师班，原计划招生60人吸引130余人报名；山东化工技师学院新生中大学生320人。报道引述学者观点认为，部分高校专业设置滞后于市场需求。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "榜单快照未取得原链接，页面可见排名数据不写入本页信号",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "毕业去向落实率要超97%，大学生回炉读技校越来越多",
+     "url": "https://news.qq.com/rain/a/20261201A055P200",
+     "publisher": "腾讯新闻/第一财经",
+     "date": "2026-12-01",
+     "relation": "二手"
+    },
+    {
+     "title": "130个大学生抢60个技校名额：文凭和技能，正在重新标价",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34598498",
+     "publisher": "澎湃新闻",
+     "date": "2026-12-01",
+     "relation": "二手"
+    },
+    {
+     "title": "大学生扎堆回炉读技校：不是学历降级，是技能增值",
+     "url": "https://finance.sina.cn/2026-12-01/detail-inkaqzym3038879.d.html",
+     "publisher": "新浪财经",
+     "date": "2026-12-01",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "130人抢60个名额：大学生为什么重新走进技校",
+   "angle": "以具体招生案例讲就业结构性变化",
+   "outline": [
+    "大学生技师班订单式培养模式",
+    "报名数据背后的求职现实",
+    "紫领人才的市场需求",
+    "理性评估时间成本"
+   ],
+   "audience": "高校毕业生与家长",
+   "risk": "报名数字为媒体转述；机会成本测算为报道简化模型，不得当作普遍结论",
+   "basis": "澎湃新闻对河南技师学院报名数据与培养模式的报道",
+   "hasLead": true,
+   "score": 40,
+   "readyFile": "2026-12-03-college-tech-school.json",
+   "auditScore": 85.3
+  },
+  {
+   "slug": "1536-h100",
+   "sourceItemId": "b859adca93b39812",
+   "sourceTitle": "印度政府领投 2700 万美元种子轮，押注本土大模型创业公司 Soket AI",
+   "sourceUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-01T08:30:00+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "在谈的 2 亿美元以上融资与万亿参数计划属公司目标，非既成事实",
+   "summary": "TechCrunch 12 月 1 日报道，印度政府通过 IndiaAI Mission 主导了班加罗尔初创公司 Soket AI 的 2700 万美元种子轮，其中约 2100 万美元以算力与存储资源形式提供，600 万美元来自 Bajaj Finserv、Pennant Technologies 和 Finvolve。创始人称政府支持中约 1760 万美元为算力、180 万美元为存储、160 万美元为现金，60% 按下一轮估值折价 30% 转为股权，40% 为补助；公司获 Yotta 提供约 1536 块 H100 一年期使用权。Soket 已开源 263 亿参数模型 Eka-1（Apache 2.0，每 token 激活约 30 亿参数），并计划 2027 年一季度推出 1200 亿参数模型、下半年冲击万亿参数。公司称最终训练花费 200 万至 300 万美元，尚未签下付费客户。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-01",
+     "relation": "一手"
+    },
+    {
+     "title": "Eka-1 模型权重",
+     "url": "https://huggingface.co/soketlabs/EKA-1",
+     "publisher": "Hugging Face",
+     "date": null,
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "拿 1536 块 H100 当投资：印度用算力押注本土大模型",
+   "angle": "拆解『政府出算力、创业公司出模型』的新融资形态，对照国内算力补贴实践。",
+   "outline": [
+    "2700 万美元轮次的现金/算力/存储构成",
+    "折价转股与补助的比例设计",
+    "263 亿参数模型 Eka-1 的本地化路线",
+    "尚未签下付费客户带来的不确定性",
+    "对国内 AI 创业融资的启发"
+   ],
+   "audience": "AI 创业者、产业观察者",
+   "risk": "万亿参数与 2 亿美元融资只是计划，须写成目标而非已完成",
+   "basis": "TechCrunch 原文：约 2100 万美元政府支持以算力存储为主，1536 块 H100，Eka-1 已开源，尚无付费客户",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-03-1536-h100.json",
+   "auditScore": 85.3
+  },
+  {
+   "slug": "openai",
+   "sourceItemId": "eebf0558517b2db8",
+   "sourceTitle": "Hetzner 上线欧洲托管 OpenAI 兼容推理 API，主打开源模型与零数据留存",
+   "sourceUrl": "https://www.hetzner.com/ai/inference-api/",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "官方页面无发布日期，publishedAt 置 null；零留存与合规为服务商自述",
+   "summary": "德国云服务商 Hetzner 的 AI 推理 API 页面显示，该服务以 OpenAI 兼容接口提供开源权重模型，运行于其欧洲自有数据中心，宣称符合 GDPR、通过 ISO 27001 认证，不存储聊天记录或生成内容，也不用于训练，并支持提示缓存与用量上限。页面列价（不含增值税，每百万 token）包括：GLM 5.3 Flash 输入 0.10 欧元、缓存 0.025 欧元、输出 0.40 欧元；GLM 5.3 输入 0.63 欧元、输出 2.52 欧元；Kolibri 1 输入 0.07 欧元、输出 0.28 欧元；BGE M3 输入 0.01 欧元、输出免费。该页面于 12 月 1 日在 Hacker News 首页受到关注，Algolia 显示 332 points、118 条评论（抓取时点）。页面未标注上线日期。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "332 points（HN 页面可见，抓取时点）",
+     "comments": "118（HN 页面可见，抓取时点）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI Inference API hosted in the EU",
+     "url": "https://www.hetzner.com/ai/inference-api/",
+     "publisher": "Hetzner",
+     "date": null,
+     "relation": "官方"
+    },
+    {
+     "title": "Hacker News: Hetzner Inference API",
+     "url": "https://news.ycombinator.com/item?id=50712416",
+     "publisher": "Hacker News",
+     "date": "2026-12-01",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "欧洲云厂商上架中国开源模型：低价、零留存、OpenAI 兼容",
+   "angle": "从 Hetzner 价目表切入，讨论中国开源模型出海与欧洲数据合规的组合优势。",
+   "outline": [
+    "页面列出的四款模型与每百万 token 价格",
+    "零数据留存与欧洲数据中心的卖点",
+    "OpenAI/Anthropic 接口兼容降低迁移成本",
+    "中国模型进入海外云货架意味着什么",
+    "选型时仍需自行验证的指标"
+   ],
+   "audience": "开发者、企业技术选型者",
+   "risk": "价格为页面抓取时点数据，不含增值税；合规与零留存为厂商自述",
+   "basis": "Hetzner 官方页面列价与 HN 讨论条目",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-03-openai.json",
+   "auditScore": 85.5
+  },
+  {
+   "slug": "e4-a18d6d",
+   "sourceItemId": "a18d6de086afe561",
+   "sourceTitle": "小米发布 Xiaomi-Robotics-U1 具身多视角生成与编辑模型",
+   "sourceUrl": "https://36kr.com/newsflashes",
+   "sourcePlatform": "36氪",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "快讯快照、未取得单条原链接；模型能力与企业“首个”表述为厂商自述，待官方技术页核实",
+   "summary": "36氪快讯12月2日称，小米发布 Xiaomi-Robotics-U1，面向具身智能，把基于机器人状态的多视角场景生成与基于指令的通用多视角编辑统一在同一模型中。快讯称其为具身领域首个通用多视角生成与编辑模型，支持迁移、替换、添加、移除、移动五类操作，可用一句自然语言指令同时作用于机器人头部与双腕观测。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "小米发布具身多视角模型：一句话同时改机器人两路观测",
+   "angle": "解释多视角生成与编辑在机器人训练中的用途，保留厂商自述边界",
+   "outline": [
+    "发布事实与模型定位",
+    "五类操作分别是什么",
+    "头部与双腕观测统一指令的意义",
+    "待核的官方技术资料"
+   ],
+   "audience": "AI与机器人技术读者",
+   "risk": "快讯快照、未取得原链接；“首个”为自述不可直接当结论",
+   "basis": "36氪快讯页对 Xiaomi-Robotics-U1 的描述",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-03-e4-a18d6d.json",
+   "auditScore": 93.8
+  },
+  {
+   "slug": "e5-3920ce",
+   "sourceItemId": "3920ce78398a931c",
+   "sourceTitle": "液冷行业早报：艺康拟收购 CoolIT，国内企业加码液冷产能",
+   "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzY4OTQ1NTU0NA==&mid=2247484547&idx=1&sn=e541e96b812f2c19d271e19adba5bbdd&chksm=f2d91930c86fb04dc482a0e22dba16ad9d79380cb6002754f8e0021fca486d270a67598cf68f#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "2026-12-02T00:00:00+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "行业简报为二次整理，交易金额与项目投资需回看公司公告与外媒原文；文中含展会推广信息，未采用",
+   "summary": "12月2日公开微信公众号行业早报汇总：艺康宣布以约47.5亿美元现金从KKR管理的基金手中收购液冷标的CoolIT Systems；申菱环境12月1日晚公告拟在佛山顺德投资不少于20亿元建设液冷算力基础设施智造基地；华勤技术同日披露拟募资不超过50亿元，其中25亿元投向大规模AI集群算力基础设施。早报还称英伟达在GTC宣布富士康采用DSX POD参考设计量产模块化AI工厂集装箱。上述交易与投资数据均为行业简报二次整理。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "英伟达携手富士康在休斯敦生产模块化AI计算单元",
+     "url": "https://news.qq.com/rain/a/20261202A019UZ004",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-02",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "液冷赛道一天三条消息：并购、扩产和模块化交付",
+   "angle": "用公开公告与报道串起液冷产业的三种变化，不做投资推荐",
+   "outline": [
+    "艺康收购CoolIT的交易要点",
+    "申菱环境与华勤技术的产能投入",
+    "模块化AI工厂对交付方式的影响",
+    "待核数据与应用边界"
+   ],
+   "audience": "关注算力基础设施与制造业的读者",
+   "risk": "金额均为二次整理需核公告；不构成投资建议；不使用展会推广信息",
+   "basis": "公众号早报正文及文末来源链接",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-03-e5-3920ce.json",
+   "auditScore": 94.8
+  },
+  {
+   "slug": "zhuanzhuan-apology",
+   "sourceItemId": "7230c7989a70a8b7",
+   "sourceTitle": "转转在B站发公开信，就广告打扰和显卡回收报价争议致歉",
+   "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MTE3MzE4MTAyMQ==&mid=2651427205&idx=2&sn=5b3af40a33210240a29d5ff1dfe4c3d2&chksm=77c562c7420d09d2de9086abcaeac8a05f565f5bfd08df5781422024a03cbdd18645af3d6d1e#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "公开信为企业自述；“剪线”调查结论与显卡现场报价争议仍有不同说法，待第三方核实",
+   "summary": "12月1日，二手交易平台转转通过B站官方账号发布《给所有B站朋友的一封信》。公开信承认，8月与游戏UP主联动的视频中5090D v2显卡回收报价未及时更新是工作错误，承诺优化报价时效性并建议用户多方比价；称对7月“剪线压价”质疑的调查未发现工程师破坏用户手机的证据；并表示自11月初起陆续暂停B站中插广告投放，未来持续停投。信中亦提到员工遭遇网络暴力。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "转转B站发公开信：为广告打扰和“显卡回收”等争议道歉",
+     "url": "https://news.qq.com/rain/a/20261202A09XQD00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-02",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "转转给B站用户写一封信：回收报价与广告打扰怎么回应",
+   "angle": "从企业自述的改进措施出发，讨论二手回收定价透明与平台广告边界",
+   "outline": [
+    "公开信回应的三件事",
+    "显卡报价时效性问题与企业致歉",
+    "全程录音等改进措施",
+    "用户比价与留证建议"
+   ],
+   "audience": "数码消费者与内容平台用户",
+   "risk": "企业自述与网友质疑并存，需并列呈现；“剪线”结论不得单方定性",
+   "basis": "微信公众号全文所列公开信内容",
+   "hasLead": true,
+   "score": 55,
+   "readyFile": "2026-12-03-zhuanzhuan-apology.json",
+   "auditScore": 93.8
+  },
+  {
+   "slug": "e7-875249",
+   "sourceItemId": "8752497698a86505",
+   "sourceTitle": "广电总局部署微短剧专项治理，要求大幅降低同质化题材占比",
+   "sourceUrl": "https://www.cls.cn/detail/2550236",
+   "sourcePlatform": "财联社",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "治理数字来自媒体汇编而非会议原文，待广电总局公开稿核验；不引用具体平台被处罚细节",
+   "summary": "财联社12月2日“投资避雷针”载明，国家广播电视总局12月1日召开微短剧专项治理推进会，部署八个方面举措，包括整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等内容，大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等题材占比，落实“凡播必审”“全量人审”并开展平台播出合规核查。今日头条汇编另称，年内已下线有害低俗微短剧19.5万部次、清理同质化作品28万部次。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "昨夜今晨丨霸王茶姬创始人卸任CEO等",
+     "url": "https://www.toutiao.com/article/7714469922293678628/",
+     "publisher": "今日头条·津云",
+     "date": "2026-12-02",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "广电总局部署微短剧专项治理，八方面举措点名了哪些题材",
+   "angle": "只做公开会议举措的条目化解读，说明对创作者和平台审核的具体要求",
+   "outline": [
+    "会议时间与治理重点",
+    "八方面举措中的题材与算法条款",
+    "“凡播必审”“全量人审”含义",
+    "创作者需要注意的合规清单"
+   ],
+   "audience": "短剧从业者与内容平台运营",
+   "risk": "19.5万部次等数字为二次汇编，成稿前需核官方稿；不作行业投资判断",
+   "basis": "财联社原文列举的八方面举措与头条汇编数字",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-03-e7-875249.json",
+   "auditScore": 89.6
+  },
+  {
+   "slug": "1000-2000",
+   "sourceItemId": "1a2b00a12b68a1fe",
+   "sourceTitle": "V2EX 求推荐：1000～2000 元适合父母用的手机",
+   "sourceUrl": "https://www.v2ex.com/t/1261641",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "demand",
+   "verification": "已核实",
+   "verificationNote": "发布时间为页面相对时间，未取到绝对时间；回复内容仅做匿名需求归纳",
+   "summary": "V2EX「问与答」节点12月2日一条公开求助帖，楼主想给母亲换一部手机，预算1000～2000元，主要用于微信和刷视频，希望系统流畅、能多用几年，征求性价比机型建议。页面显示约4小时前发布、514次点击与14条回复。本条只归纳需求主题，不复制回复原文与用户ID。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "514（页面可见点击数，抓取于2026-12-02 21:02）",
+     "likes": "不可见",
+     "comments": "14（页面可见回复数）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "给父母换手机，1000～2000元预算先看哪几项",
+   "angle": "从V2EX公开求助切入，讲选购维度与线下试机清单，不导购引流",
+   "outline": [
+    "原帖需求与预算",
+    "流畅度和系统更新年限的判断方法",
+    "屏幕、音量与售后网点",
+    "带父母线下试机的步骤"
+   ],
+   "audience": "为家人选购手机的家庭用户",
+   "risk": "不写具体品牌推荐排名，避免导购引流；回复仅匿名归纳",
+   "basis": "V2EX原帖正文与页面可见需求",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-03-1000-2000.json",
+   "auditScore": 90.7
+  },
+  {
+   "slug": "11-mlf-2000",
+   "sourceItemId": "b6dc25a0d89af47d",
+   "sourceTitle": "央行公布11月工具流动性数据：MLF净回笼2000亿元",
+   "sourceUrl": "https://36kr.com/newsflashes",
+   "sourcePlatform": "36氪",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "榜单/快讯快照、未取得单条原链接与央行公告原文；数字成稿前须核对央行官网",
+   "summary": "36氪快讯12月2日援引央行公布数据称，2026年11月常备借贷便利（SLF）净投放2亿元，中期借贷便利（MLF）净回笼2000亿元，抵押补充贷款（PSL）净投放1045亿元；公开市场业务方面，隔夜逆回购净投放835亿元，公开市场国债买卖净投放1500亿元。本条为快讯页快照，未取得央行原始公告页。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "12.2犀牛财经晚报",
+     "url": "https://news.qq.com/rain/a/20261202A0DK7N00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-02",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "央行11月MLF净回笼2000亿元，其他工具怎么投放",
+   "angle": "把各项工具净投放/净回笼做成一张口径清晰的表，解释概念不做预测",
+   "outline": [
+    "SLF与MLF数据",
+    "PSL与逆回购数据",
+    "国债买卖净投放口径",
+    "为什么单项净回笼不等于流动性收紧"
+   ],
+   "audience": "关注宏观与理财信息的普通读者",
+   "risk": "快讯快照、未取得原链接；数字需核央行官网，不作投资建议",
+   "basis": "36氪快讯页所载央行11月工具流动性数据",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-03-11-mlf-2000.json",
+   "auditScore": 93.5
+  },
+  {
+   "slug": "deepseek",
+   "sourceItemId": "3bf900e5fcda9592",
+   "sourceTitle": "知乎热榜讨论 DeepSeek 开源昇腾平台生产级推理代码",
+   "sourceUrl": "https://www.zhihu.com/question/21111952905691318372",
+   "sourcePlatform": "知乎",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "待核实",
+   "verificationNote": "榜单快照、未取得原链接；“每卡每小时118元”为媒体标题自述，待财新正文与官方仓库核实",
+   "summary": "公开热榜汇编显示，知乎问题“如何看待 DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？”当日登上热榜，快照热度约199万。另一份公开盘前资讯称，DeepSeek 开源 DeepInfer 昇腾生产级推理代码，优化核心算子、通信与内存管理、推理流程与任务调度，已在生产环境承接大规模流量。财新公开列表出现“每卡每小时收入118元”的标题表述，本条不作为已核实数字。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "榜单快照、未取得原链接；199万为知乎热榜值",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "话题今日热榜2026-12-02(早间版)",
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NjUxNDYzNw==&mid=2247484181&idx=1&sn=c4f06cf9b73a2a4947ed6e4a38480ad4&chksm=ceea174e72af15966989b1ce8038d4b2b9dc674c9c87446d62da649ef2489b8a3799bd24e4e6#rd",
+     "publisher": "微信公众号·今日热榜",
+     "date": "2026-12-02",
+     "relation": "转载"
+    },
+    {
+     "title": "12.2盘前哨",
+     "url": "https://k.sina.com.cn/article_5182171545_134e1a99902002lw26.html",
+     "publisher": "新浪网",
+     "date": "2026-12-02",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "DeepSeek 开源昇腾推理代码，热榜在讨论什么",
+   "angle": "按“开源了什么—优化哪些环节—哪些数字仍待核”的顺序梳理，不做性能胜负结论",
+   "outline": [
+    "知乎热榜问题与原话边界",
+    "开源代码涉及的算子、通信与调度",
+    "生产环境承接流量为公司自述",
+    "待核的性能与收入数字"
+   ],
+   "audience": "关注国产算力与AI工程的读者",
+   "risk": "榜单快照、未取得原链接；性能与收入数字待核，不写投资结论",
+   "basis": "知乎热榜快照199万与盘前资讯对 DeepInfer 的描述",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-03-deepseek.json",
+   "auditScore": 94.1
+  },
+  {
+   "slug": "reverse-daigou",
+   "sourceItemId": "d1fbf7331e983525",
+   "sourceTitle": "05后女大学生做“反向代购”，直播把义乌小商品卖到海外",
+   "sourceUrl": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
+   "sourcePlatform": "微博",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "待核实",
+   "verificationNote": "榜单快照、未取得原链接（微博原帖）；月收入超1万美元、直播6小时均为当事人自述，待核问题：是否有平台流水或第三方报道佐证。",
+   "summary": "11月30日，“05后女大学生反向代购月入6万多”进入微博热搜与百度热搜。多家公众号汇编转述称，浙江义乌一名05后大学生在商贸城直播，把本地小商品销往海外；她自述每天直播至少6小时，月收入超过1万美元，英语四级未过，采用按单发货不做囤货的模式，并表示“学业不能落下”。收入数字为当事人自述，尚无第三方核验。本条为榜单快照，未取得原始微博帖子链接。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "榜单值：微博热搜约29万-31万、百度热搜约771万（聚合页快照，非本页数据）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "11月30日今日热点速览",
+     "url": "http://mp.weixin.qq.com/s?__biz=MzcwNDUwMDAyNw==&mid=2247484266&idx=2&sn=4c197d4d4864e87b2779b6d70727dbd6",
+     "publisher": "微信公众号",
+     "date": "2026-11-30",
+     "relation": "二手"
+    },
+    {
+     "title": "全网热榜聚合",
+     "url": "https://tunbang.com/",
+     "publisher": "豚榜",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "义乌05后女生做反向代购上热搜，自述月入超1万美元",
+   "angle": "以榜单热点切入，拆解“小商品出海”的模式与成本，明确数字为自述",
+   "outline": [
+    "热搜话题的公开表述",
+    "当事人自述的直播时长与收入口径",
+    "按单发货的轻资产模式",
+    "跨境直播的选品、物流与售后成本",
+    "待核问题：收入无第三方流水佐证"
+   ],
+   "audience": "关注创业与电商的头条读者",
+   "risk": "收入数字为自述，标题已写“自述”；不得暗示稳赚或给出投资建议。",
+   "basis": "微博热搜榜单快照与公众号转述的当事人自述",
+   "hasLead": true,
+   "score": 47,
+   "readyFile": "2026-12-03-reverse-daigou.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "low-entropy-friends",
+   "sourceItemId": "3b02dae183e8310e",
+   "sourceTitle": "微博话题“建议大家要多交低熵体朋友”登顶热搜",
+   "sourceUrl": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+   "sourcePlatform": "微博",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "待核实",
+   "verificationNote": "榜单快照、未取得原链接（微博原帖）；“低熵体”无权威定义，待核问题：话题最初出处与发起者未确认。",
+   "summary": "11月30日，“建议大家要多交低熵体朋友”位列微博热搜榜首位，豚榜15时03分快照显示约108万热度。公众号晚间榜单汇编将该话题解释为倡导与情绪稳定、少内耗的人交往。该词为网络流行表达，无权威定义；本条为榜单快照，未取得原始微博帖子链接，页面互动数据不可见。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "榜单值：约108万（豚榜15:03快照，非本页数据）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "话题今日热榜2026-11-30晚间版",
+     "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NjUxNDYzNw==&mid=2247484119&idx=1&sn=fc19093cf5a416a2c26415b414b3e0a6",
+     "publisher": "微信公众号",
+     "date": "2026-11-30",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "“多交低熵体朋友”冲上热搜，这个词到底在说什么",
+   "angle": "解释网络表达的含义与流行背景，给出轻量社交观察，不冒充心理学结论",
+   "outline": [
+    "话题在热搜中的位置",
+    "网络语境里“低熵体”的常见理解",
+    "为什么情绪稳定的社交对象被看重",
+    "避免过度标签化他人",
+    "待核问题：词的最初出处未确认"
+   ],
+   "audience": "关注社交与情绪话题的头条读者",
+   "risk": "不得引用具体用户原句或账号；不作心理健康诊断。",
+   "basis": "微博热搜榜单快照与公众号晚间汇编",
+   "hasLead": true,
+   "score": 47,
+   "readyFile": "2026-12-03-low-entropy-friends.json",
+   "auditScore": 95.1
+  },
+  {
+   "slug": "e13-0749ff",
+   "sourceItemId": "0749ff536f387331",
+   "sourceTitle": "小红书热榜话题：用万能旅行拍照姿势美美出片",
+   "sourceUrl": "https://tunbang.com/",
+   "sourcePlatform": "小红书",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "待核实",
+   "verificationNote": "榜单快照、未取得原链接；947.5万为聚合站展示值，不代表单篇笔记数据",
+   "summary": "公开热榜快照显示，小红书话题“用万能旅行拍照姿势美美出片”在榜，快照热度约947.5万并标“热”。同一快照中“耗时三年拍下古诗词里的中国”“我拍到了海鸥雨”等旅行影像话题同步在榜。本条为榜单快照，未取得对应笔记原链接，热度数字为榜单值而非原页数据。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "947.5万（榜单快照值，非原页数据）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "hot-search-crawler 实时榜单快照",
+     "url": "https://solarhell.github.io/hot-search-crawler/latest.json",
+     "publisher": "GitHub Pages 公开快照",
+     "date": "2026-12-02",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "",
+   "angle": "旅行拍照话题稳定在榜，适合做构图思路整理，注意图片版权。",
+   "outline": [],
+   "audience": "",
+   "risk": "",
+   "basis": "",
+   "hasLead": false,
+   "score": 53,
+   "readyFile": "2026-12-03-e13-0749ff.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "v2ex",
+   "sourceItemId": "43ef62452d3fc295",
+   "sourceTitle": "V2EX社区求助：把笔记本电脑当台式机用的方案讨论",
+   "sourceUrl": "https://www.v2ex.com/t/1261219",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "demand",
+   "verification": "已核实",
+   "verificationNote": "仅做匿名需求归纳，未复制用户原句、未引用用户ID；互动数字未抓取，未估算",
+   "summary": "V2EX“问与答”节点当日公开帖《把笔记本电脑当台式机用的朋友多么？》讨论将笔记本长期外接显示器、键鼠当作桌面主力使用的做法。按社区匿名需求归纳，讨论集中在多屏外接稳定度、散热与支架摆放、外接键鼠切换、长期合盖使用的可行性等；不涉及用户身份信息。页面互动数字未抓取。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "把笔记本电脑当台式机用的朋友多么？",
+     "url": "https://www.v2ex.com/t/1261219",
+     "publisher": "V2EX",
+     "date": "",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "",
+   "angle": "需求量小众但具体，适合做数码工具型内容；不复制原句、不带个人信息。",
+   "outline": [],
+   "audience": "",
+   "risk": "",
+   "basis": "",
+   "hasLead": false,
+   "score": 45,
+   "readyFile": "2026-12-03-v2ex.json",
+   "auditScore": 96.0
+  }
+ ],
+ "syncedAt": "2026-12-03T09:50:22+08:00"
+}

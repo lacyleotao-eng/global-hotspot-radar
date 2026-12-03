@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "slug": "zhuanzhuan-apology",
+  "sourceItemId": "7230c7989a70a8b7",
+  "sourceTitle": "转转在B站发公开信，就广告打扰和显卡回收报价争议致歉",
+  "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MTE3MzE4MTAyMQ==&mid=2651427205&idx=2&sn=5b3af40a33210240a29d5ff1dfe4c3d2&chksm=77c562c7420d09d2de9086abcaeac8a05f565f5bfd08df5781422024a03cbdd18645af3d6d1e#rd",
+  "sourcePlatform": "微信公众号",
+  "verification": "部分核实",
+  "verificationNote": "公开信为企业自述；“剪线”调查结论与显卡现场报价争议仍有不同说法，待第三方核实",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "消费观察",
+      "title": "转转给B站用户写了一封信，回应三件事，但“剪线”结论仍是企业自述",
+      "digest": "转转12月1日发布公开信，承认显卡报价未及时更新、回应剪线质疑、宣布暂停B站中插广告。企业自述与网友质疑并存，多方比价仍是最实用建议。",
+      "images": [
+        {
+          "src": "assets/images/doubao-shopping-db-1.jpeg",
+          "caption": "AI 生成示意图：电商概念摄影：快递纸箱与购物袋摆在浅色桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/doubao-shopping-db-2.jpeg",
+          "caption": "AI 生成示意图：电商概念摄影：快递纸箱与购物袋摆在浅色桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/doubao-shopping-db-3.jpeg",
+          "caption": "AI 生成示意图：电商概念摄影：快递纸箱与购物袋摆在浅色桌面上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/doubao-shopping-db-4.jpeg",
+          "caption": "AI 生成示意图：手机放在购物袋旁（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/doubao-shopping-db-5.jpeg",
+          "caption": "AI 生成示意图：手机放在购物袋旁（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e2-185a1e-db-1.jpeg",
+          "caption": "AI 生成示意图：手机屏幕上的购物结算界面（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "最近二手交易平台转转做了一件不太常见的动作：12月1日，它通过B站官方账号发布《给所有B站朋友的一封信》，公开回应了三件被用户追问的事，其中包括显卡回收报价争议和广告打扰。"
+        },
+        {
+          "type": "para",
+          "text": "第一件事关于报价。公开信承认，8月与游戏UP主联动的视频里，5090D v2显卡的回收报价没有及时更新，是工作错误；承诺优化报价时效性，并建议用户多方比价。"
+        },
+        {
+          "type": "para",
+          "text": "第二件事关于“剪线压价”的质疑。公开信称，对7月那一轮质疑的调查没有发现工程师破坏用户手机的证据。这里要留个边界：这是企业自述的调查结论，第三方核实材料并未给出，不能当成已经盖棺定论的事实。"
+        },
+        {
+          "type": "para",
+          "text": "第三件事是广告。公开信表示，自11月初起陆续暂停B站中插广告投放，未来也会持续停投。信里还提到员工遭遇网络暴力。"
+        },
+        {
+          "type": "para",
+          "text": "为什么这封信值得单独说？因为它把二手回收行业的两个老问题摆到了台面上：一是非标商品的报价怎么做到透明及时，二是内容平台上的广告打扰边界在哪里。"
+        },
+        {
+          "type": "para",
+          "text": "对普通用户来说，这封信里真正的操作建议只有一句最实用——多方比价。显卡这类价格波动快、成色差异大的商品，单一平台的报价参考价值有限，变现前多问几家仍然是最稳的办法。"
+        },
+        {
+          "type": "para",
+          "text": "至于企业自述和网友质疑之间的分歧，公开信只完成了回应这一步。后续报价机制是否真的改了、广告是否持续停投，还得看接下来几个月的实际表现。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成6 张"
+    }
+  ]
+}
