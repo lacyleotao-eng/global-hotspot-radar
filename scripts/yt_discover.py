@@ -2,7 +2,7 @@
 """YouTube 选题发现：按类型轮换搜索，输出当天候选清单。
 
 只做发现，不下载、不转写。候选写进 data/yt-digest/inbox/<日期>.json，
-后续写稿任务从里面挑。加 --plan 时直接产出当天 10 条选题计划（每天目标见 DAILY_TARGET）。
+后续写稿任务从里面挑。加 --plan 时直接产出当天的选题计划（每天目标见 DAILY_TARGET，2026-12-03 起 4 条）。
 
 用法：
   python3 scripts/yt_discover.py                                    # 今天，采 10 类候选
@@ -31,10 +31,10 @@ INDEX = ROOT / "data" / "yt-digest" / "index.json"
 COOKIES = "/tmp/yt_cookies.txt"
 
 # 每天要发的篇数（站点、选题、质检都读这个口径）
-DAILY_TARGET = 10
+DAILY_TARGET = 4   # 2026-12-03：普通攻略 10 → 4 篇（省下的产能给广东亲子线）
 # 备胎数量：实测约 1/3 的候选会死在「无字幕 / 全片人物出镜 / 凑不到 8 张客观镜头」，
 # 所以计划要比目标多排几条，写稿轮次才有得换。
-PLAN_BUFFER = 5
+PLAN_BUFFER = 3   # 备胎同步从 5 收到 3，避免探针预算被备胎吃掉
 # 人物出镜风险高的类型：健身、穿搭、宠物训练、亲子、人生感悟基本都是「人对着镜头讲」，
 # 客观镜头（物件/招牌/场景）少，排计划时放后面，缺口留给它们。
 PERSON_RISK = {"health", "fashion", "pet", "parenting", "life"}
