@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-03-江门-开平-赤坎华侨古镇-立园",
+ "checkedAt": "2026-12-03T20:40:00+08:00",
+ "place": {
+  "name": "赤坎·广东华侨国际旅游度假区（赤坎华侨古镇）",
+  "address": "广东省江门市开平市赤坎镇古镇大道 18 号",
+  "phone": "400-001-1922",
+  "note": "潭江畔的侨乡古镇，600 余座中西合璧骑楼绵延近 3 公里，全国规模最大、界面最连续的侨乡骑楼群；景区内为步行街区，入园后演艺与活动不再另收费"
+ },
+ "tickets": [
+  {"name": "景区成人门票", "price": 150, "note": "现场收费公示屏与线上同价；入园后演艺、活动免费", "source": "现场收费公示屏 + https://sight.qunar.com/646680071"},
+  {"name": "景区优待票", "price": 75, "note": "1.2 米（不含）–1.5 米（含），或 16 周岁（含）以下未成年人凭身份证；60 周岁以上凭身份证；中小学生凭学生证", "source": "https://sight.qunar.com/646680071"},
+  {"name": "1.2 米及以下儿童", "price": 0, "note": "门票免费，铛铛车票与摇橹船票同样免费", "source": "https://news.qq.com/rain/a/20260906A03MSM00（江门日报）"},
+  {"name": "亲子票 2 大 1 小", "price": 300, "note": "儿童限 1.2 米（含）–1.5 米（含）；比单买三张省 0 元，只是省排队", "source": "https://m.ly.com/scenery_2/"},
+  {"name": "双人票", "price": 268, "note": "两位成人", "source": "https://m.ly.com/scenery_2/"}
+ ],
+ "addons": [
+  {"name": "复古铛铛车", "price": 50, "note": "按位收费，1.2 米及以下儿童免费；绕古镇核心区一圈，班次与路线以现场站牌为准", "source": "现场收费公示屏 + https://news.qq.com/rain/a/20260906A03MSM00"},
+  {"name": "潭江摇橹船", "price": 80, "note": "按位收费，1.2 米及以下儿童免费；约 30 分钟，思源河一段", "source": "现场收费公示屏 + https://news.qq.com/rain/a/20260906A03MSM00"},
+  {"name": "导游讲解服务", "price": 100, "note": "公示屏写「单程讲解 50 分钟」100 元 / 次；另有全程 80 分钟 800 元档", "source": "现场收费公示屏"}
+ ],
+ "priceNote": "门票与车船票在公示屏上一次列清：大门票 150、优待 75、铛铛车 50、摇橹船 80，没有「一票通玩」。线上平台偶有 145 上下的预售，差价不超过 5 元，不必为省几块钱折腾。",
+ "heightRules": [
+  {"max": 1.2, "rule": "1.2 米及以下：门票、铛铛车、摇橹船全免，但需成人陪同", "source": "https://sight.qunar.com/646680071"},
+  {"min": 1.2, "max": 1.5, "rule": "1.2–1.5 米：门票 75 元优待票；铛铛车、摇橹船按全价", "source": "https://sight.qunar.com/646680071"},
+  {"rule": "16 周岁及以下凭身份证同样按 75 元优待票，不看身高", "source": "https://sight.qunar.com/646680071"}
+ ],
+ "hours": [
+  {"date": "全年（含周末）", "open": "10:00", "close": "22:00", "note": "21:30 停止入园、同时停止售票；夜间演艺与灯光正常开放"},
+  {"date": "口径冲突", "open": "09:00", "close": "22:00", "note": "人民网文旅稿与部分攻略写 9:00 开门，景区票务页写 10:00；早到 1 小时的意义不大，按 10:00 排更稳"}
+ ],
+ "booking": "需提前预约：线上购票后凭二维码入园，节假日建议提前 1 天在「开平赤坎」公众号或票务平台预约；园内演艺（如火秀）部分场次需单独预约，入园时看当天场次牌。",
+ "transport": [
+  {"mode": "高铁直达", "detail": "G6048：福田 10:35 开 → 深圳北 10:47 开 → 12:39 到开平南，深圳北起 1 小时 52 分，二等座 151.5 元。这是深圳方向每天唯一的直达车，错过就只能中转", "source": "https://trains.ctrip.com/TrainSchedule/shenzhen-kaipingnan/manche/"},
+  {"mode": "高铁中转", "detail": "深圳北 → 广州南（约 37 分钟，二等 74.5 元）→ 广州南 → 开平南（城际 C 字头，约 50–68 分钟，二等 71–77 元），全程约 2 小时，班次比直达多得多", "source": "https://trains.ctrip.com/TrainSchedule/shenzhen-kaipingnan/manche/"},
+  {"mode": "站到景区", "detail": "开平南站出站右侧坐景区专线，8 元、约 25 分钟直达景区南门；打车 17–18 公里、约 20–25 分钟、35 元左右", "source": "https://travelnews.qunar.com/qa_strategy/jiangmen-chikan-ancient-town-two-day-travel-guide-2"},
+  {"mode": "自驾", "detail": "深圳出发走深中通道 → 中开高速，约 2.5 小时；广州走广佛高速 → 佛开高速，约 1.5 小时。导航搜「广东赤坎古镇侨乡国际旅游度假区停车场」", "source": "http://vip.people.com.cn/albumsDetail?aid=2076342&pid=15585327"}
+ ],
+ "parking": "南门停车场、侨海华韵停车场，10 元 / 天；节假日有免费接驳巴士在停车场与景区之间循环。",
+ "nearby": [
+  {"name": "开平立园（开平碉楼文化旅游区）", "price": 100, "note": "单园 100 元；1.2 米及以下免票，1.2–1.5 米半票 50 元；开放 9:00–17:30（17:30 停止入园口径另有 18:00 一说）；180 元通票 2 天有效，含自力村、马降龙碉楼群", "source": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3523/post_3523534.html"},
+  {"name": "自力村碉楼群", "price": 75, "note": "《让子弹飞》取景地，单景区 75 元；与立园套票 147 元", "source": "https://m.ctrip.com/webapp/you/gspoi/sight/525/0.html"}
+ ],
+ "food": "景区内以侨乡菜与小吃为主：黄鳝饭、豆腐角、马冈鹅、古井烧鹅；早茶店集中在堤东路一带，正餐人均 40–60 元。",
+ "unknown": [
+  "铛铛车的具体发车班次与末班时间（现场站牌）",
+  "火秀、醒狮等演艺的每日固定场次（当天在入口公告牌）",
+  "景区内母婴室与婴儿车租借点位置",
+  "摇橹船的运营时段与是否需要现场排号"
+ ],
+ "sources": [
+  "https://sight.qunar.com/646680071",
+  "https://m.ly.com/scenery_2/",
+  "https://news.qq.com/rain/a/20260906A03MSM00",
+  "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3523/post_3523534.html",
+  "https://trains.ctrip.com/TrainSchedule/shenzhen-kaipingnan/manche/",
+  "https://travelnews.qunar.com/qa_strategy/jiangmen-chikan-ancient-town-two-day-travel-guide-2",
+  "http://vip.people.com.cn/albumsDetail?aid=2076342&pid=15585327",
+  "现场收费公示屏（2026-11 实拍），客服 400-001-1922"
+ ],
+ "conflicts": [
+  "开门时间：景区票务页 10:00，人民网文旅稿与部分攻略写 9:00，正文按 10:00 排并在正文标注「9 点口径另有说法」",
+  "旧票价仍在外网流通：去哪儿 UGC 写成人 60 元、开放 9:00–21:30，是改造前的价格与时段，已作废",
+  "地址两说：票务平台写「赤坎镇古镇大道 18 号」，人民网写「赤坎镇滨江东路 1 号」，导航搜景区全名即可",
+  "立园闭园时间：江门市政府网写 9:00–17:30，同程写 17:30 停止入园 / 18:00 闭园，正文写 17:30 前入园"
+ ],
+ "videoNote": "素材 720 秒，2026-11 实拍，以自驾到达 + 古镇步行 + 餐饮为主；画面只用于核对骑楼街、河道、收费公示屏等现场样貌，口播数字一律不采"
+}
