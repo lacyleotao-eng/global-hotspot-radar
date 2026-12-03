@@ -101,6 +101,11 @@ def main():
 
     # 队列按 queue 排序，其余保持原序
     plan["items"].sort(key=lambda x: (x.get("queue") or 999, -1 * (x.get("score") or 0)))
+    # 重排号：QUEUE 常量只管前 15 条的老顺序，补给轮新加的条目是 gd_add 按「当前最大号 +1」发的号，
+    # 两者会撞（2026-12-04 出现两个 #6，gd_claim 取号结果不稳定）。这里统一压成 1..N，
+    # 顺序仍由上面的排序决定，只是把空号与重号抹平。
+    for n, it in enumerate([i for i in plan["items"] if i.get("status") == "待拆"], 1):
+        it["queue"] = n
 
     counts = {"total": len(plan["items"])}
     for it in plan["items"]:
@@ -112,7 +117,7 @@ def main():
         "why": "字幕取不到不再是卡点：事实走官方、画面走截帧，两条路互不依赖",
         "backup": "B 站补位（可下音轨，本地 ASR 是可靠事实源），用于需要『现场才知道』的细节",
         "youtubeRule": "只当画面来源；要用它的口播事实，必须先跑 yt_transcript_ui.js 探到 ≥50 段",
-        "daily": 3,
+        "daily": 8,
     }
     plan["fields"]["status"] = "已拆 / 待拆 / 观察 / 放弃"
     PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -134,7 +139,7 @@ def main():
     for it in done:
         L.append(f"| {it['region']} | [{it['place']}]({it['url']}) | {it['form']} | `{it.get('slug','')}` |")
 
-    L.append("\n## 二、待拆队列（按顺序取，一天 3 篇）\n")
+    L.append("\n## 二、待拆队列（按顺序取，一天 8 篇：09:00 / 12:40 / 16:20 / 19:30 四轮 × 2）\n")
     L.append("| # | 地区 | 素材 | 形态 | 可拆角度 | 为什么排这 |")
     L.append("|---|---|---|---|---|---|")
     for it in queue:
