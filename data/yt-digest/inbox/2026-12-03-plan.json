@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
- "target": 10,
- "buffer": 2,
+ "target": 4,
+ "buffer": 22,
  "planned": 26,
  "types": [
   "work",
