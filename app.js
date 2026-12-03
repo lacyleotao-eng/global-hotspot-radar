@@ -49,6 +49,15 @@
     var b = (state.yt || {}).biliDaily;
     return (typeof b === 'number' && b > 0) ? b : 1;
   }
+  // 广东亲子系列也是独立一条线：每天 3 篇，同样不占 YouTube 的 10 篇名额
+  function gdTarget() {
+    var g = (state.yt || {}).gdFamilyDaily;
+    return (typeof g === 'number' && g > 0) ? g : 3;
+  }
+  // YouTube「普通攻略」= 既不是 B 站，也不是广东亲子系列
+  function isPlainYt(d) {
+    return d.source !== 'bilibili' && d.series !== 'gd-family';
+  }
 
   function fmt(t) {
     if (!t) return '时间未知';
@@ -264,9 +273,10 @@
     var pnVideoNote = document.querySelector('.pnode[data-view="videos"] small');
     if (pnVideoNote) {
       var today = fmt(new Date()).slice(0, 10);
-      var todayYt = ytDocs.filter(function (d) { return d.digestAt === today && d.source !== 'bilibili'; }).length;
+      var todayYt = ytDocs.filter(function (d) { return d.digestAt === today && isPlainYt(d); }).length;
+      var todayGd = ytDocs.filter(function (d) { return d.digestAt === today && d.series === 'gd-family'; }).length;
       var todayBili = ytDocs.filter(function (d) { return d.digestAt === today && d.source === 'bilibili'; }).length;
-      pnVideoNote.textContent = '今天 ' + todayYt + ' / ' + ytTarget() + ' 篇 + B站 ' + todayBili + ' / ' + biliTarget() + ' 篇';
+      pnVideoNote.textContent = '今天 ' + todayYt + ' / ' + ytTarget() + ' 篇 + 广东亲子 ' + todayGd + ' / ' + gdTarget() + ' 篇 + B站 ' + todayBili + ' / ' + biliTarget() + ' 篇';
     }
 
     Array.prototype.forEach.call(document.querySelectorAll('.pnode'), function (b) {
@@ -1509,11 +1519,12 @@
     if (!wrap || !grid) return;
 
     var today = fmt(new Date()).slice(0, 10);
-    var todayYt = docs.filter(function (d) { return d.digestAt === today && d.source !== 'bilibili'; }).length;
+    var todayYt = docs.filter(function (d) { return d.digestAt === today && isPlainYt(d); }).length;
+    var todayGd = docs.filter(function (d) { return d.digestAt === today && d.series === 'gd-family'; }).length;
     var todayBili = docs.filter(function (d) { return d.digestAt === today && d.source === 'bilibili'; }).length;
     var withImg = docs.filter(function (d) { return (d.images || 0) > 0; }).length;
     document.getElementById('ytStat').innerHTML =
-      '<b>' + docs.length + '</b> 篇攻略　·　今天 <b>' + todayYt + '</b> / ' + ytTarget() + ' 篇 + B站 <b>' + todayBili + '</b> 篇</span><br>' +
+      '<b>' + docs.length + '</b> 篇攻略　·　今天 <b>' + todayYt + '</b> / ' + ytTarget() + ' 篇 + 广东亲子 <b>' + todayGd + '</b> / ' + gdTarget() + ' 篇 + B站 <b>' + todayBili + '</b> 篇</span><br>' +
       '全部带截帧配图：<b>' + withImg + '</b> / ' + docs.length;
 
     var catMap = {};

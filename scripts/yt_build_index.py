@@ -25,7 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cover_prompt import build_prompt  # noqa: E402  封面提示词模板只在这里维护一份
 
 # 每天要发的篇数（写进 index.json，前端读，不在 JS 里再写死一遍）
-DAILY_TARGET = 10
+DAILY_TARGET = 10      # YouTube 普通攻略，5 个出稿轮次各 2 篇
+GD_FAMILY_DAILY = 3    # 广东亲子系列（09:00 / 16:20 / 19:30），不占上面 10 篇
+BILI_DAILY = 1         # B 站来源（19:10），不占上面 10 篇
 
 
 def count_steps(html: str) -> int:
@@ -138,7 +140,8 @@ def build():
         "updatedAt": datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
         "total": len(docs),
         "targetDaily": DAILY_TARGET,
-        "biliDaily": 1,
+        "gdFamilyDaily": GD_FAMILY_DAILY,
+        "biliDaily": BILI_DAILY,
         "docs": docs,
     }
     (DIGEST / "index.json").write_text(
