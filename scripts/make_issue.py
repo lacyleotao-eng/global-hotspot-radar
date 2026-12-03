@@ -179,6 +179,28 @@ def load_intel() -> tuple[int, int]:
     return len(items), leads
 
 
+def bump_index_version() -> None:
+    """把 index.html 里 data/*-embed.js 的 ?v= 刷成当前时间戳。
+
+    GitHub Pages 的静态资源默认 max-age=600，浏览器与 CDN 都会缓存 embed 脚本。
+    脚本名不带版本号时，稿子已经推送上线，首页仍会继续渲染昨天的数据
+    （2026-12-03 踩过：14 篇 09:50 上线，用户打开还是 12-02）。
+    每次组包换一次版本号，强制回源。
+    """
+    path = os.path.join(ROOT, "index.html")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        html = f.read()
+    ver = datetime.now().strftime("%Y%m%d%H%M")
+    new = re.sub(r'src="data/([a-z0-9-]+-embed)\.js(?:\?v=[^"]*)?"',
+                 lambda m: f'src="data/{m.group(1)}.js?v={ver}"', html)
+    if new != html:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+        print(f"[cache] index.html embed 版本号 → {ver}")
+
+
 def main() -> None:
     date = today()
     docs = load_ready()
@@ -349,6 +371,8 @@ def main() -> None:
         f.write("window.__ISSUE__ = ")
         json.dump(out, f, ensure_ascii=False)
         f.write(";\n")
+
+    bump_index_version()
 
     print(f"[issue] {date} 素材包 {status}" + (f"  {out['note']}" if out["note"] else ""))
     print(f"[funnel] 情报 {funnel['intel']} → 线索 {funnel['leads']} → 选题 {funnel['picks']} "
