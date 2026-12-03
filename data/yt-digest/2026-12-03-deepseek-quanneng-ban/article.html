@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给 DeepSeek 装 2 个插件：5 步搭出会查 GitHub 的智能体</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e4e6e9; --paper:#fafbfc; --card:#fff;
+    --accent:#2b5f86; --accent-soft:#e9f1f7; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(18,24,32,.04),0 8px 24px rgba(18,24,32,.06);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  .src-tag{background:#fdeef0;color:#c0392b;padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 8px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(43,95,134,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box h3{margin-top:0}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f3f7fa;border-color:#d8e4ed}
+  ul,ol{margin:10px 0 10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f6f8;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  td.num-cell{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+  .ts{font-size:12px;color:var(--ink-3);background:#f0f2f4;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .quote{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px;margin:16px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src{font-size:13px;color:var(--ink-2)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#eef0f2}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="src-tag">B 站</span>
+    <span class="tag">AI 工具</span>
+    <span>·</span>
+    <span>智能体编排 · 插件</span>
+  </div>
+  <h1>给 DeepSeek 装 2 个插件：5 步搭出会查 GitHub 的智能体</h1>
+  <p class="lede">UP 主用 6 分半演示了一件事：原生 DeepSeek 只能聊天，但在扣子里给它挂上「搜索仓库」和「读取 README」两个插件，它就能自己去 GitHub 找项目、读文档、再总结给你。全程不写代码，五步点完。</p>
+  <div class="meta">
+    <span>素材：B 站视频 <b>《语音、画图、PPT、联动全网，我这个完美版的DeepSeek，你们都没有用过！》</b>（UP 主「玄离199」）</span>
+    <span>时长 <b>06:34</b></span>
+    <span>发布 <b>2025-03-31</b></span>
+    <span>播放 <b>39.2 万</b></span>
+    <span>弹幕 <b>410</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/02-agent-editor.jpg" alt="扣子的智能体编排页：左侧是技能树，右侧是人设与回复逻辑输入框" loading="lazy">
+    <figcaption><b>全程都在这一页里完成。</b>左边那一列就是「能给模型加什么手脚」的清单——插件、工作流、触发器、知识、记忆、变量、数据库；右边那个大框，是你写给它的行为说明。视频里所有操作，没离开过这个页面。<span class="ts">视频截帧 00:01:44</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：差的不是模型，是「能不能调工具」</h2>
+
+<div class="grid">
+  <div class="kpi"><div class="n">2 个插件</div><div class="l">「搜索仓库」+「读取 README」，够查 GitHub 了</div></div>
+  <div class="kpi"><div class="n">0 行代码</div><div class="l">建智能体、挂插件、接知识库，全是点选</div></div>
+  <div class="kpi"><div class="n">5 步</div><div class="l">建智能体 → 选模型 → 挂插件 → 接知识库 → 发布</div></div>
+  <div class="kpi"><div class="n">06:34</div><div class="l">视频全长，不含任何闲聊铺垫</div></div>
+</div>
+
+<p><b>适合谁</b>：想让 AI 干具体活（查资料、读文档、盯热榜）而不是只陪你聊天的人；手上有一批自己写过的文稿、想让它「记得」的人。</p>
+<p><b>不适合谁</b>：以为「装个插件就变强」的人——视频里真正起作用的是那两句写给模型的行为说明，插件只是手脚，说明才是脑子。也不想动手点十几个开关的，直接跳到第 8 节看结论。</p>
+
+<p>UP 主的开场对比很直接：原生的 DeepSeek「不能语音聊天，没办法生成图片，不能做 PPT，拿不到当下准确的信息」<span class="ts">00:00:00</span>，除了官方给的那几个功能，想让它多做点别的都算「超纲」<span class="ts">00:00:07</span>。而他演示的版本能语音、能查全网热点、能查天气和股票价格、能做 PPT、能在线上跑代码、能生成图表，还能联动别的平台<span class="ts">00:00:14</span>。</p>
+
+<p>差在哪儿？他的原话是：在扣子（Coze）平台上用了带 <b>Function Call</b> 的 DeepSeek 版本，而 Function Call「相当于给大模型的一个超级外挂，可以让它多长几个脑子，多拥有几双手，能调用各种各样的工具」<span class="ts">00:00:45</span>。</p>
+
+<figure>
+  <img src="img/01-functioncall-thinkcar.jpg" alt="片尾的落地示例：THINKCAR 与扣子组合，手机上语音询问汽车故障码" loading="lazy">
+  <figcaption><b>片尾拿来收尾的例子。</b>同一套 Function Call 被接到汽修场景：对着手机说一句，后台去查故障码。视频想说的不是这个产品，而是「模型本身不变，接上什么工具就多一种本事」。<span class="ts">视频截帧 00:06:20</span></figcaption>
+</figure>
+
+<h2><span class="num">1</span>第一步：在扣子建一个空智能体</h2>
+
+<p><b>结论：先建壳，再往里塞能力。别一上来就纠结提示词。</b></p>
+
+<p>路径是固定的：打开扣子 → 点左上角的加号 → 选「创建智能体」→ 填名字、简介、头像<span class="ts">00:01:17</span>。视频里取名「GitHub 查询器」，确认之后会直接跳进智能体编排页<span class="ts">00:01:25</span>。</p>
+
+<p>第二步才是写人设。UP 主的建议是「简单写几句话」就行，也可以照抄扣子内置的模板做更严谨的设定<span class="ts">00:01:43</span>。他给这个智能体写的要求只有两件事：查 GitHub 上的项目并返回结果；当用户输入以 @ 开头时，去调 recallKnowledge 查知识库。</p>
+
+<figure>
+  <img src="img/05-persona-at-trigger.jpg" alt="智能体编排页：人设与回复逻辑里写着「查询 Github 上的项目，并返回结果；当用户输入内容开头为@的时候，调用 recallKnowledge 查询知识库」，右侧技能栏挂着两个 GitHub 插件" loading="lazy">
+  <figcaption><b>全片最值得抄的一段文字。</b>左上那个框就是人设，两句话管住了它的全部行为——一句说干什么，一句说什么时候换工具。右边技能栏挂着的两个插件（github / searchRepositories、GitHub API / get_readme）是后面第 3 步加的。<span class="ts">视频截帧 00:03:28</span></figcaption>
+</figure>
+
+<h3>选模型：为什么是 V3，不是 R1</h3>
+
+<p>编排页上方要选一个模型，扣子内置了当前主流的一批，往下滑能找到 DeepSeek。UP 主的选择理由是「因为我这个智能体并不复杂，所以选择支持工具调用的 V3 版本就可以了」<span class="ts">00:01:31</span>。</p>
+
+<p>这句话里有两个信息量：一是<b>挑模型先看它支不支持工具调用</b>，不支持就挂不上插件；二是复杂度不高时不必上推理模型。后面到工作流那一节，他才换成 R1，理由是「模型选择最聪明的 DeepSeek R1」<span class="ts">00:05:18</span>。</p>
+
+<h2><span class="num">2</span>第二步：挂两个插件，让它能摸到 GitHub</h2>
+
+<p><b>结论：能力是按「动词」拆的，一个动作一个插件。搜索是一个，读文档是另一个。</b></p>
+
+<p>点「插件」后面的加号，进去是一整个插件市场：B 站搜索（等于给模型联网搜索的能力）、代码执行器（能在沙箱里跑代码）等等，各自提供不同功能<span class="ts">00:02:10</span>。UP 主要的只有两样：先加一个<b>搜索仓库</b>的插件，再往下滑找一个<b>读取 README</b> 的插件，「基本上就够用了」<span class="ts">00:02:18</span>。</p>
+
+<p>然后是调试。在右侧窗口里让它「搜一下学习英语相关的项目」<span class="ts">00:02:28</span>，可以看到它先调用了搜索插件，拿到结果之后很快总结成一份列表<span class="ts">00:02:33</span>。接着他复制了第一个项目的地址再问一次，这次 AI 调用的是读 README 的插件，给出的是这个项目具体在干什么<span class="ts">00:02:42</span>。</p>
+
+<figure>
+  <img src="img/03-github-query-result.jpg" alt="调试窗口里并列显示两个插件：github/searchRepositories 与 GitHub API/get_readme，右侧是调用后返回的英语学习项目清单" loading="lazy">
+  <figcaption><b>「先搜、再读」的完整链路。</b>左边两个卡片就是挂上去的两个插件，右边的清单是搜索结果——每条带项目名、星标数、一句话简介。链接在片子里被打了码，本文也照原样不补。<span class="ts">视频截帧 00:02:40</span></figcaption>
+</figure>
+
+<p>还有一处细节值得记：右上角的调试入口能看到「我刚刚提问的时候 AI 具体做了什么」<span class="ts">00:02:52</span>。挂插件之后效果不对，第一件事是去这里看它到底调了哪个工具、传了什么参数，而不是反复改提示词。</p>
+
+<h2><span class="num">3</span>第三步：接知识库，把「自动调用」改成「按需调用」</h2>
+
+<p><b>结论：知识库默认每次提问都翻一遍，既慢又容易答偏。改成按需触发，才像个正常助手。</b></p>
+
+<p>点「知识」里文本类型后面的加号，把之前上传好的视频文稿添加进去<span class="ts">00:03:04</span>。加完之后 UP 主做了一个关键调整：他并不希望每次提问都去翻知识库，所以把触发方式从「自动调用」改成了「按需调用」<span class="ts">00:03:12</span>。</p>
+
+<figure>
+  <img src="img/04-kb-on-demand.jpg" alt="知识库设置弹窗：调用方式一栏里「自动调用」与「按需调用」两个选项，「按需调用」被选中" loading="lazy">
+  <figcaption><b>就这一个开关。</b>默认是「自动调用」，改成「按需调用」之后，弹窗底下那行说明会告诉你：需要在人设与回复逻辑里提示智能体去调用 RecallKnowledge 方法，它才会去查。<span class="ts">视频截帧 00:03:22</span></figcaption>
+</figure>
+
+<p>所以真正的动作在提示词里：在人设后面补一句「当用户输入以 @ 开头的内容时，调用 RecallKnowledge 查询知识库即可」<span class="ts">00:03:21</span>。开关负责「关掉自动」，提示词负责「告诉我什么时候开」——两件事缺一不可，只改开关的话它永远不会主动查。</p>
+
+<p>测试也简单：问一个之前视频里讲过的项目，它很快查出结果，UP 主的评价是「信息完全准确」<span class="ts">00:03:35</span>。</p>
+
+<figure>
+  <img src="img/06-kb-answer.jpg" alt="对话窗口：用户以 @ 开头提问 QQ 相关的开源项目，智能体回复出项目名、地址与项目介绍" loading="lazy">
+  <figcaption><b>@ 一出现，检索就被触发了。</b>回答里给出了项目名和地址，还顺手把「为什么相关」说清楚了——这段内容不在模型脑子里，是从他上传的旧文稿里捞出来的。<span class="ts">视频截帧 00:03:34</span></figcaption>
+</figure>
+
+<h2><span class="num">4</span>第四步：加语音、写开场白，然后发布</h2>
+
+<p><b>结论：语音是这里最省事的一步，勾一下、选个音色就行，不用接任何第三方接口。</b></p>
+
+<p>剩下的是收尾设置：先写开场白，再在这里添加语音功能。UP 主的说法是，这相当于「给 AI 增加了一张嘴」，扣子内置了很多音色<span class="ts">00:03:47</span>；而且「如果你想自己做一个可以打电话的 DeepSeek，只设置这一个功能就能满足需求」<span class="ts">00:03:51</span>。片子里放出的试听是一句「你好，请选择你想让我使用的声音」<span class="ts">00:03:56</span>。</p>
+
+<p>最后点发布，一个「结合了 DeepSeek 和 GitHub 的智能体」就上线了<span class="ts">00:04:02</span>。</p>
+
+<div class="box calm">
+  <h3>这条路径的通用公式</h3>
+  <p>视频在 04:06 处自己总结了一遍：<b>DeepSeek + 带工具调用的版本 + 扣子的插件</b>，就能给 DeepSeek 加上各种功能<span class="ts">00:04:11</span>。换成你自己的场景，就是把「GitHub」替换成你要碰的那个系统。</p>
+</div>
+
+<h2><span class="num">5</span>进阶：自建插件，和工作流的节点</h2>
+
+<p><b>结论：插件不够用时才需要自建；能拼出复杂流程的，是工作流。</b></p>
+
+<p>UP 主举的第一个用法很实用：他为了搜集视频素材要看大量新闻，于是把各种热榜、头条相关的插件全加进去，再在「触发器」里设置定时触发，「我就能每天定时收到一份全网热点简报」<span class="ts">00:04:26</span>。这是把「查一次」变成「每天自己查一次」，动作没变，只是加了时间。</p>
+
+<p>要自建插件，路径是工作空间 → 资源库 → 添加插件 → 创建一个工具。视频里点明了一件关键事：<b>扣子的插件走的是 HTTP 请求</b>，所以「你可以轻松地把各种 HTTP 接口变成插件」<span class="ts">00:04:44</span>。换句话说，只要对方有接口，你不需要等官方适配。</p>
+
+<p>再往上就是工作流：在智能体编排页里，插件下面选「工作流」，创建一个<span class="ts">00:04:54</span>。它用的是节点形式，看着复杂其实简单<span class="ts">00:04:59</span>。视频拿一个「暴打弱智吧」的小流程举例，核心逻辑是让多个 AI 对同一个问题会诊。</p>
+
+<figure>
+  <img src="img/07-workflow-canvas.jpg" alt="工作流画布：左边是开始节点（Input），右边是大模型节点，两者用连线连接" loading="lazy">
+  <figcaption><b>画布上就两个框、一根线。</b>左边那个是开始节点，负责接住用户输入的一串字符；右边是大模型节点。所有工作流都从这个形状开始，剩下的都是往中间加节点。<span class="ts">视频截帧 00:05:00</span></figcaption>
+</figure>
+
+<p>连线之后还有两处必须手填：一是把开始节点的 Input 接到模型的输入上，这样「用户输入的内容就会被开始节点转发给 R1」<span class="ts">00:05:28</span>；二是系统提示词和用户提示词——系统提示词写回复逻辑，用户提示词里引用当前节点的 Input 参数<span class="ts">00:05:36</span>。填完连到结束节点，就可以试运行。</p>
+
+<figure>
+  <img src="img/08-node-system-prompt.jpg" alt="工作流里的节点配置面板：变量区有 Input、系统提示词框里写着让模型全面思考的说明、下方是用户提示词" loading="lazy">
+  <figcaption><b>节点里真正要动的三个地方。</b>上面是变量（Input、output），中间是系统提示词，下面是用户提示词。视频里这段系统提示词写的是「让大模型全面地思考，从已给条件、问题本身、定义、上下文中分析」，不是一句空话，是给了它解题的步骤。<span class="ts">视频截帧 00:05:36</span></figcaption>
+</figure>
+
+<p>他测试的问题是「三个半小时其实是一个半小时」这类绕人的句子，跑出来有结果<span class="ts">00:05:44</span>。接着在 DeepSeek 节点后面又接了一个豆包节点，再通过插件加一道「二次审阅」，一个简单的工作流就成型了<span class="ts">00:05:56</span>。</p>
+
+<figure>
+  <img src="img/09-second-review.jpg" alt="扣子的插件/工具列表界面，多个工具卡片按分类排列，页面标题为「进行二次审阅」" loading="lazy">
+  <figcaption><b>「二次审阅」是一道插件。</b>第一道模型出答案，第二个模型去补，最后一个插件做检查——三段串起来，才叫工作流。片子里这一步是直接在插件列表里挑的现成工具。<span class="ts">视频截帧 00:06:00</span></figcaption>
+</figure>
+
+<p>最后的总结句是：可以把任意的大模型、插件、工作流、数据库组合在一起<span class="ts">00:06:03</span>，还能用条件判断、循环这类逻辑控制做出更复杂的业务<span class="ts">00:06:10</span>。</p>
+
+<h2><span class="num">6</span>它还能联动什么：一张手机界面的例子</h2>
+
+<p>视频开头列的清单里，「随时联动其他平台」是最容易被忽略的一条——调用天眼查、调用高德地图、调用 Arxiv 一句话搜论文<span class="ts">00:00:14</span>。同一个逻辑套到生活场景，就是片子里那张大众点评的界面：手机上问一句，智能体去查店、回来给结果。</p>
+
+<figure>
+  <img src="img/10-dianping-link.jpg" alt="手机界面示例：大众点评与扣子组合，左侧是对话，右侧是返回的店铺卡片与菜品照片" loading="lazy">
+  <figcaption><b>联动平台的样本。</b>左边是对话，右边是被调起来的那张卡片。这类演示的重点不在「能查店」，而在于：模型没变，换一个插件就换一种查询对象。<span class="ts">视频截帧 00:04:10</span></figcaption>
+</figure>
+
+<h2><span class="num">7</span>避坑清单</h2>
+
+<table>
+  <tr><th>坑</th><th>怎么避</th></tr>
+  <tr><td>选了不支持工具调用的模型，插件挂上去不生效</td><td>先确认模型支持 Function Call，再挂插件（视频选 V3 的理由就是这个 <span class="ts">00:01:31</span>）</td></tr>
+  <tr><td>知识库保持「自动调用」，每次闲聊都去翻文档</td><td>改成「按需调用」，并在人设里写明触发条件（如以 @ 开头 <span class="ts">00:03:21</span>）</td></tr>
+  <tr><td>只改了触发方式，没写提示词，它永远不查</td><td>开关和提示词是一对，缺一个都不工作</td></tr>
+  <tr><td>插件挂完效果不对，就开始反复改人设</td><td>先去右上角调试里看它实际调了哪个工具、传了什么参数 <span class="ts">00:02:52</span></td></tr>
+  <tr><td>一次挂一整套插件，出问题不知道是谁的锅</td><td>像视频那样一次加一个、加完就测（搜一次、读一次 <span class="ts">00:02:33</span>）</td></tr>
+  <tr><td>工作流节点连了线，但变量没接</td><td>必须手动把开始节点的 Input 设成模型的输入 <span class="ts">00:05:28</span></td></tr>
+  <tr><td>把「二次审阅」当成模型自己会做</td><td>它是另一个节点/插件，要单独接上去 <span class="ts">00:05:56</span></td></tr>
+  <tr><td>以为插件必须官方提供</td><td>插件就是 HTTP 请求，自己包一个接口也能用 <span class="ts">00:04:44</span></td></tr>
+</table>
+
+<h2><span class="num">8</span>弹幕里观众在问什么（B 站独有的一段）</h2>
+
+<p><b>这一节的每句话都来自弹幕，不是视频作者说的，也没经过验证</b>——放在这里是因为它们补上了视频没讲、或者讲得含糊的部分。</p>
+
+<table>
+  <tr><th>弹幕在说什么</th><th>出现在</th><th>值不值得听</th></tr>
+  <tr><td>「你就不能点一下那个联网搜索吗？」「（联网搜索）」</td><td>00:08</td><td>补手法：模型自带的联网开关能解决一部分「查不到实时信息」，不必一上来就搭智能体</td></tr>
+  <tr><td>「function call 一开，我也能长出好几双手」</td><td>00:30</td><td>把 UP 主那句「多拥有几双手」接了回来，方向没错</td></tr>
+  <tr><td>「这也不是 deepseek 啊」「原来是 coze」「一看就是豆包」</td><td>00:43 / 00:47 / 00:29</td><td><b>指正</b>：观众认为演示的其实是扣子平台上的智能体，不是 DeepSeek 本体。视频里确实说了是在扣子上用带 Function Call 的 DeepSeek 版本 <span class="ts">00:00:36</span>，但画面主体一直是扣子的界面，容易被看成「DeepSeek 出新版了」。至于「是豆包」属于观众猜测，<b>未验证</b></td></tr>
+  <tr><td>「只要 64k，不如原版 deepseek 一根」</td><td>01:45</td><td>问的是上下文长度。视频全程没提 token 上限，也没提额度，这条只能算观众说法，<b>未验证</b></td></tr>
+  <tr><td>「用过了，一天只能两个问题」「可是不免费」</td><td>00:40 / 00:44</td><td>问视频没讲的：免费额度和收费方式。全片一句没提，想动手的人自己去平台页看条款</td></tr>
+  <tr><td>「可以调用电脑吗？」</td><td>00:38</td><td>问视频没讲的能力边界。视频演示的全是「调接口」，没有本地文件、本地软件的操作</td></tr>
+  <tr><td>「能不能查一下股票趋势」「这么厉害能不能查明天的彩票一等奖什么号码」</td><td>00:31 / 00:39</td><td>前者是真实需求（视频开头确实说能查指定股票价格 <span class="ts">00:00:14</span>）；后者是玩笑，不必当真</td></tr>
+  <tr><td>「由于 AI 常受到被投毒的影响，当你让 AI 帮忙找一些化妆品之类的东西时很可能不准」「因此有些东西和事情还需各位谨慎鉴别」</td><td>04:22 / 04:29</td><td>提醒方向对：这类「搜完就总结」的链路，结论质量取决于搜到什么。属个人判断，<b>未验证</b></td></tr>
+  <tr><td>「太麻烦了，我想要现成的」</td><td>02:05</td><td>最实在的一条。视频这条路的价值在「可定制」，不想定制确实没必要自己搭</td></tr>
+</table>
+
+<p>另外两个从弹幕里能直接看出来的信号：一是 410 条弹幕里，「正在看」「好看」「学到了」这类刷屏占了很大比例，真正在讨论技术的不到十分之一；二是夹着若干条「速-营社」之类的兼职引流弹幕（02:20、03:14、03:47、04:54 附近各一条），与内容无关，本文不作引用。</p>
+
+<h2><span class="num">9</span>一页速查</h2>
+
+<div class="box calm">
+  <ul>
+    <li><b>建壳</b>：扣子 → 左上角加号 → 创建智能体 → 名字/简介/头像 <span class="ts">00:01:17</span>。</li>
+    <li><b>选模型</b>：先看支不支持工具调用；简单任务 V3，复杂推理再上 R1 <span class="ts">00:01:31</span>。</li>
+    <li><b>写人设</b>：一句话说干什么，一句话说什么条件下换工具 <span class="ts">00:03:21</span>。</li>
+    <li><b>挂插件</b>：一个动作一个插件，加一个测一个 <span class="ts">00:02:18</span>。</li>
+    <li><b>接知识库</b>：触发方式改「按需调用」+ 人设里写触发词，两个都要 <span class="ts">00:03:12</span>。</li>
+    <li><b>排错</b>：先看调试里它调了什么，再改提示词 <span class="ts">00:02:52</span>。</li>
+    <li><b>要定时</b>：加插件，再去触发器里设时间 <span class="ts">00:04:26</span>。</li>
+    <li><b>要流程</b>：工作流，开始节点 → 模型节点 → 结束，变量手动接 <span class="ts">00:05:28</span>。</li>
+    <li><b>一句话</b>：模型不变，接什么工具就多一种本事 <span class="ts">00:04:11</span>。</li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>事实来源</b>：本文全部步骤、顺序与判断，均来自 B 站视频《语音、画图、PPT、联动全网，我这个完美版的DeepSeek，你们都没有用过！》（UP 主「玄离199」，2025-03-31 发布，时长 06:34，播放 39.2 万，弹幕 410）的<b>本地语音转写</b>，括号里的时间戳可直接回查原片对应位置。</p>
+  <p><b>为什么用本地转写而不是平台字幕</b>：B 站接口返回的 AI 字幕地址不稳定——同一请求连发 6 次，约 40% 会指向另一条视频的字幕文件。本稿的事实源是片内音轨的本地 ASR，平台字幕一律未采用。</p>
+  <p><b>转写已知错字</b>：ASR 把「扣子 / Coze」听成「Koze / Cos」、「GitHub」听成「Gate Hub」、「README」听成「Redmi」、「Function Call」听成「方声靠 / 风声扣」、「DeepSeek」听成「DeepSig / DeepSeq」、「插件」听成「查件」、「开始节点」听成「开设节点」、「弱智吧」听成「弱质疤」、「豆包」听成「逗包」、「头像」听成「投降」；本文按上下文做了修正，无法确认处的专有名词（如「二次审阅」那个插件的具体名称）不猜、不写。</p>
+  <p><b>未采信的部分</b>：UP 主那句「官方提供的这 6 个功能」没有逐一列出，本文只照原话引用，不替他补全清单；「一天只能两个问题」「不如原版 deepseek 一根」「其实就是豆包」等弹幕说法未经验证，只作观众观点并列；弹幕里的兼职引流内容与本文无关，未引用。</p>
+  <p><b>配图说明</b>：全部 10 张配图均为原片截帧，从 1280×720 画面裁切后压缩；<b>已裁掉片内烧制字幕条，且不含 UP 主出镜、正脸、手部、第一人称手持画面</b>。画面内容为软件界面与示例卡片，每张图注都标了截帧时间，可回原片核对。</p>
+  <p><b>说明</b>：本文是视频内容拆解，不是平台使用教程，也不构成对任何产品的推荐。各家平台的功能、额度与收费规则随时会变，以你自己打开时看到的为准。</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "id": "BV1cUoDYaEdb",
+ "bvid": "BV1cUoDYaEdb",
+ "source": "bilibili",
+ "aid": 114238496443263,
+ "cid": 29108601421,
+ "title": "语音、画图、PPT、联动全网，我这个完美版的DeepSeek，你们都没有用过！",
+ "channel": "玄离199",
+ "duration": 394,
+ "viewCount": 392401,
+ "uploadDate": "2025-03-31",
+ "webpage": "https://www.bilibili.com/video/BV1cUoDYaEdb",
+ "category": "AI 工具 / 智能体编排",
+ "categoryKey": "ai",
+ "guideTitle": "给 DeepSeek 装 2 个插件：5 步搭出会查 GitHub 的智能体",
+ "dek": "原生 DeepSeek 只能聊天；在扣子里给它挂上「搜索仓库」和「读取 README」两个插件，它就能自己去 GitHub 找项目、读文档、再总结。全程不写代码，五步点完。",
+ "city": "DeepSeek · 扣子智能体",
+ "steps": 10,
+ "images": 10,
+ "cover": "img/02-agent-editor.jpg",
+ "digestAt": "2026-12-03",
+ "stats": {
+  "view": 392401,
+  "like": 33223,
+  "favorite": 24388,
+  "danmaku": 410
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "B 站 x/player/v2 返回的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为本地 ASR 转写，未采信平台字幕；ASR 对「扣子/GitHub/README/Function Call/插件」等专名有错字，已在正文页脚列对照"
+}
