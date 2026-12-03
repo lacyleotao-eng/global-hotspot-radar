@@ -30,7 +30,8 @@ if (exist) {
 } else {
   task = await taskSpace(SPACE);
 }
-const page = task.page("p1") || (await task.pages())[0] || await task.newPage();
+const pages = await task.pages();
+const page = pages.find(p => p.label === "p1") || pages[0] || await task.newPage();
 
 await page.goto(url, { waitUntil: "domcontentloaded", timeout: 90000 });
 await page.waitForTimeout(4500);

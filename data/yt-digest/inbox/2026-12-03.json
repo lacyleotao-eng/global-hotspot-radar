@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T10:37:32",
+ "types": [
+  "invest",
+  "study",
+  "diy",
+  "car",
+  "outdoor",
+  "gadget"
+ ],
+ "candidates": [
+  {
+   "videoId": "SXT78SDXfCY",
+   "url": "https://www.youtube.com/watch?v=SXT78SDXfCY",
+   "title": "投資理財EP9 : 簡單快速認識ETF！投資新手首選：買ETF就是這麼容易！【德谷拉】",
+   "channel": "德谷拉 Lagood",
+   "duration": 712,
+   "views": 414751,
+   "publishedAt": "",
+   "categoryKey": "invest",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "6sBlwv8jc0g",
+   "url": "https://www.youtube.com/watch?v=6sBlwv8jc0g",
+   "title": "投資該有多簡單？一生受用的常識法則《約翰柏格投資常識》《The Little Book of Common Sense Investing》",
+   "channel": "智慧貓 - Wisdom Cat",
+   "duration": 1795,
+   "views": 26387,
+   "publishedAt": "",
+   "categoryKey": "invest",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "K4j8TU7Byfs",
+   "url": "https://www.youtube.com/watch?v=K4j8TU7Byfs",
+   "title": "DIY Repair Rust Holes with Basic Tools and NO Welding!",
+   "channel": "Paint Society",
+   "duration": 1047,
+   "views": 1150652,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "V1pSHbtYous",
+   "url": "https://www.youtube.com/watch?v=V1pSHbtYous",
+   "title": "DIY Bumper Repair",
+   "channel": "Paint Society",
+   "duration": 982,
+   "views": 749751,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "44IHw9A-Nvo",
+   "url": "https://www.youtube.com/watch?v=44IHw9A-Nvo",
+   "title": "Unlock the Secrets of This Plastic Welding Method! Repair Broken Plastic with Cable Ties",
+   "channel": "Maker Mike",
+   "duration": 564,
+   "views": 88296,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "LXZ-9HUwJqM",
+   "url": "https://www.youtube.com/watch?v=LXZ-9HUwJqM",
+   "title": "How to Negotiate a Car Price: Car Buying Tips and Advice",
+   "channel": "Edmunds Cars",
+   "duration": 499,
+   "views": 164097,
+   "publishedAt": "",
+   "categoryKey": "car",
+   "score": 6,
+   "hasSubs": true
+  },
+  {
+   "videoId": "6beorvr1b0E",
+   "url": "https://www.youtube.com/watch?v=6beorvr1b0E",
+   "title": "How to Deal with Dealers | Car Buying Tips",
+   "channel": "savagegeese",
+   "duration": 916,
+   "views": 109482,
+   "publishedAt": "",
+   "categoryKey": "car",
+   "score": 4,
+   "hasSubs": true
+  },
+  {
+   "videoId": "ZP_sg50DiM0",
+   "url": "https://www.youtube.com/watch?v=ZP_sg50DiM0",
+   "title": "Everything You Need To Know About Buying Your First Car: A Beginner's Guide",
+   "channel": "Step",
+   "duration": 522,
+   "views": 64092,
+   "publishedAt": "",
+   "categoryKey": "car",
+   "score": 4,
+   "hasSubs": true
+  },
+  {
+   "videoId": "MvHtO1TJs6M",
+   "url": "https://www.youtube.com/watch?v=MvHtO1TJs6M",
+   "title": "80% of Your Gear from Home?! A Beginner’s Camping Packing Guide",
+   "channel": "Campfire營火部落",
+   "duration": 555,
+   "views": 123948,
+   "publishedAt": "",
+   "categoryKey": "outdoor",
+   "score": 4,
+   "hasSubs": true
+  },
+  {
+   "videoId": "cdiq_qP9afQ",
+   "url": "https://www.youtube.com/watch?v=cdiq_qP9afQ",
+   "title": "露營新手入坑裝備購買指南！千萬別被話術了！！大發家TheAlphas",
+   "channel": "大發家Alphas",
+   "duration": 1472,
+   "views": 120358,
+   "publishedAt": "",
+   "categoryKey": "outdoor",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "7CMnh7vgxt0",
+   "url": "https://www.youtube.com/watch?v=7CMnh7vgxt0",
+   "title": "【魚乾】新手露營必備清單分享！不會後悔的十樣露營用品！(ft. Ohmy! 原燒)",
+   "channel": "魚乾",
+   "duration": 849,
+   "views": 283077,
+   "publishedAt": "",
+   "categoryKey": "outdoor",
+   "score": 0,
+   "hasSubs": true
+  }
+ ]
+}
