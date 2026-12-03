@@ -1524,7 +1524,7 @@
     var todayBili = docs.filter(function (d) { return d.digestAt === today && d.source === 'bilibili'; }).length;
     var withImg = docs.filter(function (d) { return (d.images || 0) > 0; }).length;
     document.getElementById('ytStat').innerHTML =
-      '<b>' + docs.length + '</b> 篇攻略　·　今天 <b>' + todayYt + '</b> / ' + ytTarget() + ' 篇 + 广东亲子 <b>' + todayGd + '</b> / ' + gdTarget() + ' 篇 + B站 <b>' + todayBili + '</b> 篇</span><br>' +
+      '<b>' + docs.length + '</b> 篇攻略　·　今天 <b>' + todayYt + '</b> / ' + ytTarget() + ' 篇 + 广东亲子 <b>' + todayGd + '</b> / ' + gdTarget() + ' 篇 + B站 <b>' + todayBili + '</b> / ' + biliTarget() + ' 篇</span><br>' +
       '全部带截帧配图：<b>' + withImg + '</b> / ' + docs.length;
 
     var catMap = {};
