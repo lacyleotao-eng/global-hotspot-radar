@@ -1318,3 +1318,42 @@ v4 的三个自造问题，用户不接受：
   `[CANCELLED] Run timed out`。**只要出现连续 90 分钟超时，八成是模型侧卡住，不是脚本问题。**
 - 不要只看「有没有 commit」；失败的任务不会写文件，也不会留痕到 git。
 - 模型切换只用 `automation_update` 的 `modelId`，不要直接改库。
+
+## 2026-12-03 10:00 修「今天打开还是昨天」
+
+用户 09:51 截图反馈：12 月 3 日打开首页，今日发布还停在 12-02。
+
+### 两个独立原因
+
+1. **缓存（主因）**：`index.html` 里 `data/embed.js`、`data/issue-embed.js`、`data/picks-embed.js`、
+   `data/ready-embed.js`、`data/audit-embed.js`、`data/viral-embed.js`、`app.js`、`styles.css`
+   都没有版本号。GitHub Pages 静态资源 `max-age=600`，浏览器/CDN 缓存命中后即使文件已更新，
+   页面仍用旧脚本渲染。只有 `yt-embed.js`、`taobao-embed.js` 当时带了 `?v=`。
+   → 在 `scripts/make_issue.py` 加 `bump_index_version()`：每次组包把上述全部资源的 `?v=`
+   刷成当前时间戳，强制回源。
+2. **数据本身是新的**：14 篇稿（公众号 6 / 头条 8）在 09:50:14 已落盘、自检全过（最低 85.3）、
+   issue `status=ready`、09:50 已 push，Pages 09:50 开始构建。用户截图那一刻正好在构建中 + 缓存。
+
+### 顺手修的两处
+
+- `audit.json` 的 `coverage.date` 是 12-02：流水线顺序错了——`audit_ready.py` 先跑、`picks.json`
+  后重建，覆盖率读到了昨天的 picks。已重跑 audit + make_issue，现在 `coverage 14/14，date=2026-12-03`。
+  **以后顺序固定：build_picks_from_ready → audit_ready → make_issue。**
+- 顶部那行「条目更新 12-02 21:03」容易读成「站点没更新」，它其实是**情报池最后一次抓取**的时间。
+  改成「情报采集 12-02 21:03」并加 title 说明。今天没采新条目是因为昨晚 22:15 海外采集超时、
+  今早 04:00 素材体检也超时（见上一条复盘），不是页面 bug。
+
+### 补跑任务处置
+
+昨晚建的四条一次性补跑（公众号 6 / 头条 4 / 微头条 4 / 配图收口）目标已由 09:50 那批产出达成，
+四条都还没执行，全部删除，避免 10:38 起重复写一遍、重复组包。
+
+### 怎么自查（以后先看这条）
+
+```bash
+# 线上数据日期（绕过缓存）
+curl -s "https://lacyleotao-eng.github.io/global-hotspot-radar/data/issue-embed.js?cb=$RANDOM" | head -c 200
+# 构建状态
+gh api repos/lacyleotao-eng/global-hotspot-radar/pages/builds/latest --jq '.status+" "+.commit[0:7]'
+```
+`status=building` 时页面就是旧的，等 1–3 分钟；`built` 且数据仍是昨天，才是真没产出。
