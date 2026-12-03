@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-03T21:03:25+08:00",
-  "total": 310,
+  "updatedAt": "2026-12-03T22:19:16+08:00",
+  "total": 321,
   "byType": {
-    "resource": 58,
-    "news": 106,
-    "idea": 26,
+    "idea": 28,
+    "news": 112,
+    "resource": 60,
+    "discussion": 56,
     "hotspot": 46,
-    "demand": 19,
-    "discussion": 55
+    "demand": 19
   },
   "sources": [
     "12306 / 自贡网",
@@ -41,6 +41,7 @@
     "Lobste.rs",
     "Malspark",
     "NGA",
+    "NSA 官方",
     "OSCHINA",
     "PC Gamer",
     "Product Hunt",
@@ -53,6 +54,7 @@
     "The Verge",
     "Tom's Hardware",
     "V2EX",
+    "WireGuard 邮件列表",
     "X",
     "X / Twitter",
     "X（经 DeAI News 整理）",
@@ -120,10 +122,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 277,
+  "leadsTotal": 287,
   "byTarget": {
-    "公众号": 148,
-    "今日头条": 129
+    "公众号": 153,
+    "今日头条": 134
   },
-  "lastBatch": 12
+  "lastBatch": 11
 }

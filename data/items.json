@@ -2,6 +2,785 @@
   "version": 2,
   "items": [
     {
+      "title": "The Verge 评论：2026 年证明“Windows 就是 Xbox”走不通，掌机玩不了 GTA VI",
+      "summary": "The Verge 12 月 3 日刊出 Sean Hollister 的评论《2026 showed that Windows cannot be Xbox》。文章回顾微软一年前称要把 Windows 做成“最好的游戏场所”，并用 Ally 系列掌机暗示 Xbox 与 Windows 合流；但现实是这些 Windows 掌机无法运行“Xbox 史上最大的游戏”。文章给出数据：GTA VI 于 11 月 19 日发售后成为史上最赚钱的娱乐产品首发，单日收入 37.9 亿美元，首周销量超过 5000 万份，且只在 PlayStation 与 Xbox 两个主机平台发售；微软虽拿到 GTA VI 的云游戏转播权，但该游戏并不会串流到微软此前宣称“都是 Xbox”的所有设备类型上。",
+      "type": "idea",
+      "subtype": "科技评论",
+      "region": "海外",
+      "platform": "The Verge",
+      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "publishedAt": "2026-12-03T05:28:30-05:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 The Verge 原文；销量与收入数字为文章引用并内链至其自有报道与 Alinea Analytics 分析",
+        "verifiedAt": "2026-12-03T22:06:00+08:00",
+        "notes": "属评论文章，观点部分为作者判断；37.9 亿美元与 5000 万份为媒体报道口径，非发行商官方公告。文章内提到的“Xbox 新掌门 Asha Sharma 3 月停用 This is an Xbox 营销”为背景事实。"
+      },
+      "citations": [
+        {
+          "title": "GTA VI 首周销量分析（Alinea Analytics）",
+          "url": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in",
+          "publisher": "Alinea Analytics",
+          "date": "2026-11",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "这篇的价值是把“平台融合”的叙事拆成可验证的产品能力：掌机能不能跑、云游戏能不能串、权利方让不让你串。微软三年的营销话术在 GTA VI 这一款游戏上集中失效，恰好说明内容方仍然握有分发 veto。对国内读者的类比很直接：任何“一个账号打通所有屏幕”的承诺，最终都取决于最强势的内容方是否点头。",
+        "community": "评论区普遍认同作者判断，但也有玩家指出 Windows 掌机的价值在于可玩 PC 库与模组，不必以“能不能跑 GTA VI”为唯一标准。",
+        "sentiment": "争议",
+        "source": "The Verge 评论"
+      },
+      "tags": [
+        "Xbox",
+        "Windows",
+        "掌机",
+        "GTA6",
+        "平台战略"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "微软讲了三年的“万物皆 Xbox”，被一款游戏拆穿了",
+          "angle": "以 GTA VI 为试金石，检验“平台融合”承诺到底兑现了多少",
+          "outline": [
+            "起点：2025 年微软称要把 Windows 变成“最好的游戏场所”，Ally 掌机被当成 Xbox 的未来",
+            "试金石：GTA VI 单日 37.9 亿美元、首周超 5000 万份，只在 PS 与 Xbox 主机发售",
+            "断点一：Windows 掌机硬件跑不动这款游戏",
+            "断点二：微软拿到云游戏权，但游戏不串流到它宣称“都是 Xbox”的所有设备",
+            "结论：平台叙事的天花板不在操作系统，而在内容方的授权边界"
+          ],
+          "audience": "游戏玩家、科技行业读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "销量与收入为媒体口径，需注明来源；评论观点要标明是 The Verge 作者判断",
+          "basis": "The Verge 评论中的 GTA VI 数据与串流授权事实"
+        }
+      ],
+      "id": "9415fd13440460d1"
+    },
+    {
+      "title": "WireGuard 作者宣布着手 v2 协议：为后量子时代重做握手，承认“很难做得像 ECC 那样优雅”",
+      "summary": "WireGuard 作者 Jason A. Donenfeld 12 月 2 日在官方邮件列表发帖，称项目已注意到近期“AI 推动数学进展、可能影响密码安全”的讨论，并已开始研究 WireGuard v2。他给出两条过渡建议：能离线预共享密钥的场景直接启用 256 位预共享密钥，安全性就归结为攻破 ChaCha20；不能预共享的，可在既有隧道内跑后量子密钥交换，把结果填入预共享密钥槽，部分 VPN 服务商已在这么做。他同时说明 v2 沿用“版本化加密”思路，但坦言用当前后量子原语做出保留 WireGuard 全部特性的优雅设计“确实有挑战”。",
+      "type": "news",
+      "subtype": "开源/安全",
+      "region": "海外",
+      "platform": "WireGuard 邮件列表",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "publishedAt": "2026-12-02T21:05:49+00:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "Hacker News 讨论 181 条（抓取时点）",
+          "shares": "Hacker News 837 分（抓取时点）"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 wireguard 官方邮件列表原帖全文，作者署名与时间戳为服务器生成",
+        "verifiedAt": "2026-12-03T22:02:00+08:00",
+        "notes": "帖中未给出 v2 的时间表或草案，只表示“已在研究”，不应写成“即将发布”。作者引用的背景链接即 NSA 同日的 PQC 新闻稿。"
+      },
+      "citations": [
+        {
+          "title": "Hacker News 讨论：Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries",
+          "url": "https://news.ycombinator.com/item?id=50736464",
+          "publisher": "Hacker News",
+          "date": "2026-12-02",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "这条是 NSA 那封指引在开源侧的第一个具体反应，含金量在于作者给了“今天就能做”的过渡方案，而不是只喊口号。对国内做代理、组网、SD-WAN、远程办公产品的团队，预共享密钥+后量子 KEX 的组合是成本最低的临时解，值得直接照做。也要如实写明：v2 没有时间表，且作者自己说设计难度很大。",
+        "community": "HN 讨论多在算工程量：后量子密钥交换让握手包变大、分片与 MTU 变麻烦，移动网络下重传代价高；也有人认为预共享密钥方案早就够用，只是没人配。",
+        "sentiment": "中性",
+        "source": "WireGuard 官方邮件列表"
+      },
+      "tags": [
+        "WireGuard",
+        "后量子",
+        "VPN",
+        "开源协议",
+        "密码学"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "1f6e5b1c827643fb"
+    },
+    {
+      "title": "George Hotz 改口：AI 写代码已经比我强，六个月前还说编程智能体是笔亏本买卖",
+      "summary": "The Decoder 12 月 2 日报道，美国知名黑客 George Hotz 在博客中承认，Astra 6.2、Gemini Neon、Fable 5.2 等当前模型写的代码比他更好，原话是“AI 比我聪明，而且不会很快停下……AI 最棒的地方是雇起来太容易”。报道指出，这与他六个月前把编程智能体称为“代价高昂的错误”的判断相反。报道未披露其博客原文的更多技术细节。",
+      "type": "idea",
+      "subtype": "人物观点",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "publishedAt": "2026-12-02T20:37:49+00:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
+        "caption": "The Decoder 文章头图，抽象黑客与波浪意象插画",
+        "rights": "版权归 The Decoder 所有，仅记录原站链接，未下载转存"
+      },
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "原文评论 0 条（页面显示）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 The Decoder 报道正文与 RSS 摘要；引语为报道对 Hotz 博客的转述",
+        "verifiedAt": "2026-12-03T22:07:00+08:00",
+        "notes": "未取得 Hotz 博客原文链接，引语属媒体转述，写稿时标注“据 The Decoder 报道”。他所说的“更强”是主观判断，无基准测试。"
+      },
+      "citations": [
+        {
+          "title": "The Decoder 原文（RSS 摘要含直接引语）",
+          "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+          "publisher": "The Decoder",
+          "date": "2026-12-02",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "Hotz 的转向之所以值得写，不是因为他说 AI 强，而是因为他半年前刚公开否定过这条路——这种“自己打自己脸”的样本比任何评测都有说服力。但要克制：他的判断是感受式的，没有 benchmark、没有任务清单。真正值得追问的是“比我强”指哪种代码：脚本、驱动，还是需要架构判断的系统。",
+        "community": "HN 与社交平台上分成两派：一派认为这是最强背书，另一派指出 Hotz 一向以夸张表达博关注，且他卖的是 AI 相关公司。",
+        "sentiment": "争议",
+        "source": "The Decoder 转述 Hotz 博客"
+      },
+      "tags": [
+        "George Hotz",
+        "AI编程",
+        "编程智能体",
+        "人物"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "半年前说“编程智能体是亏本买卖”的人，现在承认 AI 写得比自己好",
+          "angle": "用一个人的公开转向，讨论“资深工程师如何判断 AI 编程的真实水位”",
+          "outline": [
+            "人物背景：George Hotz，iPhone 越狱与 PS3 破解成名的黑客，后来做自动驾驶与开发工具",
+            "半年前的判断：编程智能体成本高、收益低，是“代价高昂的错误”",
+            "现在的说法：Astra 6.2、Gemini Neon、Fable 5.2 写的代码比他好，“AI 雇起来太容易”",
+            "如何理解这种反转：模型能力的跃迁速度超过个人经验更新的速度",
+            "留给读者的判断框架：把“比我强”拆成任务类型、可验证性、维护成本三个维度"
+          ],
+          "audience": "开发者、技术管理者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "引语为媒体转述，须标注来源；不可写成“实测证明 AI 超过人类顶级工程师”",
+          "basis": "The Decoder 报道中转述的 Hotz 博客引语"
+        }
+      ],
+      "id": "54015f6d1f9036df"
+    },
+    {
+      "title": "克雷数学研究所为难：黎曼猜想的 100 万美元奖金，规则写在 AI 之前",
+      "summary": "The Decoder 12 月 2 日报道，克雷数学研究所正在审查黎曼猜想证明是否符合其 100 万美元千禧年大奖的评奖条件。报道称该证明由数学家 Levent Alpöge 提供核心思路、Anthropic 的 Claude 承担执行工作，而千禧年大奖的规则制定于 AI 参与数学研究之前，未覆盖“人出想法、AI 做执行”这种情形。报道未说明研究所的最终决定或时间表。",
+      "type": "news",
+      "subtype": "学术/AI",
+      "region": "海外",
+      "platform": "The Decoder",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "publishedAt": "2026-12-02T18:09:49+00:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png",
+        "caption": "The Decoder 文章头图，克雷数学研究所与黎曼猜想主题配图",
+        "rights": "版权归 The Decoder 所有，仅记录原站链接，未下载转存"
+      },
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "原文评论 0 条（页面显示）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "读取 The Decoder 报道与摘要；未取得克雷研究所的公开声明原文",
+        "verifiedAt": "2026-12-03T22:08:00+08:00",
+        "notes": "证明本身是否通过同行评议、研究所是否已正式受理，报道均未说明，属媒体转述。写稿时必须保留不确定性，不能写成“黎曼猜想已被证明并获奖”。"
+      },
+      "citations": [
+        {
+          "title": "The Decoder 原文",
+          "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+          "publisher": "The Decoder",
+          "date": "2026-12-02",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "比起“AI 证明了黎曼猜想”这种标题，这条真正的新闻点是制度滞后：奖金规则假设作者是人，评委没写过“人类出思路、模型出证明”该怎么署名。这是所有学术奖励体系接下来都要面对的同类问题，也是国内基金、评奖机构可以提前想清楚的事。",
+        "community": "数学圈讨论集中在证明的验收状态与署名归属，普遍认为在正式同行评议完成前不宜讨论奖金。",
+        "sentiment": "争议",
+        "source": "The Decoder 报道"
+      },
+      "tags": [
+        "黎曼猜想",
+        "千禧年大奖",
+        "Claude",
+        "AI数学",
+        "学术制度"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "AI 帮忙证出黎曼猜想，100 万美元奖金却不知道该发给谁",
+          "angle": "从“奖金归属”这个小切口，讲 AI 参与科研后制度跟不上的大问题",
+          "outline": [
+            "背景：黎曼猜想是千禧年七大难题之一，悬赏 100 万美元",
+            "这次的组合：数学家 Levent Alpöge 出思路，Anthropic 的 Claude 做执行",
+            "卡点：评奖规则写于 AI 参与研究之前，没有“人机合作”条款",
+            "更大的问题：以后论文署名、基金申请、职称评审都要回答“AI 算不算作者”",
+            "提醒：证明本身仍在验收流程中，报道未给出研究所的结论"
+          ],
+          "audience": "大众读者、科研与高校从业者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不得写成“黎曼猜想已被证明”；须注明报道未说明评奖结论与评议状态",
+          "basis": "The Decoder 报道中关于评奖规则与 Alpöge/Claude 分工的表述"
+        }
+      ],
+      "id": "f22d9207d638c0b4"
+    },
+    {
+      "title": "iPhone Duo 裂屏后续：苹果零售店替换屏幕缺货，内部备忘录称“很快解决”",
+      "summary": "TechCrunch 12 月 2 日援引彭博报道称，苹果首款折叠机 iPhone Duo 在裂屏问题后出现新的供应链麻烦：零售店替换屏幕等维修件短缺。苹果最初对裂屏用户直接整机更换，近期改为维修处理，但门店常缺替换件。彭博称一份近期内部备忘录提到该问题“将很快解决”，并列出给顾客的三个选项：换新机、订购配件、或等待。报道同时指出 Duo 销量仍强，近期研究显示其销量超过三星同类折叠机；苹果正面临 AI 热潮推高存储价格、需要新收入来源的压力，现任 CEO 为 John Ternus。",
+      "type": "news",
+      "subtype": "消费电子",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "publishedAt": "2026-12-02T14:44:00-08:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 TechCrunch 原文；核心事实（缺件、内部备忘录、三项处理方案）来自其对彭博付费报道的转述",
+        "verifiedAt": "2026-12-03T22:05:00+08:00",
+        "notes": "苹果未回应 TechCrunch 置评请求，无官方口径；缺件范围与持续时间均未量化，属媒体转述，写稿时应保留“据彭博报道”。"
+      },
+      "citations": [
+        {
+          "title": "Apple faces shortages of iPhone Duo screens and other repair parts amid cracks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+          "publisher": "Bloomberg",
+          "date": "2026-12-02",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "折叠屏真正的成本不在首发价，而在第一次换屏。苹果把策略从“整机换新”改成“维修”，本质是把早期口碑成本转成售后成本，结果卡在备件上——这是所有折叠机厂商都会遇到的坎。国内读者最有共鸣的点是：折叠屏买了两年，换屏价格和等待时间才是决定复购的因素。",
+        "community": "海外社交平台上用户主要抱怨门店“没有件、只能等”，也有人认为裂屏比例仍属少数、不影响购买决策。",
+        "sentiment": "负面",
+        "source": "TechCrunch 转述彭博"
+      },
+      "tags": [
+        "iPhone Duo",
+        "折叠屏",
+        "苹果",
+        "售后",
+        "供应链"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "折叠屏的第一道坎不是价格，是换屏",
+          "angle": "以苹果从“整机换新”退回“维修却缺件”为切口，讨论折叠机售后的真实成本结构",
+          "outline": [
+            "事实链：裂屏 → 先整机换 → 改为维修 → 门店缺替换屏，内部备忘录称很快解决",
+            "为什么缺：折叠屏面板良率与备件库存天然比直板机紧张，厂商通常按销量比例备件",
+            "对比：Duo 销量仍超过三星同类机型，说明“卖得好”和“修得动”是两条独立的曲线",
+            "对消费者的建议：买折叠机前先查换屏报价与备件周期，而不是只看首发评测",
+            "行业含义：折叠机竞争进入第二阶段，售后与保险会成为差异化战场"
+          ],
+          "audience": "数码消费者、手机行业从业者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "缺件规模与持续时间未公开，不可写“大规模缺货”；苹果未置评，需标注消息源为彭博",
+          "basis": "TechCrunch 转述彭博报道中的内部备忘录与三项处理方案"
+        },
+        {
+          "target": "今日头条",
+          "headline": "苹果折叠机卖得好却修不动：门店换屏没货，只能让顾客等",
+          "angle": "用“买了折叠机，屏裂了却修不了”的具体场景讲售后短板",
+          "outline": [
+            "发生了什么：iPhone Duo 出现裂屏后，零售店替换屏幕短缺",
+            "苹果的三种处理：换新机、订购配件、让顾客等待",
+            "反差点：这款机型销量仍超过三星同类产品",
+            "背景：存储涨价、苹果急需新收入，Duo 是最受关注的新品",
+            "提醒：折叠机用户应提前确认换屏价格与保修条款"
+          ],
+          "audience": "大众消费者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不要写具体缺货数量或故障率，来源未给",
+          "basis": "TechCrunch 报道中的缺件与三项处理方案"
+        }
+      ],
+      "id": "ca714330de8fc176"
+    },
+    {
+      "title": "Jeff Dean 新公司 Discovery Loop 完成 12 亿美元种子轮，37 人团队自称人均产出是同业 10 倍",
+      "summary": "TechCrunch 12 月 2 日报道，谷歌前首席科学家 Jeff Dean 8 月离职创办的 Discovery Loop 宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 及谷歌母公司 Alphabet 参投，另有 200 多位天使，包括 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、李飞飞、Raquel Urtasun、Vint Cerf。联合创始人为 Sanjay Ghemawat、Quoc Le、Oriol Vinyals。Dean 称公司收到数千份简历、做了 400 场面试后目前 43 人；团队自建了版本控制、分布式文件系统、集群调度与协作式编码框架，并称按多项指标“人均产出至少是别处的 10 倍”。",
+      "type": "news",
+      "subtype": "商业/融资",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "publishedAt": "2026-12-02T13:42:00-08:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 TechCrunch 原文全文；融资金额、领投方、参投方与团队规模均出自报道对 Dean 公告与公司博客的转述",
+        "verifiedAt": "2026-12-03T22:04:00+08:00",
+        "notes": "TechCrunch 为媒体报道，一手来源是 Dean 的 X 帖与 discoveryloop.com 博客（报道内链）。公司产品形态、收入均未披露；“10 倍产出”是 Dean 自述，属未经第三方验证的说法。"
+      },
+      "citations": [
+        {
+          "title": "Discovery Loop 种子轮公告（公司博客）",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-02",
+          "relation": "一手"
+        },
+        {
+          "title": "Jeff Dean 在 X 上宣布融资",
+          "url": "https://x.com/JeffDean/status/2128148742809497633",
+          "publisher": "X",
+          "date": "2026-12-02",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "12 亿美元的种子轮，在硅谷历史上属于极端个例，它买的不是产品而是四个人过去二十年的履历：Ghemawat 是 BigTable/MapReduce 的工程支柱，Le 是 Google Brain 创始成员，Vinyals 是 DeepMind 的资深研究员。值得写的不是金额，而是“公司先自建全套基础设施”这个选择——一流团队在 AI 时代重新回到了垂直整合。国内读者容易代入的问题是：同样的钱给中国团队，能不能买到同样的信任溢价。",
+        "community": "海外讨论集中在两点：一是种子轮估值与“公共效益公司（PBC）”定位是否矛盾，二是“人均 10 倍产出”缺乏可核验口径。",
+        "sentiment": "正面",
+        "source": "TechCrunch 报道 + 公司博客"
+      },
+      "tags": [
+        "Jeff Dean",
+        "Discovery Loop",
+        "融资",
+        "AI实验室",
+        "硅谷"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "12 亿美元的种子轮，买的是四个人的简历",
+          "angle": "从“AI 时代的人才定价”切入，解释为什么还没有产品就能拿到超过多数上市公司市值的融资",
+          "outline": [
+            "事实层：12 亿美元种子轮、Radical 与 Khosla 领投、Alphabet 也在名单里、200 多位天使包含四位诺奖级学者",
+            "团队层：Dean + Ghemawat + Le + Vinyals，正好是谷歌分布式系统与深度学习两条主线的核心人物",
+            "反常识细节：43 人的公司先自建版本控制、分布式文件系统、集群调度和编码框架，而不是买现成的",
+            "争议点：“人均 10 倍产出”是创始人自述，用什么指标、跟谁比都没公开，读者应把它当信号而非结论",
+            "落点：当算力和人才都极度集中，创业公司的护城河正在从“产品”回到“基础设施与人才密度”"
+          ],
+          "audience": "科技从业者、投资人、对硅谷动向感兴趣的读者",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "融资额与投资方以 TechCrunch 转述为准，公司产品与收入均未披露，不要推测业务模式；“10 倍产出”必须标注为 Dean 自述",
+          "basis": "TechCrunch 报道中的融资金额、投资方名单与 Dean 表述"
+        },
+        {
+          "target": "今日头条",
+          "headline": "谷歌前首席科学家创业，还没产品就融了 12 亿美元，团队只有 43 人",
+          "angle": "用“一场面试 400 轮、在咖啡馆招人”的细节讲 AI 顶尖人才的争夺战",
+          "outline": [
+            "谁：Jeff Dean，谷歌前首席科学家，8 月带三名核心研究员离职",
+            "多少钱：12 亿美元种子轮，Alphabet 自己也投了",
+            "怎么组队：数千份简历、400 场面试、最终 43 人，含信息学奥赛奖牌得主与 ACM 计算奖得主",
+            "他们在造什么：暂时只说“用 AI 做科研实验”，但已自建全套底层系统",
+            "一句可引用的判断：Dean 称按多项指标人均产出是别处的 10 倍（自述，未经第三方验证）"
+          ],
+          "audience": "大众科技读者、职场人",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不要写“估值多少亿”，报道未给估值；不要编造产品方向",
+          "basis": "TechCrunch 报道中的面试轮次、团队人数与 Dean 表述"
+        }
+      ],
+      "id": "b6a4313e18afd99c"
+    },
+    {
+      "title": "Waymo 向 6 座美国城市开放青少年账号：13 岁可独自叫无人驾驶出租车",
+      "summary": "TechCrunch 12 月 2 日报道，Waymo 宣布将青少年账号计划扩展到 6 座美国城市：达拉斯、休斯敦、迈阿密、奥兰多、圣安东尼奥和坦帕。13 至 17 岁青少年只要绑定父母或监护人的账号，即可呼叫无人驾驶车辆，并可按此前规则携带最多 3 名 13 至 17 岁的同伴。该计划 2025 年夏季在凤凰城首发，9 月扩展至纳什维尔。Waymo 未说明如何核验年龄。报道称其付费订单从 2024 年 5 月的每周约 5 万单增至今年早些时候的每周逾 50 万单，运营城市从数个增至 15 个。",
+      "type": "news",
+      "subtype": "出行/科技",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "publishedAt": "2026-12-02T13:41:00-08:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 TechCrunch 原文；城市名单、年龄区间、账号绑定要求为 Waymo 官方公告转述",
+        "verifiedAt": "2026-12-03T22:12:00+08:00",
+        "notes": "Waymo 未公布年龄核验方式，也未给出各城市上线具体日期；“每周 50 万单”为公司此前公开口径。"
+      },
+      "citations": [
+        {
+          "title": "TechCrunch：Waymo 青少年账号扩展报道",
+          "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-02",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "无人驾驶真正难的从来不是技术演示，而是“敢不敢让孩子一个人上车”。Waymo 把青少年当增长抓手，本质是在抢家庭这个高频、可预测、对价格不敏感的用户群，同时也是在替整个行业做社会接受度测试。国内 Robotaxi 想复制这一步，卡点不在车，而在监护责任与事故定责的法律框架。",
+        "community": "美国本地讨论以家长视角为主：有人认为比让青少年自己开车安全，也有人担心独自乘车的人身安全与计费争议。",
+        "sentiment": "争议",
+        "source": "TechCrunch 报道"
+      },
+      "tags": [
+        "Waymo",
+        "Robotaxi",
+        "无人驾驶",
+        "青少年",
+        "出行"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "美国 13 岁孩子可以自己叫无人驾驶出租车了，家长账号一键绑定",
+          "angle": "从“敢不敢让孩子独自上车”这个家庭场景，讲无人驾驶落地的真实门槛",
+          "outline": [
+            "新政策：13–17 岁绑定家长账号即可在 6 座城市叫 Waymo，可带 3 名同龄同伴",
+            "扩张路径：凤凰城起步，纳什维尔跟进，这次一次加 6 城",
+            "规模数据：每周付费订单从约 5 万增至逾 50 万，运营城市达 15 个",
+            "商业逻辑：抢家庭高频用户，让 App 变成日常习惯",
+            "国内对照：责任认定与监护规则不解决，这类场景很难落地"
+          ],
+          "audience": "大众读者、出行行业从业者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不写具体上线日期（官方未给）；年龄核验方式未公开，不可臆测",
+          "basis": "TechCrunch 报道中的城市名单、年龄规则与订单数据"
+        }
+      ],
+      "id": "2e2aa7ca1e862b82"
+    },
+    {
+      "title": "Product Hunt 上新 Waku Agent：在手机上“说一句”，Claude Code、Codex、Cursor 都能记住",
+      "summary": "Product Hunt 12 月 2 日上线 Waku Agent（隶属 Waku.One），定位是给团队 AI 智能体用的共享记忆与看板：在手机 App 里把决定或客户反馈说出来，内容即成为 Claude Code、Codex、Cursor、ChatGPT 都可读取的记忆，团队成员与各自的智能体共用同一份规则和决定，并可看到每条记忆由哪个智能体写入、被读取多少次。创始人称三人团队 7 天内在看板上留下 41 条由智能体撰写的交接记录，核心代码开源在 GitHub（ShenSeanChen/waku-agent）。页面未显示投票数。",
+      "type": "resource",
+      "subtype": "产品工具/AI",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "publishedAt": "2026-12-02T12:23:00-08:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "新出现",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 Product Hunt 产品页与创始人自述；发布时间取自 Product Hunt 官方 Atom feed",
+        "verifiedAt": "2026-12-03T22:09:00+08:00",
+        "notes": "“41 条交接记录”为创始人自述，无法核对；Product Hunt feed 不提供投票数，页面亦不可见，故标不可见。时间为 feed 给出的本地时间，时区按 -08:00 记录。"
+      },
+      "citations": [
+        {
+          "title": "开源核心仓库 waku-agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "publisher": "GitHub",
+          "date": "2026-12",
+          "relation": "一手"
+        },
+        {
+          "title": "Product Hunt 官方 Atom feed（发布时间来源）",
+          "url": "https://www.producthunt.com/feed",
+          "publisher": "Product Hunt",
+          "date": "2026-12-02",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "“跨智能体共享记忆”正在成为独立品类：昨天是上下文，今天是记忆层，明天大概率会出现记忆的权限与审计。Waku 的差异化不在技术，而在场景选择——它赌的是“走廊里的决定”这类只在手机上发生的口头信息，这是桌面端工具抓不到的。国内做团队协作或 Coding Agent 的团队可以直接借鉴这个切入点，但要注意它目前只是三人团队的产品，稳定性未经规模验证。",
+        "community": "Product Hunt 评论区主要问权限与隐私：记忆被所有智能体读，如何防止把 A 项目的信息带进 B 项目。",
+        "sentiment": "正面",
+        "source": "Product Hunt 产品页 + 创始人自述"
+      },
+      "tags": [
+        "AI记忆",
+        "Coding Agent",
+        "团队协作",
+        "ProductHunt",
+        "开源"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "3e5df5e13d9bb9ee"
+    },
+    {
+      "title": "HN 热帖：自由职业建站这门生意，正在被 AI 终结",
+      "summary": "一篇题为《The end of freelance web development》的博客文章 12 月 2 日被提交到 Hacker News 后登上首页，获 525 分、446 条评论。作者以自身承接小型网站项目的经历，讨论客户如今可以用 AI 工具自行生成站点后，自由职业建站的报价与需求如何被压缩，以及接单型开发者面临的转型压力。文章原始发布日期为 2026 年 11 月 4 日。",
+      "type": "discussion",
+      "subtype": "职场/社会",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "publishedAt": "2026-11-04T00:00:00+00:00",
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "成熟",
+        "signals": {
+          "views": "不可见",
+          "likes": "Hacker News 525 分（抓取时点）",
+          "comments": "Hacker News 446 条评论（抓取时点）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 HN 条目页的分数、评论数与提交时间；文章为作者第一人称经历叙述",
+        "verifiedAt": "2026-12-03T22:11:00+08:00",
+        "notes": "文章原发布于 11 月 4 日，12 月 2 日才被提交到 HN 引发讨论，故热度和当窗性来自讨论而非文章本身；作者收入数据为个人自述，无第三方核验。"
+      },
+      "citations": [
+        {
+          "title": "Hacker News 讨论页",
+          "url": "https://news.ycombinator.com/item?id=50732864",
+          "publisher": "Hacker News",
+          "date": "2026-12-02",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "446 条评论说明这不是一个人的焦虑。真正被 AI 吃掉的是“5000 到 2 万美元的小型企业站”这一档：需求标准化、验收标准模糊、客户对质量不敏感，正好是模型最擅长的区间。反过来，需要承担业务结果、要做系统集成与长期维护的项目反而更贵了。这个分层判断可以直接迁移到国内的外包与建站市场。",
+        "community": "评论区两派：一派说客户本来就想花更少的钱得到“够用”的站，AI 只是满足了真实需求；另一派认为低价单消失后，中间层开发者被迫与平台和模板竞争，行业会两极分化。",
+        "sentiment": "负面",
+        "source": "Hacker News 讨论 + 作者博客"
+      },
+      "tags": [
+        "自由职业",
+        "建站",
+        "AI替代",
+        "职场",
+        "外包"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "被 AI 吃掉的不是程序员，是“五千美元一个站”这门生意",
+          "angle": "把“AI 取代开发者”的笼统讨论，拆成按项目价位分层的具体判断",
+          "outline": [
+            "现象：一篇自由职业者自述在 HN 拿到 446 条评论，讨论建站生意如何萎缩",
+            "被吃掉的是哪一档：需求标准化、验收模糊、客户对质量不敏感的小型站点",
+            "为什么这一档最脆弱：AI 生成的原型已经“够用”，客户不再为过程付费",
+            "反而更贵的部分：要背业务结果、做系统集成、长期维护的项目",
+            "对国内外包/建站从业者的启示：把交付物从“页面”换成“可衡量的业务结果”"
+          ],
+          "audience": "自由职业者、外包与建站从业者、技术管理者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "作者收入与案例为个人自述，不可当作行业统计数据；“终结”是修辞，用“被压缩”更准确",
+          "basis": "HN 讨论页的分数与评论数、作者博客中的一线经历叙述"
+        }
+      ],
+      "id": "e1e49b7f9267055e"
+    },
+    {
+      "title": "NSA 建议立即向抗量子密码迁移，亚马逊、苹果、谷歌、OpenAI 等八家联合表态支持",
+      "summary": "美国国家安全局 12 月 2 日发布新闻稿，建议国家保密系统（NSS）的所有者、运营者和供应商“立即加速”向抗量子密码（PQC）迁移，并同步发布《Immediate Actions to Push Toward Post-Quantum》指引，要求清点公钥算法、数字签名与固件校验等密码依赖，优先更换难以在设备生命周期内升级的固件签名与硬件信任根。新闻稿称，有“前沿超级智能（Frontier SI）公司”已就“影响部分在用密码系统安全的新发现”与美国政府沟通，但未点名公司、也未说明哪种算法受影响。同一天，亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合发表声明，支持美国政府推动迁移到 NIST PQC 标准的指引。",
+      "type": "news",
+      "subtype": "网络安全",
+      "region": "海外",
+      "platform": "NSA 官方",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "publishedAt": null,
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "Hacker News 讨论 1144 条（抓取时点）",
+          "shares": "Hacker News 2340 分（抓取时点）"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "读取 NSA 官网新闻稿原文与 OpenAI 官网联合声明原文，交叉核对两份文件表述一致",
+        "verifiedAt": "2026-12-03T22:00:00+08:00",
+        "notes": "官方新闻稿只写“12 月 2 日”，页面未给具体时刻，故 publishedAt 置 null。新闻稿提到的“前沿 SI 公司披露新发现”未点名主体、未说明被削弱的具体算法，媒体报道的推测不应写成事实。指引 PDF 链接：https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF"
+      },
+      "citations": [
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "publisher": "OpenAI（亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合）",
+          "date": "2026-12-02",
+          "relation": "官方"
+        },
+        {
+          "title": "Hacker News 讨论：NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://news.ycombinator.com/item?id=50730738",
+          "publisher": "Hacker News",
+          "date": "2026-12-02",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "这是当天海外技术圈热度最高的一条：NSA 直接把“迁移”从十年规划改成“现在做”，并用“前沿 SI 公司披露新发现”这种不点名的措辞，把 AI 与密码学被削弱两件事绑在了一起。对国内读者的实际意义不在美国保密系统，而在于 TLS、固件签名、硬件信任根这些通用依赖的换血周期会被整体压缩，做设备出海、IoT、车机的团队要提前算升级成本。注意不要把“AI 已破解主流公钥算法”写成结论，官方原文没有这句话。",
+        "community": "HN 讨论集中在两点：一是指令没有给出可验证的技术依据，二是固件与硬件信任根无法远程升级，实际替换成本被低估；也有人提醒这是多年来一直存在的“先收集、后解密”风险，不是新事件。",
+        "sentiment": "争议",
+        "source": "NSA 官方新闻稿 + 八家公司联合声明"
+      },
+      "tags": [
+        "抗量子密码",
+        "PQC",
+        "NSA",
+        "网络安全",
+        "AI安全",
+        "CNSA2.0"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "美国安局突然要求“立刻换密码”：八家科技巨头同天表态，AI 把这件事提前了",
+          "angle": "从普通人能感知的角度切入：为什么你手机里的加密、银行卡的证书、路由器的固件，忽然被要求加速换代",
+          "outline": [
+            "NSA 12 月 2 日发文：国家保密系统立即加速迁移到抗量子密码，并给出三步清单（清点依赖、评估风险、分批实施）",
+            "同一天八家巨头联合声明支持迁移到 NIST 标准，说明这不是单一政府动作，而是产业共识",
+            "官方措辞里最值得注意的一句：有“前沿超级智能公司”主动向政府披露了影响在用密码系统的新发现，但没有点名",
+            "为什么固件签名和硬件信任根最麻烦：设备卖出后很难远程升级，采购时没选对就要换硬件",
+            "对国内读者的落点：出海设备、车机、IoT 的合规与成本要重新算，不必恐慌“密码已被破解”"
+          ],
+          "audience": "关注科技与安全的普通读者、硬件与出海从业者",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "不要把“AI 已破解 RSA/ECC”写成事实，官方原文没有此表述；不引用未点名的猜测",
+          "basis": "NSA 新闻稿原文 + 八家公司联合声明"
+        }
+      ],
+      "id": "1aa5d7c734fb3f9f"
+    },
+    {
+      "title": "GitHub 趋势榜：last30days-skill 把 Reddit、X、YouTube、HN、Polymarket 打包成智能体调研技能",
+      "summary": "GitHub 日榜显示，mvanhorn/last30days-skill 当日新增约 687 star，项目自我描述为“面向 AI 智能体的社交搜索技能”，可让智能体跨 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等 15 个以上来源调研任意话题，并按最近 30 天的时间窗聚合观点与预测市场数据。项目以 Python 编写，页面显示总 star 约 8.0 万。该项目属于第三方 Agent Skill，与任何模型厂商无官方隶属关系。",
+      "type": "resource",
+      "subtype": "开源工具",
+      "region": "海外",
+      "platform": "GitHub",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "publishedAt": null,
+      "collectedAt": "2026-12-03T22:15:00+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "当日新增约 687 star（榜单页抓取时点）",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取 github.com/trending 日榜页面，星数与描述为页面可见文本",
+        "verifiedAt": "2026-12-03T22:10:00+08:00",
+        "notes": "star 增量为抓取时点快照，会随时间变化；仓库无正式发版信息，publishedAt 置 null。总 star 数按榜单页显示记录，未逐一核验历史曲线。"
+      },
+      "citations": [
+        {
+          "title": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "publisher": "GitHub",
+          "date": "2026-12-03",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "这类“社交搜索技能”火起来，说明大家已经不满足于让智能体读网页，而是想让它读“人怎么吵”。把 Polymarket 的赔率一起纳入，是比单纯抓帖子更聪明的设计——赔率是带钱的观点。风险同样明显：Reddit、X、TikTok 的反爬与条款限制，会让这类工具在规模化时先撞上合规墙，国内团队照搬时要换成可授权数据源。",
+        "community": "HN 与仓库 issue 里的讨论集中在数据源稳定性、API 限流，以及“30 天窗口”是否会漏掉长周期趋势。",
+        "sentiment": "正面",
+        "source": "GitHub Trending 榜单页"
+      },
+      "tags": [
+        "Agent Skill",
+        "社交搜索",
+        "开源",
+        "GitHub趋势",
+        "调研工具"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "660b0271e2d7479e"
+    },
+    {
       "title": "上海财经大学向每位师生每周免费提供最高1亿 Token，多所高校跟进“算力福利”",
       "summary": "央视新闻报道，上海财经大学面向每位师生免费提供个人每周最高1亿 Token 的使用额度，领取流程不到两分钟；校方称免费发放十天来师生使用踊跃，涉及重大课题可再申请额度。Token 是大模型处理自然语言的最小语义单元，正在像图书、实验器材、数据库一样成为教学资源。今年以来，清华、北大、华东师大等已通过发放 Token、算力券、开通算力账户等方式提供免费算力，北京邮电大学为2026级每名新生配备专属算力账户。上财 AI 财经开发与服务中心副主任谢斐称，目的是降低学生使用 AI 的门槛并支持课程改革；北师大教授郑勤华认为算力平台有望成为高校数字时代的“新基建”。",
       "type": "resource",
