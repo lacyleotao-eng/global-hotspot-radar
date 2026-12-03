@@ -285,7 +285,7 @@
     var hint = document.getElementById('viewHint');
     if (hint) {
       var hintTxt = VIEW_HINT[state.view] || '';
-      if (state.view === 'videos') hintTxt = '视频拆解线｜每天 ' + ytTarget() + ' 篇 + B站 ' + biliTarget() + ' 篇：' + hintTxt;
+      if (state.view === 'videos') hintTxt = '视频拆解线｜每天 ' + ytTarget() + ' 篇 + 广东亲子 ' + gdTarget() + ' 篇 + B站 ' + biliTarget() + ' 篇：' + hintTxt;
       hint.textContent = hintTxt;
     }
   }
