@@ -1357,3 +1357,35 @@ curl -s "https://lacyleotao-eng.github.io/global-hotspot-radar/data/issue-embed.
 gh api repos/lacyleotao-eng/global-hotspot-radar/pages/builds/latest --jq '.status+" "+.commit[0:7]'
 ```
 `status=building` 时页面就是旧的，等 1–3 分钟；`built` 且数据仍是昨天，才是真没产出。
+
+## 2026-12-03 11:45 视频攻略三条线口径拆清（计数混在一起）
+
+用户问「普通视频还是 10 篇吗？广东亲子 3 篇吗？B 站 3 篇吗？」时发现两个问题。
+
+### 事实（服务端 automation 列表 + index.json 核对）
+
+| 线 | 每天 | 排期 | 实际产出 |
+|---|---|---|---|
+| YouTube 普通攻略 | 10 篇 | 5 轮 × 2（10:20 / 11:30 / 12:40 / 13:50 / 15:00）| 11-28~12-01 均 10 篇；12-02 只 8 篇（后两轮被串行堵住）|
+| 广东亲子（`series=gd-family`）| 3 篇 | 09:00 / 16:20 / 19:30 | 每天 3 篇 |
+| B 站（`source=bilibili`）| **1 篇** | 19:10 | 11-27 起每天 1 篇 |
+
+B 站从来不是 3 篇：规范 §B 站写「每日 1 篇」，任务名也是「B 站出稿 1 篇」，`biliDaily=1`。
+
+### 修的问题
+
+1. **计数混在一起**：`app.js` 原来 `todayYt = digestAt===today && source!=='bilibili'`，
+   把广东亲子 3 篇也算进「今天 x/10」。等于普通攻略只出 7 篇也能显示 10/10。
+   改成 `isPlainYt()`：`source !== 'bilibili' && series !== 'gd-family'` 才算 10 篇；
+   亲子、B 站各自独立分母（`gdFamilyDaily` / `biliDaily`，由 `yt_build_index.py` 写进 index.json）。
+2. **文案漏了亲子**：导航卡片、视频页统计、底部说明、`index.html` 产能段，全部补成
+   「10 篇 + 广东亲子 3 篇 + B站 1 篇」。
+3. **规范排期与实际不符**：`yt-brief.md` §8 表里写 11:35 / 12:50 / 14:05 / 15:20，
+   实际任务是 11:30 / 12:40 / 13:50 / 15:00，已按实际改，并补一张三条线口径表。
+
+### 顺带核查的僵尸任务
+
+本地 `workbuddy.db` 里有 7020a5ff（13:40 成稿 2 篇）、a6304a72（15:40 第 3 篇）、
+e0e7d9e9（12:30 素材）等 status=ACTIVE、`next_run_at` 停在 11-28 的记录；
+用 `automation_update view` 查服务端，**这些 id 都已不存在**（本地库残留），调度器不会跑，
+不需要处理。判断任务活没活，以服务端 list 为淮，别看本地库。
