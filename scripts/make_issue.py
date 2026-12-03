@@ -180,12 +180,12 @@ def load_intel() -> tuple[int, int]:
 
 
 def bump_index_version() -> None:
-    """把 index.html 里 data/*-embed.js 的 ?v= 刷成当前时间戳。
+    """把 index.html 里数据脚本与 app.js / styles.css 的 ?v= 刷成当前时间戳。
 
-    GitHub Pages 的静态资源默认 max-age=600，浏览器与 CDN 都会缓存 embed 脚本。
-    脚本名不带版本号时，稿子已经推送上线，首页仍会继续渲染昨天的数据
+    GitHub Pages 的静态资源默认 max-age=600，浏览器与 CDN 都会缓存。
+    文件名不带版本号时，稿子已经推送上线，首页仍会继续渲染昨天的数据
     （2026-12-03 踩过：14 篇 09:50 上线，用户打开还是 12-02）。
-    每次组包换一次版本号，强制回源。
+    每次组包换一次版本号，强制回源。data/*.js 里既有数据也有渲染逻辑，一律刷。
     """
     path = os.path.join(ROOT, "index.html")
     if not os.path.exists(path):
@@ -193,12 +193,12 @@ def bump_index_version() -> None:
     with open(path, encoding="utf-8") as f:
         html = f.read()
     ver = datetime.now().strftime("%Y%m%d%H%M")
-    new = re.sub(r'src="data/([a-z0-9-]+-embed)\.js(?:\?v=[^"]*)?"',
-                 lambda m: f'src="data/{m.group(1)}.js?v={ver}"', html)
+    new = re.sub(r'(src|href)="((?:data/[a-z0-9.-]+|app)\.js|styles\.css)(?:\?v=[^"]*)?"',
+                 lambda m: f'{m.group(1)}="{m.group(2)}?v={ver}"', html)
     if new != html:
         with open(path, "w", encoding="utf-8") as f:
             f.write(new)
-        print(f"[cache] index.html embed 版本号 → {ver}")
+        print(f"[cache] index.html 资源版本号 → {ver}")
 
 
 def main() -> None:

@@ -374,7 +374,16 @@
     var leads = state.items.reduce(function (n, i) { return n + ((i.leads || []).length); }, 0);
     document.getElementById('topStats').innerHTML =
       '<span><b>' + total + '</b>条目</span><span><b>' + leads + '</b>选题线索</span><span><b>' + ((state.viral.meta || {}).total || 0) + '</b>爆款样本</span><span><b>' + cn + '</b>国内</span>';
-    document.getElementById('updateLabel').textContent = state.meta.updatedAt ? '条目更新 ' + fmt(state.meta.updatedAt) : '等待数据';
+    var updLabel = document.getElementById('updateLabel');
+    if (state.meta.updatedAt) {
+      // 这行只说明情报池最后一次抓取时间，不等于「今天有没有更新」；
+      // 2026-12-03 用户看到「条目更新 12-02」以为站点没更新，故改文案 + 加说明。
+      updLabel.textContent = '情报采集 ' + fmt(state.meta.updatedAt);
+      updLabel.title = '最后一次抓取新条目的时间。当天稿件由今天重新选题生成，与此时间无关。';
+    } else {
+      updLabel.textContent = '等待数据';
+      updLabel.title = '';
+    }
     document.getElementById('footerMeta').textContent = state.meta.updatedAt ? '数据更新时间：' + fmt(state.meta.updatedAt) + ' · 共 ' + total + ' 条' : '';
   }
 
