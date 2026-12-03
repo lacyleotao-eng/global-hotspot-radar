@@ -28,6 +28,10 @@ QUERIES = [
     ("深圳周末", "深圳 周末 带娃 去哪"),
     ("深圳滑雪", "深圳 滑雪 冰雪 室内"),
     ("深圳商场", "深圳 商场 亲子 玩乐"),
+    ("深圳场馆", "深圳 少年宫 科技馆 博物馆 免费"),
+    ("深圳书城", "深圳 书城 中心城 亲子 一日游"),
+    ("深圳湾", "深圳湾 人才公园 亲子 骑行"),
+    ("深圳大鹏", "深圳 大鹏 较场尾 亲子 海边"),
     # 广州
     ("广州周边", "广州 周边 亲子 周末"),
     ("广州遛娃", "广州 遛娃 一日游"),
@@ -100,7 +104,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=14)
     ap.add_argument("--only", default="")
-    ap.add_argument("--per-run", type=int, default=22, help="每天跑几个词，默认 22（轮换覆盖 33 个）")
+    ap.add_argument("--per-run", type=int, default=24, help="每天跑几个词，默认 24（轮换覆盖 40 个）")
     a = ap.parse_args()
     only = set(x for x in a.only.split(",") if x)
     queries = QUERIES if only else pick_window(QUERIES, a.per_run)
