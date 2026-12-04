@@ -112,8 +112,8 @@
    "score": 0,
    "hasSubs": true,
    "slug": "2026-12-04-1-5坪小房間極限改造-14件ikea好物打造完美收納功能",
-   "status": "pending",
-   "notes": "",
+   "status": "abandoned",
+   "notes": "无字幕轨：yt-dlp 仅 live_chat、automatic_captions 为空，网页面板 hasCaptions=false（虽然 video 有烧制字幕，但无可提取字幕轨）",
    "buffer": 0
   },
   {
@@ -128,7 +128,7 @@
    "score": 4,
    "hasSubs": true,
    "slug": "2026-12-04-how-to-build-a-simple-capsule",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1
   },
@@ -144,7 +144,7 @@
    "score": 4,
    "hasSubs": true,
    "slug": "2026-12-04-how-to-train-your-new-puppy-5",
-   "status": "pending",
+   "status": "done",
    "notes": "",
    "buffer": 1
   }
