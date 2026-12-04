@@ -10,7 +10,7 @@
       "platform": "The Verge",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "publishedAt": "2026-12-04T13:10:44Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "新出现",
@@ -24,7 +24,7 @@
       "verification": {
         "status": "已核实",
         "method": "读取 The Verge 原文，作者为第一人称实测并附原始素材与失败样本截图",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "属记者亲测，非实验室对照；「AMD 以 82 亿美元收购 World Labs」为文中陈述，未另找 AMD 官方公告核对，引用时标注「据 The Verge」。"
       },
       "citations": [
@@ -81,7 +81,7 @@
       "platform": "Hacker News",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "publishedAt": "2026-12-04T07:24:44Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -95,7 +95,7 @@
       "verification": {
         "status": "部分核实",
         "method": "读取 Noema 原文摘要与文中引用的研究；文章属评论文章",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "观点与论证属作者个人判断；文中引用的 MIT 媒体实验室、METR、土耳其实验、柳叶刀研究均为该文转述的二手引证，本条目未逐一回查原文，引用具体数字时需注明「据 Noema 转述」。publishedAt 取 HN 提交时间。"
       },
       "citations": [
@@ -159,7 +159,7 @@
       "platform": "Hugging Face",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "publishedAt": "2026-12-04T02:12:12Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -173,7 +173,7 @@
       "verification": {
         "status": "部分核实",
         "method": "读取 Hugging Face 官方模型卡 + Hacker News 首页 RSS 交叉核对",
-        "verifiedAt": "2026-12-04T22:20:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "参数量、许可、架构、上下文长度均来自模型卡原文；benchmark 分数带星号且页面未说明统计口径，属厂商自述，不作结论引用。publishedAt 取 HN 提交时间，模型卡仅标 2026 年 12 月。"
       },
       "citations": [
@@ -237,7 +237,7 @@
       "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
       "publishedAt": "2026-12-03T22:10:01Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "新出现",
@@ -251,7 +251,7 @@
       "verification": {
         "status": "已核实",
         "method": "TechCrunch 记者用假社保号在 CIT Bank 网站做草稿申请并复现了发往 X 的哈希值；原始研究见 Melurna 官网",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "银行侧仅 Northwest Bank 正面回应并称已暂停；CIT Bank、First Citizens、Acoustic、X 均未回复。研究者称通知了八家银行，仅一家采取行动，其余银行名称未全部公开。"
       },
       "citations": [
@@ -316,7 +316,7 @@
       "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "publishedAt": "2026-12-03T21:43:28Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -330,7 +330,7 @@
       "verification": {
         "status": "已核实",
         "method": "TechCrunch 报道并链接 Cognition 官方公告；融资额与估值由公司自行公布",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "融资额、估值、投资方名单来自公司公告；年化收入运行率为公司自述口径，未经审计，写稿时须标「公司称」。"
       },
       "citations": [
@@ -394,7 +394,7 @@
       "platform": "Hacker News",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "publishedAt": "2026-12-03T20:30:54Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -408,7 +408,7 @@
       "verification": {
         "status": "部分核实",
         "method": "读取 Axel Labs 研究页原文与公布的速度计算方式；页面提供 proof packet 与 SHA-256 校验",
-        "verifiedAt": "2026-12-04T22:20:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "所有数字均为厂商自测且是其自家引擎的演示，未做独立复现；748B 权重来自 DeepSeek 官方发布版，这一点有 SHA-256 清单支撑。78.76 tok/s 是单条 SVG 生成的最优样本，作者自己同时给出 42.81 tok/s 的一般基准，引用时不可只用前者。"
       },
       "citations": [
@@ -472,7 +472,7 @@
       "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
       "publishedAt": "2026-12-03T18:00:00Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "新出现",
@@ -486,7 +486,7 @@
       "verification": {
         "status": "已核实",
         "method": "读取 TechCrunch 报道原文，工具地址指向 Google Labs 官方页面",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "TechCrunch 已就合作方名称发布更正：为 ustwo studios（创意机构），非 ustwo games。中国内地不在首批开放地区，仅有排队。"
       },
       "citations": [
@@ -550,7 +550,7 @@
       "platform": "OpenEuroLLM（官方博客）",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "publishedAt": "2026-12-03T17:32:51Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -564,7 +564,7 @@
       "verification": {
         "status": "已核实",
         "method": "读取 OpenEuroLLM 官方发布博客原文",
-        "verifiedAt": "2026-12-04T22:20:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "训练细节、许可、数据构成均为官方原文直述；benchmark 表述为「在同类开源模型中处于最强一档」，未给具体分数，未做量化引用。publishedAt 取 HN 提交时间，博客页未标精确时刻。"
       },
       "citations": [
@@ -610,7 +610,7 @@
       "platform": "Product Hunt",
       "url": "https://www.producthunt.com/products/minimax",
       "publishedAt": "2026-12-03T17:07:00Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "新出现",
@@ -624,7 +624,7 @@
       "verification": {
         "status": "部分核实",
         "method": "读取 Product Hunt 产品页官方描述与发布者说明，另指向 GitHub 技术报告",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "参数量、定价、上下文长度为官方自述；「华为 950DT 上吞吐为 GB300 跑 Kimi K3.1 的 3 倍」是厂商对比口径，测试条件未公开，不可当独立结论。开放权重尚未发布。"
       },
       "citations": [
@@ -689,7 +689,7 @@
       "platform": "Futurism",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "publishedAt": "2026-12-02T19:59:00Z",
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -703,7 +703,7 @@
       "verification": {
         "status": "部分核实",
         "method": "读取 Futurism 报道原文；原始信源为 Financial Times 付费报道，未直接读取",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "所有金额与估值均来自 FT 报道转述，OpenAI 未公开回应；属媒体转述而非官方发布，写稿时须标注「据 FT 报道」。HN 讨论对应链接为 futurism 文章的提交页。"
       },
       "citations": [
@@ -766,7 +766,7 @@
       "platform": "GitHub",
       "url": "https://github.com/andrewyng/openworker",
       "publishedAt": null,
-      "collectedAt": "2026-12-04T22:30:00+08:00",
+      "collectedAt": "2026-12-04T22:18:00+08:00",
       "image": null,
       "heat": {
         "stage": "上升",
@@ -780,7 +780,7 @@
       "verification": {
         "status": "已核实",
         "method": "读取 GitHub 仓库 README 与 GitHub Trending 日榜页面",
-        "verifiedAt": "2026-12-04T22:25:00+08:00",
+        "verifiedAt": "2026-12-04T22:17:00+08:00",
         "notes": "star 数为抓取时点数据，会持续变动；仓库无单一「发布日期」，publishedAt 置 null，最近提交集中在 11 月。Harness SDK 明确标注 beta。"
       },
       "citations": [
