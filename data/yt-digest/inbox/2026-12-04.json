@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T09:42:11",
+ "types": [
+  "work",
+  "home",
+  "car"
+ ],
+ "candidates": [
+  {
+   "videoId": "haTkm-nNW8o",
+   "url": "https://www.youtube.com/watch?v=haTkm-nNW8o",
+   "title": "自动化工具Zapier入门教程：快速解锁时间增长的方法，告别重复低效工作。重新定义工作流程",
+   "channel": "Alex Day",
+   "duration": 767,
+   "views": 27871,
+   "publishedAt": "",
+   "categoryKey": "work",
+   "score": 6,
+   "hasSubs": true
+  },
+  {
+   "videoId": "9p3CAbOplB0",
+   "url": "https://www.youtube.com/watch?v=9p3CAbOplB0",
+   "title": "1.5坪小房間極限改造！14件IKEA好物打造完美收納功能，變身藍色舒適臥房｜Lo-Projects #75",
+   "channel": "Lo-Fi House",
+   "duration": 803,
+   "views": 2107141,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 0,
+   "hasSubs": true
+  },
+  {
+   "videoId": "7mwccLZc_SE",
+   "url": "https://www.youtube.com/watch?v=7mwccLZc_SE",
+   "title": "[Don't Wait for a Breakdown!] 3 Most Important Things About Car Maintenance! Learn Them All at On...",
+   "channel": "buycartv",
+   "duration": 990,
+   "views": 51524,
+   "publishedAt": "",
+   "categoryKey": "car",
+   "score": 0,
+   "hasSubs": true
+  }
+ ]
+}
