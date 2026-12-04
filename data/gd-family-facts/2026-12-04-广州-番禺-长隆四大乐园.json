@@ -1,0 +1,137 @@
+{
+ "slug": "2026-12-04-广州-番禺-长隆四大乐园",
+ "videoId": "Y3cyo2LMExs",
+ "place": "广州番禺 · 长隆旅游度假区（野生动物世界 / 欢乐世界 / 飞鸟乐园 / 水上乐园 + 国际大马戏）",
+ "address": "广州市番禺区汉溪大道东 299 号（长隆野生动物世界）；欢乐世界、飞鸟乐园、水上乐园、大马戏同在度假区内，园区之间有免费穿梭巴",
+ "checkedAt": "2026-12-04T16:45:00+08:00",
+ "checkedBy": "16:20 第 3 轮。官方口径：chimelong.com 广州区票务总页 /gz/ticket/（四园全票档）、欢乐世界园区页 /gz/chimelongparadise/（12 月营业时间、全天暂停设施）、野生动物世界园区页 /gz/safaripark/（12 月营业时间）、飞鸟乐园票档、水上乐园园区页 /gz/waterpark/（经营期状态）、欢乐世界各项目详情页 exhibition/<id>.html（逐项身高限制）。交通、停车、寄存沿用 2026-11-30 同度假区已核口径。",
+ "seasonStatus": {
+  "waterpark": "已闭园。官网水上乐园页营业时间栏写「2026年经营期已结束 / 敬请期待明年盛大开园」，12 月不可游玩",
+  "source": "https://www.chimelong.com/gz/waterpark/"
+ },
+ "tickets": [
+  {"park": "长隆野生动物世界", "name": "标准票（平日 / 特定日）", "price": 300, "price2": 350, "note": "官方门市价；特定日含周末、元旦春节等法定假期、暑期 7.1–8.31、玩圣节、12.31 全天", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "儿童票 / 长者票（平日 / 特定日）", "price": 210, "price2": 245, "note": "儿童 3–12 周岁或身高 1.0–1.5 米；长者满 65 周岁", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆野生动物世界", "name": "青少年票（平日 / 特定日）", "price": 240, "price2": 280, "note": "12–18 周岁且身高超 1.5 米，需学生证", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆欢乐世界", "name": "标准票", "price": 250, "note": "官网只挂一档 250，未见平日/特定日两档（与动物世界不同，见 conflicts）", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"park": "长隆欢乐世界", "name": "儿童票 / 长者票 / 优待票", "price": 175, "note": "儿童 3–12 周岁或 1.0–1.5 米；长者满 65 周岁；优待票为残疾军人证/残疾证持有者", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"park": "长隆欢乐世界", "name": "青少年票", "price": 200, "note": "12–18 周岁且身高超 1.5 米，需学生证；不可携带免票儿童", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"park": "长隆飞鸟乐园", "name": "标准票", "price": 100, "note": "四园里最便宜的一园", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆飞鸟乐园", "name": "儿童票 / 长者票 / 优待票", "price": 70, "note": "同一档 70 元", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆飞鸟乐园", "name": "青少年票", "price": 80, "note": "12–18 周岁且身高超 1.5 米", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "长隆国际大马戏", "name": "普通座标准票（高峰场次）", "price": 450, "note": "一人一座一票制，抱在手上的婴儿也要票；其他场次以官网当日价为准", "source": "https://www.chimelong.com/gz/circus/"},
+  {"park": "长隆国际大马戏", "name": "普通座儿童 / 优待票（高峰场次）", "price": 315, "note": "身高 1.0–1.5 米；未满 1.0 米不建议入场，坚持入场也要买儿童票", "source": "https://www.chimelong.com/gz/circus/"},
+  {"park": "套票", "name": "（2 园 2 日）动物世界 + 飞鸟乐园 标准票", "price": 380, "note": "首日起 2 天内任选时间玩两园，每园限同一人进一次；儿童/长者/优待 275、青少年 310", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "套票", "name": "（2 园 2 日）欢乐世界 + 动物世界 标准票（平日 / 特定日）", "price": 465, "price2": 510, "note": "两园单买 250+300=550（平日）、250+350=600（特定日），套票省 85–90；儿童/长者/优待 385 平日、420 特定日", "source": "https://www.chimelong.com/gz/ticket/"},
+  {"park": "套票", "name": "动物世界 + 广州大马戏 普通座标准票（平日 / 特定日）", "price": 550, "price2": 595, "note": "当日游园一次 + 按预订场次看马戏一次", "source": "https://www.chimelong.com/gz/ticket/"}
+ ],
+ "heightRules": [
+  {"max": 1.0, "rule": "身高未达 1.0 米（或未满 3 周岁）免票；1 名购票成人限带 1 名免票儿童，需出示身份证明原件"},
+  {"from": 1.0, "to": 1.5, "rule": "按儿童票计（与「3 周岁–未满 12 周岁」满足其一即可）"},
+  {"from": 1.5, "rule": "超 1.5 米按标准票；12–18 周岁且超 1.5 米可买青少年票（需学生证）"}
+ ],
+ "rideHeights": {
+  "park": "长隆欢乐世界（逐项，官网项目页口径，2026-12-04 核）",
+  "items": [
+   {"name": "火箭过山车", "limit": "1.4–1.95 米，体重 135 公斤以下"},
+   {"name": "马戏过山车", "limit": "1.4–1.95 米，未满 12 岁须家长陪同，未满 9 周岁或 65 岁以上不可乘"},
+   {"name": "自由落体", "limit": "1.4–1.9 米"},
+   {"name": "飞天魔轮", "limit": "1.4–1.95 米"},
+   {"name": "弹射过山车", "limit": "1.3–1.95 米，体重不超 100 公斤，未满 10 岁须家长陪同"},
+   {"name": "超级激流", "limit": "1.2–1.95 米，1.2–1.3 米须家长陪同"},
+   {"name": "欢乐跳跳", "limit": "1.2–1.95 米"},
+   {"name": "碰碰车", "limit": "1.1 米以上，1.1–1.4 米须家长陪同"},
+   {"name": "极速跳跃", "limit": "1.1 米以上，1.1–1.4 米须家长陪同"},
+   {"name": "滑翔飞翼", "limit": "1.0 米以上，1.0–1.2 米须家长陪同"},
+   {"name": "欢乐摩天轮", "limit": "0.9 米以上，0.9–1.1 米须家长陪同"},
+   {"name": "摇摆屋", "limit": "0.9 米以上，0.9–1.1 米须家长陪同"},
+   {"name": "飞虎队 / 奇妙车队", "limit": "0.9 米以上"},
+   {"name": "迷你飞行器", "limit": "0.9–1.4 米（半开放小童专座）"},
+   {"name": "梦幻转马", "limit": "0.7 米以上，0.7–1.1 米须家长陪同"},
+   {"name": "星际决战", "limit": "无身高线，手抱婴儿除外"},
+   {"name": "四维影院", "limit": "无身高线"}
+  ],
+  "source": "https://www.chimelong.com/gz/chimelongparadise/exhibition/<id>.html 各项目详情页"
+ },
+ "hours": [
+  {"date": "2026-12-01 至 12-31", "park": "野生动物世界", "open": "09:30", "close": "18:00", "source": "https://www.chimelong.com/gz/safaripark/"},
+  {"date": "2026-12-01 至 12-10", "park": "欢乐世界", "open": "10:00", "close": "18:00", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"date": "2026-12-11 至 12-28（周一至周五）", "park": "欢乐世界", "open": "10:00", "close": "20:00", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"date": "2026-12-11 至 12-28（周六、周日）", "park": "欢乐世界", "open": "10:00", "close": "21:00", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"date": "2026-12-29、12-30 与 2027-01-01 至 01-02", "park": "欢乐世界", "open": "10:00", "close": "21:00", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"date": "2026-12-31", "park": "欢乐世界", "open": "10:00", "close": "22:00", "source": "https://www.chimelong.com/gz/chimelongparadise/"},
+  {"date": "全年常规", "park": "飞鸟乐园", "open": "09:30", "close": "18:00", "source": "https://www.chimelong.com/gz/birdspark/（2026-11-30 核）"},
+  {"date": "常规日", "park": "国际大马戏", "open": "17:00", "close": "19:30 开演", "note": "入场 17:00 起，19:30 开演；具体场次以官网当日排期为准", "source": "https://www.chimelong.com/gz/circus/"}
+ ],
+ "closedRides": {
+  "park": "欢乐世界",
+  "items": ["龙卷风暴", "超级大摆锤", "诡异马戏团", "霹雳转车"],
+  "note": "官网园区页「全天暂停设施」栏，2026-12-04 口径；设备检修随时变动，出门前再看一次",
+  "source": "https://www.chimelong.com/gz/chimelongparadise/"
+ },
+ "ticketPolicy": {
+  "onePriceAll": "欢乐世界门票一票通玩，园内项目不再单独收费；例外是餐饮、商店，以及个别投币类小游戏要另买游戏币",
+  "food": "可自带本人食用的食品饮料，不可带需加热/自热/冷藏保温的食品与榴莲等刺激性气味食品",
+  "source": "https://www.chimelong.com/gz/chimelongparadise/question/?open=202、?open=200"
+ },
+ "transport": {
+  "metro": "广州地铁 3 号线 / 7 号线「汉溪长隆」站 E 出口，步行约 5 分钟到长隆地铁广场穿梭巴士站，换乘度假区免费穿梭巴到各园区",
+  "bus": ["129 路（06:15–22:30）", "番 163 路（08:00–20:30）", "番 109 路（07:20–19:00）到「汉溪长隆」站", "304 路（07:00–21:30）", "526 路（06:00–22:00）到「长隆野生动物世界」站"],
+  "source": "https://www.chimelong.com/gz/traffic/type_4.html"
+ },
+ "parking": {
+  "small": "日间 08:00–23:00：3 小时内每半小时 2 元，超 3 小时每半小时 3 元；夜间 23:00–08:00 每半小时 1 元；24 小时封顶 36 元",
+  "source": "https://www.chimelong.com/gz/birdspark/question/?open=3441"
+ },
+ "lockers": {
+  "small": "小柜 10 元/前 2 小时，超时每小时 5 元，封顶 25 元",
+  "medium": "中柜（22 寸内）20 元/前 2 小时，封顶 45 元",
+  "large": "大柜（29 寸内）40 元/前 3 小时，封顶 65 元",
+  "note": "飞鸟乐园 FAQ 公示口径；欢乐世界 FAQ 只写「有寄存，收费以园区公告为准」",
+  "source": "https://www.chimelong.com/gz/birdspark/question/?open=3440"
+ },
+ "misc": {
+  "dateTypes": "特定日：元旦、春节、清明、五一、端午、暑期 7.1–8.31、中秋、国庆、玩圣节期间、12.31 全天、所有周六周日及园区特别活动日；其余为平日",
+  "animalWorld": "500 余种两万余只动物；全球唯一存活大熊猫三胞胎、澳洲以外最大考拉种群；看点集中在自驾小火车、空中缆车、熊猫乐园、考拉园、长颈鹿广场、百虎山",
+  "birdPark": "300 多种一万余只鸟类；有「百鸟飞歌」行为展示与乘船探索，园区面积远小于动物世界，常规 2–3 小时能走完",
+  "happyWorld": "2006-04-07 开业；2025 年新增超级激流、超级海盗船、弹射过山车、魔力秋千、飓风飞椅、星际战舰六项设备",
+  "academy": "动物世界有「熊猫小小保育员」「考拉小小保育员」「萌兽小小保育员」研学课，5 岁及以上可参加，需另行预约付费，价格官网未公示",
+  "circusSeat": "普通座不对号、先到先得；一等座 / VIP 需取号对号入座",
+  "notices": "动物世界 2026-09-12 公告「花果山展区、4D 舞台暂停开放」、2026-05-17 公告「熊猫村展区暂停开放」；欢乐世界 2025-12-05 公告十环过山车拆除停运、2024-11-11 公告「宝贝乐园」游乐设施停止服务——带低龄童的别把这两处当卖点"
+ },
+ "unknown": [
+  "自驾小火车、空中缆车的班次与首末班时间（官网展区时间表以图片发布，未取到文字版）",
+  "欢乐世界 12 月花车巡游的具体场次与路线",
+  "国际大马戏 12 月的场次排期与时长",
+  "长隆酒店 / 熊猫酒店房价与「含门票」套餐内容（OTA 动态价，不适合写死）",
+  "婴儿车租赁价格与数量、各园母婴室位置",
+  "园内餐饮人均消费（官网无价目表）"
+ ],
+ "sources": [
+  "https://www.chimelong.com/gz/ticket/",
+  "https://www.chimelong.com/gz/chimelongparadise/",
+  "https://www.chimelong.com/gz/safaripark/",
+  "https://www.chimelong.com/gz/waterpark/",
+  "https://www.chimelong.com/gz/circus/",
+  "https://www.chimelong.com/gz/traffic/type_4.html",
+  "https://www.chimelong.com/gz/chimelongparadise/exhibition/（各项目身高限制）"
+ ],
+ "conflicts": [
+  {
+   "field": "欢乐世界是否分平日/特定日票价",
+   "values": ["票务总页给欢乐世界只挂一档 250 元", "同一页的动物世界分 300（平日）/350（特定日）两档"],
+   "note": "正文写「官网当前只公示 250 元一档，没有平日/特定日差价；动物世界则要按日期分 300/350」，不替读者推断。"
+  },
+  {
+   "field": "水上乐园票价",
+   "values": ["票务总页：标准票 139 元、夜场 99 元、优待 99 元", "水上乐园园区页：标准票 99 元门市价"],
+   "note": "2026 经营期已结束，两处价格都可能是下一经营期的挂牌。正文只写「12 月闭园、票价待明年开园公布」，不引任何一档。"
+  },
+  {
+   "field": "欢乐世界闭园时间",
+   "values": ["官网：12/1–12/10 到 18:00", "平台与旧攻略：平日 10:00–18:00、周末到 20:00"],
+   "note": "以官网 12 月分段表为准；12/11 起平日延长到 20:00、周末到 21:00，正文按官网写并提示「以当日公示为准」。"
+  }
+ ],
+ "riskNote": "本条最容易白跑的不是票价，是两件事：①12 月水上乐园已收园，「四大乐园」实际只能玩三个，冲着玩水来的要改期；②欢乐世界的王牌项目（火箭、马戏过山车、自由落体、飞天魔轮）全部要求 1.4 米以上，1.0–1.4 米的孩子只能玩碰碰车、滑翔飞翼、摩天轮这一档，250 元门票的性价比要提前算清。反过来，动物世界几乎没有身高门槛，是最稳的一园。"
+}
