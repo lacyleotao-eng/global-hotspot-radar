@@ -1,0 +1,30 @@
+{
+ "id": "BV1gEodYtEBL",
+ "bvid": "BV1gEodYtEBL",
+ "source": "bilibili",
+ "aid": 114239838686826,
+ "cid": 29113911890,
+ "title": "小米良心 or 偷偷减配？报废级拆解小米中央空调",
+ "channel": "先看评测",
+ "duration": 1180,
+ "viewCount": 1630535,
+ "uploadDate": "2025-03-28",
+ "webpage": "https://www.bilibili.com/video/BV1gEodYtEBL",
+ "category": "家电拆解 / 选购",
+ "categoryKey": "gadget",
+ "guideTitle": "拆完两台中央空调：小米比大金轻 4 公斤，铜管多 10 米",
+ "dek": "同一套拆解台上摆着小米和大金两台机器，量出来的结果是：小米外机轻 4 公斤、铜管总长多出近 10 米、冷凝器 3 排对大金 2.5 排，压缩机排量大 6CC，还多一个补气增焓。这篇把「看哪几个部位就能判断有没有减配」整理成能照着做的清单。",
+ "city": "武汉拆解 · 漠河实测 · 深圳安装",
+ "steps": 9,
+ "images": 10,
+ "cover": "img/01-waiji-anzhuang.jpg",
+ "digestAt": "2026-12-04",
+ "stats": {
+  "view": 1630535,
+  "like": 55863,
+  "favorite": 13770,
+  "danmaku": 1904
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "B 站 x/player/v2 的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为本地 ASR 转写，未采信平台字幕；ASR 对「补气增焓/翅片/微通道/海立」等术语错字较多，已在页脚列对照"
+}
