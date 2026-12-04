@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-03T17:41:26+08:00",
+  "updatedAt": "2026-12-04T17:42:35+08:00",
   "rows": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
-      "viralSample": 44,
-      "selfSample": 37,
+      "viralSample": 47,
+      "selfSample": 40,
       "viral": {
-        "wordCount": 2840.5,
-        "images": 14.5,
-        "subheads": 0.5
+        "wordCount": 2857,
+        "images": 15,
+        "subheads": 1
       },
       "mine": {
-        "wordCount": 2296,
-        "images": 5,
-        "subheads": 7
+        "wordCount": 2326.0,
+        "images": 5.0,
+        "subheads": 7.0
       },
       "verdict": "字数偏少",
       "advice": "写技术突破，先写「这个榜有多难进」再写「我们进了」，比直接报分数更有说服力"
@@ -23,16 +23,16 @@
       "form": "gzh-poster",
       "formLabel": "微信公众号 · 贴图",
       "viralSample": 7,
-      "selfSample": 37,
+      "selfSample": 40,
       "viral": {
         "wordCount": 400,
         "images": 9,
         "subheads": 0
       },
       "mine": {
-        "wordCount": 427,
-        "images": 6,
-        "subheads": 0
+        "wordCount": 428.0,
+        "images": 6.0,
+        "subheads": 0.0
       },
       "verdict": "字数达标",
       "advice": "贴图封面决定 90% 点击，先定封面再做内容，固定 2-3 类模板形成视觉记忆"
@@ -40,15 +40,15 @@
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
-      "viralSample": 32,
-      "selfSample": 48,
+      "viralSample": 35,
+      "selfSample": 52,
       "viral": {
-        "wordCount": 1720.0,
-        "images": 5.0,
-        "subheads": 0.0
+        "wordCount": 1714,
+        "images": 5,
+        "subheads": 0
       },
       "mine": {
-        "wordCount": 1307.5,
+        "wordCount": 1333.5,
         "images": 3.0,
         "subheads": 5.0
       },
@@ -58,15 +58,15 @@
     {
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
-      "viralSample": 22,
-      "selfSample": 48,
+      "viralSample": 24,
+      "selfSample": 52,
       "viral": {
         "wordCount": 545.0,
         "images": 1.0,
         "subheads": 0.0
       },
       "mine": {
-        "wordCount": 386.0,
+        "wordCount": 386.5,
         "images": 1.0,
         "subheads": 0.0
       },
