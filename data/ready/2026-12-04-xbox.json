@@ -1,0 +1,90 @@
+{
+  "version": 2,
+  "date": "2026-12-04",
+  "slug": "xbox",
+  "sourceItemId": "9415fd13440460d1",
+  "sourceTitle": "The Verge 评论：2026 年证明“Windows 就是 Xbox”走不通，掌机玩不了 GTA VI",
+  "sourceUrl": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+  "sourcePlatform": "The Verge",
+  "verification": "已核实",
+  "verificationNote": "属评论文章，观点部分为作者判断；37.9 亿美元与 5000 万份为媒体报道口径，非发行商官方公告。文章内提到的“Xbox 新掌门 Asha Sharma 3 月停用 This is an Xbox 营销”为背景事实。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "游戏观察",
+      "title": "单日 37.9 亿美元的 GTA VI，却跑不动微软的掌机",
+      "digest": "微软说 Windows 就是 Xbox，说所有设备都能玩 Xbox 游戏。The Verge 用一款游戏做了检验，结果两个断点都露了出来。",
+      "images": [
+        {
+          "src": "assets/source/xbox/raw-8.webp",
+          "caption": "原文刊发的现场画面（图源：The Verge）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/gta-vi-anthropic-db-1.jpeg",
+          "caption": "AI 生成示意图：霓虹灯映照的现代都市街道（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/gta-vi-anthropic-db-2.jpeg",
+          "caption": "AI 生成示意图：霓虹灯映照的现代都市街道（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/gta-vi-anthropic-db-3.jpeg",
+          "caption": "AI 生成示意图：霓虹灯映照的现代都市街道（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/gta-vi-anthropic-db-4.jpeg",
+          "caption": "AI 生成示意图：玻璃幕墙科技公司办公室的夜景空镜（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/gta-vi-anthropic-db-5.jpeg",
+          "caption": "AI 生成示意图：玻璃幕墙科技公司办公室的夜景空镜（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "刚刚，The Verge 给微软的“万物皆 Xbox”下了个结论：11 月 19 日发售的 GTA VI，单日收入 37.9 亿美元，而微软的 Windows 掌机跑不动它。"
+        },
+        {
+          "type": "para",
+          "text": "一年前微软说，要把 Windows 变成“最好的游戏场所”，并把 Ally 系列掌机包装成“能玩你所有游戏”的入口。这些话当时的暗示很清楚：Xbox 和 Windows 要合成一个东西。"
+        },
+        {
+          "type": "para",
+          "text": "现实是 GTA VI 只在 PlayStation 和 Xbox 两个主机平台发售，首周卖出超过 5000 万份，成为史上最赚钱的娱乐产品首发。它的单日收入超过了泰勒·斯威夫特整场巡演的总票房。"
+        },
+        {
+          "type": "para",
+          "text": "先把两个断点排清楚。第一，掌机硬件跑不动这款游戏；第二，即便靠云串流补上，授权的地图也不是微软画的。前者是产品问题，后者是生意问题，后者更难修。"
+        },
+        {
+          "type": "para",
+          "text": "微软确实拿到了这款游戏的云游戏转播权，但附带一个意外：它不会串流到微软此前宣称“都是 Xbox”的所有设备类型上。授权边界不在操作系统手里，在内容方手里。"
+        },
+        {
+          "type": "quote",
+          "text": "The Verge 的判断：平台叙事的天花板不在系统，而在授权。硬件再统一，也换不来一张能随便播的牌照。"
+        },
+        {
+          "type": "para",
+          "text": "顺带一个背景：Xbox 新掌门 Asha Sharma 今年 3 月就停掉了那个不受欢迎的“This is an Xbox”营销。口号先退场，产品随后被一款游戏照出原形。"
+        },
+        {
+          "type": "para",
+          "text": "这不只是一家公司的尴尬。当“平台”被讲成一句口号时，最先被检验的往往不是战略，而是一台设备能不能打开那个最想玩的游戏。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}

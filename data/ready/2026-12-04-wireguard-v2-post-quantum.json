@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "date": "2026-12-04",
+  "slug": "wireguard-v2-post-quantum",
+  "sourceItemId": "1f6e5b1c827643fb",
+  "sourceTitle": "WireGuard 作者宣布着手 v2 协议：为后量子时代重做握手，承认“很难做得像 ECC 那样优雅”",
+  "sourceUrl": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "sourcePlatform": "WireGuard 邮件列表",
+  "verification": "已核实",
+  "verificationNote": "帖中未给出 v2 的时间表或草案，只表示“已在研究”，不应写成“即将发布”。作者引用的背景链接即 NSA 同日的 PQC 新闻稿。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "WireGuard要出v2：作者给了两个过渡方案，但坦言很难做得优雅",
+      "images": [
+        {
+          "src": "assets/images/linux-3-6mb-wasm-db-1.jpeg",
+          "caption": "AI 生成示意图：科技概念摄影：深色房间里的电脑显示器（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，WireGuard作者Jason A. Donenfeld在官方邮件列表发帖：已开始研究WireGuard v2，为后量子时代重做握手。"
+        },
+        {
+          "type": "para",
+          "text": "他在开头说得很客气：如果你最近在刷网，大概已经看到那些讨论了。触发点写得很直接：他注意到近期关于“AI推动数学进展、可能影响密码安全”的讨论，说WireGuard项目已经知情，正在规划路径。帖子附的那个背景链接，正是NSA建议立即向后量子密码迁移的新闻稿。"
+        },
+        {
+          "type": "para",
+          "text": "他给了两条现在就能用的过渡方案。一是能通过安全离线方式预共享密钥的场景，直接启用256位预共享密钥，安全性就归结为攻破那把ChaCha20密钥，“这不会发生”；二是不能预共享的，在已建立的隧道里跑一个或多个后量子密钥交换，把结果填进预共享密钥槽，据他所知已有VPN服务商这么做。"
+        },
+        {
+          "type": "para",
+          "text": "克制的部分同样重要：没有时间表，没有草案，他明确说这不是“大家在邮件列表里一起设计”的邀请，只是告知工作在推进。v2 沿用“版本化加密”的思路，需要时升版本、换原语。他还提到，真到原语被攻破时——更希望是在被攻破之前——项目会像修其他软件问题一样，直接推新版本。"
+        },
+        {
+          "type": "para",
+          "text": "他也坦白难点：用当前这批后量子原语，做出既保留WireGuard全部特性、又足够优雅的设计，“确实有挑战”。ECC当年在易用性上是个甜蜜点，现在得往前走。抓取时点，Hacker News上这条讨论837分、181条评论。"
+        },
+        {
+          "type": "para",
+          "text": "对普通用户，v2 还很远，能立刻做的是把预共享密钥用起来——多一个PSK，安全性就不再押在非对称原语上。这封邮件最实用的地方也在这儿：先给今天能做的动作，再谈未来的协议。你手上的VPN或内网隧道，PSK开了吗？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

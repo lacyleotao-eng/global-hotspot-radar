@@ -1,0 +1,40 @@
+{
+  "slug": "13",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04T04:52:29+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/13/raw-1.jpeg",
+      "bytes": 198332,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "alt": "",
+      "md5": "11e1b61899e6efecc34bb1a5d118abc2",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：Waymo 捷豹 I-Pace 无人车与乘客上车，1200x800，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/13/raw-1.jpeg",
+      "bytes": 198332,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "alt": "",
+      "md5": "11e1b61899e6efecc34bb1a5d118abc2",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：Waymo 捷豹 I-Pace 无人车与乘客上车，1200x800，无水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-04T04:53:52+08:00"
+}

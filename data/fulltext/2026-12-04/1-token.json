@@ -1,0 +1,15 @@
+{
+ "slug": "1-token",
+ "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzkwODc5MQ==&mid=2651292572&idx=2&sn=3fe6b80375f58138038cea654cd6f7e5&chksm=bc102972ea8b3976c679d7d00fd95ecab795d5d22ff3d4dbb5b0e57ef2ef25dc15aef1ad08f0#rd",
+ "ok": true,
+ "source": "ego",
+ "cjk": 1063,
+ "words": 20,
+ "paras": 29,
+ "subheads": 0,
+ "images": 3,
+ "mdChars": 1329,
+ "title": "上海一高校向师生每周免费提供1亿Token；今年以来，已有多所高校陆续通过发放Token、算力券、开通算力账户等方式，向师生免费提供AI算力",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-03T22:52:03.211Z"
+}

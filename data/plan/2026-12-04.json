@@ -1,0 +1,793 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T04:45:34+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "12",
+   "sourceItemId": "b6a4313e18afd99c",
+   "sourceTitle": "Jeff Dean 新公司 Discovery Loop 完成 12 亿美元种子轮，37 人团队自称人均产出是同业 10 倍",
+   "sourceUrl": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-02T13:42:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "TechCrunch 为媒体报道，一手来源是 Dean 的 X 帖与 discoveryloop.com 博客（报道内链）。公司产品形态、收入均未披露；“10 倍产出”是 Dean 自述，属未经第三方验证的说法。",
+   "summary": "TechCrunch 12 月 2 日报道，谷歌前首席科学家 Jeff Dean 8 月离职创办的 Discovery Loop 宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 及谷歌母公司 Alphabet 参投，另有 200 多位天使，包括 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、李飞飞、Raquel Urtasun、Vint Cerf。联合创始人为 Sanjay Ghemawat、Quoc Le、Oriol Vinyals。Dean 称公司收到数千份简历、做了 400 场面试后目前 43 人；团队自建了版本控制、分布式文件系统、集群调度与协作式编码框架，并称按多项指标“人均产出至少是别处的 10 倍”。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Discovery Loop 种子轮公告（公司博客）",
+     "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+     "publisher": "Discovery Loop",
+     "date": "2026-12-02",
+     "relation": "一手"
+    },
+    {
+     "title": "Jeff Dean 在 X 上宣布融资",
+     "url": "https://x.com/JeffDean/status/2128148742809497633",
+     "publisher": "X",
+     "date": "2026-12-02",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "12 亿美元的种子轮，买的是四个人的简历",
+   "angle": "从“AI 时代的人才定价”切入，解释为什么还没有产品就能拿到超过多数上市公司市值的融资",
+   "outline": [
+    "事实层：12 亿美元种子轮、Radical 与 Khosla 领投、Alphabet 也在名单里、200 多位天使包含四位诺奖级学者",
+    "团队层：Dean + Ghemawat + Le + Vinyals，正好是谷歌分布式系统与深度学习两条主线的核心人物",
+    "反常识细节：43 人的公司先自建版本控制、分布式文件系统、集群调度和编码框架，而不是买现成的",
+    "争议点：“人均 10 倍产出”是创始人自述，用什么指标、跟谁比都没公开，读者应把它当信号而非结论",
+    "落点：当算力和人才都极度集中，创业公司的护城河正在从“产品”回到“基础设施与人才密度”"
+   ],
+   "audience": "科技从业者、投资人、对硅谷动向感兴趣的读者",
+   "risk": "融资额与投资方以 TechCrunch 转述为准，公司产品与收入均未披露，不要推测业务模式；“10 倍产出”必须标注为 Dean 自述",
+   "basis": "TechCrunch 报道中的融资金额、投资方名单与 Dean 表述",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-04-12.json",
+   "auditScore": 85.5
+  },
+  {
+   "slug": "e2-9f0c45",
+   "sourceItemId": "9f0c45b0969471d9",
+   "sourceTitle": "中办、国办发布《关于深入推进基础教育高质量发展的意见》：探索延长义务教育年限",
+   "sourceUrl": "https://news.cctv.cn/2026/12/03/ARTIvCGUm6A4VZXRcYBQ1Rb1261203.shtml",
+   "sourcePlatform": "央视网",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "延长义务教育年限的表述为“探索”，文件未给出时间表与实施范围，不要写成已确定延长",
+   "summary": "12月2日，中办、国办对外发布《关于深入推进基础教育高质量发展的意见》，部署5个方面17项重点任务。文件提出，到2030年九年义务教育优质均衡水平显著提升、免费教育范围稳步扩大、普通高中学位供给持续增加；在推进基础教育均衡发展部分明确“探索延长义务教育年限”“将技工学校纳入高中阶段教育”“全面推行中小学校领导人员和教师交流轮岗”。健康部分要求全面实行中小学生每天一节体育课、综合体育活动时间不低于2小时。文件同时提出严禁以中高考“状元”、名校率、升学率评价奖励学校、教师和学生。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "今日头条热榜“两办：全面实行中小学每天一节体育课”2660.4万（榜单值）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "受权发布丨中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+     "url": "https://www.china.com.cn/txt/2026-12/03/content_118798691.shtml",
+     "publisher": "中国网",
+     "date": "2026-12-03",
+     "relation": "官方"
+    },
+    {
+     "title": "中共中央办公厅国务院办公厅关于深入推进基础教育高质量发展的意见（全文）",
+     "url": "http://m2.people.cn/news/default.html?s=MV8xXzQwODQ0NjcwXzEwMDFfMTc5NjI0OTg2Mg==&from=tencent",
+     "publisher": "人民网",
+     "date": "2026-12-03",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "“探索延长义务教育年限”：这份基础教育文件里，最需要读懂的是“探索”两个字",
+   "angle": "不做政策复述，逐条拆“能立刻落地”和“仍是方向”的区别，帮读者判断哪些会影响自家孩子",
+   "outline": [
+    "文件定位：5方面17项任务，2030与2035两个时间点",
+    "延长义务教育年限为何写“探索”：财政、学位、普职分流三重约束",
+    "技工学校纳入高中阶段教育，对中职家庭意味着什么",
+    "每天一节体育课与“严禁以升学率评价学校”的执行难点",
+    "家长可观察的三个落地信号（地方细则、师资招聘、课表）"
+   ],
+   "audience": "中小学生家长、教育行业从业者",
+   "risk": "不得把“探索”写成“确定延长”；不预测具体年限；引用须以官方全文为准",
+   "basis": "中国网受权发布全文“推进基础教育均衡发展”段落 + 央视网要点稿",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-04-e2-9f0c45.json",
+   "auditScore": 85.7
+  },
+  {
+   "slug": "380-24-nature",
+   "sourceItemId": "b97199707aa524d5",
+   "sourceTitle": "颜宁团队《Nature》论文在 PubPeer 被指源数据异常，团队与期刊尚未公开回应",
+   "sourceUrl": "https://www.zhihu.com/question/21115782555264668330",
+   "sourcePlatform": "知乎",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "404/380/24 为匿名评论者自述的比对结果，非期刊或机构认定；是否构成学术不端须走正式调查，本条不作定性；团队与期刊尚无公开回应",
+   "summary": "知乎热榜第一的问题指向2026年6月10日《Nature》论文《Diverse binding poses of agonistic neurotoxins on human Nav1.6》，通讯作者为黄健、靳雪芹、颜宁。匿名评论者在PubPeer称，主图Fig.1c与扩展数据Fig.5e对应同一批14条电生理记录，404个数值中380个一致、24个不同，且主图数值均更接近1，并列举“插入一位数字”“改动一位”“直接替换为1”三类改动；另有评论称扩展数据间存在负值变正值、整块数值复制后改动。公众号文章核对了Nature论文页与PubPeer评论截图。截至12月3日，作者团队、《Nature》编辑部均未见公开回应或勘误声明。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "知乎热榜第1位 1191万热度（榜单值）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "404个数值，380个完全相同，剩下24个却全部更接近1：颜院士团队Nature论文遭PubPeer逐值质疑",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd",
+     "publisher": "微信公众号·环材学术前沿知识星球",
+     "date": "2026-12-03",
+     "relation": "二手"
+    },
+    {
+     "title": "PubPeer: Diverse binding poses of agonistic neurotoxins on human Nav1.6",
+     "url": "https://pubpeer.com/publications/F4D1EA0330551BBF1E3DAE5CDBC329",
+     "publisher": "PubPeer",
+     "date": "2026-11",
+     "relation": "一手"
+    },
+    {
+     "title": "Nature 论文页（DOI 10.1038/s41586-026-10661-x）",
+     "url": "https://www.nature.com/articles/s41586-026-10661-x",
+     "publisher": "Nature",
+     "date": "2026-06-10",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "380个一样的数、24个不一样：一篇Nature论文被逐格对账之后",
+   "angle": "以“怎么核一篇论文”为主线，讲清数据对账方法、可能的技术性解释与学术不端的认定门槛，全程不给定性",
+   "outline": [
+    "事件时间线：6月发表、11月PubPeer出现评论、12月3日无公开回应",
+    "质疑的具体内容：同一批14条记录、404个值、24处差异及三类改动方式",
+    "技术性解释的可能空间：归一化口径、图表错放、录入错误",
+    "为什么“方向一致”最需要解释",
+    "认定路径：原始记录—机构调查—期刊勘误/撤稿，PubPeer 不是裁决机构",
+    "读者该怎么看这类爆料"
+   ],
+   "audience": "科研从业者、研究生、关注学术话题的读者",
+   "risk": "严禁使用“造假”“学术不端”作为事实陈述；不得推断动机；截图使用须限引用并标注来源，不搬运他人图表；团队未回应须写明",
+   "basis": "PubPeer 三条评论的比对结论（经公众号转述）+ Nature 论文页元数据",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-04-380-24-nature.json",
+   "auditScore": 85.6
+  },
+  {
+   "slug": "xbox",
+   "sourceItemId": "9415fd13440460d1",
+   "sourceTitle": "The Verge 评论：2026 年证明“Windows 就是 Xbox”走不通，掌机玩不了 GTA VI",
+   "sourceUrl": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-12-03T05:28:30-05:00",
+   "region": "海外",
+   "type": "idea",
+   "verification": "已核实",
+   "verificationNote": "属评论文章，观点部分为作者判断；37.9 亿美元与 5000 万份为媒体报道口径，非发行商官方公告。文章内提到的“Xbox 新掌门 Asha Sharma 3 月停用 This is an Xbox 营销”为背景事实。",
+   "summary": "The Verge 12 月 3 日刊出 Sean Hollister 的评论《2026 showed that Windows cannot be Xbox》。文章回顾微软一年前称要把 Windows 做成“最好的游戏场所”，并用 Ally 系列掌机暗示 Xbox 与 Windows 合流；但现实是这些 Windows 掌机无法运行“Xbox 史上最大的游戏”。文章给出数据：GTA VI 于 11 月 19 日发售后成为史上最赚钱的娱乐产品首发，单日收入 37.9 亿美元，首周销量超过 5000 万份，且只在 PlayStation 与 Xbox 两个主机平台发售；微软虽拿到 GTA VI 的云游戏转播权，但该游戏并不会串流到微软此前宣称“都是 Xbox”的所有设备类型上。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "GTA VI 首周销量分析（Alinea Analytics）",
+     "url": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in",
+     "publisher": "Alinea Analytics",
+     "date": "2026-11",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "微软讲了三年的“万物皆 Xbox”，被一款游戏拆穿了",
+   "angle": "以 GTA VI 为试金石，检验“平台融合”承诺到底兑现了多少",
+   "outline": [
+    "起点：2025 年微软称要把 Windows 变成“最好的游戏场所”，Ally 掌机被当成 Xbox 的未来",
+    "试金石：GTA VI 单日 37.9 亿美元、首周超 5000 万份，只在 PS 与 Xbox 主机发售",
+    "断点一：Windows 掌机硬件跑不动这款游戏",
+    "断点二：微软拿到云游戏权，但游戏不串流到它宣称“都是 Xbox”的所有设备",
+    "结论：平台叙事的天花板不在操作系统，而在内容方的授权边界"
+   ],
+   "audience": "游戏玩家、科技行业读者",
+   "risk": "销量与收入为媒体口径，需注明来源；评论观点要标明是 The Verge 作者判断",
+   "basis": "The Verge 评论中的 GTA VI 数据与串流授权事实",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-04-xbox.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "e4-7b448a",
+   "sourceItemId": "7b448a39fe4f23ef",
+   "sourceTitle": "广电总局部署微短剧专项治理：落实“凡播必审”“全量人审”，降低“霸总”“重生”等题材占比",
+   "sourceUrl": "https://news.qq.com/rain/a/20261203A05CHH00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-12-03T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "会议通稿原文未取得；“红果将下架15万部”“日审限额500部”为行业传闻，红果未回应，本条不作为事实收录；从业者反应为媒体采访个案",
+   "summary": "国家广电总局召开微短剧专项治理推进会，部署八项举措：坚决纠治有害低俗内容，大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等题材占比；落实“凡播必审”“全量人审”，UGC 个人上传须通过专门入口并全量纳入审核；年底前全量取消“看剧送现金”功能；儿童类微短剧提级审核、治理“校霸”等有害内容并建立“未成年人模式”；开展平台播出合规核查，专项治理期间可通报批评、暂停节目更新。抖音（红果短剧）、腾讯、快手等平台负责人参会并发言。北青报采访称，有短剧公司传出消息当天解散数十人团队。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "知乎“微短剧凡播必审”336万热度（榜单值）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "国家广电总局出手治理微短剧：大幅降低“霸总”“重生”等内容占比",
+     "url": "https://k.sina.com.cn/article_2287707595_885ba5cb02001pc66.html",
+     "publisher": "新浪网（转央视新闻）",
+     "date": "2026-12-03",
+     "relation": "转载"
+    },
+    {
+     "title": "大幅降低“霸总”“重生”“逆袭”等内容占比，广电总局部署微短剧专项治理",
+     "url": "https://www.sohu.com/a/1109622375_121013736",
+     "publisher": "搜狐网",
+     "date": "2026-12-03",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "“凡播必审”之后：微短剧的产能模型要重算了",
+   "angle": "不评论政策好坏，算产业账：单集成本、审核周期、题材库收缩对承制方和平台的分账结构意味着什么",
+   "outline": [
+    "会议八项举措里，哪三条真正改变生产流程",
+    "“全量人审”对日更模式的时间成本（按公开的审核流程推断，标注为推断）",
+    "题材库收缩：霸总/重生/穿越之外的替代方向",
+    "平台侧动作：红果、抖音、快手的表态与合规核查",
+    "从业者的三条出路：精品化、出海、转做中长剧"
+   ],
+   "audience": "短剧从业者、MCN、内容平台运营",
+   "risk": "“15万部下架”“日审500部”属传闻，只能写“网传、未获平台确认”；不得预测具体下架数量；不评价监管取向",
+   "basis": "会议部署的八项举措（腾讯新闻/新浪/搜狐三处一致）+ 北青报对从业者的采访",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-04-e4-7b448a.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "foreign-language-dept-merger",
+   "sourceItemId": "19644720df585fd2",
+   "sourceTitle": "多所高校调整外语院系：武汉纺织大学合并外国语学院与传媒学院",
+   "sourceUrl": "https://www.toutiao.com/trending/7714666410525330995",
+   "sourcePlatform": "今日头条",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "头条链接为热榜聚合页快照、未取得原链接；各校公告为媒体梳理，未逐校调阅原始文件；“撤销/停招专业数量”各口径不一，未采信单一数字",
+   "summary": "12月2日，武汉纺织大学语言文化与传播学院成立，由原外国语学院与传媒学院合并组建，校方称要推动外国语言文学与新闻传播交叉，布局服饰文化国际传播、行业文献外译等方向。极目新闻梳理多校公开公告，把本轮调整分为三类：外语院系之间整合（吉林大学、云南民族大学）、与新闻传播等人文院系合并（湖南工业大学、重庆理工大学、百色学院）、更名或划转（应急管理大学改为应急国际交流学院、桂林信息科技学院撤销外贸与外语学院建制）。文章并称中国科大2023年公示撤销英语本科，上海财经大学、华东师范大学先后停招部分外语类本科专业。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "今日头条热榜“多所高校宣布调整外语学院”2940.2万（榜单值）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "多校调整外语院系，外语教育转向“语言+复合”赛道",
+     "url": "https://news.qq.com/rain/a/20261203A09UOA00",
+     "publisher": "腾讯新闻·极目新闻",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "2026年外语专业退潮：多校停招、学院改名，还有钱途吗？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzY4MTQ5MDEwOQ==&mid=2247485134&idx=2&sn=d84032718d2860f4edd1da0a827c2ece&chksm=f22469df9733cde7331149a2ef32696581e9a89ea37bf483364c3d6ba262d2ede14ac9202bc5#rd",
+     "publisher": "微信公众号",
+     "date": "2026-12-03",
+     "relation": "二手"
+    },
+    {
+     "title": "多所高校宣布调整外语学院",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34614464",
+     "publisher": "澎湃新闻",
+     "date": "2026-12-03",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "外国语学院的牌子一块块换下来：这轮调整不只是因为 AI",
+   "angle": "把“供给过剩—就业数据—AI 冲击”三层因果排好序，用院校名单和数据讲结构性问题，而不是情绪化的“文科无用”",
+   "outline": [
+    "三类调整路径与代表院校（整合、合并、更名划转）",
+    "供给端：984所本科高校开设英语专业，年毕业生规模超10万",
+    "就业端：外语类本科毕业半年月收入低于全国本科均值（麦可思口径，注明来源年份）",
+    "AI 冲击集中在通用笔译，法律医疗等专业翻译报价反而在涨",
+    "给考生和家长的可操作判断：复合方向 vs 纯语言"
+   ],
+   "audience": "高考家庭、外语专业在校生、高校教师",
+   "risk": "各校撤停数量口径不一，只引用可追溯来源并标年份；不写“外语专业已死”这类结论；就业数据须标麦可思/翻协出处",
+   "basis": "极目新闻梳理的三类路径 + 公众号文中教育部备案数据与麦可思就业蓝皮书",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-04-foreign-language-dept-merger.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "nsa-pqc-migration",
+   "sourceItemId": "1aa5d7c734fb3f9f",
+   "sourceTitle": "NSA 建议立即向抗量子密码迁移，亚马逊、苹果、谷歌、OpenAI 等八家联合表态支持",
+   "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "sourcePlatform": "NSA 官方",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "官方新闻稿只写“12 月 2 日”，页面未给具体时刻，故 publishedAt 置 null。新闻稿提到的“前沿 SI 公司披露新发现”未点名主体、未说明被削弱的具体算法，媒体报道的推测不应写成事实。指引 PDF 链接：https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+   "summary": "美国国家安全局 12 月 2 日发布新闻稿，建议国家保密系统（NSS）的所有者、运营者和供应商“立即加速”向抗量子密码（PQC）迁移，并同步发布《Immediate Actions to Push Toward Post-Quantum》指引，要求清点公钥算法、数字签名与固件校验等密码依赖，优先更换难以在设备生命周期内升级的固件签名与硬件信任根。新闻稿称，有“前沿超级智能（Frontier SI）公司”已就“影响部分在用密码系统安全的新发现”与美国政府沟通，但未点名公司、也未说明哪种算法受影响。同一天，亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合发表声明，支持美国政府推动迁移到 NIST PQC 标准的指引。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "Hacker News 讨论 1144 条（抓取时点）",
+     "shares": "Hacker News 2340 分（抓取时点）"
+    }
+   },
+   "citations": [
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "publisher": "OpenAI（亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合）",
+     "date": "2026-12-02",
+     "relation": "官方"
+    },
+    {
+     "title": "Hacker News 讨论：NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://news.ycombinator.com/item?id=50730738",
+     "publisher": "Hacker News",
+     "date": "2026-12-02",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "美国安局突然要求“立刻换密码”：八家科技巨头同天表态，AI 把这件事提前了",
+   "angle": "从普通人能感知的角度切入：为什么你手机里的加密、银行卡的证书、路由器的固件，忽然被要求加速换代",
+   "outline": [
+    "NSA 12 月 2 日发文：国家保密系统立即加速迁移到抗量子密码，并给出三步清单（清点依赖、评估风险、分批实施）",
+    "同一天八家巨头联合声明支持迁移到 NIST 标准，说明这不是单一政府动作，而是产业共识",
+    "官方措辞里最值得注意的一句：有“前沿超级智能公司”主动向政府披露了影响在用密码系统的新发现，但没有点名",
+    "为什么固件签名和硬件信任根最麻烦：设备卖出后很难远程升级，采购时没选对就要换硬件",
+    "对国内读者的落点：出海设备、车机、IoT 的合规与成本要重新算，不必恐慌“密码已被破解”"
+   ],
+   "audience": "关注科技与安全的普通读者、硬件与出海从业者",
+   "risk": "不要把“AI 已破解 RSA/ECC”写成事实，官方原文没有此表述；不引用未点名的猜测",
+   "basis": "NSA 新闻稿原文 + 八家公司联合声明",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-04-nsa-pqc-migration.json",
+   "auditScore": 94.0
+  },
+  {
+   "slug": "13",
+   "sourceItemId": "2e2aa7ca1e862b82",
+   "sourceTitle": "Waymo 向 6 座美国城市开放青少年账号：13 岁可独自叫无人驾驶出租车",
+   "sourceUrl": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-02T13:41:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "Waymo 未公布年龄核验方式，也未给出各城市上线具体日期；“每周 50 万单”为公司此前公开口径。",
+   "summary": "TechCrunch 12 月 2 日报道，Waymo 宣布将青少年账号计划扩展到 6 座美国城市：达拉斯、休斯敦、迈阿密、奥兰多、圣安东尼奥和坦帕。13 至 17 岁青少年只要绑定父母或监护人的账号，即可呼叫无人驾驶车辆，并可按此前规则携带最多 3 名 13 至 17 岁的同伴。该计划 2025 年夏季在凤凰城首发，9 月扩展至纳什维尔。Waymo 未说明如何核验年龄。报道称其付费订单从 2024 年 5 月的每周约 5 万单增至今年早些时候的每周逾 50 万单，运营城市从数个增至 15 个。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "TechCrunch：Waymo 青少年账号扩展报道",
+     "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-02",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "美国 13 岁孩子可以自己叫无人驾驶出租车了，家长账号一键绑定",
+   "angle": "从“敢不敢让孩子独自上车”这个家庭场景，讲无人驾驶落地的真实门槛",
+   "outline": [
+    "新政策：13–17 岁绑定家长账号即可在 6 座城市叫 Waymo，可带 3 名同龄同伴",
+    "扩张路径：凤凰城起步，纳什维尔跟进，这次一次加 6 城",
+    "规模数据：每周付费订单从约 5 万增至逾 50 万，运营城市达 15 个",
+    "商业逻辑：抢家庭高频用户，让 App 变成日常习惯",
+    "国内对照：责任认定与监护规则不解决，这类场景很难落地"
+   ],
+   "audience": "大众读者、出行行业从业者",
+   "risk": "不写具体上线日期（官方未给）；年龄核验方式未公开，不可臆测",
+   "basis": "TechCrunch 报道中的城市名单、年龄规则与订单数据",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-04-13.json",
+   "auditScore": 94.0
+  },
+  {
+   "slug": "e9-ca7143",
+   "sourceItemId": "ca714330de8fc176",
+   "sourceTitle": "iPhone Duo 裂屏后续：苹果零售店替换屏幕缺货，内部备忘录称“很快解决”",
+   "sourceUrl": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-02T14:44:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "苹果未回应 TechCrunch 置评请求，无官方口径；缺件范围与持续时间均未量化，属媒体转述，写稿时应保留“据彭博报道”。",
+   "summary": "TechCrunch 12 月 2 日援引彭博报道称，苹果首款折叠机 iPhone Duo 在裂屏问题后出现新的供应链麻烦：零售店替换屏幕等维修件短缺。苹果最初对裂屏用户直接整机更换，近期改为维修处理，但门店常缺替换件。彭博称一份近期内部备忘录提到该问题“将很快解决”，并列出给顾客的三个选项：换新机、订购配件、或等待。报道同时指出 Duo 销量仍强，近期研究显示其销量超过三星同类折叠机；苹果正面临 AI 热潮推高存储价格、需要新收入来源的压力，现任 CEO 为 John Ternus。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Apple faces shortages of iPhone Duo screens and other repair parts amid cracks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+     "publisher": "Bloomberg",
+     "date": "2026-12-02",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "苹果折叠机卖得好却修不动：门店换屏没货，只能让顾客等",
+   "angle": "用“买了折叠机，屏裂了却修不了”的具体场景讲售后短板",
+   "outline": [
+    "发生了什么：iPhone Duo 出现裂屏后，零售店替换屏幕短缺",
+    "苹果的三种处理：换新机、订购配件、让顾客等待",
+    "反差点：这款机型销量仍超过三星同类产品",
+    "背景：存储涨价、苹果急需新收入，Duo 是最受关注的新品",
+    "提醒：折叠机用户应提前确认换屏价格与保修条款"
+   ],
+   "audience": "大众消费者",
+   "risk": "不要写具体缺货数量或故障率，来源未给",
+   "basis": "TechCrunch 报道中的缺件与三项处理方案",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-04-e9-ca7143.json",
+   "auditScore": 94.0
+  },
+  {
+   "slug": "1-token",
+   "sourceItemId": "15b1262f28f59889",
+   "sourceTitle": "上海财经大学向每位师生每周免费提供最高1亿 Token，多所高校跟进“算力福利”",
+   "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MzkwODc5MQ==&mid=2651292572&idx=2&sn=3fe6b80375f58138038cea654cd6f7e5&chksm=bc102972ea8b3976c679d7d00fd95ecab795d5d22ff3d4dbb5b0e57ef2ef25dc15aef1ad08f0#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "2026-12-03T00:00:00+08:00",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "未取得上海财经大学官方公告原文；1亿额度的有效期、可用模型范围、超额申请流程待核；其他高校做法为报道转述",
+   "summary": "央视新闻报道，上海财经大学面向每位师生免费提供个人每周最高1亿 Token 的使用额度，领取流程不到两分钟；校方称免费发放十天来师生使用踊跃，涉及重大课题可再申请额度。Token 是大模型处理自然语言的最小语义单元，正在像图书、实验器材、数据库一样成为教学资源。今年以来，清华、北大、华东师大等已通过发放 Token、算力券、开通算力账户等方式提供免费算力，北京邮电大学为2026级每名新生配备专属算力账户。上财 AI 财经开发与服务中心副主任谢斐称，目的是降低学生使用 AI 的门槛并支持课程改革；北师大教授郑勤华认为算力平台有望成为高校数字时代的“新基建”。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "高校向师生每周免费提供1亿Token “算力福利”为何成学习新标配",
+     "url": "https://news.cctv.cn/2026/12/03/ARTI1VDtaRiQw1Z3hf33L5p1261203.shtml",
+     "publisher": "央视网",
+     "date": "2026-12-03",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "上海财经大学给师生每周免费发1亿Token，多所高校已跟进",
+   "angle": "短平快的信息稿，先讲清是什么、怎么领，再补一句趋势",
+   "outline": [
+    "上财：每位师生每周最高1亿 Token，领取不到两分钟",
+    "清华、北大、华东师大、北邮的不同做法",
+    "校方说法：降低使用门槛、支持课程改革"
+   ],
+   "audience": "泛资讯读者、大学生",
+   "risk": "不要把“最高1亿”写成“人人1亿不限量”；不使用未授权配图",
+   "basis": "央视网报道中的额度与院校名单",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-04-1-token.json",
+   "auditScore": 94.0
+  },
+  {
+   "slug": "6-2-14-8",
+   "sourceItemId": "54827a6e67387193",
+   "sourceTitle": "华为向鸿蒙团队61987名员工“工资升一等”，称鸿蒙生态设备规模突破14.8亿",
+   "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34613269",
+   "sourcePlatform": "澎湃新闻",
+   "publishedAt": "2026-12-03T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "嘉奖令原文未公开，人数与激励方式来自媒体转述；14.8亿、1.03亿、46万、1200万均为华为高管现场口径，无第三方统计可核",
+   "summary": "12月2日，华为举办“鸿蒙生态集体大功连”表彰大会，授予61987名员工、9356名研发OD人员集体大功连。61987名获奖员工工资升一等，9356名研发OD人员获发两个月工资作为特别服务激励，奖励自12月2日起生效，合计71343人获嘉奖。余承东在会上称，截至12月2日，鸿蒙生态物联网设备规模突破14.8亿台，搭载 HarmonyOS 5/6/7 的手机、平板和电脑突破1.03亿台，可获取应用和元服务超46万项，注册开发者逾1200万。南方+报道并称，鸿蒙累计研发投入已超1000亿元。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "今日头条热榜“华为给鸿蒙6.2万员工加工资”1613.6万（榜单值）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "微博热搜第2位 367334（榜单值）"
+    }
+   },
+   "citations": [
+    {
+     "title": "华为6万多名员工涨薪",
+     "url": "https://www.nfnews.com/content/834p8NjK3d.html",
+     "publisher": "南方+",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "大动作！华为给近6.2万名鸿蒙团队员工加薪，余承东：感谢国家",
+     "url": "https://www.163.com/dy/article/LD6ISMDO0530NLC9.html",
+     "publisher": "网易财经",
+     "date": "2026-12-03",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "华为给鸿蒙团队6.2万人“工资升一等”，鸿蒙设备规模称突破14.8亿",
+   "angle": "快讯+一组数字，标题保留“称”字以示口径来源",
+   "outline": [
+    "获奖人数与两种激励方式",
+    "奖励12月2日起生效",
+    "四个关键数字与口径说明"
+   ],
+   "audience": "泛资讯读者",
+   "risk": "不得把企业口径写成第三方核实结论；避免“豪掷X亿”式估算",
+   "basis": "同上",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-04-6-2-14-8.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "e12-6c176e",
+   "sourceItemId": "6c176ed337ee94da",
+   "sourceTitle": "杭州一校调整作息：取消统一早读、晚自习“非必要不申请”，家长担心看护缺口",
+   "sourceUrl": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+   "sourcePlatform": "浙江在线",
+   "publishedAt": "2026-12-03T00:00:00+08:00",
+   "region": "国内",
+   "type": "demand",
+   "verification": "部分核实",
+   "verificationNote": "未取得学校通知原文，条款来自媒体转述；家长意见为匿名采访归纳，不代表全校；晚自习新规2027年春季学期才执行，勿写成已实施",
+   "summary": "浙江在线报道，杭州萧山宁围街道一所九年一贯制学校发布作息调整通知：12月1日起每天7:10开放校门，初中部7:45、小学部8:15到校不算迟到，晨间不再统一组织集体早读，早到学生可自主看书或休息；2027年春季学期起，晚自习实行“非必要不申请”，不再默认全员留校。家长反馈分成两头：一头是孩子早上不用赶、能多睡；另一头是双职工家庭“下班六点多、老人没法督促作业”，晚自习不再默认留校后出现课后看护缺口，也有家长希望“能自行照料的孩子早回家、有困难的家庭继续申请”。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "早读不用赶、晚自习不强制！杭州一校调整作息引热议",
+     "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+     "publisher": "浙江在线",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "取消早读，让孩子多睡一会",
+     "url": "https://www.cet.com.cn/cms/show-10680682.html",
+     "publisher": "中国经济时报",
+     "date": "2026-12-03",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "杭州一学校取消统一早读，晚自习改“非必要不申请”，家长：看护怎么办",
+   "angle": "民生视角快稿，标题直接把矛盾点摆出来",
+   "outline": [
+    "通知要点：7:10开门、8:15前到校不算迟到、晨间自主",
+    "晚自习2027年春季起“非必要不申请”",
+    "家长两种声音：多睡 vs 看护缺口",
+    "同类探索：杭州多校已试行弹性到校"
+   ],
+   "audience": "泛资讯读者、家长",
+   "risk": "不写“杭州全面取消早读”；家长说法标明是采访中的个别意见",
+   "basis": "同上",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-04-e12-6c176e.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "zhuanzhuan-bilibili-letter",
+   "sourceItemId": "7230c7989a70a8b7",
+   "sourceTitle": "转转在B站发公开信，就广告打扰和显卡回收报价争议致歉",
+   "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MTE3MzE4MTAyMQ==&mid=2651427205&idx=2&sn=5b3af40a33210240a29d5ff1dfe4c3d2&chksm=77c562c7420d09d2de9086abcaeac8a05f565f5bfd08df5781422024a03cbdd18645af3d6d1e#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "公开信为企业自述；“剪线”调查结论与显卡现场报价争议仍有不同说法，待第三方核实",
+   "summary": "12月1日，二手交易平台转转通过B站官方账号发布《给所有B站朋友的一封信》。公开信承认，8月与游戏UP主联动的视频中5090D v2显卡回收报价未及时更新是工作错误，承诺优化报价时效性并建议用户多方比价；称对7月“剪线压价”质疑的调查未发现工程师破坏用户手机的证据；并表示自11月初起陆续暂停B站中插广告投放，未来持续停投。信中亦提到员工遭遇网络暴力。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "转转B站发公开信：为广告打扰和“显卡回收”等争议道歉",
+     "url": "https://news.qq.com/rain/a/20261202A09XQD00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-02",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "转转给B站用户写公开信：显卡回收报价没及时更新是错的，中插广告即日起停投",
+   "angle": "一句话说清平台认了哪两件事、没认哪件事：报价时效认错并承诺改进，剪线压价称未查到证据，广告直接停投",
+   "outline": [
+    "公开信认下的错：8月联动视频里 5090D v2 回收报价未及时更新",
+    "没认下的：7月“剪线压价”调查称未发现工程师破坏手机的证据",
+    "实际动作：11月初起陆续暂停B站中插广告，且表示持续停投",
+    "读者角度：卖二手前先比价、留全程录音"
+   ],
+   "audience": "数码消费者与内容平台用户",
+   "risk": "企业自述；“剪线”调查结论与网友说法并存，须并列呈现，不得单方定性",
+   "basis": "打开微信公众号全文核对公开信内容；与腾讯新闻转载交叉比对",
+   "hasLead": true,
+   "score": 40,
+   "readyFile": "2026-12-04-zhuanzhuan-bilibili-letter.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "wireguard-v2-post-quantum",
+   "sourceItemId": "1f6e5b1c827643fb",
+   "sourceTitle": "WireGuard 作者宣布着手 v2 协议：为后量子时代重做握手，承认“很难做得像 ECC 那样优雅”",
+   "sourceUrl": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "sourcePlatform": "WireGuard 邮件列表",
+   "publishedAt": "2026-12-02T21:05:49+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "帖中未给出 v2 的时间表或草案，只表示“已在研究”，不应写成“即将发布”。作者引用的背景链接即 NSA 同日的 PQC 新闻稿。",
+   "summary": "WireGuard 作者 Jason A. Donenfeld 12 月 2 日在官方邮件列表发帖，称项目已注意到近期“AI 推动数学进展、可能影响密码安全”的讨论，并已开始研究 WireGuard v2。他给出两条过渡建议：能离线预共享密钥的场景直接启用 256 位预共享密钥，安全性就归结为攻破 ChaCha20；不能预共享的，可在既有隧道内跑后量子密钥交换，把结果填入预共享密钥槽，部分 VPN 服务商已在这么做。他同时说明 v2 沿用“版本化加密”思路，但坦言用当前后量子原语做出保留 WireGuard 全部特性的优雅设计“确实有挑战”。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "Hacker News 讨论 181 条（抓取时点）",
+     "shares": "Hacker News 837 分（抓取时点）"
+    }
+   },
+   "citations": [
+    {
+     "title": "Hacker News 讨论：Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries",
+     "url": "https://news.ycombinator.com/item?id=50736464",
+     "publisher": "Hacker News",
+     "date": "2026-12-02",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "WireGuard 作者宣布已着手 v2：为后量子时代重做握手，并给出今天就能用的过渡方案",
+   "angle": "把它当 NSA 后量子指引在开源侧的第一个具体动作：不是喊口号，是给了两条现成可做的过渡路径",
+   "outline": [
+    "作者 12月2日在官方邮件列表发帖，称已开始研究 WireGuard v2",
+    "过渡方案一：能离线预共享密钥的场景直接上 256 位 PSK，安全性归结为攻破 ChaCha20",
+    "过渡方案二：不能预共享的，在既有隧道内跑后量子密钥交换，结果填入 PSK 槽",
+    "克制点：v2 没有时间表，作者自述“很难做得像 ECC 那样优雅”"
+   ],
+   "audience": "",
+   "risk": "不得写成“即将发布”；帖中只有“已在研究”，无草案与时间表；背景与 NSA 同日 PQC 新闻稿相关但属两件事",
+   "basis": "读取 wireguard 官方邮件列表原帖全文，作者署名与时间戳为服务器生成",
+   "hasLead": true,
+   "score": 40,
+   "readyFile": "2026-12-04-wireguard-v2-post-quantum.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-12-04T08:19:21+08:00"
+}

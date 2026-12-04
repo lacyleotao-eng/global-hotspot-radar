@@ -1,0 +1,100 @@
+{
+  "slug": "e12-6c176e",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04T04:52:30+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e12-6c176e/raw-1.jpeg",
+      "bytes": 2430841,
+      "w": 1600,
+      "h": 842,
+      "url": "https://ori.hangzhou.com.cn/ornews/images/2026-12/02/323c7014-239d-4348-8b33-ea51115d6134.png",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "配图5",
+      "md5": "d32430446fb2038889874dc4c4cebe16",
+      "status": "approved",
+      "reason": "浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e12-6c176e/raw-2.png",
+      "bytes": 1312072,
+      "w": 1269,
+      "h": 846,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309634_1280px.png",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "配图4",
+      "md5": "d68aa7010e21c92750e48ef58dc3d316",
+      "status": "drop",
+      "reason": "人工淘汰：浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e12-6c176e/raw-3.png",
+      "bytes": 974090,
+      "w": 1265,
+      "h": 811,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309632_1280px.png",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "配图3",
+      "md5": "658365c5cba45eef9401bd9f2f9e23db",
+      "status": "drop",
+      "reason": "人工淘汰：浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/e12-6c176e/raw-4.jpeg",
+      "bytes": 121772,
+      "w": 1168,
+      "h": 701,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202612/2128393074977705984_1280px.jpg",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "",
+      "md5": "ce170f8dadd25012410aa4f1e61bfefe",
+      "status": "drop",
+      "reason": "人工淘汰：浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 5,
+      "file": "assets/source/e12-6c176e/raw-5.jpeg",
+      "bytes": 583712,
+      "w": 1127,
+      "h": 637,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202604/1801460130700140544_1280px.jpg",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "",
+      "md5": "a0050f3d04025ad6565c0fe3e8caa7b9",
+      "status": "drop",
+      "reason": "人工淘汰：浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e12-6c176e/raw-1.jpeg",
+      "bytes": 2430841,
+      "w": 1600,
+      "h": 842,
+      "url": "https://ori.hangzhou.com.cn/ornews/images/2026-12/02/323c7014-239d-4348-8b33-ea51115d6134.png",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+      "alt": "配图5",
+      "md5": "d32430446fb2038889874dc4c4cebe16",
+      "status": "approved",
+      "reason": "浙江在线原文配图：校园操场全景（1600x842），属通用校园场景、非该校实拍；#2 为美育活动、#4 为“中餐申遗成功”海报、#5 为梯田风景，均与本文无关；#3 教室内与#1同场景近重复",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-04T04:54:29+08:00"
+}

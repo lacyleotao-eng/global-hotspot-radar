@@ -1,0 +1,85 @@
+{
+  "slug": "e9-ca7143",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04T04:52:30+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e9-ca7143/raw-1.jpeg",
+      "bytes": 49400,
+      "w": 1600,
+      "h": 1067,
+      "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/2000x1334.webp",
+      "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+      "alt": "Apple iPhone Duo smartphones at the company’s Fifth Avenue store.",
+      "md5": "209ae88d19137f9711fbe6089dd29268",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：iPhone Duo 折叠机展示台（1600x1067，画面清晰无水印）；#3 为同一展台另一角度近重复，弃用",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e9-ca7143/raw-2.jpeg",
+      "bytes": 56090,
+      "w": 1200,
+      "h": 800,
+      "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/1200x800.jpg",
+      "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+      "alt": "",
+      "md5": "324340da51c59693d586ce1a0c050040",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e9-ca7143/raw-3.jpeg",
+      "bytes": 72765,
+      "w": 1024,
+      "h": 684,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg",
+      "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "alt": "",
+      "md5": "88b7042c4420fc64a8f7fc2d66c3c9e6",
+      "status": "drop",
+      "reason": "人工淘汰：TechCrunch 原文配图：iPhone Duo 折叠机展示台（1600x1067，画面清晰无水印）；#3 为同一展台另一角度近重复，弃用",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/e9-ca7143/raw-4.jpeg",
+      "bytes": 77554,
+      "w": 1024,
+      "h": 684,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "alt": "",
+      "md5": "6e07e119695156fc1c78632b58302254",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e9-ca7143/raw-1.jpeg",
+      "bytes": 49400,
+      "w": 1600,
+      "h": 1067,
+      "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/2000x1334.webp",
+      "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+      "alt": "Apple iPhone Duo smartphones at the company’s Fifth Avenue store.",
+      "md5": "209ae88d19137f9711fbe6089dd29268",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：iPhone Duo 折叠机展示台（1600x1067，画面清晰无水印）；#3 为同一展台另一角度近重复，弃用",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-04T04:54:19+08:00"
+}

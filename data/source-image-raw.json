@@ -1,319 +1,379 @@
 {
-  "updatedAt": "2026-12-01T20:51:50.992Z",
+  "updatedAt": "2026-12-03T20:52:19.723Z",
   "items": {
     "12": [
       {
         "file": "assets/source/12/raw-1.jpeg",
-        "bytes": 90606,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/ic0UvF5pvqtwnNxvmrwZickgLX3ibDZwBibXDFynH6KTHeAEld0AJalm8Qgj4ctW10aU4WadQQgHo85I87UgODAyLUXgcWZFoeBR6gzk9x9iaTDg/0?wx_fmt=jpeg",
+        "bytes": 174818,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "http://mp.weixin.qq.com/s?__biz=MzYzNzc2ODg2Mw==&mid=2247484297&idx=1&sn=e0ee58a8c371b3167d1611938125fa2e&chksm=f151bfea39dfd6c4288a8c7415e3da0f4c495353df370a021277732cb1e55f3514534cf61307#rd"
+        "page": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      }
+    ],
+    "13": [
+      {
+        "file": "assets/source/13/raw-1.jpeg",
+        "bytes": 198332,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+      }
+    ],
+    "e2-9f0c45": [],
+    "380-24-nature": [
+      {
+        "file": "assets/source/380-24-nature/raw-1.png",
+        "bytes": 402433,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/4fTgUtJRT2QUYw3ib5ovEiaGqiaDY2tx3ymARNc7PUAhhK60AJ2O1o9oQtWvlVzkj65rDJTQH2SSVolA0ibDIwnFPia1yC5Hic81soZyTbc3EMw9k/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=2",
+        "w": 1080,
+        "h": 402,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
       },
       {
-        "file": "assets/source/12/raw-2.png",
-        "bytes": 829053,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
+        "file": "assets/source/380-24-nature/raw-2.png",
+        "bytes": 341881,
+        "url": "https://mmbiz.qpic.cn/mmbiz_png/4fTgUtJRT2SAKraPicBLNgZdFdyvU5njiapCicNLTq8iaXcNtX2lUY3rXgg7Vg0MFbSDAp4wpuv6eu4mlymBdXiboDjdj9oABhlsaPmrQGFsjshk/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=3",
         "w": 1080,
-        "h": 460,
+        "h": 378,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
+      },
+      {
+        "file": "assets/source/380-24-nature/raw-3.png",
+        "bytes": 58867,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/4fTgUtJRT2Th4jfPZAcreTGxkG8GmXpUKM3CwgPYTWuzhVgcBFAbIWib06AcXSnNhFEvCVb3pfbAEalWqMfZ88rciaXqTUwJaTJMgmXlX66No/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=1",
+        "w": 849,
+        "h": 461,
+        "alt": "图片",
+        "from": "img",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
+      },
+      {
+        "file": "assets/source/380-24-nature/raw-4.jpeg",
+        "bytes": 47198,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/4fTgUtJRT2T8jCaLLHGLBLZicegezSZtxodS3r6Ybcibwana9QMEzollajT29sSjibWfTia103CMoTya8Z29cWhyNGplYXAtBLUK9qsyZgHrAYc/0?wx_fmt=jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
+      },
+      {
+        "file": "assets/source/380-24-nature/raw-5.png",
+        "bytes": 1310935,
+        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10661-x/MediaObjects/41586_2026_10661_Fig1_HTML.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.nature.com/articles/s41586-026-10661-x"
+      },
+      {
+        "file": "assets/source/380-24-nature/raw-6.png",
+        "bytes": 269897,
+        "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-10661-x/MediaObjects/41586_2026_10661_Fig1_HTML.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.nature.com/articles/s41586-026-10661-x"
+      }
+    ],
+    "xbox": [
+      {
+        "file": "assets/source/xbox/raw-1.webp",
+        "bytes": 84706,
+        "url": "https://substackcdn.com/image/fetch/$s_!Z6h5!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e1f5ee2-f62a-4d47-a19d-1e3843ca6486_1508x1001.png",
+        "w": 1470,
+        "h": 975,
         "alt": "",
         "from": "img",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
       },
       {
-        "file": "assets/source/12/raw-3.png",
-        "bytes": 497300,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
+        "file": "assets/source/xbox/raw-2.webp",
+        "bytes": 56298,
+        "url": "https://substackcdn.com/image/fetch/$s_!JHwA!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf7b8b13-4afc-43b7-8eab-21dcf3b9556c_1938x1080.png",
+        "w": 1470,
+        "h": 818,
+        "alt": "",
+        "from": "img",
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
+      },
+      {
+        "file": "assets/source/xbox/raw-3.png",
+        "bytes": 65978,
+        "url": "https://substackcdn.com/image/fetch/$s_!mQRz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc064bbd-04dc-4e97-b16f-f5edee3b5bbf_800x674.png",
+        "w": 728,
+        "h": 613,
+        "alt": "",
+        "from": "img",
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
+      },
+      {
+        "file": "assets/source/xbox/raw-4.jpeg",
+        "bytes": 59284,
+        "url": "https://substackcdn.com/image/fetch/$s_!hoyy!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11109f90-6df7-4b14-8241-efd4d5101904_1128x757.png",
+        "w": 728,
+        "h": 489,
+        "alt": "",
+        "from": "img",
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
+      },
+      {
+        "file": "assets/source/xbox/raw-5.jpeg",
+        "bytes": 379532,
+        "url": "https://substackcdn.com/image/fetch/$s_!xbPJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e7663c8-50b4-44bb-bdd3-5455b65e3677_1635x990.png",
+        "w": 728,
+        "h": 441,
+        "alt": "",
+        "from": "img",
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
+      },
+      {
+        "file": "assets/source/xbox/raw-6.jpeg",
+        "bytes": 36204,
+        "url": "https://substackcdn.com/image/fetch/$s_!mQRz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc064bbd-04dc-4e97-b16f-f5edee3b5bbf_800x674.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
       },
       {
-        "file": "assets/source/12/raw-4.png",
+        "file": "assets/source/xbox/raw-7.jpeg",
+        "bytes": 273884,
+        "url": "https://substackcdn.com/image/fetch/$s_!orS8!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Falineaanalytics.substack.com%2Fapi%2Fv1%2Fpost_preview%2F226789952%2Ftwitter.jpg%3Fversion%3D4",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
+      },
+      {
+        "file": "assets/source/xbox/raw-8.webp",
+        "bytes": 83724,
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally"
+      }
+    ],
+    "e4-7b448a": [
+      {
+        "file": "assets/source/e4-7b448a/raw-1.png",
         "bytes": 209236,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A051EF00"
+        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
       },
       {
-        "file": "assets/source/12/raw-5.png",
+        "file": "assets/source/e4-7b448a/raw-2.png",
         "bytes": 180546,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A051EF00"
+        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
+      },
+      {
+        "file": "assets/source/e4-7b448a/raw-3.jpeg",
+        "bytes": 42338,
+        "url": "https://inews.gtimg.com/om_ls/ONn2HLJrIWrj2lLfs2r65_fqnfEK6i6RxSK10X4OrJHDsAA_330330/0",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
       }
     ],
-    "46": [
+    "foreign-language-dept-merger": [
       {
-        "file": "assets/source/46/raw-1.png",
-        "bytes": 829053,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
-        "w": 1080,
-        "h": 460,
-        "alt": "",
-        "from": "img",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
-      },
-      {
-        "file": "assets/source/46/raw-2.png",
-        "bytes": 497300,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
+        "file": "assets/source/foreign-language-dept-merger/raw-1.jpeg",
+        "bytes": 132758,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/9n12sPSZUxBOhZbxJkQ7dk61IVhN7XPbpOxfQGwWvmS2m7k4HA38qKD2guZxaj3xWfIk7YC7xxJLHfy0GP1CDVu09tqpI2r7TtQwUxTv30M/0?wx_fmt=jpeg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+        "page": "https://mp.weixin.qq.com/s?__biz=MzY4MTQ5MDEwOQ==&mid=2247485134&idx=2&sn=d84032718d2860f4edd1da0a827c2ece&chksm=f22469df9733cde7331149a2ef32696581e9a89ea37bf483364c3d6ba262d2ede14ac9202bc5#rd"
       },
       {
-        "file": "assets/source/46/raw-3.png",
-        "bytes": 114135,
-        "url": "https://whatshot.top/brand/whatshot-flame.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.whatshot.top/"
-      }
-    ],
-    "e1-df5e5f": [
-      {
-        "file": "assets/source/e1-df5e5f/raw-1.png",
-        "bytes": 829053,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063048168.png",
-        "w": 1080,
-        "h": 460,
-        "alt": "",
+        "file": "assets/source/foreign-language-dept-merger/raw-2.jpeg",
+        "bytes": 81971,
+        "url": "https://inews.gtimg.com/om_bt/Otdqx-Qm2AZT7OvKGfR4dzCcsRggXuGazRCw04_9xHxYcAA/641",
+        "w": 960,
+        "h": 641,
+        "alt": "图片",
         "from": "img",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
+        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
       },
       {
-        "file": "assets/source/e1-df5e5f/raw-2.png",
-        "bytes": 497300,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261201/20261201063051448.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119"
-      },
-      {
-        "file": "assets/source/e1-df5e5f/raw-3.jpeg",
-        "bytes": 73843,
-        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b0d5a0f000949c42b6755721b7676150000008d00004eec?m=00dd895dcea8153551b353499ea42017&ck=00dd895dcea8153551b353499ea42017&sha256=76d2a3264b3793ce1216843f35676e212daa2ab3c8acaf9fdc78c1f8382e841b",
-        "w": 1280,
-        "h": 720,
-        "alt": "Thumbplayer Poster Plugin Image",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
-      },
-      {
-        "file": "assets/source/e1-df5e5f/raw-4.png",
+        "file": "assets/source/foreign-language-dept-merger/raw-3.png",
         "bytes": 209236,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
+        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
       },
       {
-        "file": "assets/source/e1-df5e5f/raw-5.png",
+        "file": "assets/source/foreign-language-dept-merger/raw-4.png",
         "bytes": 180546,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A08SNO00"
+        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
       }
     ],
-    "2026-ai": [
+    "nsa-pqc-migration": [
       {
-        "file": "assets/source/2026-ai/raw-1.jpeg",
-        "bytes": 87623,
-        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/7mWsINAU4U9HJSoOibo2CaqPFaolJN56YqDC2oLXZemoEJSs8GWAzGdHcSWuOmsI5Xaib1F116dTjtpdeYibSmU7HibhTz78n3hyqx77fYaWBMI/0?wx_fmt=jpeg",
+        "file": "assets/source/nsa-pqc-migration/raw-1.png",
+        "bytes": 399381,
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "http://mp.weixin.qq.com/s?__biz=MjM5NzM0MzQ4MQ==&mid=2654980454&idx=1&sn=244ca2e1c9091895b5f5d576ce00cf5a&chksm=bcee3049137fc22e998b9aa44c7cea7b44e6ff22ca88f6217f1143ff973dd0184fdf1a7d24dd#rd"
-      },
+        "page": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+      }
+    ],
+    "e9-ca7143": [
       {
-        "file": "assets/source/2026-ai/raw-2.jpeg",
-        "bytes": 181085,
-        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b0cf0e4000b4b8c2f854c3793c097150000008d00004eec?ck=9ff70de6cdd48cbbb797bf43b0acf875&m=9ff70de6cdd48cbbb797bf43b0acf875&sha256=f25b18dd1fd6d6daf005489f3f946093b376c71696d3c15390b2e497cf36b54b",
-        "w": 1280,
-        "h": 720,
-        "alt": "Thumbplayer Poster Plugin Image",
+        "file": "assets/source/e9-ca7143/raw-1.webp",
+        "bytes": 49400,
+        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/2000x1334.webp",
+        "w": 1200,
+        "h": 800,
+        "alt": "Apple iPhone Duo smartphones at the company’s Fifth Avenue store.",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
+        "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
       },
       {
-        "file": "assets/source/2026-ai/raw-3.png",
+        "file": "assets/source/e9-ca7143/raw-2.jpeg",
+        "bytes": 56090,
+        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/1200x800.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
+      },
+      {
+        "file": "assets/source/e9-ca7143/raw-3.jpeg",
+        "bytes": 72765,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg",
+        "w": 1024,
+        "h": 684,
+        "alt": "",
+        "from": "img",
+        "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+      },
+      {
+        "file": "assets/source/e9-ca7143/raw-4.jpeg",
+        "bytes": 77554,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+      }
+    ],
+    "1-token": [],
+    "6-2-14-8": [],
+    "e12-6c176e": [
+      {
+        "file": "assets/source/e12-6c176e/raw-1.png",
+        "bytes": 2430841,
+        "url": "https://ori.hangzhou.com.cn/ornews/images/2026-12/02/323c7014-239d-4348-8b33-ea51115d6134.png",
+        "w": 1710,
+        "h": 900,
+        "alt": "配图5",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+      },
+      {
+        "file": "assets/source/e12-6c176e/raw-2.png",
+        "bytes": 1312072,
+        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309634_1280px.png",
+        "w": 1269,
+        "h": 846,
+        "alt": "配图4",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+      },
+      {
+        "file": "assets/source/e12-6c176e/raw-3.png",
+        "bytes": 974090,
+        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309632_1280px.png",
+        "w": 1265,
+        "h": 811,
+        "alt": "配图3",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+      },
+      {
+        "file": "assets/source/e12-6c176e/raw-4.jpeg",
+        "bytes": 121772,
+        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202612/2128393074977705984_1280px.jpg",
+        "w": 1168,
+        "h": 701,
+        "alt": "",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+      },
+      {
+        "file": "assets/source/e12-6c176e/raw-5.jpeg",
+        "bytes": 583712,
+        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202604/1801460130700140544_1280px.jpg",
+        "w": 1127,
+        "h": 637,
+        "alt": "",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+      }
+    ],
+    "zhuanzhuan-bilibili-letter": [
+      {
+        "file": "assets/source/zhuanzhuan-bilibili-letter/raw-1.png",
         "bytes": 209236,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
+        "page": "https://news.qq.com/rain/a/20261202A09XQD00"
       },
       {
-        "file": "assets/source/2026-ai/raw-4.png",
+        "file": "assets/source/zhuanzhuan-bilibili-letter/raw-2.png",
         "bytes": 180546,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261201A09W4U00"
-      },
-      {
-        "file": "assets/source/2026-ai/raw-5.jpeg",
-        "bytes": 72970,
-        "url": "https://www.stdaily.com/web/gdxw/pic/2026-12/01/622432_94f1ceb6-8393-421d-a94d-a1596c4ae58fcopy.jpg",
-        "w": 1035,
-        "h": 582,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622432.html"
+        "page": "https://news.qq.com/rain/a/20261202A09XQD00"
       }
     ],
-    "shanghai-housing-quality-plan": [
-      {
-        "file": "assets/source/shanghai-housing-quality-plan/raw-1.jpeg",
-        "bytes": 129084,
-        "url": "https://imgpai.thepaper.cn/pph/newpai/image/20261201/f14acb9a-ccaf-47e9-9982-0336fd5a9994.jpg?pph_editor=1796113959863",
-        "w": 1080,
-        "h": 717,
-        "alt": "物业提质 旧梯换新 管护老小 青岛多举措办好三项民生关键事",
-        "from": "img",
-        "page": "https://www.thepaper.cn/newsDetail_forward_34601026"
-      },
-      {
-        "file": "assets/source/shanghai-housing-quality-plan/raw-2.png",
-        "bytes": 143108,
-        "url": "https://imgpai.thepaper.cn/pph/newpai/image/1796114004994_2eGcyX_1796114005200.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.thepaper.cn/newsDetail_forward_34601026"
-      },
-      {
-        "file": "assets/source/shanghai-housing-quality-plan/raw-3.png",
-        "bytes": 38935,
-        "url": "https://file.thepaper.cn/clt/img/gov_small.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.thepaper.cn/newsDetail_forward_34597400"
-      }
-    ],
-    "kindle": [
-      {
-        "file": "assets/source/kindle/raw-1.jpeg",
-        "bytes": 244875,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-store-india.jpg?resize=1200,800",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/"
-      }
-    ],
-    "steam": [
-      {
-        "file": "assets/source/steam/raw-1.jpeg",
-        "bytes": 411038,
-        "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-        "w": 0,
-        "h": 0,
-        "alt": "Sponsor Logo",
-        "from": "img",
-        "page": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
-      }
-    ],
-    "cursor-grok-build-ai": [
-      {
-        "file": "assets/source/cursor-grok-build-ai/raw-1.png",
-        "bytes": 30387,
-        "url": "https://grok.com/grok-marketing-site/images/news-covers/grok/cursor-is-now-grok-build-3eebf200.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://grok.com/news/cursor-is-now-grok-build"
-      }
-    ],
-    "openai": [
-      {
-        "file": "assets/source/openai/raw-1.png",
-        "bytes": 1480562,
-        "url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-      }
-    ],
-    "e10-fd701a": [
-      {
-        "file": "assets/source/e10-fd701a/raw-1.png",
-        "bytes": 224378,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/03/Eight-Sleep-Pod-5-Hero-1.png?resize=1200,674",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
-      }
-    ],
-    "ai": [
-      {
-        "file": "assets/source/ai/raw-1.webp",
-        "bytes": 39548,
-        "url": "https://lemire.me/blog/wp-content/uploads/2026/11/manuscripts-feature-1024x683.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
-      }
-    ],
-    "amazon-trainium-direct-sales": [
-      {
-        "file": "assets/source/amazon-trainium-direct-sales/raw-1.jpeg",
-        "bytes": 144626,
-        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iKwUmz3RZCT4/v1/1200x800.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
-      },
-      {
-        "file": "assets/source/amazon-trainium-direct-sales/raw-2.png",
-        "bytes": 688014,
-        "url": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot-1200x675.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
-      }
-    ]
+    "wireguard-v2-post-quantum": []
   }
 }

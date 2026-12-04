@@ -1,0 +1,54 @@
+{
+  "slug": "e4-7b448a",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04T04:52:30+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e4-7b448a/raw-1.png",
+      "bytes": 209236,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+      "page": "https://news.qq.com/rain/a/20261203A05CHH00",
+      "alt": "趣玩游戏",
+      "md5": "16b9cd0f51a20bb15529d523713408a9",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：候选仅“山间小酒馆”“鸭鸭数独”游戏广告与 330x330 过小剧照，留 08:10 段豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e4-7b448a/raw-2.png",
+      "bytes": 180546,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+      "page": "https://news.qq.com/rain/a/20261203A05CHH00",
+      "alt": "趣玩游戏",
+      "md5": "ba4d692490d8dece3cc12a70bd8cb543",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：候选仅“山间小酒馆”“鸭鸭数独”游戏广告与 330x330 过小剧照，留 08:10 段豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e4-7b448a/raw-3.jpeg",
+      "bytes": 42338,
+      "w": 330,
+      "h": 330,
+      "url": "https://inews.gtimg.com/om_ls/ONn2HLJrIWrj2lLfs2r65_fqnfEK6i6RxSK10X4OrJHDsAA_330330/0",
+      "page": "https://news.qq.com/rain/a/20261203A05CHH00",
+      "alt": "",
+      "md5": "53889a2514e433a06be7157a495525f3",
+      "status": "drop",
+      "reason": "像素不足 330x330",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-04T04:53:40+08:00"
+}

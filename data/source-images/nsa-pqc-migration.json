@@ -1,0 +1,40 @@
+{
+  "slug": "nsa-pqc-migration",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04T04:52:30+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/nsa-pqc-migration/raw-1.png",
+      "bytes": 399381,
+      "w": 1600,
+      "h": 900,
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "page": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "alt": "",
+      "md5": "3afc1e68eb73d2e807833585b2fbb8f0",
+      "status": "approved",
+      "reason": "八家科技公司联合声明横幅“Joint statement on transition to post-quantum cryptography”，1600x800，无水印，与本文主体（同日八家表态）一致",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/nsa-pqc-migration/raw-1.png",
+      "bytes": 399381,
+      "w": 1600,
+      "h": 900,
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "page": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "alt": "",
+      "md5": "3afc1e68eb73d2e807833585b2fbb8f0",
+      "status": "approved",
+      "reason": "八家科技公司联合声明横幅“Joint statement on transition to post-quantum cryptography”，1600x800，无水印，与本文主体（同日八家表态）一致",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-04T04:53:59+08:00"
+}

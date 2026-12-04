@@ -1,92 +1,107 @@
 {
-  "builtAt": "2026-12-02T04:46:44+08:00",
+  "builtAt": "2026-12-04T04:46:27+08:00",
   "jobs": [
-    {
-      "slug": "e1-df5e5f",
-      "urls": [
-        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119",
-        "https://news.qq.com/rain/a/20261201A08SNO00",
-        "https://edu.yunnan.cn/system/2026/12/01/034207331.shtml"
-      ]
-    },
-    {
-      "slug": "2026-ai",
-      "urls": [
-        "http://mp.weixin.qq.com/s?__biz=MjM5NzM0MzQ4MQ==&mid=2654980454&idx=1&sn=244ca2e1c9091895b5f5d576ce00cf5a&chksm=bcee3049137fc22e998b9aa44c7cea7b44e6ff22ca88f6217f1143ff973dd0184fdf1a7d24dd#rd",
-        "https://news.qq.com/rain/a/20261201A09W4U00",
-        "https://www.stdaily.com/web/gdxw/2026-12/01/content_622432.html"
-      ]
-    },
-    {
-      "slug": "shanghai-housing-quality-plan",
-      "urls": [
-        "https://www.thepaper.cn/newsDetail_forward_34601026",
-        "https://www.thepaper.cn/newsDetail_forward_34597400",
-        "https://m.thepaper.cn/newsDetail_forward_34601018"
-      ]
-    },
     {
       "slug": "12",
       "urls": [
-        "http://mp.weixin.qq.com/s?__biz=MzYzNzc2ODg2Mw==&mid=2247484297&idx=1&sn=e0ee58a8c371b3167d1611938125fa2e&chksm=f151bfea39dfd6c4288a8c7415e3da0f4c495353df370a021277732cb1e55f3514534cf61307#rd",
-        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119",
-        "https://news.qq.com/rain/a/20261201A051EF00"
+        "https://www.discoveryloop.com/blog/our-seed-round/",
+        "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
       ]
     },
     {
-      "slug": "kindle",
+      "slug": "e2-9f0c45",
       "urls": [
-        "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
-        "https://www.amazon.in/b?node=222891806031"
+        "https://news.cctv.cn/2026/12/03/ARTIvCGUm6A4VZXRcYBQ1Rb1261203.shtml",
+        "https://www.china.com.cn/txt/2026-12/03/content_118798691.shtml",
+        "http://m2.people.cn/news/default.html?s=MV8xXzQwODQ0NjcwXzEwMDFfMTc5NjI0OTg2Mg==&from=tencent"
       ]
     },
     {
-      "slug": "steam",
+      "slug": "380-24-nature",
       "urls": [
-        "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-        "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392"
+        "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd",
+        "https://pubpeer.com/publications/F4D1EA0330551BBF1E3DAE5CDBC329",
+        "https://www.nature.com/articles/s41586-026-10661-x"
       ]
     },
     {
-      "slug": "46",
+      "slug": "xbox",
       "urls": [
-        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10631642126434177264&channelId=1119",
-        "https://www.nfnews.com/content/v6JN7NKm6G.html",
-        "https://www.whatshot.top/"
+        "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in",
+        "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally"
       ]
     },
     {
-      "slug": "cursor-grok-build-ai",
+      "slug": "e4-7b448a",
       "urls": [
-        "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-        "https://grok.com/news/cursor-is-now-grok-build"
+        "https://k.sina.com.cn/article_2287707595_885ba5cb02001pc66.html",
+        "https://www.sohu.com/a/1109622375_121013736",
+        "https://news.qq.com/rain/a/20261203A05CHH00"
       ]
     },
     {
-      "slug": "openai",
+      "slug": "foreign-language-dept-merger",
       "urls": [
-        "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-        "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
+        "https://mp.weixin.qq.com/s?__biz=MzY4MTQ5MDEwOQ==&mid=2247485134&idx=2&sn=d84032718d2860f4edd1da0a827c2ece&chksm=f22469df9733cde7331149a2ef32696581e9a89ea37bf483364c3d6ba262d2ede14ac9202bc5#rd",
+        "https://www.thepaper.cn/newsDetail_forward_34614464",
+        "https://news.qq.com/rain/a/20261203A09UOA00"
       ]
     },
     {
-      "slug": "e10-fd701a",
+      "slug": "nsa-pqc-migration",
       "urls": [
-        "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+        "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "https://news.ycombinator.com/item?id=50730738",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
       ]
     },
     {
-      "slug": "ai",
+      "slug": "13",
       "urls": [
-        "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-        "https://news.ycombinator.com/item?id=50706635"
+        "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
       ]
     },
     {
-      "slug": "amazon-trainium-direct-sales",
+      "slug": "e9-ca7143",
       "urls": [
-        "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
-        "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+        "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+        "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+      ]
+    },
+    {
+      "slug": "1-token",
+      "urls": [
+        "https://mp.weixin.qq.com/s?__biz=MjM5MzkwODc5MQ==&mid=2651292572&idx=2&sn=3fe6b80375f58138038cea654cd6f7e5&chksm=bc102972ea8b3976c679d7d00fd95ecab795d5d22ff3d4dbb5b0e57ef2ef25dc15aef1ad08f0#rd",
+        "https://news.cctv.cn/2026/12/03/ARTI1VDtaRiQw1Z3hf33L5p1261203.shtml"
+      ]
+    },
+    {
+      "slug": "6-2-14-8",
+      "urls": [
+        "https://www.thepaper.cn/newsDetail_forward_34613269",
+        "https://www.163.com/dy/article/LD6ISMDO0530NLC9.html",
+        "https://www.nfnews.com/content/834p8NjK3d.html"
+      ]
+    },
+    {
+      "slug": "e12-6c176e",
+      "urls": [
+        "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml",
+        "https://www.cet.com.cn/cms/show-10680682.html"
+      ]
+    },
+    {
+      "slug": "zhuanzhuan-bilibili-letter",
+      "urls": [
+        "http://mp.weixin.qq.com/s?__biz=MTE3MzE4MTAyMQ==&mid=2651427205&idx=2&sn=5b3af40a33210240a29d5ff1dfe4c3d2&chksm=77c562c7420d09d2de9086abcaeac8a05f565f5bfd08df5781422024a03cbdd18645af3d6d1e#rd",
+        "https://news.qq.com/rain/a/20261202A09XQD00"
+      ]
+    },
+    {
+      "slug": "wireguard-v2-post-quantum",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50736464",
+        "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
       ]
     }
   ]
