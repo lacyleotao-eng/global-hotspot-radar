@@ -1,0 +1,747 @@
+[
+  {
+    "title": "阿里 Qwen4-35B-A3B 开源：Apache 2.0、百万上下文，Hacker News 首页 815 分",
+    "summary": "Qwen 团队在 Hugging Face 发布 Qwen4-35B-A3B，Apache-2.0 许可，是带视觉编码器的图文转文模型。MoE 结构 256 专家、激活 8 路由专家加 1 共享专家，40 层，33B 主体参数（3B 激活）另加 20B n-gram embedding 与 2B MTP，页面标注总规模 57B。架构为 Gated DeltaNet 线性注意力与 Qwen Sparse Attention 交替堆叠，原生上下文 1,048,576 token。模型卡自述强化长周期 agentic 任务，支持 reasoning_effort 的 xhigh/high/low/off 分档；公布 GPQA Diamond 86.9、Terminalbench 4.1 为 21.2（带星号，页面未完整说明口径）。同系列旗舰 Qwen4-Max 亦已推出。",
+    "type": "news",
+    "subtype": "科技/AI 模型",
+    "region": "海外",
+    "platform": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "publishedAt": "2026-12-04T02:12:12Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "815 分（Hacker News points，抓取时点）",
+        "comments": "193 条评论（Hacker News）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Hugging Face 官方模型卡 + Hacker News 首页 RSS 交叉核对",
+      "verifiedAt": "2026-12-04T22:20:00+08:00",
+      "notes": "参数量、许可、架构、上下文长度均来自模型卡原文；benchmark 分数带星号且页面未说明统计口径，属厂商自述，不作结论引用。publishedAt 取 HN 提交时间，模型卡仅标 2026 年 12 月。"
+    },
+    "citations": [
+      {
+        "title": "Qwen4-35B-A3B 模型卡",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "publisher": "Hugging Face / Qwen Team",
+        "date": "2026-12",
+        "relation": "一手"
+      },
+      {
+        "title": "Hacker News 讨论：Qwen4-35B-A3B",
+        "url": "https://news.ycombinator.com/item?id=50755448",
+        "publisher": "Hacker News",
+        "date": "2026-12-04T02:12:12Z",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "国产开源模型这次是在海外社区先热起来的：815 分、193 条评论，讨论量超过同日的欧洲开源模型。值得写的不是跑分，而是「33B 主体 + 3B 激活 + 1M 上下文 + Apache 2.0」这个组合把长上下文 agent 的门槛压到了单机可部署区间。n-gram embedding 是这代比较少见的设计，值得单独拆一段。",
+      "community": "HN 讨论集中在三点：百万上下文在真实 agent 任务里是否用得满、MoE 激活 3B 的推理成本、以及 Apache 2.0 相对前代许可的松动。",
+      "sentiment": "正面",
+      "source": "Hugging Face 模型卡 + Hacker News 首页"
+    },
+    "tags": ["Qwen", "阿里", "开源模型", "MoE", "百万上下文", "Hugging Face"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "33B 的模型塞进 100 万 token 上下文：Qwen4 这次改的是架构，不是参数",
+        "angle": "不写「又发新模型」，而是拆架构选择：线性注意力 + 稀疏注意力交替、n-gram embedding 白拿质量、激活 3B 的 MoE 怎么把长上下文成本压下来。",
+        "outline": [
+          "先摆事实：Apache 2.0、总规模 57B、激活 3B、原生 1,048,576 token",
+          "线注意力与稀疏注意力的 3:1 堆叠是怎么省 cache 的",
+          "n-gram embedding：不增加算力和显存却提升质量的做法",
+          "reasoning_effort 四档对实际用量的影响",
+          "对国内开发者意味着什么：单机可部署的长上下文 agent 基线"
+        ],
+        "audience": "AI 工程师、技术选型负责人、关注国产开源模型的开发者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "benchmark 为厂商自述且口径未公开，只能写「官方称」，不可当第三方结论",
+        "basis": "Hugging Face Qwen4-35B-A3B 模型卡原文中的架构说明与参数配置"
+      }
+    ]
+  },
+  {
+    "title": "欧盟 OpenEuroLLM 发布首个模型 Prelude 9B：权重、数据、训练日志全公开",
+    "summary": "OpenEuroLLM 联盟发布首个官方模型 Prelude 9B，为纯文本 dense base 模型。发布内容包括 base 权重、anneal 前后 checkpoint、中间 checkpoint、训练数据、训练配置与代码、W&B 训练日志、评测结果，全部 Apache 2.0。结构沿用 Qwen3 架构（36 层、dense decoder-only、untied embeddings、RoPE、WSD），在意大利 CINECA 的欧洲超算 Leonardo 上用 1024 张 GPU 训练约 10 万亿 token，自训 256k SentencePiece BPE 分词器，训练上下文 4K 后扩展至 256k。数据覆盖 35 种语言，顶层混合为 80% 英文/数学/代码。官方明确说明该模型未做指令微调与安全对齐，不能直接当聊天机器人用，instruct 版本数周内发布。",
+    "type": "news",
+    "subtype": "科技/AI 模型",
+    "region": "海外",
+    "platform": "OpenEuroLLM（官方博客）",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "publishedAt": "2026-12-03T17:32:51Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "929 分（Hacker News points，抓取时点）",
+        "comments": "247 条评论（Hacker News）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "读取 OpenEuroLLM 官方发布博客原文",
+      "verifiedAt": "2026-12-04T22:20:00+08:00",
+      "notes": "训练细节、许可、数据构成均为官方原文直述；benchmark 表述为「在同类开源模型中处于最强一档」，未给具体分数，未做量化引用。publishedAt 取 HN 提交时间，博客页未标精确时刻。"
+    },
+    "citations": [
+      {
+        "title": "Prelude 9B: the first open model from OpenEuroLLM",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "publisher": "OpenEuroLLM",
+        "date": "2026-12-03",
+        "relation": "官方"
+      },
+      {
+        "title": "Hacker News 讨论：Prelude 9B open European model",
+        "url": "https://news.ycombinator.com/item?id=50749376",
+        "publisher": "Hacker News",
+        "date": "2026-12-03T17:32:51Z",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "真正值得写的是「全流程公开」这四个字：连 W&B 训练日志和 anneal 前后 checkpoint 都给，这在开源模型里还是少数派做法。另一个反差是它沿用 Qwen3 架构——欧洲做「自己的模型」，骨架却选了中国的开源路线，这个细节比参数更有话说。",
+      "community": "HN 讨论集中在两点：欧盟资助的模型为何不采用欧洲自研架构、以及 base 模型不设安全过滤是否会被滥用。",
+      "sentiment": "中性",
+      "source": "OpenEuroLLM 官方博客 + Hacker News 首页"
+    },
+    "tags": ["OpenEuroLLM", "开源模型", "欧洲", "Prelude", "Qwen3 架构", "全流程公开"],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "748B 的 DeepSeek-V4.1-Flash 在单张 RTX 4090 上跑通，解码 78.76 tok/s",
+    "summary": "Axel Labs 公布一次公开演示：用一台机器、一张 24GB RTX 4090 加一颗 AMD EPYC 9534，运行未量化修改的 748B DeepSeek-V4.1-Flash（官方发布版 FP8 + MXFP4 权重，510.3 GB）。引擎进程占用 468.1 GiB 主机内存、0 swap，显存 22.7/24 GiB。单次请求生成 6,862 token 用时 91.61 秒，解码 78.76 tok/s、端到端 74.91 tok/s，首 token 4.50 秒。另一组 18 条短提示基准的平均解码速度仅 42.81 tok/s，官方同时公布了这一较低数字。团队另做 128K token 长日志取三个精确值的测试，首 token 等待 196.90 秒，最终全部答对。",
+    "type": "resource",
+    "subtype": "技术/AI 硬件",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "publishedAt": "2026-12-03T20:30:54Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "365 分（Hacker News points，抓取时点）",
+        "comments": "89 条评论（Hacker News）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Axel Labs 研究页原文与公布的速度计算方式；页面提供 proof packet 与 SHA-256 校验",
+      "verifiedAt": "2026-12-04T22:20:00+08:00",
+      "notes": "所有数字均为厂商自测且是其自家引擎的演示，未做独立复现；748B 权重来自 DeepSeek 官方发布版，这一点有 SHA-256 清单支撑。78.76 tok/s 是单条 SVG 生成的最优样本，作者自己同时给出 42.81 tok/s 的一般基准，引用时不可只用前者。"
+    },
+    "citations": [
+      {
+        "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "publisher": "Axel Labs",
+        "date": "2026-12-03",
+        "relation": "一手"
+      },
+      {
+        "title": "Hacker News 讨论",
+        "url": "https://news.ycombinator.com/item?id=50751970",
+        "publisher": "Hacker News",
+        "date": "2026-12-03T20:30:54Z",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这是「内存墙」话题的一个漂亮样本：真正让 748B 跑起来的不是显卡，是 468 GiB 主机内存加一套把权重按需搬进显存的引擎。写稿时必须同时给出 42.81 tok/s 的一般基准，否则就是拿最优样本当平均性能。对国内读者的迁移价值在于：把大模型塞进个人设备的路线，卡点已经从算力变成内存带宽和换页策略。",
+      "community": "HN 讨论集中在首 token 延迟、468 GiB 内存的实际采购成本，以及这种 SSD/内存换页方案在并发场景下是否会崩。",
+      "sentiment": "争议",
+      "source": "Axel Labs 研究页 + Hacker News 首页"
+    },
+    "tags": ["DeepSeek", "本地推理", "RTX 4090", "内存墙", "MoE", "开源模型"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "一张 4090 跑 748B 大模型：真正卡住的不是显卡，是内存",
+        "angle": "用「个人电脑跑千亿参数」的反差开头，讲清权重放内存、按需搬进显存的机制，再落到普通人能不能买得起这套机器。",
+        "outline": [
+          "事实先摆：一张 4090 + 468 GiB 内存跑起 748B 官方权重",
+          "为什么显卡只用到 22.7GB：权重根本不常驻显存",
+          "78.76 tok/s 与 42.81 tok/s 两个数字的差别，别被最好成绩骗了",
+          "首 token 4.5 秒、长日志 196.9 秒：换页的真实代价",
+          "对国内的启示：内存和带宽正在替代算力成为本地部署瓶颈"
+        ],
+        "audience": "数码爱好者、AI 应用开发者、关注本地部署的技术读者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "厂商自测、未独立复现；必须标明是演示环境，不能写成「人人可跑」",
+        "basis": "Axel Labs 公布的四项硬件与吞吐数据，含作者自述的一般基准 42.81 tok/s"
+      }
+    ]
+  },
+  {
+    "title": "Noema 长文：生成式 AI 之后，我们欠下的是「智识债务」",
+    "summary": "爱尔兰科克大学数字人文讲师 James O'Sullivan 在 Noema 发表长文，借「技术债务」提出「智识债务」概念：当学生论文、分析师报告这类用于识别「理解」的载体不再代表背后真有理解，社会要为此付出代价——理解不再可靠地存在于表征所在之处，而表征仍在履行旧有的社会功能。文章强调危害不止于幻觉：即便输出正确，正确性也会让人跳过理解。文中引用多项研究，包括 MIT 媒体实验室 2025 年 6 月的脑电实验（用 ChatGPT 写作者脑连接性更低、记忆更弱）、METR 2025 年初的测量（程序员预期省时 24%，实测多花 19% 却自感快了 20%）、土耳其高中生实验（用 AI 练习时高 48%，禁用后低于对照组 17%）与《柳叶刀》结肠镜研究中停用 AI 后腺瘤检出率从 28.4% 降至 22.4%。",
+    "type": "idea",
+    "subtype": "观点/社会",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "265 分（Hacker News points，抓取时点）",
+        "comments": "222 条评论（Hacker News）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Noema 原文摘要与文中引用的研究；文章属评论文章",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "观点与论证属作者个人判断；文中引用的 MIT 媒体实验室、METR、土耳其实验、柳叶刀研究均为该文转述的二手引证，本条目未逐一回查原文，引用具体数字时需注明「据 Noema 转述」。publishedAt 取 HN 提交时间。"
+    },
+    "citations": [
+      {
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "publisher": "Noema Magazine",
+        "date": "2026-12-03",
+        "relation": "一手"
+      },
+      {
+        "title": "Hacker News 讨论（222 条评论）",
+        "url": "https://news.ycombinator.com/item?id=50757517",
+        "publisher": "Hacker News",
+        "date": "2026-12-04T07:24:44Z",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "222 条评论说明戳中了痛点。这个框架比「AI 会不会取代人」高一个层级：它问的是「输出正确」之后还剩什么。对国内职场内容极好用——「AI 写的方案通过了评审，但没人说得清为什么这么写」几乎是人人都见过的场景。注意别把文中转述的研究当成一手结论。",
+      "community": "HN 讨论分歧明显：一派认同「不写就不懂」，另一派认为历史上计算器、搜索引擎也引发过同样的恐慌，且专业分工本就建立在信任他人知识之上。",
+      "sentiment": "争议",
+      "source": "Noema 原文 + Hacker News 讨论"
+    },
+    "tags": ["AI 与认知", "智识债务", "技术债务", "教育", "观点", "Noema"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "比幻觉更麻烦的事：AI 答对了，但你不会了",
+        "angle": "从「技术债务」借到「智识债务」，讲一个反直觉结论——AI 输出正确时危害反而更隐蔽，因为正确性让人不必理解也能推进工作。",
+        "outline": [
+          "先立概念：技术债务 vs 智识债务，责任归属的差别",
+          "为什么「答对」比「答错」更危险：正确性掩盖理解的缺失",
+          "三组可引用的实证：脑电实验、METR 的 19% 与自感 20%、土耳其考试禁令后掉 17%",
+          "认知死亡螺旋：越依赖越不会评估，越不会评估越依赖",
+          "可操作的部分：哪些任务必须保留「手写」环节"
+        ],
+        "audience": "知识工作者、管理者、教育从业者、内容创作者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "文中研究为作者转述，引用数字需注明「据 Noema 转述」；避免写成健康或教育领域的确定结论",
+        "basis": "Noema 原文对 MIT 媒体实验室、METR、土耳其实验与柳叶刀研究的转述"
+      }
+    ]
+  },
+  {
+    "title": "OpenAI 200 亿美元融资遇冷，投资人称「泡沫的气已经放了」",
+    "summary": "Futurism 引述《金融时报》报道称，OpenAI 在募资上遇到阻力：9 月原本计划以超过 1.4 万亿美元估值融资 300 亿美元，因需求不及预期已下调目标至 200 亿美元。报道称投资人对公司财务状况不透明、现金消耗过快感到不满；同期竞争对手 Anthropic 完成上市并募得 810 亿美元。一名同时投资两家公司的投资人说「Anthropic 上市最大的输家是 OpenAI」，另有投资人向 FT 表示「泡沫的气已经放了」。报道还提到 OpenAI 上季度经营亏损 135 亿美元，超过 Anthropic 历史累计经营亏损；9 月曾向投资人承认年化收入为 500 亿美元，比一个月前给出的数字低近 200 亿。",
+    "type": "news",
+    "subtype": "商业/融资",
+    "region": "海外",
+    "platform": "Futurism",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "publishedAt": "2026-12-02T19:59:00Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "305 分（Hacker News points，抓取时点）",
+        "comments": "264 条评论（Hacker News）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Futurism 报道原文；原始信源为 Financial Times 付费报道，未直接读取",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "所有金额与估值均来自 FT 报道转述，OpenAI 未公开回应；属媒体转述而非官方发布，写稿时须标注「据 FT 报道」。HN 讨论对应链接为 futurism 文章的提交页。"
+    },
+    "citations": [
+      {
+        "title": "OpenAI Is Hitting Serious Financial Trouble",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "publisher": "Futurism",
+        "date": "2026-12-02",
+        "relation": "二手"
+      },
+      {
+        "title": "Hacker News 讨论（264 条评论）",
+        "url": "https://news.ycombinator.com/item?id=50756365",
+        "publisher": "Hacker News",
+        "date": "2026-12-04T04:14:12Z",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这条的价值在于「融资目标从 300 亿降到 200 亿」这个动作本身，而不是任何一句唱衰。要注意信息链条：FT 报道 → Futurism 转述 → 我们，三级转述之下数字必须写「据 FT 报道」。另外同日 TechCrunch 有一篇从 GPU 租赁价格切入的分析（《The most important indicator in AI hasn't turned red yet》）可作为反向平衡：算力租金还没跌，说明市场还没真正崩。",
+      "community": "HN 讨论一半在算 OpenAI 的现金消耗速度，一半在争「年化收入」这种口径本身是否在误导投资人。",
+      "sentiment": "负面",
+      "source": "Futurism 转述 Financial Times + Hacker News 讨论"
+    },
+    "tags": ["OpenAI", "融资", "AI 泡沫", "Anthropic", "商业模式"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "OpenAI 的融资目标从 300 亿美元降到 200 亿，投资人开始挑财务表了",
+        "angle": "不喊崩盘，只讲一个具体变化：募资目标下调 + 投资人要求看清账目。用 Anthropic 上市做对照，解释「企业市场 vs 消费市场」的路线差异。",
+        "outline": [
+          "事实链：9 月 300 亿计划 → 下调到 200 亿，估值仍超 1.4 万亿",
+          "投资人不满的两点：财务不透明、烧钱太快",
+          "对照组：Anthropic 上市募得 810 亿，靠的是企业客户和编程工具",
+          "135 亿美元季度经营亏损与「年化收入」口径争议",
+          "冷静提示：同期 GPU 租金并未下跌，泡沫破裂的判断还早"
+        ],
+        "audience": "关注科技股的普通读者、创业者、行业观察者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "全部数字来自 FT 转述，禁止写成「OpenAI 承认」；不预测股价与上市结果",
+        "basis": "Futurism 转述 FT 的具体金额与时间点，以及 TechCrunch 同日关于 GPU 租赁价格的分析"
+      }
+    ]
+  },
+  {
+    "title": "美国多家银行把开户申请人的社保号实时传给 Reddit 和 X",
+    "summary": "TechCrunch 独家报道，安全公司 Melurna 的研究者 Sam Jadali 与 Subham Chatterjee 在填写美国多家银行在线开户申请时分析浏览器网络流量，发现逾六家银行把申请人邮箱、电话、社保号，部分还包括驾照号，实时传给不相关的科技与广告公司；即使申请人从未提交表单，数据也已被发送。宾州 Northwest Bank 此前把邮箱、电话、社保号、驾照号以及用于首次入金的账号与路由号传给 Reddit，银行称已在被提醒后暂停该为期八周的获客投放。CIT Bank（First Citizens 旗下）被指把申请人信息传给 X 与 Acoustic，研究者 10 月底通知后未获回复。Reddit 称数据经哈希处理、不存明文，研究者与 FTC 均指出哈希不等于匿名，纯数字字段的哈希极易反推。",
+    "type": "news",
+    "subtype": "社会/隐私安全",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+    "publishedAt": "2026-12-03T22:10:01Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "TechCrunch 记者用假社保号在 CIT Bank 网站做草稿申请并复现了发往 X 的哈希值；原始研究见 Melurna 官网",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "银行侧仅 Northwest Bank 正面回应并称已暂停；CIT Bank、First Citizens、Acoustic、X 均未回复。研究者称通知了八家银行，仅一家采取行动，其余银行名称未全部公开。"
+    },
+    "citations": [
+      {
+        "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+        "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-03",
+        "relation": "一手"
+      },
+      {
+        "title": "Melurna 研究报告：Online forms can collect your data even if you never hit submit",
+        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+        "publisher": "Melurna",
+        "date": "2026-12",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这条最容易写好也最容易写偏。核心不是「Reddit 偷数据」，而是三件可迁移的事实：表单没提交数据也走了、哈希被当成匿名的挡箭牌、八家银行只有一家动手改。国内读者对「App 埋点过度采集」本来就有体感，这个案例提供了完整的取证方法（看请求里的哈希能否对上），很有说服力。",
+      "community": "暂未形成大规模社区讨论，TechCrunch 独家首发，HN 与 X 上以转发为主。",
+      "sentiment": "负面",
+      "source": "TechCrunch 独家调查 + Melurna 研究报告"
+    },
+    "tags": ["隐私", "数据追踪", "银行", "哈希", "FTC", "Reddit", "X"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "表单你根本没提交，社保号已经发出去了",
+        "angle": "用「打开网页填到一半关掉」这个日常动作切入，讲第三方追踪脚本如何边填边传，再拆「哈希就等于匿名」这个被反复使用的错误说法。",
+        "outline": [
+          "研究者怎么发现的：只看浏览器请求，不用黑进任何系统",
+          "最刺眼的细节：未提交的表单，数据照样外发",
+          "八家银行被通知，只有一家暂停——合规意愿的真实水位",
+          "哈希为什么挡不住：纯数字字段可穷举，还能与平台已有账号对上",
+          "给普通人的三条自查动作"
+        ],
+        "audience": "关注隐私的普通用户、互联网从业者、合规与安全岗位",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "涉及具体银行指控，须写明「银行未回复/已暂停」的原始状态，不作定性；不给出法律结论",
+        "basis": "TechCrunch 复现过程与 Melurna 研究报告，含 Northwest Bank 回应与 CIT Bank 未回复的事实"
+      }
+    ]
+  },
+  {
+    "title": "Cognition 三个月内估值从 480 亿涨到 780 亿美元，年化收入 14 亿",
+    "summary": "AI 编程公司 Cognition（Devin 开发商）12 月 3 日宣布完成逾 30 亿美元新融资，估值 780 亿美元，投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir。这距离其 9 月以 480 亿美元估值融资 20 亿美元仅三个月；再往前，5 月以 260 亿美元估值融资 10 亿美元。公司称估值跳升的依据是年化收入运行率从 9 月的近 9 亿美元增至当前逾 14 亿美元。半年内累计融资超 60 亿美元、估值约三倍。公司 2023 年成立于旧金山。",
+    "type": "news",
+    "subtype": "商业/融资",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "publishedAt": "2026-12-03T21:43:28Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "TechCrunch 报道并链接 Cognition 官方公告；融资额与估值由公司自行公布",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "融资额、估值、投资方名单来自公司公告；年化收入运行率为公司自述口径，未经审计，写稿时须标「公司称」。"
+    },
+    "citations": [
+      {
+        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-03",
+        "relation": "一手"
+      },
+      {
+        "title": "Cognition 官方公告：Cognition at $78B",
+        "url": "https://cognition.com/blog/cognition-at-78b",
+        "publisher": "Cognition",
+        "date": "2026-12-03",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "同一家公司半年内 260 亿 → 480 亿 → 780 亿，融资总额超 60 亿美元，这个曲线比任何唱多唱空的观点都有信息量。写的时候要把「年化收入运行率」这个词拆开给读者看：它不是已收账款，是按最近一段时间乘出来的年化数字，和 OpenAI 那套口径争议是同一个问题。",
+      "community": "社区讨论集中在两点：AI 编程工具的付费留存是否撑得住这个估值、以及企业客户为 agent 付费的实际续费率。",
+      "sentiment": "中性",
+      "source": "TechCrunch + Cognition 官方公告"
+    },
+    "tags": ["Cognition", "Devin", "AI 编程", "估值", "融资", "年化收入"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "三个月估值涨 300 亿美元：一家 2023 年才成立的 AI 编程公司",
+        "angle": "用三次融资的时间轴做骨架，讲清「年化收入运行率」这种口径如何撑起估值，并对照 OpenAI 融资遇冷，呈现 AI 资本市场的两极分化。",
+        "outline": [
+          "时间轴：5 月 260 亿 → 9 月 480 亿 → 12 月 780 亿",
+          "支撑数字：年化收入运行率从 9 亿到 14 亿美元",
+          "什么叫「年化运行率」：为什么它不等于真金白银",
+          "同一天的两种天气：Cognition 抢钱，OpenAI 募资遇冷",
+          "对国内的参照：AI 编程工具到底谁在付费"
+        ],
+        "audience": "科技从业者、投资人、关注 AI 商业化的读者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "收入为自述口径，不可写成「营收 14 亿」；不预测估值是否合理",
+        "basis": "TechCrunch 报道中的三轮融资数据与公司自述的年化收入运行率"
+      }
+    ]
+  },
+  {
+    "title": "Google Labs 上线 Pillowfort：一句话做 2D/3D 游戏，支持多人协作改稿",
+    "summary": "Google Labs 推出实验性网页工具 Pillowfort，基于 Gemini 4 系列模型做 2D 与 3D 游戏。用户可用文字描述想做的游戏，或上传自己的美术素材作为参考；工具会就玩法、概念、机制、玩家与视觉风格提出引导问题。编辑与试玩可随时切换，后台更新时仍可继续玩；支持多人协作，参与者可在画面上钉评论、圈选、涂画来提修改意见。成品可发布为链接、remix 出新版本，或导出 zip。12 月 3 日起对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾 18 岁以上用户开放，其他地区排队。Google 称游戏即将可直接发布到 Playground。",
+    "type": "news",
+    "subtype": "产品/工具",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+    "publishedAt": "2026-12-03T18:00:00Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "读取 TechCrunch 报道原文，工具地址指向 Google Labs 官方页面",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "TechCrunch 已就合作方名称发布更正：为 ustwo studios（创意机构），非 ustwo games。中国内地不在首批开放地区，仅有排队。"
+    },
+    "citations": [
+      {
+        "title": "Google's newest app is a collaborative game builder, Pillowfort",
+        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-03",
+        "relation": "一手"
+      },
+      {
+        "title": "Pillowfort 官方页面",
+        "url": "https://labs.google/pillowfort",
+        "publisher": "Google Labs",
+        "date": "2026-12-03",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "比「AI 做游戏」更值得写的是协作机制：钉评论、圈选、涂画直接落在游戏画面上，边改边玩，后台更新不打断试玩。这是把代码协作的 review 流程搬到了游戏里，也是 Google 在 vibe coding 上从「生成」转向「迭代」的信号。可惜中国内地不在首批开放名单，写稿时要说明这一点，避免读者白跑。",
+      "community": "暂以媒体报道为主，社区讨论尚未起量；Google Labs 的同类实验（Disco、Playground）此前口碑偏「玩具感」，本次是否能摆脱该印象待观察。",
+      "sentiment": "中性",
+      "source": "TechCrunch 报道 + Google Labs 官方页面"
+    },
+    "tags": ["Google Labs", "Pillowfort", "Gemini 4", "AI 做游戏", "vibe coding", "协作工具"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "谷歌上线新工具：说一句话就能做个游戏，还能拉朋友一起改",
+        "angle": "从「做游戏的门槛」切入，重点讲协作与边玩边改，别只停留在「AI 生成」这个已经被写烂的角度。",
+        "outline": [
+          "它能做什么：文字描述或上传素材，生成 2D/3D 游戏",
+          "和别人不一样的地方：评论钉在画面上，边试玩边改",
+          "开放范围：7 个国家 18 岁以上，中国内地只能排队",
+          "背后是 Gemini 4，和 Google 自家的 Playground、Disco 是同一条线",
+          "普通人能拿它做什么：教学小游戏、给孩子做互动故事"
+        ],
+        "audience": "普通科技读者、独立游戏爱好者、教育从业者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "需明确中国内地不可用；不夸大生成质量，官方未公布可用性数据",
+        "basis": "TechCrunch 报道中的功能描述与开放地区名单，Google Labs 官方页面"
+      }
+    ]
+  },
+  {
+    "title": "MiniMax M4 发布：2.74T MoE、KV cache 放 SSD，输入 0.8 美元/百万 token",
+    "summary": "MiniMax 在 Product Hunt 上线 M4，官方描述为原生多模态 2.74 万亿参数 MoE（激活 66B），上下文窗口 100 万 token。核心工程做法是把大部分 KV cache 卸载到 SSD，在注意力层需要前预取对应块，从而在受限硬件上保持速度。定价为输入 0.8 美元、输出 3.1 美元每百万 token；官方称在 100 tokens/s/用户的服务水平下，华为 950DT 上的服务吞吐是英伟达 GB300 上运行 Kimi K3.1 的 3 倍。技术报告已在 GitHub 公开，开放权重称数周内发布。相比上一代 M3 的 428B，参数量提升约 6.4 倍。",
+    "type": "resource",
+    "subtype": "科技/AI 模型",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/minimax",
+    "publishedAt": "2026-12-03T17:07:00Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见（Product Hunt 产品页不显示当日票数）",
+        "comments": "5 条评价（产品页累计）",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Product Hunt 产品页官方描述与发布者说明，另指向 GitHub 技术报告",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "参数量、定价、上下文长度为官方自述；「华为 950DT 上吞吐为 GB300 跑 Kimi K3.1 的 3 倍」是厂商对比口径，测试条件未公开，不可当独立结论。开放权重尚未发布。"
+    },
+    "citations": [
+      {
+        "title": "MiniMax M4 发布页",
+        "url": "https://www.producthunt.com/products/minimax",
+        "publisher": "Product Hunt",
+        "date": "2026-12-03",
+        "relation": "官方"
+      },
+      {
+        "title": "MiniMax-M4 技术报告",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "publisher": "GitHub / MiniMax",
+        "date": "2026-12",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这条最硬的不是 2.74T，是「KV cache 放 SSD、按层预取」——这等于承认显存和内存都不够用了，用固态硬盘当缓存层。配上 0.8/3.1 美元的定价，是很典型的中国团队打法：不比最聪明，比同等速度下每块钱能跑多少 token。华为芯片对比那一句要格外小心，是厂商自测口径。",
+      "community": "PH 评论区讨论集中在 SSD 卸载对首 token 延迟的影响，以及开放权重何时落地。",
+      "sentiment": "正面",
+      "source": "Product Hunt 产品页 + MiniMax 技术报告链接"
+    },
+    "tags": ["MiniMax", "M4", "MoE", "KV cache", "SSD 卸载", "API 定价", "国产模型"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "把 KV cache 塞进固态硬盘：MiniMax M4 用「省显存」换「打价格」",
+        "angle": "从工程取舍切入，讲清 2.74T 参数为什么必须把缓存赶出显存，以及这套做法如何换来 0.8 美元/百万 token 的定价。",
+        "outline": [
+          "先摆规模：2.74T MoE、66B 激活、100 万 token 上下文",
+          "关键动作：KV cache 卸到 SSD，注意力层到来前预取",
+          "代价在哪：首 token 延迟与硬盘寿命，官方尚未公布数据",
+          "定价对比：0.8/3.1 美元意味着什么使用场景变得可行",
+          "华为 950DT 对比英伟达的那组数据，该怎么读"
+        ],
+        "audience": "AI 应用开发者、技术决策者、关注国产大模型的人",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "吞吐对比为厂商自测、条件未公开，只能写「官方称」；开放权重未发布，不可写「已开源」",
+        "basis": "Product Hunt 官方发布描述中的参数、定价与工程说明，技术报告链接"
+      }
+    ]
+  },
+  {
+    "title": "吴恩达 OpenWorker 冲上 GitHub 趋势榜：开源桌面「AI 员工」加 Harness SDK",
+    "summary": "andrewyng/openworker 登上 GitHub 日趋势榜，当日新增约 291 star，累计 20,216 star。项目包含两部分：OpenWorker 桌面应用，用于检索、写作、代码审查并跨工具执行任务；以及 OpenWorker Harness SDK（beta），把 Rust agent 运行时打包成 Rust 与 TypeScript SDK，供开发者构建桌面与 Web 应用，可管理本地 harness 或连接 k8s 上带鉴权的 harness 服务，按需扩缩 worker 并做沙箱执行。项目主打「governed by design」：审批、工具活动记录、可选沙箱分四档，未授权任务不会自我批准，而是停在收件箱等人工回应；支持接入 OpenAI、Anthropic、Gemini、OpenRouter 及 Ollama、LM Studio、llama.cpp、vLLM 等本地模型。桌面端为 local-first，引擎基于 aisuite。",
+    "type": "resource",
+    "subtype": "开源工具",
+    "region": "海外",
+    "platform": "GitHub",
+    "url": "https://github.com/andrewyng/openworker",
+    "publishedAt": null,
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "20,216 star（含当日约 +291，抓取时点）",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "读取 GitHub 仓库 README 与 GitHub Trending 日榜页面",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "star 数为抓取时点数据，会持续变动；仓库无单一「发布日期」，publishedAt 置 null，最近提交集中在 11 月。Harness SDK 明确标注 beta。"
+    },
+    "citations": [
+      {
+        "title": "andrewyng/openworker 仓库",
+        "url": "https://github.com/andrewyng/openworker",
+        "publisher": "GitHub",
+        "date": "2026-12",
+        "relation": "一手"
+      },
+      {
+        "title": "GitHub Trending 日榜",
+        "url": "https://github.com/trending?since=daily",
+        "publisher": "GitHub",
+        "date": "2026-12-04",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "值得注意的不是「又一个 agent 客户端」，而是权限模型写进了架构：agent 不能给自己加权限、prompt 绕不过审批门、无人值守任务必须停在收件箱等人。这恰好回应了同一天 HN 上关于 agent 自动化的争论。SDK 那部分是真正的钩子——把 harness 拆出来卖，让别人做壳。",
+      "community": "趋势榜与 HN 上讨论集中在「local-first + 自带模型」的组合，以及 SDK 是否比 LangChain 一类框架更轻。",
+      "sentiment": "正面",
+      "source": "GitHub 仓库 README + GitHub Trending"
+    },
+    "tags": ["OpenWorker", "吴恩达", "AI agent", "开源", "Harness SDK", "local-first", "权限治理"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "吴恩达开源了一个「AI 员工」，20 天两万星，关键设计是它不能给自己放权",
+        "angle": "不写成产品测评，而是讲权限设计：为什么一个 agent 应用要把「不能自我授权」当成第一原则，这对想在企业里用 agent 的人意味着什么。",
+        "outline": [
+          "它是什么：桌面应用 + 可嵌入的 Harness SDK",
+          "最特别的一条：无人值守任务必须停在收件箱等人批，agent 绕不过去",
+          "自带模型：OpenAI、Anthropic、Gemini 到 Ollama、llama.cpp 都能接",
+          "数据留在本机，只有 OAuth 走云——这对企业采购的意义",
+          "给想自己搭 agent 的开发者：SDK 的门槛在哪"
+        ],
+        "audience": "开发者、企业 IT 与采购、AI 应用创业者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "SDK 为 beta，功能会变；star 数为抓取时点，写作时避免写成固定数字",
+        "basis": "仓库 README 中的权限模型说明与 SDK 描述，GitHub Trending 当日 star 增量"
+      }
+    ]
+  },
+  {
+    "title": "The Verge 实测「假机位」视频：真实素材加 AI 补出从未拍过的镜头",
+    "summary": "The Verge 记者 Bo Moore 实测三类「重构图」视频工具：Higgsfield（内含 Seedance 等模型）、World Labs 的 Atlas，以及基于高斯泼溅的方案。做法是用手机拍一段真实素材，交给平台生成多个从未存在的机位，甚至航拍与子弹时间效果。实测中，早期结果破绽明显——背景书脊和海报上的文字变成乱码，一名顾客只在某个镜头出现，厨房位置在不同机位间漂移；补拍同一房间第二个角度的照片后背景明显改善，但细节仍会糊。Atlas 用四台 iPhone 拍摄，转动视角时能看出每台机器的位置。文章指出这类视频比纯文本生成更难辨别，因为里面是真人真场景；AMD 刚以 82 亿美元收购 World Labs。作者认为问题正在从「这视频是真的吗」变成「有多少是真的」。",
+    "type": "news",
+    "subtype": "科技/媒介",
+    "region": "海外",
+    "platform": "The Verge",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "publishedAt": "2026-12-04T13:10:44Z",
+    "collectedAt": "2026-12-04T22:30:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "读取 The Verge 原文，作者为第一人称实测并附原始素材与失败样本截图",
+      "verifiedAt": "2026-12-04T22:25:00+08:00",
+      "notes": "属记者亲测，非实验室对照；「AMD 以 82 亿美元收购 World Labs」为文中陈述，未另找 AMD 官方公告核对，引用时标注「据 The Verge」。"
+    },
+    "citations": [
+      {
+        "title": "Reframing reality",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "publisher": "The Verge",
+        "date": "2026-12-04",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这篇的写法值得学：作者把自己失败的样本也放出来——乱码书脊、原地走进房间的自己。这类「半真半假」视频比纯 AI 生成的危险，因为它保留了真人真场景的信任感。国内短视频与直播电商会很快遇到同样问题，写稿时可以把落点放在「怎么判断」而不是「有多可怕」。",
+      "community": "Verge 读者讨论集中在平台是否该给这类视频加水印，以及「多少算真实」是否有可操作标准。",
+      "sentiment": "争议",
+      "source": "The Verge 记者实测"
+    },
+    "tags": ["AI 视频", "Higgsfield", "World Labs", "高斯泼溅", "媒介素养", "深度伪造"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "真人在真房间里，镜头却不存在：这类视频比全 AI 生成的更难识破",
+        "angle": "以记者自己踩的坑为主线：真实素材打底 + AI 补机位，破绽在哪、怎么看出破绽，最后落到普通人能用的三条判断方法。",
+        "outline": [
+          "做法拆解：一段手机视频如何被生成出五个不存在的机位",
+          "破绽清单：背景文字变乱码、配角串场、家具位置漂移",
+          "补一张照片为什么能明显改善——工具吃的是「现实信息量」",
+          "为什么它比纯文本生成更危险：真人真场景自带可信度",
+          "给普通人的判断法：先看背景文字，再看跨镜头的空间一致性"
+        ],
+        "audience": "内容创作者、短视频从业者、普通网民",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "涉及具体产品评测，须写明为记者亲测；AI 生成内容识别方法不可写成绝对可靠",
+        "basis": "The Verge 原文中的实测样本、失败案例与作者判断"
+      }
+    ]
+  }
+]

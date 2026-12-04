@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T21:04:57+08:00",
-  "total": 333,
+  "updatedAt": "2026-12-04T22:18:18+08:00",
+  "total": 344,
   "byType": {
-    "news": 117,
-    "resource": 62,
-    "idea": 29,
+    "news": 124,
+    "idea": 30,
+    "resource": 65,
     "hotspot": 48,
     "discussion": 57,
     "demand": 20
@@ -22,6 +22,7 @@
     "DEV Community",
     "DEV Community（引 Reddit 社区规则）",
     "Engadget",
+    "Futurism",
     "GitHub",
     "GitHub Trending",
     "GitHub Trending（经榜单站整理）",
@@ -43,6 +44,7 @@
     "NGA",
     "NSA 官方",
     "OSCHINA",
+    "OpenEuroLLM（官方博客）",
     "PC Gamer",
     "Product Hunt",
     "Product Hunt（经 Productlist 整理）",
@@ -124,10 +126,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 301,
+  "leadsTotal": 311,
   "byTarget": {
-    "公众号": 160,
-    "今日头条": 141
+    "公众号": 165,
+    "今日头条": 146
   },
-  "lastBatch": 12
+  "lastBatch": 11
 }
