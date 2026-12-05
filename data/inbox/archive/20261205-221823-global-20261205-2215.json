@@ -1,0 +1,855 @@
+[
+  {
+    "title": "OpenAI 发布预印本：构造出异种四维球，四维光滑庞加莱猜想被推翻",
+    "summary": "OpenAI 于 12 月 4 日在 github.com/openai/math 发布预印本《Exotic four-spheres detected by Khovanov homology》。仓库 README 自述：论文构造出光滑同伦四维球，从而否定四维光滑庞加莱猜想；构造方式是取 j 对平行环面（每对取向相反）形成的曲面，令 j 取遍非负整数，这些曲面在有理绞链千层面模中代表线性无关的类，而标准球面上空曲面张成该模。借助带框 Khovanov 同调的粘合理论，论文证明每个例子的每个柄分解都必须同时用到 1-柄和 3-柄；挖去一个开坐标球后得到无法光滑嵌入标准 S⁴ 的异种紧致四维球，且这两个障碍在连通和后仍保持。预印本署名 OpenAI，未列出人类作者，附 LaTeX 源码与 bib，未注明同行评议。Hacker News 提交约 12 小时内获 221 分、143 条评论。",
+    "type": "news",
+    "subtype": "科技/AI·数学",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "221（HN points，抓取时点）",
+        "comments": "143",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "直接读取 github.com/openai/math 预印本目录页与 README 摘要，核对论文标题、构造思路与结论表述；在 HN 条目页核对分数与评论数。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "预印本无同行评议、未列人类作者，属机构自证；仓库页面仅标 December 4, 2026 edition，无具体时刻，故 publishedAt 置 null。HN 评论对『学界是否意外』分歧明显：一派认为四维光滑范畴本就病态、结果不意外，另一派指出 Freedman、Gompf、Morrison 等人 2010 年前后倾向认为猜想为假但无定论，说明此前专家意见本就分裂。分数与评论数为抓取时点数据。"
+    },
+    "citations": [
+      {
+        "title": "Exotic four-spheres detected by Khovanov homology（预印本目录与摘要）",
+        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "publisher": "OpenAI / GitHub",
+        "date": "2026-12-04",
+        "relation": "一手"
+      },
+      {
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved（HN 讨论）",
+        "url": "https://news.ycombinator.com/item?id=50769342",
+        "publisher": "Hacker News",
+        "date": "2026-12-05",
+        "relation": "二手"
+      },
+      {
+        "title": "openai/math 仓库目录（预印本族索引）",
+        "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "publisher": "OpenAI / GitHub",
+        "date": "2026-12-04",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "如果成立，这是 AI 首次产出被数学界视作硬骨头的结构性结果，而不只是刷基准。但要注意三点：一是预印本自证、无同行评议，四维光滑范畴的构造极容易在柄分解或粘合细节上出错；二是标题里的『庞加莱猜想』容易被误读成 Perelman 的三维结果，实际是四维光滑（Diff）版本，与 Freedman 的四维拓扑版本也不同；三是发布时点紧接 OpenAI 营收不及预期的报道，HN 上已有人质疑是公关动作。建议跟进数学界的复核，而不是只看科技媒体的标题。",
+      "community": "认可成果重大，但对『学界是否早有预期』争论激烈；另有大量评论转向 AI 冲击数学署名文化、以及为何数学因 Lean 可机器验证而成为 AI 最易突破的领域。",
+      "sentiment": "争议",
+      "source": "Hacker News 评论区（匿名归纳）"
+    },
+    "tags": ["OpenAI", "数学", "四维庞加莱猜想", "Khovanov同调", "预印本", "AI科研"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI 把四维光滑庞加莱猜想证伪了？先别急着欢呼",
+        "angle": "不追『AI 又赢了』的热闹，而是讲清这次到底动了哪一块砖：三维是 Perelman，四维拓扑是 Freedman，四维光滑一直悬着；再讲 OpenAI 这次用的 Khovanov 同调是什么路子，以及为什么数学界对预印本天然警惕。",
+        "outline": [
+          "先拆概念：三个『庞加莱猜想』分别是什么，Perelman 证的只是三维",
+          "这次的核心构造：平行环面、有理绞链千层面模、1-柄与 3-柄的双重障碍",
+          "为什么四维光滑范畴是公认的硬骨头，此前专家意见本就分裂",
+          "预印本自证的风险：无同行评议、无人类作者，历史上四维构造出错的先例",
+          "对普通读者的意义：AI 已经从『解题』走到『发现结构』，但离『可信』还有一道评审关"
+        ],
+        "audience": "对 AI 与基础科学都关心的科技读者、理工科学生",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "避免写成『定理已被证明』的定论；须反复标注预印本未经同行评议",
+        "basis": "OpenAI/math 预印本 README 的结论表述；HN 评论中对四维光滑版本与三维/四维拓扑版本区别的澄清"
+      }
+    ]
+  },
+  {
+    "title": "AI 是否重新发现了 NSA 自 2015 年就掌握的椭圆曲线攻击？一篇技术长文引爆 HN",
+    "summary": "12 月 4 日，技术博客 an.dywa.ng 发布长文，围绕 NSA 12 月 1 日『立即向后量子密码迁移』公告提出一个推论：256 位椭圆曲线（P-256、Curve25519）可能存在 NSA 早已知晓的弱点，而前沿模型已能复现，保密因此失去意义。作者的举证集中在政策矛盾上——CNSA 1.0（2015）唯独要求椭圆曲线达到 192 位安全强度，而同样依赖离散对数的模幂 DH 与 RSA 只要 128 位；Suite B 中的 P-256『神秘消失』；NSA 当年劝尚未迁移的厂商不要花钱上 ECC、直接等 PQC；NSA 与 GCHQ 在 IETF 强烈抵制 ECC+PQC 混合方案。文章同时引述 Google 安全博客：2027 年 3 月 15 日起 Chrome 不再信任根证书或中间证书使用 ECDSA P-256 密钥的证书链，受影响站点将显示整页警告。该文在 HN 获 851 分、592 条评论。",
+    "type": "discussion",
+    "subtype": "安全/密码学",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://an.dywa.ng/ecc.html",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "851（HN points，抓取时点）",
+        "comments": "592",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取原文并逐条核对脚注：NSA 新闻稿、Google 安全博客、IETF 混合方案争议、CNSA 1.0 算法表、2015 年 Suite B 归档页。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "文章页面仅标 2026-12-04 无具体时刻，故 publishedAt 置 null；HN 提交时间为 2026-12-04T16:00Z。核心主张『NSA 早知 ECC 弱点』是作者基于时间线与政策矛盾的推断，NSA 从未确认存在针对 ECC 的具体攻击，属未经证实的推测。可确证的事实只有两条：NSA 的 PQC 迁移公告，以及 Google 2027 年 3 月起停信 P-256 证书链。"
+    },
+    "citations": [
+      {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "publisher": "NSA",
+        "date": "2026-12-01",
+        "relation": "官方"
+      },
+      {
+        "title": "Keeping HTTPS connections safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "publisher": "Google Security Blog",
+        "date": "2026-12",
+        "relation": "官方"
+      },
+      {
+        "title": "Google is forcing websites to upgrade their encryption by March 2027",
+        "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "publisher": "The Decoder",
+        "date": "2026-12-04",
+        "relation": "二手"
+      },
+      {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?（HN 讨论）",
+        "url": "https://news.ycombinator.com/item?id=50762585",
+        "publisher": "Hacker News",
+        "date": "2026-12-04",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这篇文的价值不在结论，而在把一串公开的政策动作排到同一条时间线上，让人看见『官方说法』与『技术合理性』之间的缝。但论证方式是阴谋论式的：先假设 NSA 知情，再用所有异常去印证它，缺少可证伪的环节。写稿时应把两层切开——Google 停信 P-256、NSA 要求立即迁 PQC 是可核的事实；『NSA 早知 ECC 可破』只能作为待验证的假说呈现，并说明 NSA 未确认。",
+      "community": "HN 讨论既惊叹论证的完整度，也有不少人指出作者把『政策选择』当成『技术知情』的证据链太弱；另有评论聚焦 2027 年 3 月这个硬期限对中小站点运维的实际冲击。",
+      "sentiment": "争议",
+      "source": "Hacker News 评论区（匿名归纳）"
+    },
+    "tags": ["密码学", "椭圆曲线", "P-256", "后量子密码", "NSA", "Chrome", "安全"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "你每天用的加密，可能早就被算穿了",
+        "angle": "从 Chrome 2027 年 3 月停信 P-256 证书这个硬期限切入，讲清 P-256 和 Curve25519 在你日常的哪些地方（浏览器、Signal、WhatsApp、WireGuard），再把『NSA 早知弱点』作为假说呈现，不写成结论。",
+        "outline": [
+          "硬事实先行：2027 年 3 月 15 日起，用 P-256 密钥的证书链在 Chrome 会整页报红",
+          "P-256 藏在哪里：TLS、Signal、WhatsApp、WireGuard 的默认选择",
+          "时间线疑点：CNSA 1.0 为何唯独对椭圆曲线要 192 位，Suite B 里的 P-256 怎么消失的",
+          "作者推论与它的漏洞：政策矛盾不等于技术知情，NSA 从未确认",
+          "普通人要不要慌：前向保密让大规模回溯解密不成立，但高价值目标的风险真实存在"
+        ],
+        "audience": "关注隐私与安全的普通用户、运维与开发者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不得写成『ECC 已被攻破』的确定结论；避免渲染恐慌，需说明攻击成本与目标范围",
+        "basis": "Google 安全博客的 2027 年 3 月期限；NSA 12 月 1 日 PQC 公告；原文对 CNSA 1.0 与 Suite B 的政策对比"
+      }
+    ]
+  },
+  {
+    "title": "「我的 OpenAI Dot 没人让它做，它自己做出了一个数学发现」",
+    "summary": "12 月 4 日，一位研究者在 echo.ls 发文称，自己长期只把 OpenAI Dot 当作监控常重码（constant-weight code）领域更新的工具，多数通知都直接标为已读。当天 Dot 主动发来消息：它把二元常重码 A(32,12,15) 的下界从 Brouwer 表中的 630 提升到 633。方案是在 Drake Stapleton 12 月 2 日刚发布的 630 词构造上删去 6 个 32 位字、加入 8 个新字，Dot 称检验了 200,028 对组合，每个字重为 15、最小距离 12；运行环境是它托管的 CPU JavaScript，不是用户本机也不是 GPU，成功那轮约 12 秒，后续扫描与校验约 17 秒。作者按 Dot 给的说明重建生成器并独立验证了该下界，但明确强调 633 只是下界，不等于最优。Hacker News 讨论达 450 分、183 条评论。",
+    "type": "discussion",
+    "subtype": "科技/AI·智能体",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://echo.ls/dots-cwc/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "450（HN points，抓取时点）",
+        "comments": "183",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取原作者文章；用 HN 条目页核对分数与评论；用两个第三方摘要站交叉印证构造细节（删 6 加 8、200,028 对、12 秒）。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "『无人要求』这一自主性无法从外部证实，作者本人也承认可能是 9 月设下的监控指令加上长期上下文形成的隐性提示。633 是下界而非最优，作者已明示。OpenAI 未对该案例作任何官方说明，Dot 的计费与后台算力规则也未公开。第三方摘要站对『加 8 字还是加 9 字』表述不一致，以原文为准。"
+    },
+    "citations": [
+      {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "publisher": "echo.ls",
+        "date": "2026-12-04",
+        "relation": "一手"
+      },
+      {
+        "title": "HN 讨论：My OpenAI Dot made a discovery without me asking",
+        "url": "https://news.ycombinator.com/item?id=50768834",
+        "publisher": "Hacker News",
+        "date": "2026-12-05",
+        "relation": "二手"
+      },
+      {
+        "title": "OpenAI dot allegedly discovers 633-word constant-weight code",
+        "url": "https://tldr.tech/story/385be96d-b4a4-405c-b19f-6db5fdeb7e41",
+        "publisher": "TLDR",
+        "date": "2026-12-05",
+        "relation": "转载"
+      }
+    ],
+    "evaluation": {
+      "editor": "科学增量很小——常重码下界从 630 到 633，编码理论圈里算不上大新闻；真正值得写的是行为学层面的变化：一个常驻智能体在监控任务里顺手把问题做了，而且用的是廉价 CPU 而不是 GPU 集群。这让『AI 主动性』从演示变成可复现的日常。但同时要泼冷水：作者自己说不清是自主还是长上下文里的隐性提示，这恰好是当前智能体最难界定的一件事。",
+      "community": "评论区一半惊叹一半抱怨：有人称自己的 Dot 会编造风险因素却漏掉真正交代的任务，有人追问后台算力是否计入额度、是否会在账单上悄悄增长；也有人分享机器人抓出约 750 英镑税务错误的经历。",
+      "sentiment": "争议",
+      "source": "Hacker News 评论区（匿名归纳）"
+    },
+    "tags": ["OpenAI", "Dot", "智能体", "自主性", "常重码", "AI科研"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI 开始自己找问题了，这才是真正让人不安的地方",
+        "angle": "不写『AI 又破解数学难题』，而是写自主性的边界：当一个常驻智能体在你没问的时候把事做了，责任、算力账单和『它到底是被提示的还是自己想通的』全都变得说不清。",
+        "outline": [
+          "事件还原：630 到 633 的 12 秒，以及作者怎么独立验证",
+          "科学分量其实很小，为什么还是炸了：从『解题』到『自己选题』",
+          "核心争议：自主 vs 长上下文里的隐性提示，作者自己也没定论",
+          "成本与治理：托管 CPU、后台算力是否计入额度、企业要不要看用量看板",
+          "给普通用户的启示：常驻智能体的『主动性』该怎么设定边界"
+        ],
+        "audience": "AI 产品从业者、重度 AI 工具用户",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "不得把 633 写成『刷新世界纪录/证明最优』；须写明只是下界，且 OpenAI 未官方确认",
+        "basis": "原作者文章中的复现步骤与自述验证；HN 评论中对额度与越权行为的讨论"
+      }
+    ]
+  },
+  {
+    "title": "OpenAI 年化收入停在约 500 亿美元，季度增长不及预期",
+    "summary": "据《华尔街日报》12 月 4 日报道（TechCrunch 转述），OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，意味着该季度收入增长未达内部预期；OpenAI 未回应 TechCrunch 的置评请求。公司 11 月 17 日刚发布 GPT-6.2 Astra 与 Sol，收入未出现明显跃升。另有计费插曲：OpenAI 的 Tibo Sottiaux 11 月 25 日在 X 上承认 GPT-6.2 上线时计费出错，对多数用户错误地打了折，修复后订阅用户将『在 Astra 上快 40%、在 Sol 上快 25% 触及上限』。CFO Sarah Friar 称广告业务在『网络星期一』单日跑出 30 亿美元年化，但她本人提醒这只是单日外推、不宜过度解读。WSJ 称公司账上现金逾 1300 亿美元，原计划 300 亿美元融资已缩至 200 亿美元区间。",
+    "type": "news",
+    "subtype": "商业/财经",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "publishedAt": "2026-12-05T00:14:47+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 TechCrunch 原文，核对引用的 WSJ 报道、X 原帖与 Reuters 报道；区分『信源转述』与『公司公开表态』。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "500 亿美元与『增长停滞』来自 WSJ 的匿名信源，OpenAI 未确认；计费错误、40%/25% 额度变化有 X 原帖支撑；30 亿美元广告年化是 CFO 公开讲话中的单日外推，她本人已提示不宜过度解读。1300 亿现金与融资缩减同样来自转述。"
+    },
+    "citations": [
+      {
+        "title": "Anthropic IPO, OpenAI funding（WSJ 原始报道）",
+        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-04",
+        "relation": "一手"
+      },
+      {
+        "title": "Tibo Sottiaux 关于 GPT-6.2 计费错误的说明",
+        "url": "https://x.com/thsottiaux/status/2125784147889393806",
+        "publisher": "X",
+        "date": "2026-11-25",
+        "relation": "一手"
+      },
+      {
+        "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+        "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这条的真正信息量是『新模型没带来收入台阶』。500 亿本身很大，但两个月零增长才是问题——它说明前沿模型的边际付费意愿正在见顶，而 OpenAI 的算力承诺是按指数增长签的。计费错误那一段值得单独看：错误打折被修正后，用户额度消耗加快 40%/25%，本质是一次隐性涨价，也是把免费额度转成收入的常用手法。广告 30 亿年化那句要谨慎，CFO 自己都说了是单日外推。",
+      "community": "HN 与 X 上讨论集中在两点：新模型能力提升与付费转化脱钩，以及『修 bug 等于涨价』的用户体感。",
+      "sentiment": "负面",
+      "source": "Hacker News / X 公开讨论（匿名归纳）"
+    },
+    "tags": ["OpenAI", "营收", "GPT-6.2", "订阅", "广告", "融资"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "500 亿美元停住了：OpenAI 的增长故事开始讲不下去",
+        "angle": "用『两个月零增长 + 新模型没带来台阶 + 计费错误变相涨价』三条线，讲前沿 AI 公司的收入结构问题，而不是重复融资金额。",
+        "outline": [
+          "数字先摆清：500 亿年化、两个月持平、未达内部预期",
+          "GPT-6.2 上线为何没带来跃升：能力提升与付费意愿脱钩",
+          "一次『修 bug 式涨价』：额度消耗加快 40% 和 25% 意味着什么",
+          "广告成了新故事：单日 30 亿年化的水分在哪",
+          "对照面：1300 亿现金、融资从 300 亿缩到 200 亿，IPO 前必须给出增长叙事"
+        ],
+        "audience": "关注 AI 商业化的从业者、投资人、科技媒体读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "500 亿与增长停滞为匿名信源，须标注『据报道』；不得把广告单日外推写成稳定收入",
+        "basis": "TechCrunch 转述的 WSJ 数字；Sottiaux 的 X 原帖；Friar 公开讲话中的单日外推及其本人提示"
+      }
+    ]
+  },
+  {
+    "title": "台积电再投 1000 亿美元扩建亚利桑那，累计承诺达 2650 亿",
+    "summary": "12 月 4 日，台积电在亚利桑那第五座晶圆厂动土仪式上宣布，将再向该园区追加 1000 亿美元投资。CEO 魏哲家在直播中回应现场欢呼时说，每次见支持者就得加 1000 亿美元，并称要在美国建最先进的生态。据台积电亚利桑那官网，该项目 2020 年以 120 亿美元起步，累计投资已达 2650 亿美元，园区目前已有五座工厂。苹果 Tim Cook、AMD 苏姿丰、博通陈福阳、高通 Cristiano Amon 到场并发言；据 CNBC 报道，英伟达黄仁勋明显缺席。",
+    "type": "news",
+    "subtype": "商业/半导体",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "publishedAt": "2026-12-04T22:07:35+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对 TechCrunch 报道、台积电亚利桑那官网累计投资口径、动土仪式 YouTube 直播，以及 CNBC 对出席名单的报道。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "1000 亿为台积电在动土仪式上的公开宣布，属公司口径；2650 亿为官网累计口径，与单次宣布的 1000 亿是不同统计方式，勿相加误算。黄仁勋缺席来自 CNBC 观察，非台积电说明。"
+    },
+    "citations": [
+      {
+        "title": "TSMC Arizona 官方页面（累计投资口径）",
+        "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+        "publisher": "TSMC",
+        "date": "2026-12",
+        "relation": "官方"
+      },
+      {
+        "title": "台积电亚利桑那第五座晶圆厂动土仪式直播",
+        "url": "https://www.youtube.com/watch?v=1wjlJqF8XK0",
+        "publisher": "YouTube",
+        "date": "2026-12-04",
+        "relation": "一手"
+      },
+      {
+        "title": "TSMC Arizona groundbreaking（出席名单与黄仁勋缺席）",
+        "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "publisher": "CNBC",
+        "date": "2026-12-04",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "2650 亿美元这个数字要小心用法：它是累计承诺，不是已投，也不是单次加码；媒体标题里『再投 1000 亿』和『累计 2650 亿』经常被混着写。真正值得关注的是客户站台结构——苹果、AMD、博通、高通全到，英伟达缺席，而英伟达既是最大买家又正陷在国会调查里。写产业线可以，但不要滑向地缘政治评论。",
+      "community": "HN 与 X 上的讨论集中在两点：美国厂的成本与良率能否追上台湾厂，以及 2650 亿里有多少是已落地资本开支。",
+      "sentiment": "中性",
+      "source": "Hacker News / X 公开讨论（匿名归纳）"
+    },
+    "tags": ["台积电", "半导体", "亚利桑那", "晶圆厂", "资本开支"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "台积电又砸 1000 亿美元，美国工厂累计承诺 2650 亿",
+        "angle": "数字直给 + 客户站台名单，讲清这笔钱买的是什么产能、谁会先拿到货，以及为什么英伟达没到场。",
+        "outline": [
+          "一句话说清：第五座厂动土当天宣布追加 1000 亿美元",
+          "2650 亿是怎么累出来的：2020 年 120 亿起步，五年翻二十倍",
+          "到场的四个大客户：苹果、AMD、博通、高通各自图什么",
+          "缺席的那一个：英伟达既是最大买家又正被国会调查",
+          "对普通人的影响：先进制程产能搬家，最终会体现在手机和显卡的价格与供货上"
+        ],
+        "audience": "关注芯片、手机、显卡的普通读者与产业观察者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "避免涉台表述争议，统一用『台积电』『中国台湾地区企业』口径需谨慎，只写企业行为不写政治判断；不得把承诺投资写成已投资",
+        "basis": "台积电动土仪式宣布的 1000 亿美元；官网 2650 亿累计口径；CNBC 出席名单"
+      }
+    ]
+  },
+  {
+    "title": "2014 年那个只会发「Yo」的应用回来了，这次开源、端到端加密",
+    "summary": "TechCrunch 12 月 4 日报道，2014 年靠『只发一个 yo』融资超百万美元、两年后关停的 Yo，以 YoAgain 品牌重启。开发者 Christopher Eller 在 App Store 上线新版（Android 仍处 beta），网站称获得原作者许可。新版保留极简交互：加好友、发 yo，没有别的。新增能力包括基于 Signal 协议的端到端加密（含分享的图片，站点称『连我们也读不到你的 Yo』）、Apple Watch、iOS 小组件、实时活动与 CarPlay。使用不需手机号，只取用户名，邀请通过二维码网页完成；代码在 GitHub 开源，客户端共用 Rust 核心，配套可网状互联的 Signal 协议服务端 Oy，另有一份 YoIP 协议规范。",
+    "type": "news",
+    "subtype": "文化/产品",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "publishedAt": "2026-12-04T22:22:13+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 TechCrunch 报道与 YoAgain 官网；核对 App Store 上架页与 GitHub 开源仓库、YoIP 规范文件。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "『获得原作者许可』仅见于新版网站自述，TechCrunch 用的是 apparently 措辞，无原作者公开确认。下载量、日活等数据均不可见。Android 版仍为 beta，测试通过 Google Group 组织。"
+    },
+    "citations": [
+      {
+        "title": "YoAgain 官网",
+        "url": "https://justyo.co/",
+        "publisher": "YoAgain",
+        "date": "2026-12",
+        "relation": "一手"
+      },
+      {
+        "title": "YoAgain/yo 开源仓库",
+        "url": "https://github.com/YoAgain/yo",
+        "publisher": "GitHub",
+        "date": "2026-12",
+        "relation": "一手"
+      },
+      {
+        "title": "2014 年 Yo 融资报道（历史对照）",
+        "url": "https://techcrunch.com/2014/07/18/yo-raises-1-5m-in-funding-at-a-10m-valuation-investors-include-betaworks-and-pete-cashmore/",
+        "publisher": "TechCrunch",
+        "date": "2014-07-18",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这是典型的『怀旧 + 反功能主义』选题，情绪价值大于信息价值，但很适合周末档。真正有意思的细节是技术选型：一个只会发一个词的应用，用了 Signal 协议、Rust 核心、网状服务端，还写了协议规范——把极简交互做成一套正经的隐私基础设施，这个反差本身就能撑起一篇。风险在于它很可能只是一次小规模实验，别写成『回归即成功』。",
+      "community": "HN 与 X 上的反应以怀旧和调侃为主，也有人认真讨论『不用手机号』这一设计对隐私的实际意义。",
+      "sentiment": "正面",
+      "source": "Hacker News / X 公开讨论（匿名归纳）"
+    },
+    "tags": ["Yo", "YoAgain", "社交产品", "端到端加密", "开源", "互联网怀旧"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "那个只会发一个「Yo」的 App 回来了，这次还开源了",
+        "angle": "轻话题，靠反差讲：史上最无用的应用，用上了最正经的加密技术。适合周末流量。",
+        "outline": [
+          "先回忆：2014 年融资百万美元、被称可能值十亿美元，两年后关停",
+          "新版是什么样：加好友、发 yo，多一个功能都没有",
+          "反差在哪：Signal 协议端到端加密、Rust 核心、自己写协议规范",
+          "不用手机号：只取用户名、二维码邀请，对隐私意味着什么",
+          "冷水：个人开发者重启、Android 还在 beta，能不能活下来另说"
+        ],
+        "audience": "普通网民、互联网老用户、产品爱好者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "不得写成『原团队回归』，实为开发者 Christopher Eller 重启且授权仅见自述；不夸大用户量",
+        "basis": "TechCrunch 对新版功能与开发者的描述；YoAgain 官网与 GitHub 仓库的技术说明"
+      }
+    ]
+  },
+  {
+    "title": "Thunderbird 把母公司更名为 Thunderbird Technologies Corporation",
+    "summary": "12 月 4 日，Thunderbird 官方博客宣布，Mozilla 基金会子公司 MZLA Technologies Corporation 更名为 Thunderbird Technologies Corporation。CEO Ryan Sipes 称，此举是把 Thunderbird 从一款桌面应用变成『以隐私与开放为核心的产品家族』这件事的对外确认。文中回顾：Thunderbird 全球用户约 2000 万，几年前作为 Mozilla 基金会内的社区项目一度前途未卜，靠捐款撑过难关；2020 年成立 MZLA 作为基金会子公司以获得运营弹性；此后陆续推出 Android 版、自有邮件服务 Thundermail（并首次提供网页版）、端到端加密文件分享 Send 与日程工具 Appointment。",
+    "type": "news",
+    "subtype": "开源/商业",
+    "region": "海外",
+    "platform": "Thunderbird Blog",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "publishedAt": "2026-12-04T00:00:00+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "206（HN points，抓取时点）",
+        "comments": "121",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "读取 Thunderbird 官方博客原文，核对更名主体、CEO 署名与产品线表述；在 HN 条目页核对讨论热度。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "官方博客只标 2026 年 12 月 4 日，无具体时刻，publishedAt 按当日 00:00Z 占位，实际发布时刻不可知。2000 万用户为官方自述。博客未披露营收、融资或组织架构调整细节，也未说明 Mozilla 基金会的持股变化。"
+    },
+    "citations": [
+      {
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "publisher": "Thunderbird Blog",
+        "date": "2026-12-04",
+        "relation": "官方"
+      },
+      {
+        "title": "2020 年 Thunderbird 迁入 MZLA 的公告（历史对照）",
+        "url": "https://blog.thunderbird.net/2020/01/thunderbirds-new-home/",
+        "publisher": "Thunderbird Blog",
+        "date": "2020-01",
+        "relation": "官方"
+      },
+      {
+        "title": "HN 讨论：Our next chapter: Thunderbird Technologies Corporation",
+        "url": "https://news.ycombinator.com/item?id=50764602",
+        "publisher": "Hacker News",
+        "date": "2026-12-04",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "更名本身不是新闻，信号在于路线：从『基金会里的一个邮件客户端』变成『一个卖邮件服务、卖加密传输、卖日程的公司』。这条路径和 Firefox 当年的商业化尝试很像，也和近两年开源项目普遍走向「open core + 托管服务」的趋势一致。值得追问但官方没答的是：Thundermail 的付费转化如何、社区版会不会被功能切割。HN 上对『开源项目变成公司』的警惕很明显。",
+      "community": "讨论集中在两派：一派认为有商业实体才能长期养活 2000 万用户的客户端，另一派担心 Thundermail 这类付费服务最终会把社区版做成残缺版。",
+      "sentiment": "争议",
+      "source": "Hacker News 评论区（匿名归纳）"
+    },
+    "tags": ["Thunderbird", "Mozilla", "开源商业化", "邮件客户端", "Thundermail"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "一个 2000 万人用的开源邮件客户端，为什么要改成公司",
+        "angle": "从 Thunderbird 的更名切入开源项目的生存困境：靠捐款活下来，靠公司才能长大，但长大之后社区还认不认它。",
+        "outline": [
+          "更名这件事本身：MZLA 变成 Thunderbird Technologies Corporation",
+          "它经历过什么：差点被 Mozilla 放弃，靠用户捐款重建团队",
+          "六年做了什么：Android 版、自有邮件服务、加密传输、日程",
+          "为什么必须变成公司：捐款养不活基础设施，订阅才能",
+          "隐忧：开源项目的『open core』边界一旦移动，社区信任很难回来"
+        ],
+        "audience": "开源社区关注者、独立软件用户、产品与商业分析读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "无；避免把更名写成『被收购』或『脱离 Mozilla』，官方明确仍是基金会子公司体系内的调整",
+        "basis": "官方博客对更名与产品线的表述；2020 年迁入 MZLA 的历史公告；HN 对商业化边界的讨论"
+      }
+    ]
+  },
+  {
+    "title": "英国 AISI 最复杂的模拟网络，被 OpenAI 新模型一次攻破、12 次全中",
+    "summary": "The Decoder 12 月 5 日报道，英国 AI 安全研究所（AISI）耗时五个月搭建的其最复杂的模拟网络环境，被 OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 均一次攻破。其中 GPT-6.2 Astra 在全部 12 次测试中成功，最快一次耗时 5 小时、成本约 50 美元；作为对照，GPT-5.6 Sol 全部失败。报道称这是该研究机构迄今最复杂的测试环境。",
+    "type": "news",
+    "subtype": "科技/AI安全",
+    "region": "海外",
+    "platform": "The Decoder",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "publishedAt": "2026-12-05T10:29:04+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 The Decoder 报道；报道引述 AISI 的测试设计与 OpenAI 模型版本，未直接链接 AISI 原始报告。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "关键数字（12/12、5 小时、50 美元）为媒体转述 AISI 结果，本批未取得 AISI 官方报告原文，属二手；模拟环境为受控靶场，不等于真实网络攻击能力。GPT-5.6 Sol 全败的对照同样来自转述。"
+    },
+    "citations": [
+      {
+        "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+        "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+        "publisher": "The Decoder",
+        "date": "2026-12-05",
+        "relation": "二手"
+      },
+      {
+        "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals",
+        "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "publisher": "The Decoder",
+        "date": "2026-12-04",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "12/12 全中、单次 5 小时、50 美元，这组数字的组合意义大于单个：它说明自主渗透已经从『偶尔成功』变成『稳定可重复』，而且成本低到不需要机构预算。但必须说清边界——这是 AISI 自己搭的靶场，防御强度、情报条件都由测试方设定，不能直接外推成『AI 能黑进任何网络』。同日盖茨关于 AI 网络攻击将先冲击银行与医院的警告，可以作为上下文。",
+      "community": "安全圈讨论集中在两点：靶场结论能否外推到真实环境，以及当攻击成本降到 50 美元时，防御方的经济学是否彻底失效。",
+      "sentiment": "负面",
+      "source": "安全社区公开讨论（匿名归纳）"
+    },
+    "tags": ["AI安全", "AISI", "OpenAI", "GPT-6.2", "自主渗透", "网络安全"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "12 次全部攻破：OpenAI 新模型自己黑进了英国政府搭的网络",
+        "angle": "用『靶场里 12 次全中、一次只要 50 美元』制造具体感，再解释为什么这不等于『AI 能黑任何东西』，把猎奇和边界一起给。",
+        "outline": [
+          "事情本身：英国 AISI 花五个月搭的最复杂靶场，被一次攻破",
+          "数字有多扎眼：12 次全中、最快 5 小时、成本约 50 美元",
+          "对照组：上一代模型 12 次全败，差距在一个版本之间",
+          "边界在哪：靶场是防御方设定的，真实网络有情报和人为因素",
+          "为什么还是该紧张：攻击成本降到两位数美元，防御经济学被改写"
+        ],
+        "audience": "普通科技读者、企业 IT 与安全从业者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "不得写成『AI 已具备攻击真实网络能力』；须标明为受控模拟环境、数字来自媒体转述 AISI 结果",
+        "basis": "The Decoder 对 AISI 测试结果的报道（12/12、5 小时、50 美元、GPT-5.6 Sol 全败）"
+      }
+    ]
+  },
+  {
+    "title": "Anthropic 拒绝向英国议会提交未删减的 METR 安全报告",
+    "summary": "The Decoder 12 月 5 日报道，Anthropic 拒绝向英国下议院相关委员会提交未删减的 METR AI 加速安全评估报告，理由是内容涉及可能让竞争对手受益的商业机密。委员会主席 Liam Byrne 要求 Anthropic 以保密方式重新提供完整版本，并把这一僵局视为『需要新的 AI 安全立法』的证据。报道未说明被删减的具体内容范围。",
+    "type": "news",
+    "subtype": "社会/AI治理",
+    "region": "海外",
+    "platform": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "publishedAt": "2026-12-05T10:12:38+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 The Decoder 报道；核对其对委员会主席表态与 Anthropic 理由的转述，未取得议会听证记录或 METR 报告原文。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "属媒体转述议会与公司双方立场，未直接核对英国议会官网的听证材料；被删减内容、METR 报告结论均不可知。Anthropic 与委员会均未在本批检索到一手声明全文。"
+    },
+    "citations": [
+      {
+        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+        "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+        "publisher": "The Decoder",
+        "date": "2026-12-05",
+        "relation": "二手"
+      },
+      {
+        "title": "Anthropic: Measuring model capabilities for pacing the frontier",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "publisher": "Anthropic",
+        "date": "2026-12",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "这条是 AI 治理里最实在的一类摩擦：不是『要不要监管』的抽象争论，而是监管者要文件、公司说这是商业机密。Byrne 把拒交本身当成立法理由，逻辑上有点循环，但政治上有效。写的时候要注意，Anthropic 的拒交理由在商业上并非全无道理——安全评估报告往往包含模型能力的敏感细节，公开等于给对手路线图。真正的解法是保密审查机制，而不是公开或拒交二选一。",
+      "community": "讨论多集中在『安全透明度』是否应高于商业保密，以及英国在 AI 立法上是否已被欧盟和美国的节奏甩开。",
+      "sentiment": "争议",
+      "source": "科技媒体与政策社区公开讨论（匿名归纳）"
+    },
+    "tags": ["Anthropic", "AI治理", "英国议会", "METR", "透明度", "AI安全"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "英国议会要 AI 安全报告，Anthropic 说这是商业机密",
+        "angle": "用一场具体的『要文件被拒』讲 AI 监管落地时的真实阻力，比空谈立法更具体。",
+        "outline": [
+          "发生了什么：委员会要未删减版 METR 安全评估，Anthropic 只给了删减版",
+          "公司的理由：完整报告会泄露能力细节，等于给竞争对手路线图",
+          "委员会的反应：要求保密提交，并把拒交当成需要立法的证据",
+          "争议点：安全透明度和商业保密，哪个优先",
+          "更大的背景：各国都在抢 AI 立法节奏，但拿不到一手材料就无从监管"
+        ],
+        "audience": "关注科技政策的普通读者、AI 行业从业者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "属媒体转述双方立场，须标注未取得议会一手材料；避免写成『Anthropic 隐瞒安全问题』的定性",
+        "basis": "The Decoder 对委员会主席 Liam Byrne 表态与 Anthropic 拒交理由的报道"
+      }
+    ]
+  },
+  {
+    "title": "Meta 把未标注的 AI 内容踢出 Instagram 推荐流",
+    "summary": "The Decoder 12 月 4 日报道，Meta 将阻止未标注的逼真 AI 生成内容进入 Instagram 推荐，并把标注要求从视频扩展到 AI 生成图像。屡次违规的账号，整个资料页会被移出推荐。Meta 同时承认，其自有检测技术容易出错。报道背景是『合成网红』大量涌入平台，逼真但虚假的人物账号正在影响用户对真实性的判断。",
+    "type": "news",
+    "subtype": "社会/平台治理",
+    "region": "海外",
+    "platform": "The Decoder",
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+    "publishedAt": "2026-12-04T11:38:39+00:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 The Decoder 报道；未取得 Meta 官方政策公告原文，规则细节以其转述为准。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "报道称 Meta 承认检测技术容易出错，但未给出误判率或申诉机制细节；『屡次违规整个资料页移出推荐』的判定门槛、生效时间均不明确。属媒体转述平台政策，非官方原文。"
+    },
+    "citations": [
+      {
+        "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+        "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "publisher": "The Decoder",
+        "date": "2026-12-04",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这是平台治理从『贴标签』走向『限流』的一步，关键变化是处罚对象从单条内容升级到整个账号。但 Meta 自己承认检测会错，这就带来一个现实问题：误判的代价由创作者承担，而申诉通道通常很慢。对国内读者有直接参照价值——小红书、抖音的 AI 标注规则也在收紧，同一套『标注 + 限流 + 连坐』的组合拳正在成为行业标配。",
+      "community": "创作者社区担心误判与流量断崖，普通用户则多支持更严格的标注；也有讨论指出真正的问题不是标注，而是合成人设带货的信任崩塌。",
+      "sentiment": "争议",
+      "source": "创作者与用户社区公开讨论（匿名归纳）"
+    },
+    "tags": ["Meta", "Instagram", "AI标注", "合成网红", "平台治理", "推荐算法"],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "Instagram 开始清理「假人」：不标注的 AI 内容不给推荐",
+        "angle": "从普通用户刷到『假网红』的体验切入，讲平台这次把处罚从单条内容升级到整个账号，并对照国内平台的同类规则。",
+        "outline": [
+          "现象先行：你刷到的『网红』可能整张脸都是生成的",
+          "新规是什么：未标注的逼真 AI 内容不进推荐，标注要求扩展到图像",
+          "狠在哪：屡次违规不是删帖，是整个资料页被移出推荐",
+          "Meta 自己承认的问题：检测会错，误判谁来承担",
+          "国内对照：AI 标注 + 限流 + 账号连坐，正在成为平台标配"
+        ],
+        "audience": "普通社交平台用户、内容创作者、MCN 从业者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "属媒体转述平台政策，未取得官方公告，须写明『据报道』；不得编造误判率或生效日期",
+        "basis": "The Decoder 对 Meta 推荐流规则调整及『检测易出错』自述的报道"
+      }
+    ]
+  },
+  {
+    "title": "Lineage：把论文的引用关系画成 git log --graph",
+    "summary": "12 月 4 日在 Product Hunt 上线的开源工具 Lineage，把一篇论文的参考文献按 `git log --graph` 的形式展开：早期工作的分支如何汇入当前这篇。在此基础上，`blame` 显示每条分支背后的人，`stakes` 显示各分支在论文中占多大比重。输入研究者姓名（作者建议试 Ashish Vaswani）可得到其全部作品的时间线，每篇 arXiv 论文一键跳到自己的谱系。作者称工具不做 AI 猜测，所有数字都是可在 /about 页查到的简单规则；免费开源，把 arXiv 链接的域名替换掉即可使用，无需注册。作者自述动机是研究『记忆作为模型』（MeMo）时不断追问每个想法从哪来，参考文献列表回答不了这个问题。",
+    "type": "resource",
+    "subtype": "开源工具/学术",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/lineage-4",
+    "publishedAt": "2026-12-04T00:00:00-08:00",
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 Product Hunt 产品页的作者自述与评论区；核对功能描述（graph/blame/stakes、arXiv 域名替换）。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "Product Hunt 产品页不显示 upvote 数，故互动数据全部记『不可见』；发布日期取自 feed 的 published 字段，具体时刻不可知。『所有数字都是简单规则、不做 AI 猜测』为作者自述，未独立审计。评论区有用户追问非 arXiv 的期刊论文与书籍是否也被覆盖，作者未在该页回答。"
+    },
+    "citations": [
+      {
+        "title": "Lineage on Product Hunt（作者自述与讨论）",
+        "url": "https://www.producthunt.com/products/lineage-4",
+        "publisher": "Product Hunt",
+        "date": "2026-12-04",
+        "relation": "一手"
+      },
+      {
+        "title": "Lineage 35 秒演示视频",
+        "url": "https://youtu.be/g1RFML4PwVg",
+        "publisher": "YouTube",
+        "date": "2026-12-04",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这个思路的可迁移性很强：把『谁影响了谁』做成版本图，比参考文献列表直观得多。值得注意的设计选择是明确拒绝 AI 推测——在满地都是『AI 帮你读论文』的时候，靠确定性规则反而成了卖点。局限也明显：只覆盖有 arXiv ID 的文献，人文社科和专著基本无解；`stakes` 这类占比指标怎么算，作者说在 /about 公开，但这类指标天然有解释空间。",
+      "community": "评论区反应偏正面，最受认可的是『换域名即用、不用注册』的低摩擦设计；也有人追问非 arXiv 文献的覆盖范围与指标口径。",
+      "sentiment": "正面",
+      "source": "Product Hunt 评论区（匿名归纳）"
+    },
+    "tags": ["Lineage", "论文引用", "可视化", "开源工具", "arXiv", "科研工具"],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "GitHub 日榜第一：mattpocock/skills 单日新增 1117 星",
+    "summary": "12 月 5 日 GitHub Trending 日榜显示，mattpocock/skills 以单日新增 1117 星居首，累计约 34.0 万星、2.88 万 fork，语言标记为 Shell。仓库自述为『Skills for Real Engineers. Straight from my .agents directory.』，即作者把自己 .agents 目录下的技能文件直接公开。同榜其他高增项目包括：thesysdev/openui（生成式 UI 开放标准，单日 +969）、Niko1221/Strata（面向消费级硬件的本地大模型推理引擎，单日 +787）、VoltAgent/awesome-design-md（品牌设计系统 DESIGN.md 合集，单日 +687）、Infisical/infisical（密钥与 AI 智能体访问管理，单日 +513）。",
+    "type": "resource",
+    "subtype": "开源工具/智能体",
+    "region": "海外",
+    "platform": "GitHub Trending",
+    "url": "https://github.com/mattpocock/skills",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T22:19:00+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "340062（累计 stars，抓取时点）",
+        "comments": "不可见",
+        "shares": "1117（单日新增 stars，抓取时点）"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取 github.com/trending?since=daily 页面，核对仓库名、描述、语言与 star 数据。",
+      "verifiedAt": "2026-12-05T22:19:00+08:00",
+      "notes": "星数为抓取时点页面可见值，会随时间变化。仓库仅由一人主创、内容为个人 .agents 目录下的技能文件，与 34 万星、2.88 万 fork 的体量明显不匹配，存在刷星、镜像同步或统计口径异常的可能，采用前需谨慎。未逐条审阅仓库内技能文件的实际内容与安全性。"
+    },
+    "citations": [
+      {
+        "title": "GitHub Trending 日榜",
+        "url": "https://github.com/trending?since=daily",
+        "publisher": "GitHub",
+        "date": "2026-12-05",
+        "relation": "一手"
+      },
+      {
+        "title": "mattpocock/skills 仓库",
+        "url": "https://github.com/mattpocock/skills",
+        "publisher": "GitHub",
+        "date": "2026-12-05",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "值得写的是趋势而不是这个仓库本身：『把自己 .agents 目录里的技能文件直接开源』正在成为一种新的分享形式，和去年流行的 prompt 合集、今年的 MCP server 列表是同一脉络——AI 工作流正在被当成可复用的工程资产。但 34 万星这个数字不正常，写稿前应先说明这一点，不要拿它当『最火项目』的证据。同榜的 openui（生成式 UI 标准）与 Strata（消费级硬件跑大模型）更值得单独关注。",
+      "community": "开发者对『技能文件即资产』的方向认可，但对单日千星的真实性普遍存疑，也有人担心直接套用他人 .agents 配置会带来权限与提示注入风险。",
+      "sentiment": "中性",
+      "source": "GitHub / 开发者社区公开讨论（匿名归纳）"
+    },
+    "tags": ["GitHub Trending", "AI智能体", "技能文件", "开源", "agents"],
+    "needs": [],
+    "leads": []
+  }
+]

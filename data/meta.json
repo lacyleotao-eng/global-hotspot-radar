@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T21:05:36+08:00",
-  "total": 356,
+  "updatedAt": "2026-12-05T22:18:23+08:00",
+  "total": 368,
   "byType": {
-    "news": 128,
+    "news": 136,
+    "resource": 68,
+    "discussion": 60,
     "hotspot": 52,
-    "discussion": 58,
     "idea": 31,
-    "resource": 66,
     "demand": 21
   },
   "sources": [
@@ -54,6 +54,7 @@
     "TechCrunch",
     "The Decoder",
     "The Verge",
+    "Thunderbird Blog",
     "Tom's Hardware",
     "V2EX",
     "WireGuard 邮件列表",
@@ -127,10 +128,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 333,
+  "leadsTotal": 343,
   "byTarget": {
-    "公众号": 176,
-    "今日头条": 157
+    "公众号": 181,
+    "今日头条": 162
   },
   "lastBatch": 12
 }
