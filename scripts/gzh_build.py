@@ -189,8 +189,11 @@ def chapter(ch, first=False):
                 bg = "background:#F9FAFB;" if ri % 2 else ""
                 cells = "".join(f'<td style="padding:8px 12px;border-bottom:1px solid #E5E7EB;color:#374151;{bg}"><span leaf="">{inline(c)}</span></td>' for c in row)
                 rows.append(f'      <tr>{cells}</tr>')
+            cw = it.get("col")
+            group = (f'\n    <colgroup><col style="width:{cw[0]}%;"><col style="width:{cw[1]}%;"></colgroup>'
+                     if cw else "")
             body.append(f'''<section style="margin-bottom:24px;overflow-x:auto;">
-  <table style="width:100%;border-collapse:collapse;font-size:13px;">
+  <table style="width:100%;border-collapse:collapse;font-size:13px;{'table-layout:fixed;' if cw else ''}">{group}
     <thead><tr>{head}</tr></thead>
     <tbody>
 {chr(10).join(rows)}
