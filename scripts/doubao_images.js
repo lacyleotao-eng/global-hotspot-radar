@@ -76,19 +76,24 @@ try {
   const task = await getSpace();
   const page = (await task.pages())[0] || await task.adopt((await task.tabs())[0].page);
   await page.goto("https://www.doubao.com/chat/", { waitUntil: "domcontentloaded", timeout: 45000 });
-  await page.waitForTimeout(9000); // 2026-11-29：页面冷启动慢，3.5 秒会误判「无输入框」
+  await page.waitForTimeout(12000); // 2026-12-05：冷启动更慢，9 秒仍会误判「无输入框 / 无模式按钮」
 
-  const hasEditor = await page.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
+  // 12-05：模式按钮和输入框出现时间不稳定，改成轮询等待，避免冷启动误判整批失败
+  let hasEditor = false;
+  let modeOn = false;
+  for (let attempt = 0; attempt < 12 && !modeOn; attempt++) {
+    hasEditor = await page.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
+    // 激活图像生成模式：2026-11-28 起豆包把按钮文案从「图像生成」改成「图片生成」，两者都兼容
+    modeOn = await page.evaluate(() => {
+      const hit = Array.from(document.querySelectorAll("div,span,button,a"))
+        .find((e) => ["图像生成", "图片生成"].includes(e.textContent.trim()) && e.offsetParent !== null);
+      if (!hit) return false;
+      hit.click();
+      return true;
+    });
+    if (!modeOn) await page.waitForTimeout(2500);
+  }
   if (!hasEditor) throw new Error("豆包页面无输入框，可能未登录或页面结构变化");
-
-  // 激活图像生成模式：2026-11-28 起豆包把按钮文案从「图像生成」改成「图片生成」，两者都兼容
-  const modeOn = await page.evaluate(() => {
-    const hit = Array.from(document.querySelectorAll("div,span,button,a"))
-      .find((e) => ["图像生成", "图片生成"].includes(e.textContent.trim()) && e.offsetParent !== null);
-    if (!hit) return false;
-    hit.click();
-    return true;
-  });
   if (!modeOn) throw new Error("页面上找不到「图像生成」模式按钮");
   await page.waitForTimeout(2500);
   console.log("[mode] 图像生成已激活");

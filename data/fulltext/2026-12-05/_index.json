@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-04T22:51:59.905Z",
+ "rows": [
+  {
+   "slug": "300-2023-ai",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "ok": true,
+   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "source": "ego",
+   "cjk": 0,
+   "words": 572,
+   "paras": 142,
+   "subheads": 0,
+   "images": 13,
+   "mdChars": 4008,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "fetchedAt": "2026-12-04T22:51:32.214Z"
+  },
+  {
+   "slug": "e8-544084",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "ok": true,
+   "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+   "source": "ego",
+   "cjk": 0,
+   "words": 1516,
+   "paras": 178,
+   "subheads": 0,
+   "images": 8,
+   "mdChars": 10183,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "fetchedAt": "2026-12-04T22:51:39.154Z"
+  },
+  {
+   "slug": "4090-748b",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "ok": true,
+   "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+   "source": "ego",
+   "cjk": 0,
+   "words": 1301,
+   "paras": 88,
+   "subheads": 0,
+   "images": 2,
+   "mdChars": 8292,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "fetchedAt": "2026-12-04T22:51:46.421Z"
+  },
+  {
+   "slug": "ai-20",
+   "url": "https://github.com/andrewyng/openworker",
+   "ok": true,
+   "title": "OpenWorker",
+   "source": "ego",
+   "cjk": 0,
+   "words": 1424,
+   "paras": 203,
+   "subheads": 0,
+   "images": 25,
+   "mdChars": 9958,
+   "note": "crawl4ai 失败，ego 兜底成功",
+   "fetchedAt": "2026-12-04T22:51:59.904Z"
+  }
+ ],
+ "egoRetryAt": "2026-12-04T22:51:59.905Z"
+}

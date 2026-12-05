@@ -1,0 +1,70 @@
+{
+  "slug": "300-2023-ai",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:51+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/300-2023-ai/raw-1.webp",
+      "bytes": 37008,
+      "w": 1079,
+      "h": 903,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
+      "page": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "alt": "Cognition founder and CEO Scott Wu",
+      "md5": "32145c09ab6e69f1f9521200031849c5",
+      "status": "drop",
+      "reason": "人工淘汰：#3 为 Cognition 官网品牌图；#1/#2 为同一人物肖像（近重复），身份未确证，不用",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/300-2023-ai/raw-2.png",
+      "bytes": 398442,
+      "w": 1200,
+      "h": 1004,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "page": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "alt": "",
+      "md5": "d91ff756bb15044558a269c1f1491440",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/300-2023-ai/raw-3.jpeg",
+      "bytes": 3053650,
+      "w": 1600,
+      "h": 900,
+      "url": "https://cognition.com/images/cognition-at-78b/cover.png",
+      "page": "https://cognition.com/blog/cognition-at-78b",
+      "alt": "",
+      "md5": "7f241af446bce21bd5dd46b42e36059c",
+      "status": "approved",
+      "reason": "采用 Cognition 官网品牌图（1600x900）；#1 为 828x693 未达 900px 门槛，#2 与 #1 是同一张 Scott Wu 肖像的近重复裁切，按去重规则丢弃",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 3,
+      "file": "assets/source/300-2023-ai/raw-3.jpeg",
+      "bytes": 3053650,
+      "w": 1600,
+      "h": 900,
+      "url": "https://cognition.com/images/cognition-at-78b/cover.png",
+      "page": "https://cognition.com/blog/cognition-at-78b",
+      "alt": "",
+      "md5": "7f241af446bce21bd5dd46b42e36059c",
+      "status": "approved",
+      "reason": "采用 Cognition 官网品牌图（1600x900）；#1 为 828x693 未达 900px 门槛，#2 与 #1 是同一张 Scott Wu 肖像的近重复裁切，按去重规则丢弃",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:53:12+08:00"
+}

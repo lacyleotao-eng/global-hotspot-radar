@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "slug": "qwen4-35b-a3b",
+  "sourceItemId": "72a38bb487ecfef9",
+  "sourceTitle": "阿里 Qwen4-35B-A3B 开源：Apache 2.0、百万上下文，Hacker News 首页 815 分",
+  "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "sourcePlatform": "Hugging Face",
+  "verification": "部分核实",
+  "verificationNote": "参数量、许可、架构、上下文均来自模型卡原文；benchmark 分数带星号、口径未在页面完整说明，属官方自述，不作独立结论",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "阿里 Qwen4 开源：激活只要 3B，上下文却有 100 万 token",
+      "images": [
+        {
+          "src": "assets/source/qwen4-35b-a3b/raw-1.png",
+          "caption": "原文刊发的现场画面（图源：Hugging Face）",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "刚刚，Hugging Face 上挂出了 Qwen4-35B-A3B 的模型卡：总规模 57B、激活 3B、原生上下文 1,048,576 token，许可 Apache 2.0。"
+        },
+        {
+          "type": "para",
+          "text": "先把两个数字说清。主体模型是 35B，另外还有 20B 的 n-gram embedding 和 2B 的 MTP 头，Hub 页面标的总规模因此是 57B；每生成一个 token，真正参与计算的激活参数只有 3B。"
+        },
+        {
+          "type": "para",
+          "text": "架构是这次的重点。40 层，线性注意力（Gated DeltaNet）和稀疏注意力（Qwen Sparse Attention）交替堆叠，256 个专家、每次激活 8 个路由专家加 1 个共享专家。模型卡的原话是：长序列下推理更快、缓存占用大幅下降，这才撑起原生的 100 万 token。"
+        },
+        {
+          "type": "para",
+          "text": "能拿来干什么也写得比较实在。它带视觉编码器，属图文转文模型，输入支持文本、图像、视频；思考强度分 xhigh、high、low、off 四档，默认 high。llama.cpp、Ollama、vLLM、SGLang 都在支持列表里，意味着本地机器也能跑，不必为了长上下文去租云端。"
+        },
+        {
+          "type": "para",
+          "text": "分数要打折看。模型卡给的 GPQA Diamond 是 86.9、Terminal Bench 4.1 是 21.2，两个都带星号，页面没有完整交代统计口径。这类数字只能算官方自述，不能当第三方评测结论，更不该直接拿去和其他模型排座次。"
+        },
+        {
+          "type": "para",
+          "text": "还有一层容易被忽略：57B 不等于要 57B 的显存。模型卡上已经挂了 435 个量化模型、104 个微调版本、13 个 adapter，社区在做的第一件事就是把这套权重压到家用显卡能塞进去的尺寸。至于能聊多长，卡上写的上限是推理部分 262,144 token、最终回答 131,072 token，远比宣传里的“100 万上下文”保守，这点得看清楚。"
+        },
+        {
+          "type": "para",
+          "text": "热度倒是实打实的：Hacker News 上这个提交到抓取时点是 815 分、193 条评论，社区讨论集中在量化后的显存占用和本地部署速度，而不是参数军备。同系列的旗舰 Qwen4-Max 也已经推出，开源这条线这次是先放了中等尺寸的版本。"
+        },
+        {
+          "type": "para",
+          "text": "一句话判断：这次真正值钱的不是 57B，而是“3B 激活＋100 万上下文”这个组合——长文档问答、整库代码检索，从“云上租”变成“本机跑”。你会把它装在自己电脑上，还是继续买 API？"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "fake-camera-ai-video",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:50+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/fake-camera-ai-video/raw-1.webp",
+      "bytes": 41210,
+      "w": 1200,
+      "h": 625,
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+      "page": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "alt": "",
+      "md5": "ec639e6923b0097ff978b3bd30ee3f45",
+      "status": "approved",
+      "reason": "The Verge 原文示例帧，左上‘AI-GENERATED IMAGE’为媒体自加的 AI 生成标注，属出处标识，保留",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/fake-camera-ai-video/raw-1.webp",
+      "bytes": 41210,
+      "w": 1200,
+      "h": 625,
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+      "page": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "alt": "",
+      "md5": "ec639e6923b0097ff978b3bd30ee3f45",
+      "status": "approved",
+      "reason": "The Verge 原文示例帧，左上‘AI-GENERATED IMAGE’为媒体自加的 AI 生成标注，属出处标识，保留",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:52:41+08:00"
+}

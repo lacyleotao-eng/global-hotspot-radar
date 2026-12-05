@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "slug": "minimax-m4",
+  "sourceItemId": "d968e0db324d6ad5",
+  "sourceTitle": "MiniMax M4 发布：2.74T MoE、KV cache 放 SSD，输入 0.8 美元/百万 token",
+  "sourceUrl": "https://www.producthunt.com/products/minimax",
+  "sourcePlatform": "Product Hunt",
+  "verification": "部分核实",
+  "verificationNote": "参数、定价、上下文为官方自述；昇腾 950DT 与 GB300 的吞吐对比是厂商自测口径、测试条件未公开；开放权重尚未发布，首 token 延迟与 SSD 寿命无公开数据",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "MiniMax M4：2.74 万亿参数，却把缓存搬进 SSD，输入只要 0.8 美元",
+      "images": [
+        {
+          "src": "assets/images/gpu-db-1.jpeg",
+          "caption": "AI 生成示意图：数据中心摄影：深色机房里成排服务器机柜与散热风扇（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "刚刚，MiniMax 在 Product Hunt 上线了 M4：2.74 万亿参数的 MoE，每个 token 激活 66B，上下文 100 万 token，输入 0.8 美元、输出 3.1 美元每百万 token。"
+        },
+        {
+          "type": "para",
+          "text": "最反常的一条是缓存搬去了哪儿。技术报告里的方案叫 MSA2 加 MFlashKV：把运行时的 KV cache 直接卸载到固态硬盘上，官方称这样做“不牺牲延迟”。显存不够，就拿硬盘顶。"
+        },
+        {
+          "type": "para",
+          "text": "为什么非这么干？2.74 万亿参数配上 100 万上下文，KV cache 一长就会撑爆 HBM。把缓存挪到 SSD，本质是用硬盘容量换显存墙。代价也很清楚：首 token 延迟会不会变慢、硬盘被反复写会不会短命——这两项目前官方都没公布数据，属于不可见。"
+        },
+        {
+          "type": "para",
+          "text": "价格因此能落下来。按输入 0.8、输出 3.1 美元每百万 token 算，过去“不敢想”的长文档批处理开始变得可以算账：整本手册、整个代码库反复喂进去做抽取和比对，成本第一次低到能进常规流程。"
+        },
+        {
+          "type": "para",
+          "text": "硬件对比要留个心眼。GitHub README 的原话是：在昇腾 950DT 上，M4 的吞吐更高、延迟更低，“优于许多跑在 GB300 上的更小开源模型”。这是厂商自测口径，测试条件没公开，不能当作独立结论。"
+        },
+        {
+          "type": "para",
+          "text": "上一代 M3 是 428B，这一代直接跳到 2.74T，账面上是 6 倍多。训练上走的是“先扩后收”的路子：多个集群并行训练领域专家模型，再用多教师 on-policy 蒸馏合成一个统一模型。技术报告已在 GitHub 公开，仓库 877 星，权重标注“很快发布”，但目前还没放出来。"
+        },
+        {
+          "type": "para",
+          "text": "还有个定位要说清：报告里写的是“原生多模态”，不是文本模型外面再挂一个视觉编码器。这条路线上，MiniMax 想证明的是——在算力受限、硬件型号还不统一的环境里，也能把模型规模继续往上推。"
+        },
+        {
+          "type": "para",
+          "text": "一句话判断：M4 值得看的不是参数，而是“用 SSD 换显存”这条工程路线能不能兑现成稳定延迟。为了便宜的长上下文，你愿意接受更慢的首字吗？"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

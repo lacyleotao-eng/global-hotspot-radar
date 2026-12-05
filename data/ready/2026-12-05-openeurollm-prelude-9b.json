@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "slug": "openeurollm-prelude-9b",
+  "sourceItemId": "6c62d8b5de9e8db6",
+  "sourceTitle": "欧盟 OpenEuroLLM 发布首个模型 Prelude 9B：权重、数据、训练日志全公开",
+  "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement",
+  "sourcePlatform": "OpenEuroLLM（官方博客）",
+  "verification": "已核实",
+  "verificationNote": "训练规模、数据构成、许可、公开范围均为官方博客直述；benchmark 只给“最强一档”的定性表述，未给具体分数",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "title": "欧盟交出第一个大模型：9B 不算大，但连训练日志都公开了",
+      "images": [
+        {
+          "src": "assets/source/openeurollm-prelude-9b/raw-1.jpeg",
+          "caption": "原文刊发的现场画面（图源：OpenEuroLLM（官方博客））",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，欧盟的 OpenEuroLLM 联盟放出了第一个官方模型 Prelude 9B：权重、训练数据、中间 checkpoint、W&B 训练日志，一起按 Apache 2.0 公开。"
+        },
+        {
+          "type": "para",
+          "text": "规模其实不大。纯文本 dense base，36 层，架构沿用 Qwen3（untied embeddings、RoPE、WSD）；在意大利 CINECA 的欧洲超算 Leonardo 上，用 1024 张 GPU 训了约 10 万亿 token。"
+        },
+        {
+          "type": "para",
+          "text": "数据是欧洲味道。覆盖 35 种语言，但顶层混合里 80% 是英文、数学和代码，剩下 20% 才分给其他语言；分词器是自训的 256k SentencePiece BPE，另有一个 128k 版本。训练上下文先是 4K，后来扩到 256k。"
+        },
+        {
+          "type": "para",
+          "text": "语料清单也公开了：DCLM、Nemotron-CC、FinePDFs、HPLT 3.0、Starcoder、Olmo-mix、MegaMath 这些公开数据集拼起来，谁想复核都能顺着链接查回去。装起来也简单，transformers、vLLM、SGLang 三个框架开箱可用。"
+        },
+        {
+          "type": "para",
+          "text": "真正少见的是公开的粒度：base 权重、anneal 前后 checkpoint、中间 checkpoint、训练数据、训练配置与代码、W&B 日志、评测结果，几乎一样没藏。对一个由欧盟公共资金资助的项目来说，“可审计”本身就是卖点，别人能照着复现，也能挑错。"
+        },
+        {
+          "type": "para",
+          "text": "但它不能当聊天机器人用，官方写得很直白：没做指令微调、没做对齐、没做安全过滤，只会做下一个 token 预测，没有拒答行为，也没有对话能力；知识截止到 2025 年底，没有实时访问和工具调用。"
+        },
+        {
+          "type": "para",
+          "text": "分数只给了定性。官方说在多语言评测（Belebele、Global MMLU、INCLUDE、MultiBLiMP 等）上“稳居已评测开源模型最强一档”，但没给具体数字，所以这里也不替它排名。它还专门提醒了一句：表现最强的是高资源语言，“流畅不能当成准确”，这话放在自家模型上不算客气。"
+        },
+        {
+          "type": "para",
+          "text": "热度也不低。Hacker News 上这个发布帖到抓取时点拿到 929 分、247 条评论，讨论最多的是“用公共资金做全公开模型”这条路值不值。至少从账面上看，欧盟 Digital Europe 计划掏了钱，训练日志也就没法藏。"
+        },
+        {
+          "type": "para",
+          "text": "一句话判断：Prelude 的意义不在 9B，而在于它把“欧洲的公共算力能训出什么”变成了一份可复现的实验记录。官方说 instruct 版本数周内到。你会因为“能复现”多给一个模型机会吗？"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}

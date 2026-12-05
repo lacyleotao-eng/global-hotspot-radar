@@ -1,0 +1,100 @@
+{
+  "slug": "e3-13b302",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:50+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e3-13b302/raw-1.jpeg",
+      "bytes": 148275,
+      "w": 1200,
+      "h": 819,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819",
+      "page": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "alt": "",
+      "md5": "d3ba7fb85ed0cf83269bae4a154a3aa8",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e3-13b302/raw-2.jpeg",
+      "bytes": 980237,
+      "w": 1600,
+      "h": 1043,
+      "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/hashed-ssn-2048x1335.png",
+      "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "alt": "Observation of hashed SSN, first name, last name, and email address being transmitted to analytics.twitter.com.",
+      "md5": "c49c5de4319e3603f65127cf63e1a5dd",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e3-13b302/raw-3.jpeg",
+      "bytes": 94268,
+      "w": 1600,
+      "h": 900,
+      "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+      "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "alt": "",
+      "md5": "e9ef3d3e231d13a87b23ea7136dd39d7",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e3-13b302/raw-1.jpeg",
+      "bytes": 148275,
+      "w": 1200,
+      "h": 819,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819",
+      "page": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "alt": "",
+      "md5": "d3ba7fb85ed0cf83269bae4a154a3aa8",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e3-13b302/raw-2.jpeg",
+      "bytes": 980237,
+      "w": 1600,
+      "h": 1043,
+      "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/hashed-ssn-2048x1335.png",
+      "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "alt": "Observation of hashed SSN, first name, last name, and email address being transmitted to analytics.twitter.com.",
+      "md5": "c49c5de4319e3603f65127cf63e1a5dd",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/e3-13b302/raw-3.jpeg",
+      "bytes": 94268,
+      "w": 1600,
+      "h": 900,
+      "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+      "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "alt": "",
+      "md5": "e9ef3d3e231d13a87b23ea7136dd39d7",
+      "status": "approved",
+      "reason": "TechCrunch 原文配图：研究者抓取的浏览器请求截图（红框为研究者标注，非水印）、官方示意图、社保卡与美钞示意图；均出自原文，无平台角标",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:52:41+08:00"
+}

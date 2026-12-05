@@ -1,0 +1,100 @@
+{
+  "slug": "97-4",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:51+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/97-4/raw-1.jpeg",
+      "bytes": 38393,
+      "w": 789,
+      "h": 335,
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/iaKbPFwhACbLSxs1hlsxPADltChK7H7OyGtxB0Qm8KSazv7lwAptCVlQje4aovyp6oOJqcdVspsSHQPU6TU8tBalbuGJanABvDCKHkjfiayqM/0?wx_fmt=jpeg",
+      "page": "https://mp.weixin.qq.com/s?__biz=MzcwMzUwMzM0MQ==&mid=2247484045&idx=1&sn=56f694a553617754e98fc446cfe0b23f&chksm=f57cc694d35e7cf4a6ce7948b51b700b3ff0f5537b20ef591ec80f33f3961d513cc44a9cdbf9#rd",
+      "alt": "",
+      "md5": "1bdbc52cd028ae51dff195123b8be950",
+      "status": "drop",
+      "reason": "像素不足 789x335",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/97-4/raw-2.jpeg",
+      "bytes": 97216,
+      "w": 1280,
+      "h": 720,
+      "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b11ac9f000c5f460e2e649ce9c197150000008d00004eec?m=1cc976f5f770c58553a2f573eb7573cb&ck=1cc976f5f770c58553a2f573eb7573cb&sha256=e9a79c77f2f49cdcf9e134d603d9fb61c60c43ca7f606801733c8d8702652dfd",
+      "page": "https://news.qq.com/rain/a/20261204A063EW00",
+      "alt": "Thumbplayer Poster Plugin Image",
+      "md5": "1cc976f5f770c58553a2f573eb7573cb",
+      "status": "drop",
+      "reason": "人工淘汰：发布会现场为四川省以工代赈办主任陈亮（桌牌可辨），取自腾讯新闻原文；#1 仅 789x335 过小，#2 为哈啰租车广告，#3/#4 为游戏广告",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/97-4/raw-3.png",
+      "bytes": 209236,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+      "page": "https://news.qq.com/rain/a/20261204A063EW00",
+      "alt": "趣玩游戏",
+      "md5": "16b9cd0f51a20bb15529d523713408a9",
+      "status": "drop",
+      "reason": "人工淘汰：发布会现场为四川省以工代赈办主任陈亮（桌牌可辨），取自腾讯新闻原文；#1 仅 789x335 过小，#2 为哈啰租车广告，#3/#4 为游戏广告",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/97-4/raw-4.png",
+      "bytes": 180546,
+      "w": 1020,
+      "h": 573,
+      "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+      "page": "https://news.qq.com/rain/a/20261204A063EW00",
+      "alt": "趣玩游戏",
+      "md5": "ba4d692490d8dece3cc12a70bd8cb543",
+      "status": "drop",
+      "reason": "人工淘汰：发布会现场为四川省以工代赈办主任陈亮（桌牌可辨），取自腾讯新闻原文；#1 仅 789x335 过小，#2 为哈啰租车广告，#3/#4 为游戏广告",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 5,
+      "file": "assets/source/97-4/raw-5.jpeg",
+      "bytes": 41305,
+      "w": 1080,
+      "h": 810,
+      "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261204/984921111690981622.jpg",
+      "page": "https://m.gmw.cn/2026-12/04/content_1304591770.htm",
+      "alt": "成都：今年已全域取消“积分落户”",
+      "md5": "8a3a8e8c6ed1ebc927ca117949442bb3",
+      "status": "approved",
+      "reason": "发布会现场为四川省以工代赈办主任陈亮（桌牌可辨），取自腾讯新闻原文；#1 仅 789x335 过小，#2 为哈啰租车广告，#3/#4 为游戏广告",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 5,
+      "file": "assets/source/97-4/raw-5.jpeg",
+      "bytes": 41305,
+      "w": 1080,
+      "h": 810,
+      "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261204/984921111690981622.jpg",
+      "page": "https://m.gmw.cn/2026-12/04/content_1304591770.htm",
+      "alt": "成都：今年已全域取消“积分落户”",
+      "md5": "8a3a8e8c6ed1ebc927ca117949442bb3",
+      "status": "approved",
+      "reason": "发布会现场为四川省以工代赈办主任陈亮（桌牌可辨），取自腾讯新闻原文；#1 仅 789x335 过小，#2 为哈啰租车广告，#3/#4 为游戏广告",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:52:42+08:00"
+}

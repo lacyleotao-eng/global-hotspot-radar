@@ -1,0 +1,40 @@
+{
+  "slug": "qwen4-35b-a3b",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:51+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/qwen4-35b-a3b/raw-1.png",
+      "bytes": 358451,
+      "w": 1200,
+      "h": 648,
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "page": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "alt": "",
+      "md5": "559a27984c45d3249bb8ef03f1f6752e",
+      "status": "approved",
+      "reason": "Hugging Face 模型卡题图（Qwen4-35B-A3B），官方页面",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/qwen4-35b-a3b/raw-1.png",
+      "bytes": 358451,
+      "w": 1200,
+      "h": 648,
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "page": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "alt": "",
+      "md5": "559a27984c45d3249bb8ef03f1f6752e",
+      "status": "approved",
+      "reason": "Hugging Face 模型卡题图（Qwen4-35B-A3B），官方页面",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:52:42+08:00"
+}

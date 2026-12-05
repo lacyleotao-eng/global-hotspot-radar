@@ -1,0 +1,40 @@
+{
+  "slug": "openeurollm-prelude-9b",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:51+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/openeurollm-prelude-9b/raw-1.jpeg",
+      "bytes": 136540,
+      "w": 1200,
+      "h": 630,
+      "url": "https://openeurollm.eu/opengraph-image.jpg",
+      "page": "https://openeurollm.eu/blog/prelude-announcement",
+      "alt": "",
+      "md5": "5615766ed58456117d90987e71108cfd",
+      "status": "approved",
+      "reason": "OpenEuroLLM 官方博客题图（项目 logo 卡）",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/openeurollm-prelude-9b/raw-1.jpeg",
+      "bytes": 136540,
+      "w": 1200,
+      "h": 630,
+      "url": "https://openeurollm.eu/opengraph-image.jpg",
+      "page": "https://openeurollm.eu/blog/prelude-announcement",
+      "alt": "",
+      "md5": "5615766ed58456117d90987e71108cfd",
+      "status": "approved",
+      "reason": "OpenEuroLLM 官方博客题图（项目 logo 卡）",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-05T04:52:43+08:00"
+}

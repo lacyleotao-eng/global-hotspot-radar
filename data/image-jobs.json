@@ -1,87 +1,42 @@
 {
   "results": [
     {
-      "name": "1-token",
-      "prompt": "校园纪实摄影：大学图书馆前的草坪上，几名青年学生背影坐在长椅上使用笔记本电脑与手机，屏幕内容完全模糊不可读，下午阳光柔和，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "name": "1-5",
+      "prompt": "纪实摄影：从半山腰回望泰山石阶，几位挑山工背影并肩抬着一台用木杠固定的深色箱式设备，石阶陡峭向云雾中延伸，山壁与松树入镜，晨光斜照，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/1-token-db-1.jpeg",
-        "assets/images/1-token-db-2.jpeg",
-        "assets/images/1-token-db-3.jpeg"
+        "assets/images/1-5-db-2.jpeg",
+        "assets/images/1-5-db-3.jpeg",
+        "assets/images/1-5-db-4.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/714eebdf105245089c1e52e8912a0629.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSzg3aE9odjc3cUs=.png?lk3s=8e244e95&rcl=202612040817238A634367D5D332A6D6F2&rrcfp=d623987c&x-expires=2112567443&x-signature=%2B5kbIQIx2yqHFUeytPPlLiXQSYg%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a4c7fac26152473b839bec144fb79809.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSzg3aE9odjc3cUs=.png?lk3s=8e244e95&rcl=202612040817238A634367D5D332A6D6F2&rrcfp=d623987c&x-expires=2112567443&x-signature=SAMF2JtJSs9sH4l8D09LVLvrI28%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4126e3739f2640d09b636d3e53a41413.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSzg3aE9odjc3cUs=.png?lk3s=8e244e95&rcl=202612040817238A634367D5D332A6D6F2&rrcfp=d623987c&x-expires=2112567443&x-signature=Id%2FOPlWQFDsVKhNWjcvu9QbUJnA%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/5b8d8013cdad4566829ac8ca19aa6e24.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=e00gLlTe%2F6a6k2ws6iodhlStmmI%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4085a31320d74368a5d258bc67df82c4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=PIejiaRNTxYxmkcYNBxnWspL5v8%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/192535dac3164f699651ed366fdb5018.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=x2eF8e7ZXnkuSYQFO2U7dsUDclw%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        3688453,
-        3803511,
-        4483959
+        4595414,
+        4980399,
+        4607523
       ]
     },
     {
-      "name": "13",
-      "prompt": "城市纪实摄影：一辆无品牌标识的自动驾驶出租车停在清晨路口，车身干净没有涂装，车顶有传感器凸起，一名少年背影站在人行道边准备上车，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "name": "1-5",
+      "prompt": "纪实摄影：泰山中天门至南天门之间的窄石阶，两名挑山工侧身扛着木杠缓慢上行，杠下悬着一台无标识的深色变电设备，旁边有游客侧身让路，石栏与山崖入镜，柔和日光，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/13-db-1.jpeg",
-        "assets/images/13-db-2.jpeg",
-        "assets/images/13-db-3.jpeg"
+        "assets/images/1-5-db-5.jpeg",
+        "assets/images/1-5-db-6.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/df59ebb5f78c4a92b3b9605504bd91ed.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRjF3UHhZemhzZzY=.png?lk3s=8e244e95&rcl=20261204081753B8F55722EAAD6D5FFFB0&rrcfp=d623987c&x-expires=2112567473&x-signature=X%2FMC%2FfN%2FJZgZFlVaEDwrvkEqHgc%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4f65ad8fb1c44423a02a47118cb474ab.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRjF3UHhZemhzZzY=.png?lk3s=8e244e95&rcl=20261204081753B8F55722EAAD6D5FFFB0&rrcfp=d623987c&x-expires=2112567473&x-signature=MAEdCsoslDqkgeLTAEiwCVATJIU%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/ad6d6774805f4794bc77142d2196989b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRjF3UHhZemhzZzY=.png?lk3s=8e244e95&rcl=20261204081753B8F55722EAAD6D5FFFB0&rrcfp=d623987c&x-expires=2112567473&x-signature=c3cugGSTJmfijf5QZ4ALMiftFt8%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0cc624169ff34eb7b272a542e8733f41.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRDVIbWpJZ0IwNmI=.png?lk3s=8e244e95&rcl=202612050832399DE66E9897D75AC8C6DE&rrcfp=d623987c&x-expires=2112654759&x-signature=GZPmcnKaQdmhQOwT2Ii89t%2B3YAA%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/bc7c1ac7608a4bbcaf2171257b052cc3.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRDVIbWpJZ0IwNmI=.png?lk3s=8e244e95&rcl=202612050832399DE66E9897D75AC8C6DE&rrcfp=d623987c&x-expires=2112654759&x-signature=Y3mPGQ1curjNOgcEyKNg4GNJVco%3D"
       ],
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Failed to parse URL from tos-cn-i-a9rns2rl98/rc_gen_image/bf5ee610018f4c7fab8d6352fcf31303.jpeg",
       "bytes": [
-        3487231,
-        3659719,
-        4024197
-      ]
-    },
-    {
-      "name": "380-24-nature",
-      "prompt": "科研纪实摄影：明亮办公室桌面并排摊开两叠打印的数据表格，纸面数字全部虚化不可辨认，一支红色铅笔搁在两页之间的空白处，窗光柔和，画面中没有任何可辨认的文字、字母、数字、标识与 logo，16:9 横构图。",
-      "outs": [
-        "assets/images/380-24-nature-db-1.jpeg",
-        "assets/images/380-24-nature-db-2.jpeg",
-        "assets/images/380-24-nature-db-3.jpeg"
-      ],
-      "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0bc1199f7d7f46dba9618e041a4bf30f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSnV0MjVWZzYxdEs=.png?lk3s=8e244e95&rcl=202612040818184B2926B21DD58BACA240&rrcfp=d623987c&x-expires=2112567498&x-signature=Wppk7oPu2wXgEC%2BfUOk%2FPXNeYHs%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b65b1c606b7d40d38c6bd6597e14d4bd.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSnV0MjVWZzYxdEs=.png?lk3s=8e244e95&rcl=202612040818184B2926B21DD58BACA240&rrcfp=d623987c&x-expires=2112567498&x-signature=lHXcIPBJNnbqid%2BDuPbl2r9Y0B4%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/af8a490cf2aa470fa1609d1fe657cd5b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSnV0MjVWZzYxdEs=.png?lk3s=8e244e95&rcl=202612040818184B2926B21DD58BACA240&rrcfp=d623987c&x-expires=2112567498&x-signature=4D9hCsMthYWVeT%2FX8JzvWz5pvOs%3D"
-      ],
-      "ok": true,
-      "error": null,
-      "bytes": [
-        2126858,
-        1855076,
-        1970849
-      ]
-    },
-    {
-      "name": "e4-7b448a",
-      "prompt": "纪实摄影：昏暗的室内短视频拍摄现场，一部无品牌手机架在三脚架上对着一名背对镜头的年轻演员，柔光灯与反光板入镜，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
-      "outs": [
-        "assets/images/e4-7b448a-db-1.jpeg",
-        "assets/images/e4-7b448a-db-2.jpeg",
-        "assets/images/e4-7b448a-db-3.jpeg"
-      ],
-      "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/2ba1a54b759f4192a05907f8a4daf519.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSDJ0MmoxaDE1enY=.png?lk3s=8e244e95&rcl=20261204081841B0A8842C8BA26A2218A5&rrcfp=d623987c&x-expires=2112567521&x-signature=3ZqSHCXKPJYtuT%2FshURDv8muhh4%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a7bea9d212c644b98e2e7edfce923a8a.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSDJ0MmoxaDE1enY=.png?lk3s=8e244e95&rcl=20261204081841B0A8842C8BA26A2218A5&rrcfp=d623987c&x-expires=2112567521&x-signature=P4%2FUelNgfdpvX1%2FNnaaw91odiAY%3D",
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/48b2b0fca9df4da79a417480842fdfb4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSDJ0MmoxaDE1enY=.png?lk3s=8e244e95&rcl=20261204081841B0A8842C8BA26A2218A5&rrcfp=d623987c&x-expires=2112567521&x-signature=cchLIbApC25TNlLkuruazQPpvvU%3D"
-      ],
-      "ok": true,
-      "error": null,
-      "bytes": [
-        1601571,
-        1392327,
-        2037208
+        4598112,
+        4248606
       ]
     }
   ]

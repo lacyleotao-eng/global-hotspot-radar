@@ -1,379 +1,358 @@
 {
-  "updatedAt": "2026-12-03T20:52:19.723Z",
+  "updatedAt": "2026-12-04T20:51:40.041Z",
   "items": {
-    "12": [
+    "12306": [],
+    "3-31-81-19-14-0-44": [
       {
-        "file": "assets/source/12/raw-1.jpeg",
-        "bytes": 174818,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
-        "w": 0,
-        "h": 0,
+        "file": "assets/source/3-31-81-19-14-0-44/raw-1.jpeg",
+        "bytes": 238027,
+        "url": "https://www.news.cn/sports/20261204/b48db90a29424b50a4c9b4ffcc0944cf/iLiOV4BmWQwbfYr3.jpeg",
+        "w": 1000,
+        "h": 1432,
         "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        "from": "img",
+        "page": "https://app.xinhuanet.com/news/article.html?articleId=20261204b48db90a29424b50a4c9b4ffcc0944cf"
+      },
+      {
+        "file": "assets/source/3-31-81-19-14-0-44/raw-2.jpeg",
+        "bytes": 177330,
+        "url": "https://www.news.cn/sports/20261204/b48db90a29424b50a4c9b4ffcc0944cf/5aNvRyMocIr61tR9.jpeg",
+        "w": 1000,
+        "h": 638,
+        "alt": "",
+        "from": "img",
+        "page": "https://app.xinhuanet.com/news/article.html?articleId=20261204b48db90a29424b50a4c9b4ffcc0944cf"
+      },
+      {
+        "file": "assets/source/3-31-81-19-14-0-44/raw-3.jpeg",
+        "bytes": 96699,
+        "url": "https://www.news.cn/sports/20261204/b48db90a29424b50a4c9b4ffcc0944cf/jdaBUExRMv8IEfxP.jpeg",
+        "w": 1000,
+        "h": 633,
+        "alt": "",
+        "from": "img",
+        "page": "https://app.xinhuanet.com/news/article.html?articleId=20261204b48db90a29424b50a4c9b4ffcc0944cf"
+      },
+      {
+        "file": "assets/source/3-31-81-19-14-0-44/raw-4.jpeg",
+        "bytes": 149269,
+        "url": "https://pic.cyol.com/img/20261204/img_9601ddd506a36b1e4a9e08e260bcb0f11335.jpeg",
+        "w": 900,
+        "h": 675,
+        "alt": "",
+        "from": "img",
+        "page": "https://news.cyol.com/gb/tiyu/articles/2026-12/04/content_4wPKo3h26K.html"
+      },
+      {
+        "file": "assets/source/3-31-81-19-14-0-44/raw-5.jpeg",
+        "bytes": 189978,
+        "url": "https://pic.cyol.com/img/20261204/img_96011cef676a230b7e63cb65563137eeea9b.jpeg",
+        "w": 900,
+        "h": 599,
+        "alt": "",
+        "from": "img",
+        "page": "https://news.cyol.com/gb/tiyu/articles/2026-12/04/content_4wPKo3h26K.html"
       }
     ],
-    "13": [
+    "e3-13b302": [
       {
-        "file": "assets/source/13/raw-1.jpeg",
-        "bytes": 198332,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
+        "file": "assets/source/e3-13b302/raw-1.jpeg",
+        "bytes": 148275,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
-      }
-    ],
-    "e2-9f0c45": [],
-    "380-24-nature": [
-      {
-        "file": "assets/source/380-24-nature/raw-1.png",
-        "bytes": 402433,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/4fTgUtJRT2QUYw3ib5ovEiaGqiaDY2tx3ymARNc7PUAhhK60AJ2O1o9oQtWvlVzkj65rDJTQH2SSVolA0ibDIwnFPia1yC5Hic81soZyTbc3EMw9k/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=2",
-        "w": 1080,
-        "h": 402,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
+        "page": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
       },
       {
-        "file": "assets/source/380-24-nature/raw-2.png",
-        "bytes": 341881,
-        "url": "https://mmbiz.qpic.cn/mmbiz_png/4fTgUtJRT2SAKraPicBLNgZdFdyvU5njiapCicNLTq8iaXcNtX2lUY3rXgg7Vg0MFbSDAp4wpuv6eu4mlymBdXiboDjdj9oABhlsaPmrQGFsjshk/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=3",
-        "w": 1080,
-        "h": 378,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
-      },
-      {
-        "file": "assets/source/380-24-nature/raw-3.png",
-        "bytes": 58867,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/4fTgUtJRT2Th4jfPZAcreTGxkG8GmXpUKM3CwgPYTWuzhVgcBFAbIWib06AcXSnNhFEvCVb3pfbAEalWqMfZ88rciaXqTUwJaTJMgmXlX66No/640?wx_fmt=png&from=appmsg&watermark=1#imgIndex=1",
-        "w": 849,
-        "h": 461,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
-      },
-      {
-        "file": "assets/source/380-24-nature/raw-4.jpeg",
-        "bytes": 47198,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/4fTgUtJRT2T8jCaLLHGLBLZicegezSZtxodS3r6Ybcibwana9QMEzollajT29sSjibWfTia103CMoTya8Z29cWhyNGplYXAtBLUK9qsyZgHrAYc/0?wx_fmt=jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzYzMTM2NjA0OA==&mid=2247488725&idx=1&sn=2e272d99ac32749577907b493563d4d6&chksm=f10c00f0a6c2f4d5137a6ae1cee420facd2b78dc59fa47afd8e44133f26eee346d561bf79d6d#rd"
-      },
-      {
-        "file": "assets/source/380-24-nature/raw-5.png",
-        "bytes": 1310935,
-        "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10661-x/MediaObjects/41586_2026_10661_Fig1_HTML.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.nature.com/articles/s41586-026-10661-x"
-      },
-      {
-        "file": "assets/source/380-24-nature/raw-6.png",
-        "bytes": 269897,
-        "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-10661-x/MediaObjects/41586_2026_10661_Fig1_HTML.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.nature.com/articles/s41586-026-10661-x"
-      }
-    ],
-    "xbox": [
-      {
-        "file": "assets/source/xbox/raw-1.webp",
-        "bytes": 84706,
-        "url": "https://substackcdn.com/image/fetch/$s_!Z6h5!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e1f5ee2-f62a-4d47-a19d-1e3843ca6486_1508x1001.png",
-        "w": 1470,
-        "h": 975,
-        "alt": "",
-        "from": "img",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-2.webp",
-        "bytes": 56298,
-        "url": "https://substackcdn.com/image/fetch/$s_!JHwA!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf7b8b13-4afc-43b7-8eab-21dcf3b9556c_1938x1080.png",
-        "w": 1470,
-        "h": 818,
-        "alt": "",
-        "from": "img",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-3.png",
-        "bytes": 65978,
-        "url": "https://substackcdn.com/image/fetch/$s_!mQRz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc064bbd-04dc-4e97-b16f-f5edee3b5bbf_800x674.png",
-        "w": 728,
-        "h": 613,
-        "alt": "",
-        "from": "img",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-4.jpeg",
-        "bytes": 59284,
-        "url": "https://substackcdn.com/image/fetch/$s_!hoyy!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11109f90-6df7-4b14-8241-efd4d5101904_1128x757.png",
-        "w": 728,
-        "h": 489,
-        "alt": "",
-        "from": "img",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-5.jpeg",
-        "bytes": 379532,
-        "url": "https://substackcdn.com/image/fetch/$s_!xbPJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e7663c8-50b4-44bb-bdd3-5455b65e3677_1635x990.png",
-        "w": 728,
-        "h": 441,
-        "alt": "",
-        "from": "img",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-6.jpeg",
-        "bytes": 36204,
-        "url": "https://substackcdn.com/image/fetch/$s_!mQRz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc064bbd-04dc-4e97-b16f-f5edee3b5bbf_800x674.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-7.jpeg",
-        "bytes": 273884,
-        "url": "https://substackcdn.com/image/fetch/$s_!orS8!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Falineaanalytics.substack.com%2Fapi%2Fv1%2Fpost_preview%2F226789952%2Ftwitter.jpg%3Fversion%3D4",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
-      },
-      {
-        "file": "assets/source/xbox/raw-8.webp",
-        "bytes": 83724,
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally"
-      }
-    ],
-    "e4-7b448a": [
-      {
-        "file": "assets/source/e4-7b448a/raw-1.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
-      },
-      {
-        "file": "assets/source/e4-7b448a/raw-2.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
-      },
-      {
-        "file": "assets/source/e4-7b448a/raw-3.jpeg",
-        "bytes": 42338,
-        "url": "https://inews.gtimg.com/om_ls/ONn2HLJrIWrj2lLfs2r65_fqnfEK6i6RxSK10X4OrJHDsAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261203A05CHH00"
-      }
-    ],
-    "foreign-language-dept-merger": [
-      {
-        "file": "assets/source/foreign-language-dept-merger/raw-1.jpeg",
-        "bytes": 132758,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/9n12sPSZUxBOhZbxJkQ7dk61IVhN7XPbpOxfQGwWvmS2m7k4HA38qKD2guZxaj3xWfIk7YC7xxJLHfy0GP1CDVu09tqpI2r7TtQwUxTv30M/0?wx_fmt=jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzY4MTQ5MDEwOQ==&mid=2247485134&idx=2&sn=d84032718d2860f4edd1da0a827c2ece&chksm=f22469df9733cde7331149a2ef32696581e9a89ea37bf483364c3d6ba262d2ede14ac9202bc5#rd"
-      },
-      {
-        "file": "assets/source/foreign-language-dept-merger/raw-2.jpeg",
-        "bytes": 81971,
-        "url": "https://inews.gtimg.com/om_bt/Otdqx-Qm2AZT7OvKGfR4dzCcsRggXuGazRCw04_9xHxYcAA/641",
-        "w": 960,
-        "h": 641,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
-      },
-      {
-        "file": "assets/source/foreign-language-dept-merger/raw-3.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
-      },
-      {
-        "file": "assets/source/foreign-language-dept-merger/raw-4.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261203A09UOA00"
-      }
-    ],
-    "nsa-pqc-migration": [
-      {
-        "file": "assets/source/nsa-pqc-migration/raw-1.png",
-        "bytes": 399381,
-        "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-      }
-    ],
-    "e9-ca7143": [
-      {
-        "file": "assets/source/e9-ca7143/raw-1.webp",
-        "bytes": 49400,
-        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/2000x1334.webp",
-        "w": 1200,
-        "h": 800,
-        "alt": "Apple iPhone Duo smartphones at the company’s Fifth Avenue store.",
-        "from": "img",
-        "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
-      },
-      {
-        "file": "assets/source/e9-ca7143/raw-2.jpeg",
-        "bytes": 56090,
-        "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/1200x800.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
-      },
-      {
-        "file": "assets/source/e9-ca7143/raw-3.jpeg",
-        "bytes": 72765,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg",
+        "file": "assets/source/e3-13b302/raw-2.png",
+        "bytes": 980237,
+        "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/hashed-ssn-2048x1335.png",
         "w": 1024,
-        "h": 684,
-        "alt": "",
+        "h": 667,
+        "alt": "Observation of hashed SSN, first name, last name, and email address being transmitted to analytics.twitter.com.",
         "from": "img",
-        "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+        "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
       },
       {
-        "file": "assets/source/e9-ca7143/raw-4.jpeg",
-        "bytes": 77554,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+        "file": "assets/source/e3-13b302/raw-3.webp",
+        "bytes": 94268,
+        "url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+        "page": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
       }
     ],
-    "1-token": [],
-    "6-2-14-8": [],
-    "e12-6c176e": [
+    "12-28": [
       {
-        "file": "assets/source/e12-6c176e/raw-1.png",
-        "bytes": 2430841,
-        "url": "https://ori.hangzhou.com.cn/ornews/images/2026-12/02/323c7014-239d-4348-8b33-ea51115d6134.png",
-        "w": 1710,
-        "h": 900,
-        "alt": "配图5",
-        "from": "img",
-        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
-      },
-      {
-        "file": "assets/source/e12-6c176e/raw-2.png",
-        "bytes": 1312072,
-        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309634_1280px.png",
-        "w": 1269,
-        "h": 846,
-        "alt": "配图4",
-        "from": "img",
-        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
-      },
-      {
-        "file": "assets/source/e12-6c176e/raw-3.png",
-        "bytes": 974090,
-        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/zjnews/202612/2128376164874309632_1280px.png",
-        "w": 1265,
-        "h": 811,
-        "alt": "配图3",
-        "from": "img",
-        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
-      },
-      {
-        "file": "assets/source/e12-6c176e/raw-4.jpeg",
+        "file": "assets/source/12-28/raw-1.jpeg",
         "bytes": 121772,
         "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202612/2128393074977705984_1280px.jpg",
         "w": 1168,
         "h": 701,
         "alt": "",
         "from": "img",
-        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml"
       },
       {
-        "file": "assets/source/e12-6c176e/raw-5.jpeg",
+        "file": "assets/source/12-28/raw-2.jpeg",
         "bytes": 583712,
         "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202604/1801460130700140544_1280px.jpg",
         "w": 1127,
         "h": 637,
         "alt": "",
         "from": "img",
-        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261203_32066616.shtml"
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml"
+      },
+      {
+        "file": "assets/source/12-28/raw-3.png",
+        "bytes": 379866,
+        "url": "https://meizi-zjol-1577-pub.zjol.com.cn/yc/qmt/202612/2128656185232101378_1280px.png",
+        "w": 800,
+        "h": 450,
+        "alt": "",
+        "from": "img",
+        "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml"
+      },
+      {
+        "file": "assets/source/12-28/raw-4.jpeg",
+        "bytes": 28950,
+        "url": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8e0d4e209fd74222aa422b37b5f336cf~tplv-tt-shrink-asy2-web:640:0:5aS05p2hQOS6keivu-aalumYs-Wwj-etkQ==:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1797022090&x-signature=nB617k%2FFNszkqwN4hFczPfHhvOg%3D",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.toutiao.com/a7715224008296137216"
       }
     ],
-    "zhuanzhuan-bilibili-letter": [
+    "1-5": [
       {
-        "file": "assets/source/zhuanzhuan-bilibili-letter/raw-1.png",
+        "file": "assets/source/1-5/raw-1.jpeg",
+        "bytes": 34663,
+        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/ficiaias2SAEGD5dodruF871BaFicn8YteHGJh0KR7PCsR74x3WPrOBqo3kym5CKrgNAhibXMLHNIyFic7PtibmBorBqFW3CjFic36hXZSZ5ILBUtZ8/0?wx_fmt=jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzI5NjM0NDQyMA==&mid=2247485381&idx=1&sn=0590fac74708c8209f3750e7eedb5e5b&chksm=edd67956b22258efab44d83c701dd2359ac7f26bd8f03aeb37e6360d5380a7cf892b163b8f74#rd"
+      },
+      {
+        "file": "assets/source/1-5/raw-2.png",
         "bytes": 209236,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261202A09XQD00"
+        "page": "https://news.qq.com/rain/a/20261204A0BR7F00"
       },
       {
-        "file": "assets/source/zhuanzhuan-bilibili-letter/raw-2.png",
+        "file": "assets/source/1-5/raw-3.png",
         "bytes": 180546,
         "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
         "w": 1020,
         "h": 573,
         "alt": "趣玩游戏",
         "from": "img",
-        "page": "https://news.qq.com/rain/a/20261202A09XQD00"
+        "page": "https://news.qq.com/rain/a/20261204A0BR7F00"
+      },
+      {
+        "file": "assets/source/1-5/raw-4.jpeg",
+        "bytes": 44902,
+        "url": "https://inews.gtimg.com/om_ls/O1Pycm_rQMu60bwnlbV8vNKfmuISogKAqz0UpAXOslK1sAA_330330/0",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://news.qq.com/rain/a/20261204A0BR7F00"
       }
     ],
-    "wireguard-v2-post-quantum": []
+    "fake-camera-ai-video": [
+      {
+        "file": "assets/source/fake-camera-ai-video/raw-1.webp",
+        "bytes": 41210,
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      }
+    ],
+    "300-2023-ai": [
+      {
+        "file": "assets/source/300-2023-ai/raw-1.webp",
+        "bytes": 37008,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
+        "w": 828,
+        "h": 693,
+        "alt": "Cognition founder and CEO Scott Wu",
+        "from": "img",
+        "page": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      },
+      {
+        "file": "assets/source/300-2023-ai/raw-2.png",
+        "bytes": 398442,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      },
+      {
+        "file": "assets/source/300-2023-ai/raw-3.png",
+        "bytes": 3053650,
+        "url": "https://cognition.com/images/cognition-at-78b/cover.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://cognition.com/blog/cognition-at-78b"
+      }
+    ],
+    "e8-544084": [
+      {
+        "file": "assets/source/e8-544084/raw-1.webp",
+        "bytes": 144426,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/5xtvyy24LAE.webp",
+        "w": 960,
+        "h": 540,
+        "alt": "",
+        "from": "img",
+        "page": "https://labs.google/pillowfort"
+      },
+      {
+        "file": "assets/source/e8-544084/raw-2.webp",
+        "bytes": 128672,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/-s9qOQkbM_k.webp",
+        "w": 960,
+        "h": 540,
+        "alt": "",
+        "from": "img",
+        "page": "https://labs.google/pillowfort"
+      },
+      {
+        "file": "assets/source/e8-544084/raw-3.webp",
+        "bytes": 71616,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/-TPL2tPtr-E.webp",
+        "w": 960,
+        "h": 540,
+        "alt": "",
+        "from": "img",
+        "page": "https://labs.google/pillowfort"
+      },
+      {
+        "file": "assets/source/e8-544084/raw-4.webp",
+        "bytes": 111290,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/fq3OtHCeWts.webp",
+        "w": 960,
+        "h": 540,
+        "alt": "",
+        "from": "img",
+        "page": "https://labs.google/pillowfort"
+      },
+      {
+        "file": "assets/source/e8-544084/raw-5.webp",
+        "bytes": 87836,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/_Lsl9lI4hPk.webp",
+        "w": 960,
+        "h": 540,
+        "alt": "",
+        "from": "img",
+        "page": "https://labs.google/pillowfort"
+      },
+      {
+        "file": "assets/source/e8-544084/raw-6.jpeg",
+        "bytes": 257173,
+        "url": "https://www.gstatic.com/_/boq-labs-playground/_/r/SrzI0S-0W5g.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://labs.google/pillowfort"
+      }
+    ],
+    "4090-748b": [],
+    "97-4": [
+      {
+        "file": "assets/source/97-4/raw-1.jpeg",
+        "bytes": 38393,
+        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/iaKbPFwhACbLSxs1hlsxPADltChK7H7OyGtxB0Qm8KSazv7lwAptCVlQje4aovyp6oOJqcdVspsSHQPU6TU8tBalbuGJanABvDCKHkjfiayqM/0?wx_fmt=jpeg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://mp.weixin.qq.com/s?__biz=MzcwMzUwMzM0MQ==&mid=2247484045&idx=1&sn=56f694a553617754e98fc446cfe0b23f&chksm=f57cc694d35e7cf4a6ce7948b51b700b3ff0f5537b20ef591ec80f33f3961d513cc44a9cdbf9#rd"
+      },
+      {
+        "file": "assets/source/97-4/raw-2.jpeg",
+        "bytes": 97216,
+        "url": "https://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6b11ac9f000c5f460e2e649ce9c197150000008d00004eec?m=1cc976f5f770c58553a2f573eb7573cb&ck=1cc976f5f770c58553a2f573eb7573cb&sha256=e9a79c77f2f49cdcf9e134d603d9fb61c60c43ca7f606801733c8d8702652dfd",
+        "w": 1280,
+        "h": 720,
+        "alt": "Thumbplayer Poster Plugin Image",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261204A063EW00"
+      },
+      {
+        "file": "assets/source/97-4/raw-3.png",
+        "bytes": 209236,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261204A063EW00"
+      },
+      {
+        "file": "assets/source/97-4/raw-4.png",
+        "bytes": 180546,
+        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
+        "w": 1020,
+        "h": 573,
+        "alt": "趣玩游戏",
+        "from": "img",
+        "page": "https://news.qq.com/rain/a/20261204A063EW00"
+      },
+      {
+        "file": "assets/source/97-4/raw-5.jpeg",
+        "bytes": 41305,
+        "url": "https://imgm.gmw.cn/attachement/jpg/site215/20261204/984921111690981622.jpg",
+        "w": 1080,
+        "h": 810,
+        "alt": "成都：今年已全域取消“积分落户”",
+        "from": "img",
+        "page": "https://m.gmw.cn/2026-12/04/content_1304591770.htm"
+      }
+    ],
+    "qwen4-35b-a3b": [
+      {
+        "file": "assets/source/qwen4-35b-a3b/raw-1.png",
+        "bytes": 358451,
+        "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      }
+    ],
+    "openeurollm-prelude-9b": [
+      {
+        "file": "assets/source/openeurollm-prelude-9b/raw-1.jpeg",
+        "bytes": 136540,
+        "url": "https://openeurollm.eu/opengraph-image.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://openeurollm.eu/blog/prelude-announcement"
+      }
+    ],
+    "minimax-m4": []
   }
 }

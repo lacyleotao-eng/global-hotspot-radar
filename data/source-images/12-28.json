@@ -1,0 +1,69 @@
+{
+  "slug": "12-28",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05T04:51:50+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/12-28/raw-1.jpeg",
+      "bytes": 121772,
+      "w": 1168,
+      "h": 701,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202612/2128393074977705984_1280px.jpg",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
+      "alt": "",
+      "md5": "ce170f8dadd25012410aa4f1e61bfefe",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：浙江在线正文图下载被判定 too small，抓到 4 张分别为‘中餐申遗’海报、梯田风景、教育插画、‘热点新闻’通用横幅，均与坏回暖无关；留给 08:10 段豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/12-28/raw-2.jpeg",
+      "bytes": 583712,
+      "w": 1127,
+      "h": 637,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/ztjj/zt/202604/1801460130700140544_1280px.jpg",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
+      "alt": "",
+      "md5": "a0050f3d04025ad6565c0fe3e8caa7b9",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：浙江在线正文图下载被判定 too small，抓到 4 张分别为‘中餐申遗’海报、梯田风景、教育插画、‘热点新闻’通用横幅，均与坏回暖无关；留给 08:10 段豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/12-28/raw-3.png",
+      "bytes": 379866,
+      "w": 800,
+      "h": 450,
+      "url": "https://meizi-zjol-1577-pub.zjol.com.cn/yc/qmt/202612/2128656185232101378_1280px.png",
+      "page": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
+      "alt": "",
+      "md5": "504b494a33b97de4dc7cec621b8651ad",
+      "status": "drop",
+      "reason": "人工淘汰：原文图不可用：浙江在线正文图下载被判定 too small，抓到 4 张分别为‘中餐申遗’海报、梯田风景、教育插画、‘热点新闻’通用横幅，均与坏回暖无关；留给 08:10 段豆包补",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/12-28/raw-4.jpeg",
+      "bytes": 28950,
+      "w": 640,
+      "h": 410,
+      "url": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8e0d4e209fd74222aa422b37b5f336cf~tplv-tt-shrink-asy2-web:640:0:5aS05p2hQOS6keivu-aalumYs-Wwj-etkQ==:gif.jpeg?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1797022090&x-signature=nB617k%2FFNszkqwN4hFczPfHhvOg%3D",
+      "page": "https://www.toutiao.com/a7715224008296137216",
+      "alt": "",
+      "md5": "9071c4163e95c74ca41e7087b31a807e",
+      "status": "drop",
+      "reason": "像素不足 640x410",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-05T04:52:41+08:00"
+}

@@ -1,0 +1,830 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T04:45:34+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "3-31-81-19-14-0-44",
+   "sourceItemId": "ee4d2c455ad0dc4d",
+   "sourceTitle": "张展硕短池世锦赛400自游出3分31秒81，破尘封14年世界纪录",
+   "sourceUrl": "https://app.xinhuanet.com/news/article.html?articleId=20261204b48db90a29424b50a4c9b4ffcc0944cf",
+   "sourcePlatform": "新华网",
+   "publishedAt": "2026-12-04T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "成绩与纪录为赛事官方计时结果；潘展乐“真天才”等评价属他人评价，引用时须标注说话人",
+   "summary": "12月3日晚，北京国家游泳中心“水立方”，2026年世界短池游泳锦标赛男子400米自由泳决赛，19岁中国选手张展硕第六道出发，入水即领先，最终以3分31秒81夺冠，把法国选手阿涅尔2012年创造的3分32秒25世界纪录提高0.44秒。这是张展硕首个成年组个人世界纪录，也是中国队本届赛事第二金，首金来自唐钱婷女子100米蛙泳1分02秒62。预赛他只游出3分37秒38列第四，两天前1500米自由泳决赛第七。赛后他表示把金牌献给祖国，并称赛前目标就定在冲击世界纪录。亚军俄罗斯选手韦科维谢夫落后1秒25，18岁的他打破世界青年纪录。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "抖音热榜第16位、热度855.9万（榜单值，采集于19:22）"
+    }
+   },
+   "citations": [
+    {
+     "title": "破世界纪录夺冠 张展硕：把金牌献给祖国",
+     "url": "https://www.sport.gov.cn/n20001280/n20745751/c30213269/content.html",
+     "publisher": "国家体育总局",
+     "date": "2026-12-04",
+     "relation": "官方"
+    },
+    {
+     "title": "刷新世界纪录！张展硕短池世锦赛400自夺冠",
+     "url": "https://news.cyol.com/gb/tiyu/articles/2026-12/04/content_4wPKo3h26K.html",
+     "publisher": "中青在线",
+     "date": "2026-12-04",
+     "relation": "二手"
+    },
+    {
+     "title": "张展硕打破尘封14年世界纪录，潘展乐称其是“真天才”",
+     "url": "https://news.qingdaonews.com/qingdao/2026-12/04/content_23770207.htm",
+     "publisher": "青岛新闻网",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "3分31秒81：一个19岁选手把14年的世界纪录往前推了0.44秒",
+   "angle": "以“两天前第七、两天后破纪录”的反差切入，讲竞技状态调整与训练细节，而不是造神",
+   "outline": [
+    "决赛现场：第六道出发即领游，半程已领先1.05秒",
+    "0.44秒的分量：原纪录由阿涅尔2012年创造，保持超5000天",
+    "两天前的失利：1500自第七，赛后自述“有点丢人、自责”",
+    "赛后原话：目标本来就不是金牌，而是世界纪录",
+    "留白：19岁首个成年组WR之后，下一步是洛杉矶"
+   ],
+   "audience": "体育爱好者、关注青少年成长的普通读者",
+   "risk": "“天才”是潘展乐的评价，必须标注说话人与场合；不要替运动员预设奥运金牌数",
+   "basis": "新华社12月4日报道、国家体育总局通稿中的成绩与赛后原话",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-05-3-31-81-19-14-0-44.json",
+   "auditScore": 85.2
+  },
+  {
+   "slug": "12306",
+   "sourceItemId": "cb956f37d87f040e",
+   "sourceTitle": "12306 新增“请不要为我分配静音车厢席位”选项",
+   "sourceUrl": "https://news.china.com.cn/2026-12/04/content_118799979.shtml",
+   "sourcePlatform": "中国网",
+   "publishedAt": "2026-12-04T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "“覆盖超八千列动车组”出自中国网评论文章，未在铁路官方通稿中单独确认，引用时标注出处",
+   "summary": "中国网12月4日报道（记者樊曦），铁路12306购票确认订单页面在原“请优先为我分配静音车厢席位”之外，新增“请不要为我分配静音车厢席位”。勾选后页面提示将分配非静音车厢席位，若余票紧张、二等座仅剩静音车厢则购票无法成功，建议取消该选项重试；两项都不选由系统自动分配。国铁集团客运中心介绍，静音车厢通过调整影音广播音量、引导安静行为提供相对安静环境，配一次性耳塞，购票界面标“静”字，旅客须同意静音约定（保持安静、设备静音、通话离开车厢、戴耳机、照看儿童）方可购买。中国网评论称，静音车厢已覆盖超八千列动车组。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "多家媒体当日跟进评论（中国网、中国日报网、腾讯新闻）"
+    }
+   },
+   "citations": [
+    {
+     "title": "小小勾选框，藏着公共服务的包容智慧",
+     "url": "https://www.china.com.cn/txt/2026-12/04/content_118800844.shtml",
+     "publisher": "中国网",
+     "date": "2026-12-04",
+     "relation": "二手"
+    },
+    {
+     "title": "多一份自主选择权，铁路服务的温度藏在细节里",
+     "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6b123bd4e4b0e14252fcf52c.html",
+     "publisher": "中国日报网",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "一个勾选框的分寸：12306为什么开始允许你“躲开”静音车厢",
+   "angle": "从“只能优先选”到“可以主动避开”，讲公共服务如何从一刀切转向分流，同时划清文明底线",
+   "outline": [
+    "新选项怎么用：勾选后若仅剩静音车厢会购票失败",
+    "此前的问题：带娃、要谈业务的旅客被分进静音车厢，进退两难",
+    "静音约定五条与“适度干预”原则原文",
+    "关键辨析：避开静音车厢≠获得喧哗的权利",
+    "延伸：候补购票、适老化界面等同类细节改进"
+   ],
+   "audience": "通勤族、带娃出行家庭、公共服务观察者",
+   "risk": "“覆盖超八千列动车组”需标注来自媒体评论而非官方通稿；不要写成铁路“取消静音车厢”",
+   "basis": "中国网12月4日报道中的页面提示原文与国铁集团客运中心表述",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-05-12306.json",
+   "auditScore": 85.0
+  },
+  {
+   "slug": "e3-13b302",
+   "sourceItemId": "13b3029efd208c23",
+   "sourceTitle": "美国多家银行把开户申请人的社保号实时传给 Reddit 和 X",
+   "sourceUrl": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-03T22:10:01Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "银行侧仅 Northwest Bank 正面回应并称已暂停；CIT Bank、First Citizens、Acoustic、X 均未回复。研究者称通知了八家银行，仅一家采取行动，其余银行名称未全部公开。",
+   "summary": "TechCrunch 独家报道，安全公司 Melurna 的研究者 Sam Jadali 与 Subham Chatterjee 在填写美国多家银行在线开户申请时分析浏览器网络流量，发现逾六家银行把申请人邮箱、电话、社保号，部分还包括驾照号，实时传给不相关的科技与广告公司；即使申请人从未提交表单，数据也已被发送。宾州 Northwest Bank 此前把邮箱、电话、社保号、驾照号以及用于首次入金的账号与路由号传给 Reddit，银行称已在被提醒后暂停该为期八周的获客投放。CIT Bank（First Citizens 旗下）被指把申请人信息传给 X 与 Acoustic，研究者 10 月底通知后未获回复。Reddit 称数据经哈希处理、不存明文，研究者与 FTC 均指出哈希不等于匿名，纯数字字段的哈希极易反推。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+     "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "Melurna 研究报告：Online forms can collect your data even if you never hit submit",
+     "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+     "publisher": "Melurna",
+     "date": "2026-12",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "表单你根本没提交，社保号已经发出去了",
+   "angle": "用「打开网页填到一半关掉」这个日常动作切入，讲第三方追踪脚本如何边填边传，再拆「哈希就等于匿名」这个被反复使用的错误说法。",
+   "outline": [
+    "研究者怎么发现的：只看浏览器请求，不用黑进任何系统",
+    "最刺眼的细节：未提交的表单，数据照样外发",
+    "八家银行被通知，只有一家暂停——合规意愿的真实水位",
+    "哈希为什么挡不住：纯数字字段可穷举，还能与平台已有账号对上",
+    "给普通人的三条自查动作"
+   ],
+   "audience": "关注隐私的普通用户、互联网从业者、合规与安全岗位",
+   "risk": "涉及具体银行指控，须写明「银行未回复/已暂停」的原始状态，不作定性；不给出法律结论",
+   "basis": "TechCrunch 复现过程与 Melurna 研究报告，含 Northwest Bank 回应与 CIT Bank 未回复的事实",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-12-05-e3-13b302.json",
+   "auditScore": 85.4
+  },
+  {
+   "slug": "12-28",
+   "sourceItemId": "bf95c7df060ec285",
+   "sourceTitle": "“坏回暖”刷屏：杭州周末或达28℃，百余站点破12月同期极值",
+   "sourceUrl": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
+   "sourcePlatform": "浙江在线",
+   "publishedAt": "2026-12-04T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "“打破58年12月上旬纪录”是“若真如此”的条件句，须等5-6日实测；100多个站点破极值为报道表述，未给逐站清单",
+   "summary": "浙江在线12月4日报道，近期“坏回暖来了”“12月的气温怎么这么癫”等话题冲上热搜。杭州本轮回暖高峰在5日、6日，主城区最高气温27℃至28℃，若兑现将打破保持58年的12月上旬历史最高纪录；本周湖北、湖南、安徽、江西等地超过100个站点最高气温打破12月同期极值。浙江省气候中心高级工程师毛燕军分析，主因是异常强盛的副热带高压牢牢控制华南、近期无明显冷空气影响南方，杭州入冬本身也在变晚，历史最晚入冬日为去年12月21日。中央气象台预计12月上旬后期有冷空气，7日起浙江出现降温大风降水，浙北9日、10日白天最高气温跌至10℃及以下，过程降温幅度或超15℃。浙江省人民医院呼吸内科提示，忽冷忽热易损伤呼吸道黏膜，心脑血管与哮喘患者风险上升。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "微博热搜“今年是暖冬前冬冷后暖”在榜（榜单值77万，采集于15:03）"
+    }
+   },
+   "citations": [
+    {
+     "title": "今年冬天为何迟到 这波回暖为啥“坏”",
+     "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
+     "publisher": "浙江在线",
+     "date": "2026-12-04",
+     "relation": "一手"
+    },
+    {
+     "title": "今日头条精选15条热点新闻（含中东部雨雪、流感等）",
+     "url": "https://www.toutiao.com/a7715224008296137216",
+     "publisher": "今日头条",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "12月穿短袖、周末28℃：这波“坏回暖”到底坏在哪",
+   "angle": "用副高异常解释“冬天迟到”，再讲骤冷骤热对身体和能源消费的实际影响",
+   "outline": [
+    "实况：杭州周末27-28℃，百余站点破12月极值",
+    "原因：副高异常强盛、冷空气缺席、入冬越来越晚",
+    "为什么叫“坏”：不是气象学概念，是体感与健康风险",
+    "拐点：7日起降温大风降水，浙北最高温跌至10℃以下",
+    "实用建议：降温前后戴口罩、护好呼吸道与心脑血管"
+   ],
+   "audience": "华东地区居民、关注气候变化的普通读者",
+   "risk": "破纪录是条件句，须写“若兑现将打破”；健康建议只做转述，不给诊疗结论",
+   "basis": "浙江在线12月4日对浙江省气候中心毛燕军、浙江省人民医院的采访",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-05-12-28.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "1-5",
+   "sourceItemId": "211036584dab7c5e",
+   "sourceTitle": "近百人抬1.5吨变压器上泰山：景区供电改造，机械到不了的地方靠人",
+   "sourceUrl": "https://news.qq.com/rain/a/20261204A0BR7F00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "2026-12-04T00:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "施工与转运事实已由景区确认；参与人数“近百名/几十名”口径不一，变压器1.5吨来自齐鲁频道转述，未见设备清单",
+   "summary": "腾讯新闻12月4日转大象新闻报道，近日一段视频在网络流传：泰山中天门通往南天门的陡峭盘道上，数十名挑山工用木杠、绳索固定设备，配合撬棍、垫木，合力抬运一台变压器沿四千多级石阶上行，路过的游客纷纷停下拍摄。泰山景区管委会工作人员表示，11月23日至12月11日，中天门至南天门段盘道正开展供电设施改造和物资转运作业，提醒游客小心慢行、注意避让；据齐鲁频道消息，这台变压器重1.5吨。报道称，该段台阶密集、空间狭窄、两侧临崖，大型吊车无法进场，索道受载重与尺寸限制也不适合运送怕倾斜的变电设备，人力协同成为可行方案。微信公号版本称参与抬运者“近百名”，腾讯/大象版本称“几十名”。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "今日头条热榜第1位、热度2935.9万（榜单值，采集于14:16）"
+    }
+   },
+   "citations": [
+    {
+     "title": "人心齐泰山移！挑山工抬1.5吨变压器登泰山",
+     "url": "https://news.qq.com/rain/a/20261204A0BR7F00",
+     "publisher": "腾讯新闻（转大象新闻）",
+     "date": "2026-12-04",
+     "relation": "二手"
+    },
+    {
+     "title": "震撼一幕！近百人合力抬1.5吨变压器攀登泰山四千级台阶",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI5NjM0NDQyMA==&mid=2247485381&idx=1&sn=0590fac74708c8209f3750e7eedb5e5b&chksm=edd67956b22258efab44d83c701dd2359ac7f26bd8f03aeb37e6360d5380a7cf892b163b8f74#rd",
+     "publisher": "微信公众号",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "1.5吨变压器，四千级台阶：技术再进步，也有一部分路只能靠人",
+   "angle": "以现场为引，讨论“工程的边界”与体力劳动者的不可替代性",
+   "outline": [
+    "场景还原：为什么大型机械进不了这段盘道",
+    "被忽略的风险：设备一倾斜，低处工人承压成倍",
+    "挑山工的经验值：熟悉台阶与弯道的发力节奏",
+    "落点：致敬之外，更该关心安全保障与报酬"
+   ],
+   "audience": "关注劳动者议题的普通读者",
+   "risk": "不要虚构工人收入、保险等信息；抒情不掩盖事实，人数与吨位标注来源",
+   "basis": "腾讯新闻转大象新闻报道中的现场描述与景区回应",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-05-1-5.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "fake-camera-ai-video",
+   "sourceItemId": "c5098e6bd75a893e",
+   "sourceTitle": "The Verge 实测「假机位」视频：真实素材加 AI 补出从未拍过的镜头",
+   "sourceUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "sourcePlatform": "The Verge",
+   "publishedAt": "2026-12-04T13:10:44Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "属记者亲测，非实验室对照；「AMD 以 82 亿美元收购 World Labs」为文中陈述，未另找 AMD 官方公告核对，引用时标注「据 The Verge」。",
+   "summary": "The Verge 记者 Bo Moore 实测三类「重构图」视频工具：Higgsfield（内含 Seedance 等模型）、World Labs 的 Atlas，以及基于高斯泼溅的方案。做法是用手机拍一段真实素材，交给平台生成多个从未存在的机位，甚至航拍与子弹时间效果。实测中，早期结果破绽明显——背景书脊和海报上的文字变成乱码，一名顾客只在某个镜头出现，厨房位置在不同机位间漂移；补拍同一房间第二个角度的照片后背景明显改善，但细节仍会糊。Atlas 用四台 iPhone 拍摄，转动视角时能看出每台机器的位置。文章指出这类视频比纯文本生成更难辨别，因为里面是真人真场景；AMD 刚以 82 亿美元收购 World Labs。作者认为问题正在从「这视频是真的吗」变成「有多少是真的」。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Reframing reality",
+     "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "publisher": "The Verge",
+     "date": "2026-12-04",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "真人在真房间里，镜头却不存在：这类视频比全 AI 生成的更难识破",
+   "angle": "以记者自己踩的坑为主线：真实素材打底 + AI 补机位，破绽在哪、怎么看出破绽，最后落到普通人能用的三条判断方法。",
+   "outline": [
+    "做法拆解：一段手机视频如何被生成出五个不存在的机位",
+    "破绽清单：背景文字变乱码、配角串场、家具位置漂移",
+    "补一张照片为什么能明显改善——工具吃的是「现实信息量」",
+    "为什么它比纯文本生成更危险：真人真场景自带可信度",
+    "给普通人的判断法：先看背景文字，再看跨镜头的空间一致性"
+   ],
+   "audience": "内容创作者、短视频从业者、普通网民",
+   "risk": "涉及具体产品评测，须写明为记者亲测；AI 生成内容识别方法不可写成绝对可靠",
+   "basis": "The Verge 原文中的实测样本、失败案例与作者判断",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-05-fake-camera-ai-video.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "300-2023-ai",
+   "sourceItemId": "46dfd7c48b205a6f",
+   "sourceTitle": "Cognition 三个月内估值从 480 亿涨到 780 亿美元，年化收入 14 亿",
+   "sourceUrl": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-03T21:43:28Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "融资额、估值、投资方名单来自公司公告；年化收入运行率为公司自述口径，未经审计，写稿时须标「公司称」。",
+   "summary": "AI 编程公司 Cognition（Devin 开发商）12 月 3 日宣布完成逾 30 亿美元新融资，估值 780 亿美元，投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir。这距离其 9 月以 480 亿美元估值融资 20 亿美元仅三个月；再往前，5 月以 260 亿美元估值融资 10 亿美元。公司称估值跳升的依据是年化收入运行率从 9 月的近 9 亿美元增至当前逾 14 亿美元。半年内累计融资超 60 亿美元、估值约三倍。公司 2023 年成立于旧金山。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "Cognition 官方公告：Cognition at $78B",
+     "url": "https://cognition.com/blog/cognition-at-78b",
+     "publisher": "Cognition",
+     "date": "2026-12-03",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "三个月估值涨 300 亿美元：一家 2023 年才成立的 AI 编程公司",
+   "angle": "用三次融资的时间轴做骨架，讲清「年化收入运行率」这种口径如何撑起估值，并对照 OpenAI 融资遇冷，呈现 AI 资本市场的两极分化。",
+   "outline": [
+    "时间轴：5 月 260 亿 → 9 月 480 亿 → 12 月 780 亿",
+    "支撑数字：年化收入运行率从 9 亿到 14 亿美元",
+    "什么叫「年化运行率」：为什么它不等于真金白银",
+    "同一天的两种天气：Cognition 抢钱，OpenAI 募资遇冷",
+    "对国内的参照：AI 编程工具到底谁在付费"
+   ],
+   "audience": "科技从业者、投资人、关注 AI 商业化的读者",
+   "risk": "收入为自述口径，不可写成「营收 14 亿」；不预测估值是否合理",
+   "basis": "TechCrunch 报道中的三轮融资数据与公司自述的年化收入运行率",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-05-300-2023-ai.json",
+   "auditScore": 94.1
+  },
+  {
+   "slug": "e8-544084",
+   "sourceItemId": "544084862799f0c7",
+   "sourceTitle": "Google Labs 上线 Pillowfort：一句话做 2D/3D 游戏，支持多人协作改稿",
+   "sourceUrl": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-03T18:00:00Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "TechCrunch 已就合作方名称发布更正：为 ustwo studios（创意机构），非 ustwo games。中国内地不在首批开放地区，仅有排队。",
+   "summary": "Google Labs 推出实验性网页工具 Pillowfort，基于 Gemini 4 系列模型做 2D 与 3D 游戏。用户可用文字描述想做的游戏，或上传自己的美术素材作为参考；工具会就玩法、概念、机制、玩家与视觉风格提出引导问题。编辑与试玩可随时切换，后台更新时仍可继续玩；支持多人协作，参与者可在画面上钉评论、圈选、涂画来提修改意见。成品可发布为链接、remix 出新版本，或导出 zip。12 月 3 日起对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾 18 岁以上用户开放，其他地区排队。Google 称游戏即将可直接发布到 Playground。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Google's newest app is a collaborative game builder, Pillowfort",
+     "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "Pillowfort 官方页面",
+     "url": "https://labs.google/pillowfort",
+     "publisher": "Google Labs",
+     "date": "2026-12-03",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "谷歌上线新工具：说一句话就能做个游戏，还能拉朋友一起改",
+   "angle": "从「做游戏的门槛」切入，重点讲协作与边玩边改，别只停留在「AI 生成」这个已经被写烂的角度。",
+   "outline": [
+    "它能做什么：文字描述或上传素材，生成 2D/3D 游戏",
+    "和别人不一样的地方：评论钉在画面上，边试玩边改",
+    "开放范围：7 个国家 18 岁以上，中国内地只能排队",
+    "背后是 Gemini 4，和 Google 自家的 Playground、Disco 是同一条线",
+    "普通人能拿它做什么：教学小游戏、给孩子做互动故事"
+   ],
+   "audience": "普通科技读者、独立游戏爱好者、教育从业者",
+   "risk": "需明确中国内地不可用；不夸大生成质量，官方未公布可用性数据",
+   "basis": "TechCrunch 报道中的功能描述与开放地区名单，Google Labs 官方页面",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-05-e8-544084.json",
+   "auditScore": 93.9
+  },
+  {
+   "slug": "4090-748b",
+   "sourceItemId": "93deb4cdc0820b1f",
+   "sourceTitle": "748B 的 DeepSeek-V4.1-Flash 在单张 RTX 4090 上跑通，解码 78.76 tok/s",
+   "sourceUrl": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-12-03T20:30:54Z",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "所有数字均为厂商自测且是其自家引擎的演示，未做独立复现；748B 权重来自 DeepSeek 官方发布版，这一点有 SHA-256 清单支撑。78.76 tok/s 是单条 SVG 生成的最优样本，作者自己同时给出 42.81 tok/s 的一般基准，引用时不可只用前者。",
+   "summary": "Axel Labs 公布一次公开演示：用一台机器、一张 24GB RTX 4090 加一颗 AMD EPYC 9534，运行未量化修改的 748B DeepSeek-V4.1-Flash（官方发布版 FP8 + MXFP4 权重，510.3 GB）。引擎进程占用 468.1 GiB 主机内存、0 swap，显存 22.7/24 GiB。单次请求生成 6,862 token 用时 91.61 秒，解码 78.76 tok/s、端到端 74.91 tok/s，首 token 4.50 秒。另一组 18 条短提示基准的平均解码速度仅 42.81 tok/s，官方同时公布了这一较低数字。团队另做 128K token 长日志取三个精确值的测试，首 token 等待 196.90 秒，最终全部答对。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "365 分（Hacker News points，抓取时点）",
+     "comments": "89 条评论（Hacker News）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "publisher": "Axel Labs",
+     "date": "2026-12-03",
+     "relation": "一手"
+    },
+    {
+     "title": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=50751970",
+     "publisher": "Hacker News",
+     "date": "2026-12-03T20:30:54Z",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "一张 4090 跑 748B 大模型：真正卡住的不是显卡，是内存",
+   "angle": "用「个人电脑跑千亿参数」的反差开头，讲清权重放内存、按需搬进显存的机制，再落到普通人能不能买得起这套机器。",
+   "outline": [
+    "事实先摆：一张 4090 + 468 GiB 内存跑起 748B 官方权重",
+    "为什么显卡只用到 22.7GB：权重根本不常驻显存",
+    "78.76 tok/s 与 42.81 tok/s 两个数字的差别，别被最好成绩骗了",
+    "首 token 4.5 秒、长日志 196.9 秒：换页的真实代价",
+    "对国内的启示：内存和带宽正在替代算力成为本地部署瓶颈"
+   ],
+   "audience": "数码爱好者、AI 应用开发者、关注本地部署的技术读者",
+   "risk": "厂商自测、未独立复现；必须标明是演示环境，不能写成「人人可跑」",
+   "basis": "Axel Labs 公布的四项硬件与吞吐数据，含作者自述的一般基准 42.81 tok/s",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-05-4090-748b.json",
+   "auditScore": 94.0
+  },
+  {
+   "slug": "ai-20",
+   "sourceItemId": "bdb382778f7f2ae5",
+   "sourceTitle": "吴恩达 OpenWorker 冲上 GitHub 趋势榜：开源桌面「AI 员工」加 Harness SDK",
+   "sourceUrl": "https://github.com/andrewyng/openworker",
+   "sourcePlatform": "GitHub",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "已核实",
+   "verificationNote": "star 数为抓取时点数据，会持续变动；仓库无单一「发布日期」，publishedAt 置 null，最近提交集中在 11 月。Harness SDK 明确标注 beta。",
+   "summary": "andrewyng/openworker 登上 GitHub 日趋势榜，当日新增约 291 star，累计 20,216 star。项目包含两部分：OpenWorker 桌面应用，用于检索、写作、代码审查并跨工具执行任务；以及 OpenWorker Harness SDK（beta），把 Rust agent 运行时打包成 Rust 与 TypeScript SDK，供开发者构建桌面与 Web 应用，可管理本地 harness 或连接 k8s 上带鉴权的 harness 服务，按需扩缩 worker 并做沙箱执行。项目主打「governed by design」：审批、工具活动记录、可选沙箱分四档，未授权任务不会自我批准，而是停在收件箱等人工回应；支持接入 OpenAI、Anthropic、Gemini、OpenRouter 及 Ollama、LM Studio、llama.cpp、vLLM 等本地模型。桌面端为 local-first，引擎基于 aisuite。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "20,216 star（含当日约 +291，抓取时点）",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "andrewyng/openworker 仓库",
+     "url": "https://github.com/andrewyng/openworker",
+     "publisher": "GitHub",
+     "date": "2026-12",
+     "relation": "一手"
+    },
+    {
+     "title": "GitHub Trending 日榜",
+     "url": "https://github.com/trending?since=daily",
+     "publisher": "GitHub",
+     "date": "2026-12-04",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "吴恩达开源了一个「AI 员工」，20 天两万星，关键设计是它不能给自己放权",
+   "angle": "不写成产品测评，而是讲权限设计：为什么一个 agent 应用要把「不能自我授权」当成第一原则，这对想在企业里用 agent 的人意味着什么。",
+   "outline": [
+    "它是什么：桌面应用 + 可嵌入的 Harness SDK",
+    "最特别的一条：无人值守任务必须停在收件箱等人批，agent 绕不过去",
+    "自带模型：OpenAI、Anthropic、Gemini 到 Ollama、llama.cpp 都能接",
+    "数据留在本机，只有 OAuth 走云——这对企业采购的意义",
+    "给想自己搭 agent 的开发者：SDK 的门槛在哪"
+   ],
+   "audience": "开发者、企业 IT 与采购、AI 应用创业者",
+   "risk": "SDK 为 beta，功能会变；star 数为抓取时点，写作时避免写成固定数字",
+   "basis": "仓库 README 中的权限模型说明与 SDK 描述，GitHub Trending 当日 star 增量",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-05-ai-20.json",
+   "auditScore": 94.1
+  },
+  {
+   "slug": "97-4",
+   "sourceItemId": "eefe23cca9592084",
+   "sourceTitle": "四川：成都今年已全域取消“积分落户”，随迁子女公办学位比例达97.4%",
+   "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzcwMzUwMzM0MQ==&mid=2247484045&idx=1&sn=56f694a553617754e98fc446cfe0b23f&chksm=f57cc694d35e7cf4a6ce7948b51b700b3ff0f5537b20ef591ec80f33f3961d513cc44a9cdbf9#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "2026-12-04T00:00:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "“居住证＋社保满3年＋落户地址规则”等细则来自该公众号二次整理，未见成都公安/成都发布原文；发布口径是“今年已全域取消”，具体生效日期待核",
+   "summary": "12月3日，四川省政府新闻办举行“万千气象看四川·开局向新见行动”系列主题新闻发布会第六场。省以工代赈办主任陈亮介绍，今年四川农业转移人口市民化服务能力明显提升，义务教育阶段随迁子女在公办学校和政府购买民办学校学位就读比例已达97.4%，不少有条件地方推行“零门槛、即时审”入学；成都在此前放开县（市）落户限制基础上，今年又全域取消“积分落户”并降低落户要求，省内其他地区持续推进城镇落户“零门槛”。相关公众号文章另列出中心城区“居住证＋连续缴纳城镇职工养老保险满3年”等条件，并注明来源为界面新闻、川观新闻等。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "光明网、腾讯新闻、四川网络广播电视台同日转载发布会内容"
+    }
+   },
+   "citations": [
+    {
+     "title": "成都：今年已全域取消“积分落户”",
+     "url": "https://m.gmw.cn/2026-12/04/content_1304591770.htm",
+     "publisher": "光明网",
+     "date": "2026-12-04",
+     "relation": "二手"
+    },
+    {
+     "title": "成都：已全域取消“积分落户”",
+     "url": "https://news.qq.com/rain/a/20261204A063EW00",
+     "publisher": "腾讯新闻（转川观新闻）",
+     "date": "2026-12-04",
+     "relation": "转载"
+    },
+    {
+     "title": "观察早报丨成都全域取消“积分落户”",
+     "url": "https://www.sctv.com/news/2128466282187649025",
+     "publisher": "四川网络广播电视台",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "成都全域取消积分落户，省内多地落户“零门槛”，随迁子女公办学位占比97.4%",
+   "angle": "政策解读＋“对谁有用”的实用拆解，先讲发布会原话，再讲已知条件",
+   "outline": [
+    "发布会原话：今年全域取消积分落户、降低落户要求",
+    "同场数据：随迁子女公办学位占比97.4%，“零门槛、即时审”入学",
+    "已知路径：合法稳定就业＋居住证＋社保年限（标注为媒体整理）",
+    "还没定的：生效时间、各区细则差异"
+   ],
+   "audience": "在成都及四川就业的外来人口、应届毕业生",
+   "risk": "落户条件必须以成都公安/成都发布原文为准，媒体整理条款只能写“据媒体整理”；不要给“包落户”式承诺",
+   "basis": "四川省政府新闻办12月3日发布会内容，光明网、川观新闻同日报道",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-05-97-4.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "qwen4-35b-a3b",
+   "sourceItemId": "72a38bb487ecfef9",
+   "sourceTitle": "阿里 Qwen4-35B-A3B 开源：Apache 2.0、百万上下文，Hacker News 首页 815 分",
+   "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "sourcePlatform": "Hugging Face",
+   "publishedAt": "2026-12-04T02:12:12Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "参数量、许可、架构、上下文长度均来自模型卡原文；benchmark 分数带星号且页面未说明统计口径，属厂商自述，不作结论引用。publishedAt 取 HN 提交时间，模型卡仅标 2026 年 12 月。",
+   "summary": "Qwen 团队在 Hugging Face 发布 Qwen4-35B-A3B，Apache-2.0 许可，是带视觉编码器的图文转文模型。MoE 结构 256 专家、激活 8 路由专家加 1 共享专家，40 层，33B 主体参数（3B 激活）另加 20B n-gram embedding 与 2B MTP，页面标注总规模 57B。架构为 Gated DeltaNet 线性注意力与 Qwen Sparse Attention 交替堆叠，原生上下文 1,048,576 token。模型卡自述强化长周期 agentic 任务，支持 reasoning_effort 的 xhigh/high/low/off 分档；公布 GPQA Diamond 86.9、Terminalbench 4.1 为 21.2（带星号，页面未完整说明口径）。同系列旗舰 Qwen4-Max 亦已推出。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "815 分（Hacker News points，抓取时点）",
+     "comments": "193 条评论（Hacker News）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Qwen4-35B-A3B 模型卡",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "publisher": "Hugging Face / Qwen Team",
+     "date": "2026-12",
+     "relation": "一手"
+    },
+    {
+     "title": "Hacker News 讨论：Qwen4-35B-A3B",
+     "url": "https://news.ycombinator.com/item?id=50755448",
+     "publisher": "Hacker News",
+     "date": "2026-12-04T02:12:12Z",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "阿里把 35B 的 Qwen4 开了源：Apache 2.0，原生 100 万 token 上下文",
+   "angle": "一句话讲清「开源了什么、能拿来干什么」：小激活 MoE 加超长上下文，单机可跑，别再写成参数军备竞赛。",
+   "outline": [
+    "开源了什么：Apache 2.0、总规模 57B、激活 3B、原生 1,048,576 token",
+    "关键在架构：线性注意力与稀疏注意力交替，长上下文的缓存成本被压下来",
+    "能拿来干什么：本地长文档、代码库问答、agent 基线，不必租云端长上下文",
+    "注意：benchmark 是厂商自述且口径未公开，只能说「官方称」"
+   ],
+   "audience": "AI 开发者、想自建长上下文服务的团队",
+   "risk": "benchmark 为厂商自述且统计口径未说明，不可当第三方结论；「百万上下文」是原生上限，实际可用长度需实测",
+   "basis": "Hugging Face 模型卡原文的参数与架构说明；Hacker News 首页 815 分为抓取时点",
+   "hasLead": true,
+   "score": 20,
+   "readyFile": "2026-12-05-qwen4-35b-a3b.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "openeurollm-prelude-9b",
+   "sourceItemId": "6c62d8b5de9e8db6",
+   "sourceTitle": "欧盟 OpenEuroLLM 发布首个模型 Prelude 9B：权重、数据、训练日志全公开",
+   "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement",
+   "sourcePlatform": "OpenEuroLLM（官方博客）",
+   "publishedAt": "2026-12-03T17:32:51Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "训练细节、许可、数据构成均为官方原文直述；benchmark 表述为「在同类开源模型中处于最强一档」，未给具体分数，未做量化引用。publishedAt 取 HN 提交时间，博客页未标精确时刻。",
+   "summary": "OpenEuroLLM 联盟发布首个官方模型 Prelude 9B，为纯文本 dense base 模型。发布内容包括 base 权重、anneal 前后 checkpoint、中间 checkpoint、训练数据、训练配置与代码、W&B 训练日志、评测结果，全部 Apache 2.0。结构沿用 Qwen3 架构（36 层、dense decoder-only、untied embeddings、RoPE、WSD），在意大利 CINECA 的欧洲超算 Leonardo 上用 1024 张 GPU 训练约 10 万亿 token，自训 256k SentencePiece BPE 分词器，训练上下文 4K 后扩展至 256k。数据覆盖 35 种语言，顶层混合为 80% 英文/数学/代码。官方明确说明该模型未做指令微调与安全对齐，不能直接当聊天机器人用，instruct 版本数周内发布。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "929 分（Hacker News points，抓取时点）",
+     "comments": "247 条评论（Hacker News）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Prelude 9B: the first open model from OpenEuroLLM",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "publisher": "OpenEuroLLM",
+     "date": "2026-12-03",
+     "relation": "官方"
+    },
+    {
+     "title": "Hacker News 讨论：Prelude 9B open European model",
+     "url": "https://news.ycombinator.com/item?id=50749376",
+     "publisher": "Hacker News",
+     "date": "2026-12-03T17:32:51Z",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "欧盟自己的大模型交卷：Prelude 9B 连训练日志一起公开",
+   "angle": "重点不是 9B 有多大，而是「全公开」这件事：权重、数据、checkpoint、W&B 日志一起放出来，可复现性成了卖点。",
+   "outline": [
+    "公开了什么：base 权重、anneal 前后与中间 checkpoint、训练数据、配置代码、W&B 日志，全 Apache 2.0",
+    "在哪儿训的：意大利 CINECA 的 Leonardo 超算，1024 张 GPU，约 10 万亿 token",
+    "定位要说清：纯文本 dense base，未做指令微调与安全对齐，不能直接当聊天机器人",
+    "意义：欧洲用公共资金买「可审计」，instruct 版本数周内到"
+   ],
+   "audience": "关注开源模型与 AI 治理的读者、开发者",
+   "risk": "须写明这是 base 模型、不可直接对话；「最强一档」为官方表述，无具体分数不作横向比较",
+   "basis": "OpenEuroLLM 官方博客原文（权重、数据构成、训练配置均为官方直述）",
+   "hasLead": true,
+   "score": 28,
+   "readyFile": "2026-12-05-openeurollm-prelude-9b.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "minimax-m4",
+   "sourceItemId": "d968e0db324d6ad5",
+   "sourceTitle": "MiniMax M4 发布：2.74T MoE、KV cache 放 SSD，输入 0.8 美元/百万 token",
+   "sourceUrl": "https://www.producthunt.com/products/minimax",
+   "sourcePlatform": "Product Hunt",
+   "publishedAt": "2026-12-03T17:07:00Z",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "参数量、定价、上下文长度为官方自述；「华为 950DT 上吞吐为 GB300 跑 Kimi K3.1 的 3 倍」是厂商对比口径，测试条件未公开，不可当独立结论。开放权重尚未发布。",
+   "summary": "MiniMax 在 Product Hunt 上线 M4，官方描述为原生多模态 2.74 万亿参数 MoE（激活 66B），上下文窗口 100 万 token。核心工程做法是把大部分 KV cache 卸载到 SSD，在注意力层需要前预取对应块，从而在受限硬件上保持速度。定价为输入 0.8 美元、输出 3.1 美元每百万 token；官方称在 100 tokens/s/用户的服务水平下，华为 950DT 上的服务吞吐是英伟达 GB300 上运行 Kimi K3.1 的 3 倍。技术报告已在 GitHub 公开，开放权重称数周内发布。相比上一代 M3 的 428B，参数量提升约 6.4 倍。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见（Product Hunt 产品页不显示当日票数）",
+     "comments": "5 条评价（产品页累计）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "MiniMax M4 发布页",
+     "url": "https://www.producthunt.com/products/minimax",
+     "publisher": "Product Hunt",
+     "date": "2026-12-03",
+     "relation": "官方"
+    },
+    {
+     "title": "MiniMax-M4 技术报告",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "publisher": "GitHub / MiniMax",
+     "date": "2026-12",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "MiniMax M4：2.74 万亿参数，把 KV cache 赶进固态硬盘",
+   "angle": "用「省显存换价格」这条工程线串起来：为什么必须把缓存搬出显存，代价是什么，0.8 美元/百万 token 因此能落到哪些场景。",
+   "outline": [
+    "规模：2.74T MoE、激活 66B、100 万 token 上下文",
+    "关键动作：大部分 KV cache 卸到 SSD，注意力层需要前预取",
+    "代价待观察：首 token 延迟与硬盘寿命，官方未公布数据",
+    "价格：输入 0.8、输出 3.1 美元/百万 token，长文档批处理变得可行",
+    "华为 950DT 对 GB300 那组吞吐是厂商自测，只能写「官方称」；开放权重尚未发布"
+   ],
+   "audience": "AI 应用开发者、关注大模型定价的人",
+   "risk": "「3 倍吞吐」为厂商对比口径、测试条件未公开；开放权重称数周内发布，不可写「已开源」",
+   "basis": "Product Hunt 官方发布描述中的参数、定价与工程说明，技术报告已在 GitHub 公开",
+   "hasLead": true,
+   "score": 20,
+   "readyFile": "2026-12-05-minimax-m4.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-12-05T08:34:05+08:00"
+}

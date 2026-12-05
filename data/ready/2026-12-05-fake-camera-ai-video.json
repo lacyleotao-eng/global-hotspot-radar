@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "slug": "fake-camera-ai-video",
+  "sourceItemId": "c5098e6bd75a893e",
+  "sourceTitle": "The Verge 实测「假机位」视频：真实素材加 AI 补出从未拍过的镜头",
+  "sourceUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "sourcePlatform": "The Verge",
+  "verification": "已核实",
+  "verificationNote": "属记者亲测，非实验室对照；「AMD 以 82 亿美元收购 World Labs」为文中陈述，未另找 AMD 官方公告核对，引用时标注「据 The Verge」。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "技术观察",
+      "title": "一段手机视频生成5个机位：真人在真场景里，AI补的镜头却更难识破",
+      "digest": "The Verge 记者用手机拍一段客厅正脸视频，交给 AI 重拍出不同机位。前几次背景文字全是乱码，补一张参考照片后几乎能骗过熟人。这类视频比纯生成的更难分辨。",
+      "images": [
+        {
+          "src": "assets/source/fake-camera-ai-video/raw-1.webp",
+          "caption": "原文刊发的现场画面（图源：The Verge）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/e4-7b448a-db-1.jpeg",
+          "caption": "AI 生成示意图：昏暗的室内短视频拍摄现场（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-7b448a-db-2.jpeg",
+          "caption": "AI 生成示意图：昏暗的室内短视频拍摄现场（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-7b448a-db-3.jpeg",
+          "caption": "AI 生成示意图：昏暗的室内短视频拍摄现场（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/nv-npc-db-1.jpeg",
+          "caption": "AI 生成示意图：剧场舞台侧幕的视角（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/steam-db-1.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影：昏暗房间里一台游戏电脑显示器只显示抽象模糊的色块界面（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，The Verge 12 月 4 日刊出一组实测：记者 Bo Moore 用手机拍一段自己在客厅的正面视频，丢进 AI 工具，让它从右后方重新拍一遍。"
+        },
+        {
+          "type": "para",
+          "text": "前几次的结果很“AI”：手势和口型复刻得不错，但所有靠猜补出来的背景都是破绽——书架与海报上的字变成乱码，有一处甚至拼出一部根本不存在的星球大战片名。"
+        },
+        {
+          "type": "h2",
+          "text": "破绽通常在三处"
+        },
+        {
+          "type": "list",
+          "items": [
+            "背景文字：招牌、书脊、海报上的字最容易糊成乱码",
+            "配角串场：一个只在某个镜头出现的陌生人",
+            "空间漂移：厨房在这个机位在吧台侧边，下个机位到了正后方"
+          ]
+        },
+        {
+          "type": "para",
+          "text": "他在测试里还看到更离谱的：模型让他从另一个房间走进来，而他其实站着没动；或者把他安在一张根本不存在的书桌前。"
+        },
+        {
+          "type": "h2",
+          "text": "多喂一张照片，画面立刻变好"
+        },
+        {
+          "type": "para",
+          "text": "他补了一张客厅另一角度的照片，模型不必再凭空编背景，成片的背景细节“大部分准确”，虽然放大看小字还是糊。他的判断是：这已经能骗过认识他、去过他家的朋友。"
+        },
+        {
+          "type": "para",
+          "text": "另一条路线是 World Labs 的 Atlas，用四台 iPhone 拍摄，转动视角时反而能看出每台机器的位置。官方也提示，人脸、关节类主体和细节在生成视角里可能变化。据 The Verge 报道，AMD 刚以 82 亿美元收购了 World Labs。"
+        },
+        {
+          "type": "para",
+          "text": "为什么这类视频更难防？因为里面是真人、真场景，可信度是现成的，AI 只负责补上“那台不存在的摄像机”。作者写道，问题正在从“这视频是真的吗”，变成“有多少是真的”。"
+        },
+        {
+          "type": "para",
+          "text": "普通人能用的判断法只有两条：先盯背景文字，再看跨镜头的空间是否自洽。这两招不保证有效，但比“看着挺真”可靠。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}
