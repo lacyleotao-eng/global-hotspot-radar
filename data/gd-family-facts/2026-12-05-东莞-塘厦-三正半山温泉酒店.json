@@ -1,0 +1,181 @@
+{
+ "slug": "2026-12-05-东莞-塘厦-三正半山温泉酒店",
+ "videoId": "b-Ex0D9RZC8",
+ "place": "东莞塘厦 · 三正半山温泉酒店（泉·水世界 + 天池水疗馆 + 玩转星球亲子乐园）",
+ "address": "广东省东莞市塘厦镇迎宾大道 10 号（另见「迎宾大道 28 号龙林高速入口处」口径，见 conflicts）；导航「东莞塘厦三正半山温泉酒店」",
+ "checkedAt": "2026-12-05T12:43:22+08:00",
+ "checkedBy": "12:40 轮自动化。以东莞本地宝景点页 / 购票攻略页 / 交通页 + 要出发 2026-11-02 在售档 + 携程 POI 页交叉核对；酒店官网域名未核到，平台价为动态价，不冒充酒店门市价。",
+ "tickets": [
+  {
+   "name": "温泉成人票（景点页在售价）",
+   "price": 138,
+   "note": "东莞本地宝景点页写「138 元（原价 338 元）」；要出发 2026-11-02 在售档同为 138 元（标门市价 268 元）。携程 POI 另有 135 元成人票，见 conflicts",
+   "source": "https://dg.bendibao.com/jingdian/tangxiasanzhengbanshanjiudianwenquan/ ; https://www.yaochufa.com/gonglue/tangxia-sanzheng-banshan-wenquan-gonglue"
+  },
+  {
+   "name": "温泉儿童票",
+   "price": 69,
+   "note": "东莞本地宝景点页与要出发 2026-11-02 在售档均为 69 元；儿童身高口径有两套，见 heightRules/conflicts",
+   "source": "https://dg.bendibao.com/jingdian/tangxiasanzhengbanshanjiudianwenquan/ ; https://www.yaochufa.com/gonglue/tangxia-sanzheng-banshan-wenquan-gonglue"
+  },
+  {
+   "name": "亲子票 1 大 1 小 / 家庭票 2 大 1 小",
+   "price": null,
+   "note": "要出发 2026-11-02 在售档：亲子票 203 元、家庭票 2 大 1 小 345 元、2 大 2 小 414 元；携程 POI 页亲子票 199 元。两个平台档位不同，正文按平台在售价标注日期、不合并成统一价",
+   "source": "https://www.yaochufa.com/gonglue/tangxia-sanzheng-banshan-wenquan-gonglue ; 携程 POI 页 m.ctrip.com/webapp/you/gspoi/sight/212/0.html?poiId=61958155"
+  },
+  {
+   "name": "现场单项：皮划艇 / 手摇船",
+   "price": 68,
+   "note": "现场蓝色价目牌写「皮划艇/手摇船 68 元/小时」，属单项收费，不含在温泉门票内；仅核到画面价目牌，是否仍有效以现场公告为准",
+   "source": "现场价目牌（原片 00:05:10 画面）"
+  },
+  {
+   "name": "玩转星球亲子乐园",
+   "price": 30,
+   "note": "住店儿童 30 元/位（本地宝口径，接待 1.4 米以下小朋友，可免费 1 位成人陪同）；非住店 80 元/位。另一平台口径为「大小同价 30 元」，见 conflicts",
+   "source": "https://dg.bendibao.com/job/197011/170364.shtm ; https://hk.trip.com/moments/theme/poi-han-palace-11654149-hot-springs-990161/"
+  },
+  {
+   "name": "住店客人权益",
+   "price": null,
+   "note": "住店客人凭手环在入住期间无限次进入泉·水世界（户外温泉泡池、户外泳池、水乐园）；免费使用天池水疗馆（室内泳池）与健身房。此为本地宝 2024-01-31 页面优惠小贴士，2026 年是否延续需订房时确认",
+   "source": "https://dg.bendibao.com/job/197011/170364.shtm"
+  },
+  {
+   "name": "酒店客房 / 套餐",
+   "price": null,
+   "note": "官方不公开统一门市价。平台套餐例：699 元 2 大 1 小休闲套票（含 1 晚高级房 + 早餐 + 无限次温泉）、1199 元美食套票（多加双人自助晚餐）；均为 Trip.com 攻略页转述的平台在售套餐，日期与房型以预订页为准",
+   "source": "https://hk.trip.com/moments/theme/poi-han-palace-11654149-hot-springs-990161/"
+  }
+ ],
+ "heightRules": [
+  {
+   "max": 1.2,
+   "rule": "本地宝主口径：1.2 米以下儿童免费（在店消费的成人，1 位成人限带 1 位 1.2 米以下小童）；1.2–1.4 米按成人半价；超过 1.4 米按成人价，适用于早餐、泉·水世界、自助午餐/晚餐",
+   "source": "https://dg.bendibao.com/job/197011/170364.shtm"
+  },
+  {
+   "max": 1.4,
+   "rule": "室内儿童乐园接待 1.4 米以下小朋友；住店 30 元/位，非住店 80 元/位，可免费 1 位成人陪同",
+   "source": "https://dg.bendibao.com/job/197011/170364.shtm"
+  },
+  {
+   "max": 1.1,
+   "rule": "另一口径：1.1 米以下儿童免票（Trip.com 攻略页）；与本地宝 1.2 米口径冲突，正文并列写、现场以酒店公示为准",
+   "source": "https://hk.trip.com/moments/theme/poi-han-palace-11654149-hot-springs-990161/"
+  }
+ ],
+ "ageRules": [
+  {
+   "from": 0,
+   "to": 18,
+   "rule": "未满 18 岁不可单独办理入住；每房可免费带 2 名 1.2 米以下儿童（平台套餐购买须知），与本地宝「1 位成人限带 1 位」口径不同，见 conflicts",
+   "source": "https://www.ltrip.com/activity/product/930771"
+  }
+ ],
+ "hours": [
+  {
+   "date": "01/01–06/30、09/01–12/31（含 12 月）",
+   "open": "10:00",
+   "close": "23:00",
+   "source": "https://dg.bendibao.com/jingdian/tangxiasanzhengbanshanjiudianwenquan/"
+  },
+  {
+   "date": "07/01–08/31",
+   "open": "09:00",
+   "close": "23:00",
+   "source": "https://dg.bendibao.com/jingdian/tangxiasanzhengbanshanjiudianwenquan/"
+  },
+  {
+   "date": "早餐（住店套餐口径）",
+   "open": "07:00",
+   "close": "10:00",
+   "source": "https://www.ltrip.com/activity/product/930771"
+  },
+  {
+   "date": "入住 / 退房",
+   "open": "15:00",
+   "close": "12:00",
+   "note": "平台套餐购买须知：最早入住 15:00、最迟退房 12:00，具体视情况而定；与本地宝攻略页「入住期间」表述并存",
+   "source": "https://www.ltrip.com/activity/product/930771"
+  }
+ ],
+ "booking": "散客可在本地宝景点页购票入口 / 携程 / 要出发等平台买温泉票；住店套餐需选日期与房型。酒店咨询电话 0769-87299333，礼宾部分机 5。冬季室外泳池、水世界大滑道、儿童欢乐堡是否开放未能核到官方公告，出发前电话确认；泡池需泳衣泳帽，属常见温泉入场要求但官方页面未直连，正文写「以现场公告为准」。",
+ "transport": {
+  "selfDrive": "导航「东莞塘厦三正半山温泉酒店」；深圳自驾约 40 分钟、樟木头约 25 分钟（本地宝交通页口径）。园区有免费停车场（Trip.com 攻略页口径，未获酒店官方确认）",
+  "rail": "东莞南站打车约 10 分钟；樟木头站打车约 30 分钟（攻略页口径）",
+  "bus": "762 路、快 912 路至「三正酒店」站（攻略页口径，班次以当日为准）",
+  "source": "https://dg.bendibao.com/dglvyou/2024131/ly170365.shtm ; https://hk.trip.com/moments/theme/poi-han-palace-11654149-hot-springs-990161/"
+ },
+ "misc": {
+  "parkScale": "本地宝景点与攻略口径：核心温泉区 3 万多平方米欧式皇家花园，分 8 区 2 园、38 个特色温泉泡池，配套室内水疗馆、干湿蒸、热石床与亲子戏水设施；2018 年获广东省温泉行业协会「真温泉」牌匾",
+  "winterNote": "队列笔记称 2026-11-02 起室外泳池、水世界大滑道、儿童欢乐堡暂停开放（冬季），室内恒温泳池与室外温泉照常；本次检索未找到酒店官方公告页，正文只能写「冬季项目以现场公告为准」，不得写成确定已停",
+  "source": "https://dg.bendibao.com/yule/197011/154978.shtm ; https://dg.bendibao.com/dglvyou/2024122/ly170100.shtm"
+ },
+ "unknown": [
+  "酒店官网域名与官方门市价、2026-12 各房型实时房价",
+  "冬季室外泳池 / 水世界大滑道 / 儿童欢乐堡的官方停开公告与恢复日期",
+  "泳衣泳帽是否强制、儿童是否需戴泳帽（官方页面未直连）",
+  "温泉票是否必须提前预约、当天能否现场购票（各平台只写购票入口）",
+  "泡池具体分区名称与儿童可玩池的水温（攻略页只给总数 38 个）"
+ ],
+ "sources": [
+  "https://dg.bendibao.com/jingdian/tangxiasanzhengbanshanjiudianwenquan/",
+  "https://dg.bendibao.com/job/197011/170364.shtm",
+  "https://dg.bendibao.com/dglvyou/2024131/ly170365.shtm",
+  "https://dg.bendibao.com/yule/197011/154978.shtm",
+  "https://www.yaochufa.com/gonglue/tangxia-sanzheng-banshan-wenquan-gonglue",
+  "https://m.ctrip.com/webapp/you/gspoi/sight/212/0.html?poiId=61958155",
+  "https://www.ltrip.com/activity/product/930771",
+  "https://hk.trip.com/moments/theme/poi-han-palace-11654149-hot-springs-990161/"
+ ],
+ "conflicts": [
+  {
+   "field": "儿童免票身高线",
+   "values": [
+    "本地宝：1.2 米以下免费，1 位成人限带 1 位；1.2–1.4 米半价",
+    "Trip.com 攻略页：1.1 米以下免票",
+    "平台套餐购买须知：每房可免费携带 2 名 1.2 米以下儿童"
+   ],
+   "note": "正文按本地宝 1.2 米主口径写，并明确「另有 1.1 米口径，现场以酒店公示为准」；「1 位成人限带 1 位」与「每房 2 名」分别标注是散客消费与住店套餐两个场景，不混用。"
+  },
+  {
+   "field": "成人温泉票价",
+   "values": [
+    "本地宝景点页：138 元（原价 338 元）",
+    "要出发 2026-11-02：138 元（标门市价 268 元）",
+    "携程 POI：成人票 135 元起，另有 218 元档；腾讯新闻 2026-12-02 转述特惠成人票 135 元（原价 268 元）、夜场票 59.9 元"
+   ],
+   "note": "不同平台、不同票种/时段价不同。正文写「平台在售约 135–138 元（2026-11 至 12 月口径），原价/门市价各平台标法不一」，不押 338 元为实付价，也不把夜场 59.9 元写成常规价。"
+  },
+  {
+   "field": "周末温泉票价",
+   "values": [
+    "Trip.com 攻略页：周末成人 238 元、儿童 119 元",
+    "LTrip 套餐加购页：周六日成人 138 元、儿童（1.2–1.4 米）99 元；周一至周五成人 138 元、儿童 69 元",
+    "Trip.com 同页另一处写「平日 138 / 周末 238」"
+   ],
+   "note": "同一站点内部与不同平台口径不一致。正文不写死周末价，只写「周末加购价各平台口径不一，以预订页当日显示为准」。"
+  },
+  {
+   "field": "酒店地址",
+   "values": [
+    "本地宝景点页 / 交通页：塘厦镇迎宾大道 10 号（迎宾站出口观澜北 9 公里处）",
+    "本地宝另一篇：迎宾大道 28 号龙林高速入口处",
+    "Trip.com 攻略页：迎宾大道 1 号 / 38 号"
+   ],
+   "note": "以导航「东莞塘厦三正半山温泉酒店」为准，正文只写 10 号这一主口径并提示按导航定位。"
+  },
+  {
+   "field": "玩转星球亲子乐园票价口径",
+   "values": [
+    "本地宝：住店小朋友 30 元/位、非住店 80 元/位，接待 1.4 米以下",
+    "Trip.com 攻略页：住客 30 元/人，大小同价",
+    "LTrip 套餐页：星球乐园 1 大 1 小 178 元，单大或小 94 元"
+   ],
+   "note": "票种与是否住店差别大，正文写「住店加购约 30 元起，非住店与套票价格按预订页」，不写「30 元通玩」。"
+  }
+ ],
+ "riskNote": "本条的结构性风险是价格与身高线多口径：温泉票 135/138 元、周末是否加价、儿童免票 1.1 还是 1.2 米，都没有酒店官网直连可定论。标题只押可交叉的「138 元档 + 1.2 米主口径」，正文全程写「平台在售价 / 现场公示为准」；冬季室外项目停开是队列笔记口径，未核到官方公告，不能写成事实。"
+}
