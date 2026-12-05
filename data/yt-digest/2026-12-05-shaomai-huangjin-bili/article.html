@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 克开水烫面、四格 8:5：复刻小当家的黄金比例烧卖</title>
+<style>
+  :root{
+    --ink:#1b1b1f; --ink-2:#4a4a55; --ink-3:#7c7c88;
+    --line:#e4e6e9; --paper:#fafbfc; --card:#fff;
+    --accent:#2b5f86; --accent-soft:#e9f1f7; --gold:#a8842c;
+    --shadow:0 1px 2px rgba(18,24,32,.04),0 8px 24px rgba(18,24,32,.06);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  .src-tag{background:#fdeef0;color:#c0392b;padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;
+    font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 8px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(43,95,134,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box h3{margin-top:0}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f3f7fa;border-color:#d8e4ed}
+  ul,ol{margin:10px 0 10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f6f8;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  td.num-cell{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+  .ts{font-size:12px;color:var(--ink-3);background:#f0f2f4;border-radius:6px;padding:1px 6px;
+    font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .quote{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px;margin:16px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src{font-size:13px;color:var(--ink-2)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#eef0f2}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">
+    <span class="src-tag">B 站</span>
+    <span class="tag">面点复刻</span>
+    <span>·</span>
+    <span>家常菜 · 配方</span>
+  </div>
+  <h1>100 克开水烫面、四格 8:5：复刻小当家的黄金比例烧卖</h1>
+  <p class="lede">UP 主「上班族的便当」照着《中华小当家》里谢师傅那道「黄金比例烧卖」做了一遍：四种馅、一笼四格、一个大的配三个小的。这篇不复述她做得多好看，只把「你自己上手要盯住的几个数」抄下来——100 克开水、饧 15 分钟、8:5、上汽 12 分钟。</p>
+  <div class="meta">
+    <span>素材：B 站视频 <b>《黄金比例烧麦，小当家惊呆了！！》</b>（UP 主「上班族的便当」）</span>
+    <span>时长 <b>5:38</b></span>
+    <span>发布 <b>2025-03-31</b></span>
+    <span>播放 <b>469.1 万</b></span>
+    <span>弹幕 <b>2242</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-zhenglong-pai.jpg" alt="一排小竹蒸笼盖着竹编笼屉，暖黄色调，画面里没有人和手" loading="lazy">
+    <figcaption><b>先认目标：这条片子做的是「一笼四格」的小烧卖，不是早茶店那种大个糯米烧卖。</b>四格里装四种馅，一格一个颜色，蒸出来像猫爪——弹幕里一半人在喊「猫爪烧卖」，说的就是这个形状。<span class="ts">视频截帧 00:00:01</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：这条能照着做，但要接受三个前提</h2>
+
+<div class="grid">
+  <div class="kpi"><div class="n">4 种馅</div><div class="l">猪肉、虾泥、鸡蛋、蔬菜，UP 主称「海陆空四重」</div></div>
+  <div class="kpi"><div class="n">8 : 5</div><div class="l">肉与其他食材的固定配比，决定了「一个大的三个小的」</div></div>
+  <div class="kpi"><div class="n">100 克</div><div class="l">开水烫面用量，边倒边搅，饧 15 分钟</div></div>
+  <div class="kpi"><div class="n">12 分钟</div><div class="l">大火上汽后计时，蒸笼先抹油防粘</div></div>
+</div>
+
+<p><b>适合谁</b>：想在家复刻动画里那道菜、愿意花一个下午剁虾泥和炒蛋碎的人；做过包子饺子、对面团手感有数的人。</p>
+<p><b>不适合谁</b>：想 20 分钟出餐的人。四种馅是四条独立工序，任何一条偷懒，最后四格的颜色和口感就塌了。另外这版是「小个头四格」——按弹幕的说法，一口一个都勉强，别指望当主食。</p>
+
+<p>片子的起因很直白：UP 主说上次 AI 给她的菜谱里，很多弹幕讲「这很像小当家里谢师傅的黄金比例烧卖」，于是她照着动画还原了一遍<span class="ts">00:00:07</span>。所以这道菜的「标准答案」不是某本菜谱，而是一部动画——这一点在后面每一节都会影响判断。</p>
+
+<figure>
+  <img src="img/02-shengcai-sige.jpg" alt="生菜叶上摆着一只切开的烧卖，四格里分别是肉馅、虾仁、鸡蛋和青菜" loading="lazy">
+  <figcaption><b>成品长这样：四格四色，皮是半透明的。</b>切开能看到四种馅各占一格，UP 主说这是动画配色的还原——「表皮有烧麦的薄透轻盈」<span class="ts">00:03:37</span>。注意皮和馅之间有明显缝隙，这是后面「避坑清单」里要说的第一个问题。<span class="ts">视频截帧 00:03:55</span></figcaption>
+</figure>
+
+<h2><span class="num">1</span>备料：四种馅分开做，最后才见面</h2>
+
+<p><b>结论：四种馅是四条独立工序，先各自做完、各自调味，包之前才混到一笼里。</b></p>
+
+<p>UP 主的说法是「黄金比例在于海陆空四重食材的完美配比」<span class="ts">00:00:26</span>。四样分别是：猪肉馅、虾肉泥、滑炒鸡蛋碎、新鲜蔬菜泥。四样各自调味，不在一口锅里混。</p>
+
+<table>
+  <tr><th>馅</th><th>视频里的调味</th><th>关键动作</th></tr>
+  <tr><td>猪肉馅</td><td>葱姜水、盐、白胡椒粉，加鸡蛋、香菇丁<span class="ts">00:01:02</span></td><td>剁细后顺一个方向搅上劲</td></tr>
+  <tr><td>虾肉泥</td><td>靠虾本身的黏性，另加鱼籽<span class="ts">00:01:17</span></td><td>剁成泥，越细越 Q</td></tr>
+  <tr><td>鸡蛋碎</td><td>盐（提甜）、水淀粉<span class="ts">00:01:42</span></td><td>滑炒，炒成小碎块</td></tr>
+  <tr><td>蔬菜泥</td><td>焯水时加油和盐，剁泥后加盐、香油<span class="ts">00:01:24</span></td><td>焯完再剁，别剁太早</td></tr>
+</table>
+
+<figure>
+  <img src="img/03-sizhong-xian.jpg" alt="木托盘上摆着四只玻璃小碗，分别装着肉馅、黄色蛋碎、虾泥和绿色菜碎" loading="lazy">
+  <figcaption><b>四碗并排，就是这条片子的「配比表」。</b>肉馅（左上）、蛋碎（右上）、虾泥（左下）、菜碎（右下），四样各占一碗，包的时候按格取用。这种分碗的做法比一口大盆混好更适合复刻——哪一格放多了，一眼就看得出来。<span class="ts">视频截帧 00:01:59</span></figcaption>
+</figure>
+
+<h2><span class="num">2</span>猪肉馅：为什么要挑「做火腿那种」猪肉</h2>
+
+<p><b>结论：肉馅是四格里唯一带「肥瘦」要求的，选错了整笼会柴。</b></p>
+
+<p>UP 主说关键就是这个猪肉，来自浙江省出产的一种高级猪肉，「最有名的就是以它为原料制成的顶级火腿」<span class="ts">00:00:34</span>。她没报具体品种名，只讲了用途——做火腿的那一类猪，特点是肥瘦相间、肉质紧。弹幕替她补了名字（见第 8 节），但那是弹幕说的，不是视频作者说的。</p>
+
+<p>操作上她只做了「简单的调味」：葱姜水去腥、盐定底味、白胡椒粉提香<span class="ts">00:01:10</span>；再打一个鸡蛋进去让馅更滑嫩，加香菇丁增香<span class="ts">00:01:02</span>。</p>
+
+<div class="box calm">
+  <h3>你能替换成什么</h3>
+  <p>视频没有给替代方案。按它自己讲的逻辑（要肥瘦相间、要能剁成泥还带黏性），前腿肉或五花偏瘦的部位更接近；纯瘦肉剁出来会散。这是按视频标准推的，不是视频原话。</p>
+</div>
+
+<h2><span class="num">3</span>虾泥与鱼籽：Q 弹靠这两样</h2>
+
+<p><b>结论：虾要剁到成泥、起胶，最后拌进鱼籽——这一格是四格里唯一「靠口感取胜」的。</b></p>
+
+<p>UP 主说这一格提供的是「虾肉泥的 Q 弹嚼劲」<span class="ts">00:01:06</span>。做法上没有额外加淀粉或蛋清，就是反复剁，剁到发黏。她把这步叫作「范师傅的秘密武器」的搭档——鱼籽<span class="ts">00:01:17</span>。</p>
+
+<p>转写里这一句是「非鱼子」，按上下文和画面（橙红色小颗粒拌在灰白虾泥上）应该是鱼籽类，具体是哪种鱼籽，视频没报名字，本文不替它补。</p>
+
+<figure>
+  <img src="img/04-xiani.jpg" alt="砧板上摊着一层灰白色的虾泥，颗粒感明显，画面里没有手" loading="lazy">
+  <figcaption><b>剁到这个程度就对了：看不到完整虾段，但还留着颗粒感。</b>UP 主的虾泥是「半泥半粒」，不是料理机打出来的浆——打过头会出水，包进皮里蒸完就散。<span class="ts">视频截帧 00:01:15</span></figcaption>
+</figure>
+
+<h2><span class="num">4</span>鸡蛋碎与蔬菜泥：两个「加盐」的小心思</h2>
+
+<p><b>结论：这两格决定颜色。鸡蛋要嫩黄、蔬菜要翠绿，靠的都是盐和火候，不是靠调料。</b></p>
+
+<h3>鸡蛋：加盐提甜，水淀粉定软糯</h3>
+<p>UP 主的原话是「要想甜加点盐，再来点水淀粉更加的软糯」<span class="ts">00:01:42</span>，然后滑炒成「滑嫩无敌的鸡蛋碎」<span class="ts">00:01:46</span>。水淀粉的作用是让蛋液在锅里不容易一下子炒老，出来是软的小块，不是干硬的蛋皮。</p>
+
+<h3>蔬菜：焯水时就要加油和盐</h3>
+<p>「想要保持蔬菜的翠绿，焯水的时候记得加点油和盐」<span class="ts">00:01:24</span>。焯完剁成泥，再加盐和香油「入底味」<span class="ts">00:01:34</span>。顺序不能反：先焯再剁，剁完再调味——先剁后焯会把味道全煮掉。</p>
+
+<figure>
+  <img src="img/05-jidan-sui.jpg" alt="玻璃碗里盛着炒成小碎块的嫩黄色鸡蛋" loading="lazy">
+  <figcaption><b>鸡蛋碎的标准：小块、嫩黄、不带焦边。</b>这样的碎块包进四格之一，蒸完还是亮的；炒老了会发暗，四种颜色里最先「掉色」的就是这一格。<span class="ts">视频截帧 00:01:55</span></figcaption>
+</figure>
+
+<h2><span class="num">5</span>皮：100 克开水烫面，饧 15 分钟</h2>
+
+<p><b>结论：这是全片唯一给了克数的步骤，也是唯一「数字错了就白做」的一步。</b></p>
+
+<p>做法：面粉里倒入 100 克开水，边倒边搅拌<span class="ts">00:02:06</span>；揉成光滑面团后盖上保鲜膜，饧面 15 分钟<span class="ts">00:02:10</span>。UP 主形容饧好的面团「像你的小肚皮一样柔软」。</p>
+
+<p>之后擀皮，她一次擀了「十几张」<span class="ts">00:02:46</span>，擀到能透光、有韧性——原话是「果然很有韧性」<span class="ts">00:02:50</span>。烫面的意义是让面筋部分糊化，皮更软、蒸完不容易裂，这也是烧卖皮和饺子皮最大的区别。</p>
+
+<figure>
+  <img src="img/06-peifang-liangbei.jpg" alt="木托盘上摆着四个玻璃碗，画面自带标注：中筋面粉100g、高筋粉50g、盐2g、玉米淀粉20g" loading="lazy">
+  <figcaption><b>画面自带的配方标注，比口播更准。</b>中筋面粉 100g、高筋粉 50g、盐 2g、玉米淀粉 20g——口播只说了「100 克开水」，粉的配比是靠这一帧才看全的。注意这是原片画面上的标注，不是本文自制的信息卡。<span class="ts">视频截帧 00:02:03</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/07-mianpi.jpg" alt="木桌上整齐排着两列擀好的白色圆形面皮" loading="lazy">
+  <figcaption><b>擀好的皮要大小一致，因为后面要拼四格。</b>UP 主一次擀十几张，四格烧卖的皮必须一样大，否则拼起来高低不平，蒸完一边厚一边破。<span class="ts">视频截帧 00:02:45</span></figcaption>
+</figure>
+
+<h2><span class="num">6</span>包与蒸：四格 8:5，上汽 12 分钟</h2>
+
+<p><b>结论：这道菜的「黄金比例」不是玄学，就是一个可数的配比：肉占 8，其他三样合起来占 5。</b></p>
+
+<p>UP 主按动画原版把皮「粘成四格」<span class="ts">00:02:52</span>，然后解释为什么是一大三个小：「肉的用量和其他食材的比例是固定的，全部都是 8 比 5」<span class="ts">00:03:07</span>。也就是说肉馅那一格要明显大于其余三格，视觉上就是「一个大格 + 三个小格」。</p>
+
+<table>
+  <tr><th>动作</th><th>参数</th><th>来源</th></tr>
+  <tr><td>拼格</td><td>四格，一大三小</td><td><span class="ts">00:02:52</span></td></tr>
+  <tr><td>配比</td><td>肉 : 其他 = 8 : 5</td><td><span class="ts">00:03:07</span></td></tr>
+  <tr><td>防粘</td><td>蒸笼里抹一层油</td><td><span class="ts">00:03:14</span></td></tr>
+  <tr><td>火候</td><td>大火，上汽后蒸 12 分钟</td><td><span class="ts">00:03:17</span></td></tr>
+</table>
+
+<figure>
+  <img src="img/08-zhenglong-gai.jpg" alt="一只竹编蒸笼盖在深色背景上，盖缝冒出白色蒸汽" loading="lazy">
+  <figcaption><b>「上汽」是个动作，不是个时间点。</b>要等盖缝开始冒白汽，再把笼放上去计时 12 分钟——冷水上锅直接计 12 分钟，皮会塌。<span class="ts">视频截帧 00:03:21</span></figcaption>
+</figure>
+
+<figure>
+  <img src="img/09-zhenglong-shaomai.jpg" alt="掀开的竹蒸笼里躺着几只四格烧卖，四种馅的颜色清楚可见" loading="lazy">
+  <figcaption><b>12 分钟后的样子：皮半透明，四格颜色都还在。</b>UP 主自己的评价是「真的很成功」<span class="ts">00:03:23</span>。能看出四格里肉馅那格明显更大，这就是 8:5 的直接结果。<span class="ts">视频截帧 00:03:27</span></figcaption>
+</figure>
+
+<h2><span class="num">7</span>避坑清单</h2>
+
+<p><b>结论：这条片子最容易翻车的不是配方，是「四格拼不起来」和「皮太厚」两件事。</b></p>
+
+<table>
+  <tr><th>坑</th><th>怎么避</th><th>依据</th></tr>
+  <tr><td>四格大小不一，蒸完高低不平</td><td>先按 8:5 把肉馅分好，再填三小格；皮要同尺寸</td><td>配比来自 <span class="ts">00:03:07</span></td></tr>
+  <tr><td>皮太厚，蒸完像饺子</td><td>擀到能透光；UP 主强调「很有韧性」而不是「厚」</td><td><span class="ts">00:02:50</span></td></tr>
+  <tr><td>青菜出水，包的时候滑</td><td>焯完剁泥后把水挤掉一部分（弹幕提醒，视频未讲）</td><td>弹幕 <span class="ts">00:01:42</span></td></tr>
+  <tr><td>冷水上锅计时，皮塌馅生</td><td>等上汽再放笼，12 分钟</td><td><span class="ts">00:03:17</span></td></tr>
+  <tr><td>一次做太多，第二笼皮干了</td><td>皮盖湿布；多的生坯直接冷冻，早上蒸 5 分钟</td><td><span class="ts">00:05:01</span></td></tr>
+</table>
+
+<div class="box warn">
+  <h3>一个视频自己承认的失误</h3>
+  <p>做糯米烧麦那一段，UP 主说「对不起啊，我煮的时候水放多了」<span class="ts">00:04:27</span>。糯米水多会黏成一坨，拌料时搅不开。照着做的话，糯米提前泡、少放水，比事后补救管用。</p>
+</div>
+
+<h2><span class="num">8</span>弹幕里观众在问什么</h2>
+
+<p><b>结论：这条片子的弹幕质量不低，真正有价值的是「皮馅分离」「8:5 到底怎么算」和「烧卖该不该放糯米」三组问题。</b>下面每一条都是<b>弹幕说的，不是视频作者说的</b>；涉及做法的属于观众经验，未经验证。</p>
+
+<table>
+  <tr><th>弹幕说什么</th><th>出现时间</th><th>值不值得听</th></tr>
+  <tr><td>「up 这个青菜不挤挤水吗，不好包啊」</td><td class="num-cell">01:42</td><td>值得。视频确实没挤水，菜泥偏湿，包的时候容易把皮泡软。<b>这是弹幕补充，不是作者说的。</b></td></tr>
+  <tr><td>「懒得做的话可以直接用虾滑」</td><td class="num-cell">01:09</td><td>可参考。虾滑本身就是打上劲的虾泥，省掉剁的功夫；但含淀粉，Q 弹感会变。<b>未验证。</b></td></tr>
+  <tr><td>「皮不够紧，或者说馅料分量少了，蒸熟后缩水严重」</td><td class="num-cell">03:52</td><td>值得听。成品切开确实能看到皮馅之间有缝，这位观众指出了原因。<b>这是弹幕的观察，不是作者承认的问题。</b></td></tr>
+  <tr><td>「皮太厚了，烧卖皮很薄的，这是饺子皮」</td><td class="num-cell">03:41</td><td>值得听。UP 主自己在糯米烧麦那段也说「擀皮太差劲」<span class="ts">00:04:38</span>，两边说法对得上。</td></tr>
+  <tr><td>「目测不是 8 比 5」</td><td class="num-cell">03:16</td><td>值得听。视频只报了比例数字，没有称重画面，观众用肉眼质疑，无法证伪。<b>本文不下结论。</b></td></tr>
+  <tr><td>「开水醒面的意义是什么？」</td><td class="num-cell">02:25</td><td>视频没讲。全片只说了「100 克开水烫面」，没解释烫面和不烫面的差别——这是这条片子最大的信息缺口。</td></tr>
+  <tr><td>「烧麦不是糯米的吗？」「不放糯米啊？」</td><td class="num-cell">00:04 / 03:31</td><td>视频没答。它做的是动画里的纯馅烧卖，糯米版是后半段另做的「纸皮烧麦」<span class="ts">00:04:56</span>，两件事被混在一起了。</td></tr>
+  <tr><td>内蒙、河北、包头的观众：稍麦是纯羊肉的</td><td class="num-cell">04:44 起</td><td>地域流派差异，视频完全没提。<b>这是弹幕说的，不是视频作者说的。</b></td></tr>
+</table>
+
+<h2><span class="num">9</span>一页速查</h2>
+
+<ul>
+  <li><b>粉</b>：中筋 100g + 高筋 50g + 盐 2g + 玉米淀粉 20g（画面标注）<span class="ts">00:02:03</span></li>
+  <li><b>水</b>：100 克开水，边倒边搅 <span class="ts">00:02:06</span></li>
+  <li><b>饧</b>：盖保鲜膜 15 分钟 <span class="ts">00:02:10</span></li>
+  <li><b>馅</b>：肉（葱姜水/盐/白胡椒/鸡蛋/香菇丁）、虾泥+鱼籽、滑炒蛋碎（盐+水淀粉）、菜泥（焯水加油盐，剁后加盐香油）</li>
+  <li><b>配比</b>：肉 : 其他 = 8 : 5，一笼四格，一大三小 <span class="ts">00:03:07</span></li>
+  <li><b>蒸</b>：笼底抹油，上汽后大火 12 分钟 <span class="ts">00:03:17</span></li>
+  <li><b>剩料别扔</b>：炒香 + 红烧酱油 + 糯米饭，用现成饺子皮包成糯米烧麦，冷冻，早上蒸 5 分钟 <span class="ts">00:05:01</span></li>
+</ul>
+
+<figure>
+  <img src="img/10-nuomi-shaomai.jpg" alt="木托盘上摆着几只包好的白色糯米烧卖生坯，褶子收口朝上" loading="lazy">
+  <figcaption><b>后半段那批「纸皮烧麦」：用现成饺子皮擀薄，像包包子一样包住糯米，收口捏住就行。</b>UP 主说多做一点冷冻起来，早上蒸 5 分钟当早餐<span class="ts">00:05:01</span>。这批的皮明显比四格烧卖厚——所以她自己也说「擀皮太差劲」<span class="ts">00:04:38</span>。<span class="ts">视频截帧 00:05:00</span></figcaption>
+</figure>
+
+<footer>
+  <p><b>事实来源</b>：本文全部事实取自该视频的本地 ASR 转写（faster-whisper small，87 段 / 5 分 38 秒），时间戳对应原片位置。B 站平台 AI 字幕未采信（实测约 40% 指向别的视频）。</p>
+  <p><b>未采信</b>：UP 主自报的「面点师」等级（转写为「第一级面点师」，无法核实）；猪肉具体品种（视频只说「浙江省出产、做顶级火腿那种」，未报名字）；鱼籽的具体种类（转写为「非鱼子」）。</p>
+  <p><b>ASR 错字对照</b>：黄金风割 → 黄金比例；非鱼子 → 飞鱼籽（疑）；精华猪肉 → 金华猪肉（疑）；露露底味 → 入底味；相礼于 → 相较于；钢棍 → 擀面杖（UP 主自嘲叫法）；嚼嚼哎 → 拟声词，转写噪声。</p>
+  <p><b>配图说明</b>：10 张全部为原片截帧，统一裁掉顶部 UP 主水印与底部烧制字幕（安全区 y 60–540），只保留无人手、无人脸、无字幕的客观镜头。第 06 张画面内的配方文字是原片自带标注，非本文自制信息卡。</p>
+  <p><b>口味提示</b>：配方与比例按视频转述，未做厨房实测；不同面粉吸水率差异较大，100 克开水是视频用量，和面前建议留 10–20 克水调节。</p>
+</footer>
+
+</div>
+</body>
+</html>

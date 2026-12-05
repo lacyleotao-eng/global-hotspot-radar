@@ -1,0 +1,30 @@
+{
+ "id": "BV14DZJYXEEt",
+ "bvid": "BV14DZJYXEEt",
+ "source": "bilibili",
+ "aid": 114256330622564,
+ "cid": 29164241531,
+ "title": "黄金比例烧麦，小当家惊呆了！！",
+ "channel": "上班族的便当",
+ "duration": 338,
+ "viewCount": 4691324,
+ "uploadDate": "2025-03-31",
+ "webpage": "https://www.bilibili.com/video/BV14DZJYXEEt",
+ "category": "面点复刻 / 配方",
+ "categoryKey": "food",
+ "guideTitle": "100 克开水烫面、四格 8:5：复刻小当家的黄金比例烧卖",
+ "dek": "四种馅、一笼四格、一个大的配三个小的。这篇把「你自己上手要盯住的几个数」抄下来：100 克开水烫面、饧 15 分钟、肉与其他 8:5、上汽后 12 分钟，另附弹幕里观众指出的皮馅分离与地域流派争议。",
+ "city": "家常厨房",
+ "steps": 10,
+ "images": 10,
+ "cover": "img/01-zhenglong-pai.jpg",
+ "digestAt": "2026-12-05",
+ "stats": {
+  "view": 4691324,
+  "like": 186612,
+  "favorite": 22940,
+  "danmaku": 2242
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "B 站 x/player/v2 的 ai-zh 字幕地址不稳定（实测约 40% 指向别的视频），本稿事实源为本地 ASR 转写（87 段），未采信平台字幕。ASR 对「黄金比例/鱼籽/金华猪肉/擀面杖」等词错字较多，已在页脚列对照。配图统一裁掉顶部 UP 主水印与底部烧制字幕（y 60–540），第 06 张画面内配方文字为原片自带标注。"
+}
