@@ -61,8 +61,9 @@ def check_one(d: Path):
     if big:
         warns.append("图偏大：" + ", ".join(big[:3]))
 
-    if len(imgs) < MIN_IMAGES:
-        problems.append(f"配图只有 {len(imgs)} 张（要求 ≥{MIN_IMAGES}）")
+    min_images = 6 if meta.get("series") == "gd-family" else MIN_IMAGES
+    if len(imgs) < min_images:
+        problems.append(f"配图只有 {len(imgs)} 张（要求 ≥{min_images}）")
     if figs < len(imgs):
         problems.append(f"{len(imgs)} 张图只有 {figs} 个图注，有图没说明")
     if len(ts) < MIN_TS:

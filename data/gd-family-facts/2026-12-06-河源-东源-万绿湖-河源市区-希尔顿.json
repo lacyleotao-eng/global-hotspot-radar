@@ -1,0 +1,105 @@
+{
+  "slug": "2026-12-06-河源-东源-万绿湖-河源市区-希尔顿",
+  "checkedAt": "2026-12-06T19:56:47+08:00",
+  "tickets": [
+    {
+      "name": "万绿湖1号线成人航班套票",
+      "price": 198,
+      "note": "景区购票须知列价；官网购票页显示当日全票198元起，具体按日期/票型展示核价。",
+      "source": "https://www.wanlvhu.cn/ticketservice-21.html"
+    },
+    {
+      "name": "万绿湖1号线儿童票",
+      "price": 125,
+      "note": "景区官方攻略标注身高1.2米至1.5米；低于1.2米的规则未核到。",
+      "source": "https://www.wanlvhu.cn/home/show-10-155.html"
+    }
+  ],
+  "heightRules": [
+    {
+      "min": 1.2,
+      "max": 1.5,
+      "rule": "景区官方攻略列1号线儿童票125元；不足1.2米儿童票务规则未明确，购票前问售票处。",
+      "source": "https://www.wanlvhu.cn/home/show-10-155.html"
+    }
+  ],
+  "hours": [
+    {
+      "date": "冬季景区营业",
+      "open": "08:30",
+      "close": "15:00",
+      "note": "景区开放时间页标注冬季营业08:30–15:00；季节切换日期未标明。",
+      "source": "https://www.wanlvhu.cn/home/open-20.html"
+    },
+    {
+      "date": "冬季1号线标准航班",
+      "open": "09:00",
+      "close": "14:00",
+      "note": "开放时间页提示标准航班按整点发船至14:00；15:00为临时短线，不上水月湾。",
+      "source": "https://www.wanlvhu.cn/bookshow-26-2.html"
+    },
+    {
+      "date": "冬季15:00航班",
+      "open": "15:00",
+      "close": "",
+      "note": "官网购票页说明该临时航班不上水月湾；是否开航按当天售票页/现场为准。",
+      "source": "https://www.wanlvhu.cn/bookshow-26-2.html"
+    }
+  ],
+  "booking": "先在万绿湖景区官网购票页选日期与线路；购票须知和季节开放页对冬季15:00航班口径不同（详见conflicts），出发当天以日期对应产品和游客中心公告为准。",
+  "hotel": {
+    "name": "河源汇景希尔顿逸林酒店",
+    "address": "广东省河源市越王大道123号",
+    "checkIn": "15:00",
+    "checkOut": "12:00",
+    "driveToWanlvLake": "约20分钟车程（官网介绍口径，受路况影响）",
+    "amenities": [
+      "儿童乐园",
+      "室内泳池",
+      "室外泳池",
+      "免费停车"
+    ],
+    "restaurant": "悦轩中餐厅提供粤菜、客家菜及江鲜河鲜；营业时间与菜单/价格须向酒店确认。",
+    "source": "https://www.hilton.com.cn/HUZHADI"
+  },
+  "factory": {
+    "name": "农夫山泉广东河源万绿湖工厂",
+    "source": "https://www.nongfuspring.com/originplace/factory.html",
+    "status": "企业官网仅列工厂介绍，未公布当前公众参观时段、预约入口或门票；本篇不把工厂排进固定路线。"
+  },
+  "unknown": [
+    "万绿湖各线路实际航行及登岛/返程时长、登岛停留上限；登船前须核对当天线路单。",
+    "官网购票须知将1号线写为09:00–15:00整点航班，季节开放/购票页则说明冬季15:00为不上水月湾的临时短线；按当日日期产品确认。",
+    "身高低于1.2米儿童的万绿湖1号线免票/座位规则。",
+    "酒店儿童乐园、泳池的当天开放时段、年龄/身高限制与是否另收费。",
+    "酒店早餐是否含在客房价格中；房价按日期与房型变化。",
+    "农夫山泉工厂当前是否接待散客、预约方式、时段及票价。"
+  ],
+  "sources": [
+    "https://www.wanlvhu.cn/home/open-20.html",
+    "https://www.wanlvhu.cn/ticketservice-21.html",
+    "https://www.wanlvhu.cn/home/show-10-155.html",
+    "https://www.wanlvhu.cn/bookshow-26-2.html",
+    "https://www.hilton.com.cn/HUZHADI",
+    "https://www.nongfuspring.com/originplace/factory.html"
+  ],
+  "conflicts": [
+    {
+      "topic": "万绿湖1号线冬季末班",
+      "sources": [
+        "https://www.wanlvhu.cn/ticketservice-21.html",
+        "https://www.wanlvhu.cn/home/open-20.html",
+        "https://www.wanlvhu.cn/bookshow-26-2.html"
+      ],
+      "details": "购票须知写09:00–15:00每小时一班；季节开放页写冬季15:00为临时短线且不上水月湾；购票产品页又区分冬季标准线至14:00、15:00临时短线。文章按季节航班页写标准线至14:00并提醒现场确认。"
+    },
+    {
+      "topic": "河源恐龙博物馆预约及票价",
+      "sources": [
+        "https://www.hyklbwg.com/index.php?a=lists&c=index&catid=29&m=content",
+        "https://www.hyklbwg.com/news/show.php?cid=16&id=2283"
+      ],
+      "details": "当前时间票务页提示个人至少提前1天预约并列出15元票价；2024年馆方通告曾写散客无需预约、全票30元。因馆方页面不一致，本篇不把恐龙博物馆列入固定行程，需先致电确认。"
+    }
+  ]
+}
