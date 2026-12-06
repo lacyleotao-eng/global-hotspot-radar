@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-06-深圳-福田-红树林生态公园-新洲路-福荣路",
-  "checkedAt": "2026-12-06T08:31:57+08:00",
+  "checkedAt": "2026-12-06T09:40:00+08:00",
   "tickets": [
     {
       "name": "公园入园",
@@ -26,16 +26,174 @@
       "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
     }
   ],
-  "booking": "公园官方页面未列出入园预约要求；鸟类观测活动、自然课堂是否需单独预约需另查当日公告。",
+  "booking": "公园官方页面未列普通入园预约要求；自然课堂、观鸟活动及飞蓝堤临时开放情况需另核当日公告。公园本体与相邻国家级自然保护区规则不同。",
   "unknown": [
     "飞蓝堤当日可进入范围、潮汐时刻及观鸟窗口的临时开放安排。",
     "公园自然课堂或观鸟活动是否需要报名/预约。",
     "婴儿车具体通行路线及自然力乐园临时维护情况。",
-    "与公园相邻的福田红树林国家级自然保护区适用另一套规定；该保护区具体预约规则不在本事实档内。"
+    "与公园相邻的福田红树林国家级自然保护区适用另一套规定；该保护区具体预约规则不在本事实档内。",
+    "公园停车位及收费、适合婴儿车的连贯路线、自然力乐园当天维护状态。"
   ],
   "sources": [
     "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html（深圳市城市管理和综合执法局：开放时间、候鸟季、自然力乐园及飞蓝堤）",
-    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html（深圳市政府：免费向公众开放）"
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html（深圳市政府：免费向公众开放）",
+    "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html"
   ],
-  "conflicts": []
+  "conflicts": [],
+  "address": {
+    "value": "福田区新洲南路与福荣路交界处",
+    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+  },
+  "contact": {
+    "value": "0755-83622184",
+    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+  },
+  "birdWatching": {
+    "season": "11月至次年4月（公园人工浮岛候鸟季）",
+    "viewpoint": "飞蓝堤为观鸟平台并设观鸟窗口；退潮后滩涂显露，吸引水鸟觅食",
+    "tide": "每日潮汐和飞蓝堤临时开放情况需出发当天确认",
+    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+  },
+  "naturePlayground": {
+    "name": "自然力乐园",
+    "area": 1100,
+    "age": "适用于0–3岁低龄宝宝进行自然教育",
+    "items": [
+      "压水井",
+      "沙堆",
+      "植物小径",
+      "平衡木桩迷宫",
+      "绘画黑板",
+      "打击乐器",
+      "低矮积木桌",
+      "捕蝴蝶抓昆虫区"
+    ],
+    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+  },
+  "facilities": [
+    {
+      "name": "观鱼通道",
+      "description": "通道墙面有红树林生态墙绘，一侧设观景台",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+    },
+    {
+      "name": "人工浮岛",
+      "description": "位于大湖中央；候鸟季有水鸟停歇",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+    }
+  ],
+  "sourceNotes": [
+    {
+      "title": "深圳市城市管理和综合执法局：福田红树林生态公园",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html",
+      "checkedBy": "官方网页现行公园介绍页"
+    },
+    {
+      "title": "深圳市政府：无障碍CityWalk（福田免费公园说明）",
+      "publishedAt": "2025-08-07",
+      "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html"
+    }
+  ],
+  "transport": {
+    "address": {
+      "value": "福田区新洲南路与福荣路交界处",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+    },
+    "metro": {
+      "station": "益田站 D 出口",
+      "line": "地铁3号线",
+      "walkMeters": 500,
+      "note": "深圳市水务局新洲河碧道交通指引写明，沿福强路向西转新洲路步行约500米；为碧道导入公园的指引。",
+      "source": "https://swj.sz.gov.cn/ztzl/swhjs/swhgs/content/post_11776869.html"
+    },
+    "bus": {
+      "stop": "红树福苑",
+      "lines": [
+        "M120",
+        "B905"
+      ],
+      "walkMeters": 580,
+      "note": "深圳市水务局指引建议导航前往福田红树林生态公园，步行约580米。",
+      "source": "https://swj.sz.gov.cn/ztzl/swhjs/swhgs/content/post_11776869.html"
+    },
+    "parking": "未核到公园官方停车位及收费信息；不作有停车位承诺。"
+  },
+  "editorialSchedule": [
+    {
+      "time": "09:00–09:15",
+      "activity": "到园看导览图、天气、潮汐和临时开放提示",
+      "note": "编辑建议时段，不是园方场次"
+    },
+    {
+      "time": "09:15–10:00",
+      "activity": "自然力乐园；适用于0–3岁自然教育",
+      "note": "编辑建议时段，不是园方游览时长"
+    },
+    {
+      "time": "10:00–10:40",
+      "activity": "观鱼通道与红树林生态墙绘",
+      "note": "编辑建议时段，不是园方游览时长"
+    },
+    {
+      "time": "10:40–11:25",
+      "activity": "沿开放步道慢走，视潮汐和开放情况观察水岸",
+      "note": "编辑建议时段；飞蓝堤及退潮窗口当天核实"
+    },
+    {
+      "time": "11:25–11:45",
+      "activity": "按导览图回到出口",
+      "note": "编辑建议时段，不是园方游览时长"
+    }
+  ],
+  "images": [
+    {
+      "file": "img/01-lake.jpg",
+      "time": "00:01:32",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "公园免费开放，每日06:00–23:00。"
+    },
+    {
+      "file": "img/02-path.jpg",
+      "time": "00:02:08",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "地址为新洲南路与福荣路交界处，进园后按现场导览图走。"
+    },
+    {
+      "file": "img/03-flowering-plants.jpg",
+      "time": "00:05:44",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "按孩子状态安排慢走，遇封闭区域沿开放路线绕行。"
+    },
+    {
+      "file": "img/04-wetland.jpg",
+      "time": "00:06:20",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "退潮后滩涂显露，水鸟会来觅食；具体潮时需出发当天核对。"
+    },
+    {
+      "file": "img/05-old-tree.jpg",
+      "time": "00:08:08",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "园内自然景观可慢慢走，停留时长按孩子状态调整。"
+    },
+    {
+      "file": "img/06-forest-path.jpg",
+      "time": "00:08:44",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "建议行程时段为编辑安排，园内实际路线以导览和现场开放为准。"
+    },
+    {
+      "file": "img/07-waterside-rail.jpg",
+      "time": "00:04:08",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "飞蓝堤设观鸟窗口，临时开放和潮汐要当天确认。"
+    },
+    {
+      "file": "img/08-bird-mural.jpg",
+      "time": "00:03:32",
+      "video": "https://www.youtube.com/watch?v=BvtPd1RvkeI",
+      "caption": "观鱼通道设有红树林生态墙绘，可顺路做自然观察。"
+    }
+  ]
 }
