@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-05T17:50:23+08:00",
+  "updatedAt": "2026-12-06T17:50:12+08:00",
   "rows": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
-      "viralSample": 50,
-      "selfSample": 43,
+      "viralSample": 53,
+      "selfSample": 46,
       "viral": {
-        "wordCount": 2870.5,
-        "images": 15.0,
-        "subheads": 1.0
+        "wordCount": 2884,
+        "images": 16,
+        "subheads": 1
       },
       "mine": {
-        "wordCount": 2368,
-        "images": 5,
-        "subheads": 7
+        "wordCount": 2370.5,
+        "images": 5.0,
+        "subheads": 7.0
       },
       "verdict": "字数偏少",
       "advice": "写技术突破，先写「这个榜有多难进」再写「我们进了」，比直接报分数更有说服力"
@@ -23,16 +23,16 @@
       "form": "gzh-poster",
       "formLabel": "微信公众号 · 贴图",
       "viralSample": 7,
-      "selfSample": 43,
+      "selfSample": 46,
       "viral": {
         "wordCount": 400,
         "images": 9,
         "subheads": 0
       },
       "mine": {
-        "wordCount": 431,
-        "images": 6,
-        "subheads": 0
+        "wordCount": 433.0,
+        "images": 6.0,
+        "subheads": 0.0
       },
       "verdict": "字数达标",
       "advice": "贴图封面决定 90% 点击，先定封面再做内容，固定 2-3 类模板形成视觉记忆"
@@ -40,15 +40,15 @@
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
-      "viralSample": 38,
-      "selfSample": 56,
+      "viralSample": 41,
+      "selfSample": 60,
       "viral": {
-        "wordCount": 1677.0,
-        "images": 5.0,
-        "subheads": 0.0
+        "wordCount": 1640,
+        "images": 5,
+        "subheads": 0
       },
       "mine": {
-        "wordCount": 1347.0,
+        "wordCount": 1374.0,
         "images": 3.0,
         "subheads": 5.0
       },
@@ -58,10 +58,10 @@
     {
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
-      "viralSample": 26,
-      "selfSample": 56,
+      "viralSample": 28,
+      "selfSample": 60,
       "viral": {
-        "wordCount": 495.0,
+        "wordCount": 505.5,
         "images": 1.0,
         "subheads": 0.0
       },
