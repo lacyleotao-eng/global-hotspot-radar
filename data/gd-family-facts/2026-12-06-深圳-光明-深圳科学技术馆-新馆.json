@@ -1,0 +1,104 @@
+{
+  "slug": "2026-12-06-深圳-光明-深圳科学技术馆-新馆",
+  "checkedAt": "2026-12-06T08:31:57+08:00",
+  "tickets": [
+    {
+      "name": "常设展常规票",
+      "price": 50,
+      "note": "深圳市科协2026官方答疑所列价格；一、二层免费，三至六层常设展厅需购票。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "name": "60至65岁老人票",
+      "price": 32,
+      "note": "按官方答疑原表述记录；65岁边界见conflicts。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "name": "65岁以上老人票",
+      "price": 0,
+      "note": "免票，但官方答疑注明仍需预约锁票；65岁边界见conflicts。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "name": "6岁以下儿童票",
+      "price": 0,
+      "note": "2026官方答疑原文为“6岁以下免票”。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "name": "6周岁（不含）至18周岁（含）儿童优惠票",
+      "price": 32,
+      "note": "2025官方答疑列示，当前是否调整需在官方小程序核对。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "from": 60,
+      "to": 65,
+      "rule": "老人优惠票32元/人（按2026官方答疑原表述）。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "from": 65,
+      "rule": "65岁以上免票，但仍需预约锁票。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "to": 6,
+      "rule": "6岁以下免票。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "from": 6,
+      "to": 18,
+      "rule": "2025官方答疑写6周岁（不含）至18周岁（含）可购32元儿童优惠票。",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    }
+  ],
+  "hours": [
+    {
+      "date": "周二至周五（2025官方答疑口径）",
+      "open": "10:00",
+      "close": "17:00",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    },
+    {
+      "date": "周末及节假日（2025官方答疑口径）",
+      "open": "09:30",
+      "close": "17:00",
+      "lastTicketSale": "16:00",
+      "lastEntry": "16:30",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    },
+    {
+      "date": "周一（2025官方答疑口径）",
+      "closed": true,
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    }
+  ],
+  "booking": "官方答疑称需通过“深圳科学技术馆”微信小程序预约购票，不支持未预约参观且无现场购票窗口；65岁以上免票仍需预约锁票。当前可预约日期与放票规则需在小程序核对。来源见sources。",
+  "unknown": [
+    "2026-12-06当前开放时段及临时闭馆/延时安排；2025时段只作为最后找到的官方公开口径。",
+    "展项是否有身高限制、哪些项目需要二次预约；未找到可核的官方统一清单。",
+    "年龄正好65岁时适用32元老人票还是免票，官方“60至65岁”与“65岁以上”表述有交界。",
+    "2026儿童优惠票现行规则；当前可核的儿童32元口径来自2025官方答疑。"
+  ],
+  "sources": [
+    "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html",
+    "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html",
+    "官方微信小程序：“深圳科学技术馆”（预约及当日信息入口）"
+  ],
+  "conflicts": [
+    {
+      "field": "65岁年龄边界",
+      "values": [
+        "2026官方答疑：60至65岁老人票32元",
+        "2026官方答疑：65岁以上免票"
+      ],
+      "note": "两段官方表述在65岁边界重叠；事实档并列记录，购票前按官方小程序年龄规则确认，不替读者判断。"
+    }
+  ]
+}

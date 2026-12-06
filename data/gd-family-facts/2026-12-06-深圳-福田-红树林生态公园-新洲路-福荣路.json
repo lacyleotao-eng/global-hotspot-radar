@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-06-深圳-福田-红树林生态公园-新洲路-福荣路",
+  "checkedAt": "2026-12-06T08:31:57+08:00",
+  "tickets": [
+    {
+      "name": "公园入园",
+      "price": 0,
+      "note": "深圳市政府页面称福田红树林生态公园免费向公众开放。",
+      "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "from": 0,
+      "to": 3,
+      "rule": "自然力乐园适用于0–3岁低龄宝宝进行自然教育。",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+    }
+  ],
+  "hours": [
+    {
+      "date": "每日（公园页面当前公开信息）",
+      "open": "06:00",
+      "close": "23:00",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html"
+    }
+  ],
+  "booking": "公园官方页面未列出入园预约要求；鸟类观测活动、自然课堂是否需单独预约需另查当日公告。",
+  "unknown": [
+    "飞蓝堤当日可进入范围、潮汐时刻及观鸟窗口的临时开放安排。",
+    "公园自然课堂或观鸟活动是否需要报名/预约。",
+    "婴儿车具体通行路线及自然力乐园临时维护情况。",
+    "与公园相邻的福田红树林国家级自然保护区适用另一套规定；该保护区具体预约规则不在本事实档内。"
+  ],
+  "sources": [
+    "https://cgj.sz.gov.cn/xsmh/gysz/twf/etly/content/post_10841299.html（深圳市城市管理和综合执法局：开放时间、候鸟季、自然力乐园及飞蓝堤）",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12320310.html（深圳市政府：免费向公众开放）"
+  ],
+  "conflicts": []
+}

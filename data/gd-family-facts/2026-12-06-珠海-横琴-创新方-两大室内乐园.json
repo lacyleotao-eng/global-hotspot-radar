@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-06-珠海-横琴-创新方-两大室内乐园",
+  "checkedAt": "2026-12-06T08:31:57+08:00",
+  "tickets": [
+    {
+      "name": "狮门娱乐天地现行官方票价",
+      "price": null,
+      "note": "本轮未找到可核对的现行官方票价；不把平台促销价当作官方价。",
+      "source": "https://www.novotown.com.cn/"
+    },
+    {
+      "name": "国家地理探险家中心现行官方票价",
+      "price": null,
+      "note": "本轮未找到可核对的现行官方票价；不把平台促销价当作官方价。",
+      "source": "https://www.novotown.com.cn/"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "date": "狮门娱乐天地（横琴官方旅游页2022-04-08历史口径）",
+      "open": "11:00",
+      "close": "19:00",
+      "lastEntry": "18:00",
+      "source": "https://www.hengqin.gov.cn/macao_zh_hans/links/tourism/content/post_3471621.html"
+    },
+    {
+      "date": "国家地理探险家中心（横琴官方旅游页2022-04-08历史口径）",
+      "open": "10:00",
+      "close": "18:00",
+      "lastEntry": "17:00",
+      "source": "https://www.hengqin.gov.cn/macao_zh_hans/links/tourism/content/post_3471621.html"
+    }
+  ],
+  "booking": "当前官方预约入口、分时规则和现场购票政策未核实；写稿前需通过NOVOTOWN官方渠道查询。",
+  "unknown": [
+    "两馆当前官方门市票价、儿童票价格及票种对应内容。",
+    "两馆2026年12月实际营业时间、节假日安排及停止入场时间；已记录时段为2022官方历史页面。",
+    "两馆当前预约/现场购票规则。",
+    "两馆适用年龄、各项目身高线及陪同规定。",
+    "亲子票/联票是否仍在售及有效日期。"
+  ],
+  "sources": [
+    "https://www.hengqin.gov.cn/macao_zh_hans/links/tourism/content/post_3471621.html（横琴合作区官方旅游页，2022-04-08历史信息）",
+    "https://www.novotown.com.cn/（创新方官方站点，现行票价需继续核对）"
+  ],
+  "conflicts": []
+}
