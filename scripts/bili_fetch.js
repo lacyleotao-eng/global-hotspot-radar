@@ -89,7 +89,7 @@ const bytes = await download(info.play.url, job.video);
 console.log("VIDEO:", job.video, (bytes / 1048576).toFixed(1) + "MB");
 
 // 3) 弹幕（zlib 压缩 XML，页面内解压）
-let dan = { total: 0, top: [], sample: [] };
+let dan = { total: 0, top: [], items: [], sample: [] };
 try {
   const danSrc = `(async () => {
     const CID = ${Number(info.meta.cid)};
@@ -119,7 +119,7 @@ try {
       if (k.length >= 2 && k.length <= 14) freq[k] = (freq[k] || 0) + 1;
     }
     const top = Object.entries(freq).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 40);
-    return { total: items.length, top: top, sample: items.slice(0, 30) };
+    return { total: items.length, top: top, items: items, sample: items.slice(0, 30) };
   })()`;
   dan = await page.evaluate(danSrc);
 } catch (e) {
@@ -130,5 +130,5 @@ console.log("DANMAKU:", dan.total, "条");
 await fs.writeFile(job.meta || "/tmp/bili-meta.json",
   JSON.stringify(Object.assign({}, info.meta, { play: info.play }), null, 1), "utf8");
 await fs.writeFile(job.danmaku || "/tmp/bili-danmaku.json",
-  JSON.stringify({ meta: info.meta, danmakuTotal: dan.total, top: dan.top, sample: dan.sample }, null, 1), "utf8");
+  JSON.stringify({ meta: info.meta, danmakuTotal: dan.total, items: dan.items, top: dan.top, sample: dan.sample }, null, 1), "utf8");
 console.log("WROTE:", job.meta || "/tmp/bili-meta.json", "|", job.danmaku || "/tmp/bili-danmaku.json");

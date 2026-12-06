@@ -1,0 +1,31 @@
+{
+  "id": "BV1YyZHYvEYj",
+  "bvid": "BV1YyZHYvEYj",
+  "source": "bilibili",
+  "aid": 114257572139051,
+  "cid": 29169682374,
+  "title": "索尼16mm f1.8 实力如何，对比测试和实战应用一探究竟",
+  "channel": "8K8K",
+  "channelMid": 4345670,
+  "duration": 455,
+  "viewCount": 252395,
+  "uploadDate": "20250331",
+  "webpage": "https://www.bilibili.com/video/BV1YyZHYvEYj",
+  "category": "摄影 / 器材实测",
+  "categoryKey": "create",
+  "guideTitle": "索尼16mm F1.8 G：6项实测看懂适用边界",
+  "dek": "从67mm滤镜口径、15cm最近对焦到视频防抖裁切，按作者的对比步骤核对这枚16mm F1.8 G；重点看测试条件和未覆盖的问题。",
+  "city": "",
+  "steps": 10,
+  "images": 8,
+  "cover": "img/01-lens-pair.jpg",
+  "digestAt": "2026-12-06",
+  "stats": {
+    "view": 252395,
+    "like": 1558,
+    "favorite": 1045,
+    "danmaku": 150
+  },
+  "transcriptSource": "local-asr:faster-whisper-small",
+  "note": "B 站 x/player/v2 返回的 ai-zh 字幕地址不稳定；本稿事实源为片内音轨的本地 ASR 转写，未采信平台 AI 字幕。"
+}

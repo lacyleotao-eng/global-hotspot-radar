@@ -72,10 +72,29 @@ def main():
                 it["notes"] = args.reason or "未写原因"
                 hit += 1
         if not hit:
+            # B 站每日选片单独存放在 data/bili-plan/<date>.json；也支持从
+            # 同一个 --abandon 入口留痕，匹配 slug 或 bvid。
+            bili_path = ROOT / "data" / "bili-plan" / f"{args.date}.json"
+            if bili_path.exists():
+                try:
+                    bili_plan = json.loads(bili_path.read_text("utf-8"))
+                except Exception as e:
+                    print(f"[error] {bili_path} 解析失败：{e}", file=sys.stderr)
+                    return 2
+                for it in (bili_plan.get("items") or []):
+                    if args.abandon in (it.get("slug"), it.get("bvid")):
+                        it["status"] = "abandoned"
+                        it["notes"] = args.reason or "未写原因"
+                        hit += 1
+                if hit:
+                    bili_path.write_text(json.dumps(bili_plan, ensure_ascii=False, indent=1), "utf-8")
+                    print(f"[abandon] B 站 {args.abandon}｜{args.reason}")
+        if not hit:
             print(f"[warn] 计划里没有 slug={args.abandon}")
         else:
-            path.write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")
-            print(f"[abandon] {args.abandon}｜{args.reason}")
+            if any(it.get("slug") == args.abandon for it in items):
+                path.write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")
+                print(f"[abandon] {args.abandon}｜{args.reason}")
 
     for it in items:
         if it.get("status") != "abandoned" and is_done(it):
