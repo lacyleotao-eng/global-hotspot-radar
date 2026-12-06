@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-06-惠州-惠城-惠州西湖-水东街-朝京门",
+ "videoId": "O5kucj7OKJA",
+ "place": "惠州惠城 · 惠州西湖 + 朝京门 + 水东街",
+ "checkedAt": "2026-12-06T16:31:00+08:00",
+ "checkedBy": "广东亲子第 3 轮。票价、景区等级、地址、历史沿革和临时施工信息优先核对官方/公开渠道；无权威口径的项目保留为未知。",
+ "tickets": [
+  {
+   "name": "惠州西湖景区入园",
+   "price": 0,
+   "note": "惠州市有关通告自 2012-06-28 起全面免费开放；不含餐饮、交通等个人消费。",
+   "source": "惠州文明网，2024-02-23，https://hz.wenming.cn/wmly/202402/t20240223_8435731.htm"
+  },
+  {
+   "name": "水东街进入",
+   "price": null,
+   "note": "未找到当前官方统一门票或预约说明；正文不承诺免费或需预约。",
+   "source": "未核到统一官方票务信息，见 unknown。"
+  },
+  {
+   "name": "游船、观光车及沿街商户消费",
+   "price": null,
+   "note": "服务和商户价格未核到统一官方价目；按现场公示或店铺页面为准。",
+   "source": "未核到可用的统一官方价目，见 unknown。"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [],
+ "hours": [],
+ "booking": "惠州西湖主游览区的现行分入口开放时刻、预约要求和游船班次未从可核验的官方页面确认；出发当天查看景区公告。朝京门与水东街的具体开放/营业时间按现场及商户公告。",
+ "transport": {
+  "address": "惠州西湖景区名录地址：惠州市惠城区环城西路 2 号。",
+  "source": "惠州市文化广电旅游体育局，《惠州市国家A级旅游景区名录（2026年1月更新）》，https://wgltj.huizhou.gov.cn/zwgk/whzf/whzfdt/content/post_5684915.html",
+  "parking": "西湖与老街周边实时车位、收费及停车场入口未核到统一官方信息；自驾前查地图与现场标牌，不把停车费估作免费。"
+ },
+ "officialFacts": [
+  {
+   "fact": "惠州西湖西湖景区列为国家 5A 级旅游景区。",
+   "source": "惠州市文化广电旅游体育局，https://wgltj.huizhou.gov.cn/zwgk/whzf/whzfdt/content/post_5684915.html"
+  },
+  {
+   "fact": "惠州市民政局资料记载朝京门始建于明洪武三年（1370），现有建筑于 2006 年结合防洪需要重建。",
+   "source": "惠州市民政局，2025-01-22，https://mzj.huizhou.gov.cn/bmfw/qhdm/content/post_5448275.html"
+  }
+ ],
+ "temporaryClosures": [
+  {
+   "area": "百花洲、红棉水榭",
+   "from": "2026-10-30",
+   "to": "2026-12-20",
+   "note": "施工围蔽期间停止开放；路线避开围挡并遵守现场指引。",
+   "source": "惠州西湖国家风景名胜区地点公告（百度地图页面），https://www.baidu.com/sf?c=301&cinema_uid=&cn=%E6%83%A0%E5%B7%9E%E5%B8%82&dspName=iphone&ext=%7B%22loc%22:%2212735607.86,2626689.03%22,%22c%22:%22301%22,%22cn%22:%22%25E6%2583%25A0%25E5%25B7%259E%25E5%25B8%2582%22,%22poi_zone%22:%22%22,%22user_loc%22:%22%22,%22sc%22:%22301%22,%22scn%22:%22%22,%22zone%22:%22%22&flag_road=&from_sf=1&frorder=1&frsrcid=4255&group=commonkg_home&hit_sid=yes&lid=7607884075667154108&loc=12735607.86%2C2626689.03&ms=1&nqt=ninf&nwd=18dc201333762bf6be48420d&openapi=1&pd=poi&poi_type=scope&poi_zone=&referlid=11524406789061558733&resource_id=4256&sc=301&scn=&sfrom=search_47198&title=%E6%83%A0%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%9B%BD%E5%AE%B6%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA&tn=1501&to_sf_tag=AAAAA%E6%99%AF%E5%8C%BA+%E6%B9%96%E6%B3%8A&top=%7B%22sfhs%22:1%7D&user_loc=&word=18dc201333762bf6be48420d&zone="
+  }
+ ],
+ "routePlan": {
+  "kind": "编辑建议时间表，不是景区运营时刻",
+  "schedule": [
+   ["14:00", "16:00", "惠州西湖主游览区，挑苏堤、九曲桥、湖边栈道等可开放路段慢走"],
+   ["16:00", "16:30", "留作转场与休息，按当天交通调整"],
+   ["16:30", "17:30", "朝京门外观与江边停留；不进入围挡或车行道"],
+   ["17:30", "20:00", "水东街骑楼街区、晚餐与夜间散步；商户营业逐家确认"]
+  ],
+  "source": "编辑安排；并非官方发布的班次或开放时刻。"
+ },
+ "unknown": [
+  "惠州西湖各入口在出行日的开放/停止入园时刻及是否临时闭园",
+  "游船、观光车当日票价、班次和天气停航规则",
+  "水东街是否有统一预约、门票及固定夜市开摊时间",
+  "水东街各商户营业时刻、儿童座椅、儿童餐和店铺价格",
+  "周边停车场实时空位、收费标准与节假日交通管制",
+  "全线路推车连续通行条件、儿童卫生间与母婴设施"
+ ],
+ "sources": [
+  "https://hz.wenming.cn/wmly/202402/t20240223_8435731.htm",
+  "https://wgltj.huizhou.gov.cn/zwgk/whzf/whzfdt/content/post_5684915.html",
+  "https://mzj.huizhou.gov.cn/bmfw/qhdm/content/post_5448275.html",
+  "https://www.baidu.com/sf?c=301&cinema_uid=&cn=%E6%83%A0%E5%B7%9E%E5%B8%82&dspName=iphone&ext=%7B%22loc%22:%2212735607.86,2626689.03%22,%22c%22:%22301%22,%22cn%22:%22%25E6%2583%25A0%25E5%25B7%259E%25E5%25B8%2582%22,%22poi_zone%22:%22%22,%22user_loc%22:%22%22,%22sc%22:%22301%22,%22scn%22:%22%22,%22zone%22:%22%22&flag_road=&from_sf=1&frorder=1&frsrcid=4255&group=commonkg_home&hit_sid=yes&lid=7607884075667154108&loc=12735607.86%2C2626689.03&ms=1&nqt=ninf&nwd=18dc201333762bf6be48420d&openapi=1&pd=poi&poi_type=scope&poi_zone=&referlid=11524406789061558733&resource_id=4256&sc=301&scn=&sfrom=search_47198&title=%E6%83%A0%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%9B%BD%E5%AE%B6%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA&tn=1501&to_sf_tag=AAAAA%E6%99%AF%E5%8C%BA+%E6%B9%96%E6%B3%8A&top=%7B%22sfhs%22:1%7D&user_loc=&word=18dc201333762bf6be48420d&zone="
+ ],
+ "conflicts": []
+}
