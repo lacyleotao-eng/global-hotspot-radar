@@ -1,0 +1,118 @@
+{
+ "slug": "2026-12-06-江门-蓬江-三十三墟街-长堤历史文化街区",
+ "videoId": "063mzfEHv1k",
+ "place": "江门蓬江 · 三十三墟街 + 长堤历史文化街区 / 长堤分馆",
+ "checkedAt": "2026-12-06T13:17:00+08:00",
+ "checkedBy": "江门市文化广电旅游体育局、江门市工业和信息化局、蓬江区政府公开信息复核；建议时段为编辑安排。",
+ "tickets": [
+  {
+   "name": "江门市博物馆长堤分馆",
+   "price": null,
+   "note": "官方开馆页未列票价；出发前致电场馆确认，不写免费或固定费用。",
+   "source": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3419/mpost_3419610.html"
+  },
+  {
+   "name": "三十三墟街 / 长堤街区户外步行段",
+   "price": null,
+   "note": "未找到当前街区统一门票或单项收费表；沿街餐饮、零售消费按现场标价。",
+   "source": "https://www.jiangmen.gov.cn/bmpd/jmsgyhxxhj/gxxx/gzdt/content/post_3533027.html"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [
+  {
+   "from": null,
+   "to": null,
+   "rule": "长堤分馆与街区步行路线未查到官方年龄/身高限制；带小龄儿童按体力缩短步行。",
+   "source": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3419/mpost_3419610.html"
+  }
+ ],
+ "hours": [
+  {
+   "place": "江门市博物馆长堤分馆",
+   "open": "10:00",
+   "close": "18:00",
+   "note": "周二至周日开放，周一闭馆；法定节假日及临时安排按馆方公告核对。",
+   "source": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3419/mpost_3419610.html"
+  },
+  {
+   "place": "三十三墟街与长堤历史文化街区户外街巷",
+   "open": null,
+   "close": null,
+   "note": "未找到街区统一开放时段；店铺单独营业时间以当天公示为准。",
+   "source": "https://www.jiangmen.gov.cn/bmpd/jmsgyhxxhj/gxxx/gzdt/content/post_3533027.html"
+  },
+  {
+   "place": "江门墟沉浸式主题集市",
+   "open": "13:00",
+   "close": "22:00",
+   "note": "江门日报2026-10-14报道的国庆假期档；官方报道指该活动主要在中秋、国庆推出。官方活动通知列2026-09-25至09-27、2026-10-01至10-07。该档期已过，未查到本次写稿时的后续日期，不作为常态营业时段。",
+   "source": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3568567.html"
+  }
+ ],
+ "booking": "长堤分馆常态预约规则未在官方开馆页列明；9月25日至10月7日假期延时开放公告曾说明当期免预约，不能外推至平日。咨询电话：0750-3936980。",
+ "transport": {
+  "railStation": "高铁抵达站与老城末段车次/用时按出发日地图和铁路信息查询；本文不复用旧游记的固定车程。",
+  "lastMile": "按官方地址“江门市蓬江区堤东路234、235号”导航至江门市博物馆长堤分馆。蓬江区政府2023年公交文章曾列常安路、钓台路等站点及多条线路，信息较旧，实际以江门公汽/地图当天实时路线为准。",
+  "stroller": "官方江门市工信局介绍三十三墟街因33级青石板台阶得名；没有找到该路段无障碍/婴儿车绕行说明。需推车的家庭先看现场路面，优先使用背带或跳过台阶段；不要默认推车可上石阶。",
+  "parking": "未找到三十三墟街、长堤分馆当前可用停车位数和统一收费；老城道路较窄，自驾前查实时车位与现场收费。"
+ },
+ "route": [
+  {
+   "time": "10:00–11:30",
+   "place": "江门市博物馆长堤分馆",
+   "status": "编辑建议",
+   "note": "馆方公布常态时段为10:00–18:00，周一闭馆；先看展再走户外路段。"
+  },
+  {
+   "time": "11:30–12:30",
+   "place": "长堤街区午餐",
+   "status": "编辑建议",
+   "note": "店铺单独营业、价格以当日现场为准。"
+  },
+  {
+   "time": "12:30–13:30",
+   "place": "树荫处休息 / 补水",
+   "status": "编辑建议",
+   "note": "找当天开放的室内店铺或公共休息点，不承诺特定门店时段。"
+  },
+  {
+   "time": "13:30–14:00",
+   "place": "步行转场至三十三墟街",
+   "status": "编辑建议",
+   "note": "走路时间随落客点与孩子速度调整。"
+  },
+  {
+   "time": "14:00–15:00",
+   "place": "三十三级青石台阶与旧街",
+   "status": "编辑建议",
+   "note": "台阶段先评估孩子与推车，体力不适就缩短或跳过。"
+  },
+  {
+   "time": "15:00–16:00",
+   "place": "长堤骑楼街区慢走",
+   "status": "编辑建议",
+   "note": "按孩子兴趣挑一段，不把活动摊位当常驻点。"
+  },
+  {
+   "time": "16:00–16:30",
+   "place": "小吃/超市补给后返程",
+   "status": "编辑建议",
+   "note": "摊店营业与价目当天核实；返程按实时公交/车次倒排。"
+  }
+ ],
+ "unknown": [
+  "长堤分馆常态门票价格、预约方式与节假日特殊安排",
+  "街区、市场与店铺当前营业时间、价格及江门墟下一次主题集市日期",
+  "三十三级台阶的婴儿车/轮椅通行方式与绕行路线",
+  "出行日到江门站或江门东站的接驳线路、运行时间和停车收费"
+ ],
+ "sources": [
+  "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3419/mpost_3419610.html",
+  "https://www.jiangmen.gov.cn/bmpd/jmsgyhxxhj/gxxx/gzdt/content/post_3533027.html",
+  "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3568567.html",
+  "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3562347.html",
+  "https://www.pjq.gov.cn/jrpj/pjly/content/post_2843001.html"
+ ],
+ "riskNote": "不将中秋/国庆的江门墟主题集市当成日常营业；不宣称全程免费、馆方免费或无需预约。33级石阶为已核实的亲子动线限制；所有行程时段均标注为编辑建议。"
+}

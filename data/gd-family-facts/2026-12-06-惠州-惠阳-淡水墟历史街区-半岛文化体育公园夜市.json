@@ -1,0 +1,137 @@
+{
+ "slug": "2026-12-06-惠州-惠阳-淡水墟历史街区-半岛文化体育公园夜市",
+ "videoId": "9MzLYDGsg3k",
+ "place": "惠州惠阳 · 淡水墟文化特色街区 + 半岛文化体育公园 / 半岛滨水公园",
+ "checkedAt": "2026-12-06T12:52:36+08:00",
+ "checkedBy": "惠阳区政府、惠州市文广旅体局及惠州市审计局公开信息复核；行程时段标注为编辑建议，不作营业承诺。",
+ "tickets": [
+  {
+   "name": "淡水墟文化特色街区公共步行空间",
+   "price": null,
+   "note": "未找到当前官方统一门票或价目表；不按“全程零消费”写。店铺消费另计。",
+   "source": "https://wgltj.huizhou.gov.cn/zwgk/gzdt/whrd/content/post_5535890.html"
+  },
+  {
+   "name": "半岛体育文化公园 / 半岛滨水公园",
+   "price": null,
+   "note": "官方公开资料介绍其为市民公共休闲空间，但未找到当前统一票价/单项收费表；以现场公告为准。",
+   "source": "https://www.huiyang.gov.cn/zmhd/xfrx/jd/content/post_5406538.html"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [
+  {
+   "from": null,
+   "to": null,
+   "rule": "街区步行与公园公共空间未查到官方年龄或身高门槛；不是儿童游乐设施票种。",
+   "source": "https://www.huiyang.gov.cn/zmhd/xfrx/jd/content/post_5406538.html"
+  }
+ ],
+ "hours": [
+  {
+   "place": "淡水墟文化特色街区",
+   "open": null,
+   "close": null,
+   "note": "街区/店铺没有找到当前统一开放时段；节庆活动另看当期通知。",
+   "source": "https://wgltj.huizhou.gov.cn/zwgk/gzdt/whrd/content/post_5535890.html"
+  },
+  {
+   "place": "半岛体育文化公园与半岛滨水公园",
+   "open": null,
+   "close": null,
+   "note": "政府公开答复未列具体开放时段；现场公告为准。",
+   "source": "https://www.huiyang.gov.cn/zmhd/xfrx/jd/content/post_5406538.html"
+  },
+  {
+   "place": "半岛一带夜间餐饮/市集",
+   "open": null,
+   "close": null,
+   "note": "2026 年地方文旅报道提到半岛电厂夜市，但未列固定开摊/收摊时间；当日营业需另核。",
+   "source": "https://www.hznews.com/xqrm/hyq/202605/t20260520_1652287.shtml"
+  }
+ ],
+ "booking": "未查到街区与公园公共步行路线的统一预约入口；如遇节庆活动，按活动通知另行核验。",
+ "transport": {
+  "railStation": "惠阳站原名惠州南站；现有广汕高铁惠州南站是另一处车站，站名与位置不同。深圳/广州方向的车次、票价、乘车时间、末班车均以 12306 出发日查询为准，不复用“50 分钟”旧说。",
+  "lastMile": "建议用地图分别搜索“淡水墟文化特色街区”“半岛滨水公园”核对实时落客点；未找到官方公布的两点间固定车程或公交方案。",
+  "stroller": "惠阳区政府答复：公园入口闸口宽度考虑婴儿车和轮椅通过；半岛桥南桥头、崇德园、游泳馆停车场、体育文化公园东入口设无障碍通道。公园入口设置栏杆以阻止汽车、电动车和三轮车进入。",
+  "parking": "政府答复提及游泳馆停车场作为相关入口；车位数量、当前开放与收费标准未核实。建议公共交通/网约车；自驾先查实时停车信息。"
+ },
+ "route": [
+  {
+   "time": "15:00–16:30",
+   "place": "淡水墟文化特色街区",
+   "status": "编辑建议",
+   "note": "先逛老街与沿河段；实际店铺营业及步行范围按现场调整。"
+  },
+  {
+   "time": "16:30–17:00",
+   "place": "前往半岛片区",
+   "status": "编辑建议",
+   "note": "转场时间因落客点和交通变化，不作为固定车程。"
+  },
+  {
+   "time": "17:00–18:00",
+   "place": "半岛体育文化公园 / 半岛滨水公园",
+   "status": "编辑建议",
+   "note": "推车从已标注的无障碍入口进；走短段即可。"
+  },
+  {
+   "time": "18:00–19:30",
+   "place": "半岛一带用晚饭",
+   "status": "编辑建议",
+   "note": "如夜市/商铺当日营业再安排；不是官方开摊时间。"
+  },
+  {
+   "time": "19:30–20:00",
+   "place": "河岸短走与休息",
+   "status": "编辑建议",
+   "note": "只走孩子体力允许的一段，夜间留在照明人行空间。"
+  },
+  {
+   "time": "20:00–21:00",
+   "place": "返程缓冲",
+   "status": "编辑建议",
+   "note": "按已购 12306 车次倒排；车次可能早于此时间，优先保证进站。"
+  }
+ ],
+ "unknown": [
+  "街区与公共公园当前是否有统一门票、节庆/单项收费",
+  "街区、商铺、公园及夜市当前营业时段和固定开摊时间",
+  "半岛片区停车场车位、开放状态与收费",
+  "街区全线推车通行情况及台阶/路面维护状态",
+  "出行日深圳/广州至惠阳站车次、票价、运行时间与末班车"
+ ],
+ "conflicts": [
+  {
+   "field": "站名",
+   "values": [
+    "原厦深线惠州南站现名惠阳站",
+    "广汕高铁惠州南站为另一站点"
+   ],
+   "note": "按惠州市审计局2023年站名介绍区分；购票时以12306当日显示站名为准。"
+  },
+  {
+   "field": "夜市名称/时段",
+   "values": [
+    "旧资料称半岛桥下摊点",
+    "2024年后政府/地方新闻报道红桥夜市规范管理，2026年又报道半岛电厂夜市"
+   ],
+   "note": "名称与经营点位可能调整；本稿不写固定开摊时刻，出发前查当日地图/商户公告。"
+  }
+ ],
+ "sources": [
+  "https://wgltj.huizhou.gov.cn/zwgk/gzdt/whrd/content/post_5535890.html",
+  "https://www.huiyang.gov.cn/zmhd/xfrx/jd/content/post_5406538.html",
+  "https://sjj.huizhou.gov.cn/zwgk/gzdt/content/post_5110481.html",
+  "https://www.huiyang.gov.cn/zwgk/jyxx/cqjy/cqjygpgg/content/mpost_5715198.html",
+  "https://www.hznews.com/xqrm/hyq/202605/t20260520_1652287.shtml",
+  "https://www.hznews.com/xqrm/hyq/202411/t20241112_1575214.shtml",
+  "https://static.nfnews.com/content/202412/25/c10374788.html",
+  "https://huizhou.bendibao.com/jingdian/huizhoushihuiyangqubandaodianchangxintiandiguangchang/",
+  "https://www.cscec.com/xwzx_new/zqydt_new/202302/3623532.html",
+  "https://www.amap.com/place/B02F002NTN",
+  "https://www.12306.cn/"
+ ],
+ "riskNote": "不沿用候选标题中的“0元一日”“50分钟”作为当前保证：统一票价、夜市时刻、停车费、车次均未找到可引用的现行权威数字。用惠阳区政府公开的推车入口信息支撑亲子约束，时间表标为建议。"
+}
