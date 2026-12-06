@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-06-深圳-光明-深圳科学技术馆-新馆",
-  "checkedAt": "2026-12-06T08:31:57+08:00",
+  "checkedAt": "2026-12-06T09:19:23+08:00",
   "tickets": [
     {
       "name": "常设展常规票",
@@ -89,7 +89,8 @@
   "sources": [
     "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html",
     "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html",
-    "官方微信小程序：“深圳科学技术馆”（预约及当日信息入口）"
+    "官方微信小程序：“深圳科学技术馆”（预约及当日信息入口）",
+    "https://www.youtube.com/watch?v=g00Hnpl6unI"
   ],
   "conflicts": [
     {
@@ -100,5 +101,181 @@
       ],
       "note": "两段官方表述在65岁边界重叠；事实档并列记录，购票前按官方小程序年龄规则确认，不替读者判断。"
     }
-  ]
+  ],
+  "address": {
+    "value": "深圳市光明区光辉大道8号",
+    "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+  },
+  "transport": [
+    {
+      "mode": "地铁",
+      "rule": "6号线光明站C/D口，经二层连廊直达科技馆二层北门或南门",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    }
+  ],
+  "floorGuide": [
+    {
+      "floor": "一层、二层",
+      "rule": "免费开放",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "floor": "三层至六层",
+      "rule": "常设展厅需购票",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "floor": "三层",
+      "name": "美好生活展厅；官方答复建议入馆后先看这一层",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "floor": "四层",
+      "name": "智慧产业展厅；官方答复作为后续路线",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "floor": "五层",
+      "name": "宇宙探源展厅；官方答复作为后续路线",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "floor": "一层",
+      "name": "官方答复建议在此安排午餐",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    }
+  ],
+  "suggestedSchedule": {
+    "note": "周末示例；楼层顺序和场馆时段取自官方答复，具体每层停留时间为编辑规划，不是官方场次。出发前按小程序可预约时段调整。",
+    "items": [
+      {
+        "time": "09:30",
+        "action": "入馆；2025年官方答复的周末开放时间为09:30",
+        "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+      },
+      {
+        "time": "09:40–11:00",
+        "action": "三层美好生活展厅（编辑建议停留）",
+        "source": "深圳市科协2026-06-04官方答复；停留时长为编辑规划"
+      },
+      {
+        "time": "11:00–12:00",
+        "action": "四层智慧产业展厅（编辑建议停留）",
+        "source": "深圳市科协2026-06-04官方答复；停留时长为编辑规划"
+      },
+      {
+        "time": "12:00–13:00",
+        "action": "一层午餐（官方答复建议在此安排午餐；时长为编辑规划）",
+        "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+      },
+      {
+        "time": "13:00–15:00",
+        "action": "五层宇宙探源展厅（编辑建议停留）",
+        "source": "深圳市科协2026-06-04官方答复；停留时长为编辑规划"
+      },
+      {
+        "time": "15:00–16:00",
+        "action": "回看一、二层免费区域（编辑建议）",
+        "source": "深圳市科协2026-06-04官方答复；开放以当日为准"
+      },
+      {
+        "time": "16:00",
+        "action": "周末停止售票；建议开始收尾",
+        "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+      },
+      {
+        "time": "16:30",
+        "action": "周末停止入馆",
+        "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+      },
+      {
+        "time": "17:00",
+        "action": "周末闭馆",
+        "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+      }
+    ]
+  },
+  "imageEvidence": [
+    {
+      "file": "img/01-atrium.jpg",
+      "timestamp": "00:02:34",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "中庭挑高空间"
+    },
+    {
+      "file": "img/02-gene-exhibit.jpg",
+      "timestamp": "00:03:20",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "基因主题立体展项"
+    },
+    {
+      "file": "img/03-planetarium-board.jpg",
+      "timestamp": "00:03:08",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "球幕排片提示牌；未用其旧排片作现行事实"
+    },
+    {
+      "file": "img/04-universe-exhibit.jpg",
+      "timestamp": "00:05:12",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "宇宙主题展区"
+    },
+    {
+      "file": "img/05-flight-exhibit.jpg",
+      "timestamp": "00:06:44",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "飞行器模型展项"
+    },
+    {
+      "file": "img/06-blue-room.jpg",
+      "timestamp": "00:07:18",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "蓝色灯带展厅通道"
+    },
+    {
+      "file": "img/07-communications-gallery.jpg",
+      "timestamp": "00:07:28",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "通信科技专题展区及留言墙"
+    },
+    {
+      "file": "img/08-coin-phone.jpg",
+      "timestamp": "00:07:40",
+      "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+      "description": "投币式公用电话展品"
+    }
+  ],
+  "sourceNotes": [
+    {
+      "title": "深圳尖兵第1044期（深圳市科协与深圳科学技术馆答复）",
+      "publishedAt": "2026-06-04",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    },
+    {
+      "title": "深圳尖兵第1006期（深圳市科协与深圳科学技术馆答复）",
+      "publishedAt": "2025-07-18",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    }
+  ],
+  "exhibits": [
+    {
+      "floor": "三层",
+      "name": "“飞行者”飞行体验",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1578470.html"
+    },
+    {
+      "floor": "四层",
+      "name": "“奋斗者”号模型、机器狗表演",
+      "source": "https://szjgdj.sz.gov.cn/home/ztzl/mxq/jmlb/content/post_1735653.html"
+    }
+  ],
+  "videoMeta": {
+    "title": "週末旅行團-深圳篇 EP.158｜深圳科学技术馆",
+    "channel": "Play Map 玩咩好",
+    "durationSeconds": 584,
+    "durationDisplay": "9分44秒",
+    "viewCount": 33336,
+    "source": "https://www.youtube.com/watch?v=g00Hnpl6unI",
+    "note": "浏览量取入池计划记录；不用于文章结论。"
+  }
 }
