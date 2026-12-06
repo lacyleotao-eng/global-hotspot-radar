@@ -1,0 +1,118 @@
+{
+  "results": [
+    {
+      "name": "ai",
+      "prompt": "纪实摄影，现代科技公司的会议室，几位员工只拍摄背影或手部，在圆桌边讨论，桌上放着两台合起且屏幕完全不可见的笔记本电脑与空白纸张，窗边自然光，表达团队协作与工具选择，不出现任何可读内容，16:9 横构图。画面中没有任何文字、字母、数字、logo、水印、品牌。",
+      "outs": [
+        "assets/images/ai-db-4.jpeg",
+        "assets/images/ai-db-5.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/18151bdd349d414bb3ce9aad666768c9.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMjFNQzVKbVVhSkI=.png?lk3s=8e244e95&rcl=20261206083857777F04E8042A8A688660&rrcfp=d623987c&x-expires=2112741537&x-signature=jQXGZ2FLJV9cVpzDcn9O6MbpORI%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7fa7e11021bd4495b3a94e889d94016f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMjFNQzVKbVVhSkI=.png?lk3s=8e244e95&rcl=20261206083857777F04E8042A8A688660&rrcfp=d623987c&x-expires=2112741537&x-signature=OJbEDlIFx6shQ0BoNUUEYfFp6Qs%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2597498,
+        2847002
+      ]
+    },
+    {
+      "name": "6-4-10",
+      "prompt": "克制的汽车新闻纪实摄影，从后排侧后方拍摄一名驾驶者双手自然握住方向盘，前方是标线清晰的城市快速路与道路车流，晴朗日光，车内中控屏和仪表盘不入镜，车辆没有可见品牌，16:9 横构图。画面中没有任何文字、字母、数字、车牌、标识、logo、水印。",
+      "outs": [
+        "assets/images/6-4-10-db-1.jpeg",
+        "assets/images/6-4-10-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6af5d2ebb67a4f76b963b9cec3ed9acf.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNFo3WTJDT3cwd2I=.png?lk3s=8e244e95&rcl=20261206083925979C5EB58C14EC6A1984&rrcfp=d623987c&x-expires=2112741565&x-signature=UfPLQfa8hetVUwtnxQUeLNgbbL8%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/3eff3496f7164b20abeb63c1f03db541.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNFo3WTJDT3cwd2I=.png?lk3s=8e244e95&rcl=20261206083925979C5EB58C14EC6A1984&rrcfp=d623987c&x-expires=2112741565&x-signature=DbYIqwd0hazn%2FG3okNRO6dwMXaQ%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2793280,
+        3019409
+      ]
+    },
+    {
+      "name": "28-68",
+      "prompt": "舞台纪实摄影，空旷的音乐厅舞台中央立着一支经典立式麦克风，暖色聚光灯照亮舞台一角，远处座席柔和虚化，氛围安静怀旧，不出现人物或演出海报，16:9 横构图。画面中没有任何文字、字母、数字、标牌、logo、水印。",
+      "outs": [
+        "assets/images/28-68-db-1.jpeg",
+        "assets/images/28-68-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/cb8ec96cf2ed4f2e97aeee0e42cc70e9.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNnNLY01veWxLaE8=.png?lk3s=8e244e95&rcl=202612060839533BC4ECEB2843FD26B2B5&rrcfp=d623987c&x-expires=2112741593&x-signature=IllcwYDg6Qib5ZD53F4w3s2Pfvk%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/e2d5ef434b5345f7af3281144f97d5ae.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNnNLY01veWxLaE8=.png?lk3s=8e244e95&rcl=202612060839533BC4ECEB2843FD26B2B5&rrcfp=d623987c&x-expires=2112741593&x-signature=AEOJugiwFZqyq%2BNDiL1RkiTCp9E%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2566310,
+        2902417
+      ]
+    },
+    {
+      "name": "ai-anthropic",
+      "prompt": "新闻纪实摄影，传统议会会议厅的宽幅空镜，木质弧形座席与中央讲台，桌面放着翻开的空白文件夹，庄重中性，无徽章、无国旗、无人物，16:9 横构图。画面中没有任何文字、字母、数字、标识、logo、水印。",
+      "outs": [
+        "assets/images/ai-anthropic-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/458d46e27643477eaf30438ef77d3e24.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExM25rWlYwdWJTZFk=.png?lk3s=8e244e95&rcl=20261206084020C272DD81C8E6752444AC&rrcfp=d623987c&x-expires=2112741620&x-signature=NvQxhacGXtFIVVx0v21JFSJD9b0%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        4109589
+      ]
+    },
+    {
+      "name": "yo-app",
+      "prompt": "极简科技静物摄影，一部没有品牌的智能手机平放在木质桌面，屏幕完全纯白无界面，柔和晨光从侧面照入，旁边只有一只无线耳机，16:9 横构图。画面中没有任何文字、字母、数字、图标、品牌、logo、水印。",
+      "outs": [
+        "assets/images/yo-app-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/96942b42ab424c4c95fa80b9d8e4d721.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRDZWVjFIZ2RqQk0=.png?lk3s=8e244e95&rcl=2026120608404862D5E3DC0B4BB66EE566&rrcfp=d623987c&x-expires=2112741649&x-signature=j842KrYV6A2hMAwcFrGQTKUnJ0s%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2940120
+      ]
+    },
+    {
+      "name": "instagram-ai",
+      "prompt": "生活方式纪实摄影，年轻摄影师在公园里举起无品牌手机为朋友拍摄自然光人像，画面聚焦手部、手机背面和被摄者侧影，手机屏幕不可见，真实轻松，16:9 横构图。画面中没有任何文字、字母、数字、品牌、logo、水印。",
+      "outs": [
+        "assets/images/instagram-ai-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/5906036e005247a59af9c2f68d840989.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOWpJV3BYVWNuNk4=.png?lk3s=8e244e95&rcl=2026120608412179CA2101104070619113&rrcfp=d623987c&x-expires=2112741681&x-signature=Ya82AJtydK5ZGveHCe%2B7wXtzuqI%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3338674
+      ]
+    },
+    {
+      "name": "github",
+      "prompt": "科技纪实摄影，开发者双手在笔记本键盘上操作，屏幕只呈现模糊的蓝紫色抽象色块网格、完全不可辨认且没有任何界面文字，桌面简洁，屏幕边框无品牌，16:9 横构图。画面中没有任何文字、字母、数字、代码、品牌、logo、水印。",
+      "outs": [
+        "assets/images/github-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7a71f6d3919444f099f9342b03c65ee4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRW9tZ0JkNnQzdXM=.png?lk3s=8e244e95&rcl=20261206084148102CB1537957E87A94F4&rrcfp=d623987c&x-expires=2112741708&x-signature=6tdPurszmdbyhsQ6%2B9clEONelJM%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2559739
+      ]
+    }
+  ]
+}

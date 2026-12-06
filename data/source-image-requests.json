@@ -1,96 +1,111 @@
 {
-  "builtAt": "2026-12-05T04:46:29+08:00",
+  "builtAt": "2026-12-06T04:46:29+08:00",
   "jobs": [
     {
-      "slug": "3-31-81-19-14-0-44",
+      "slug": "26",
       "urls": [
-        "https://app.xinhuanet.com/news/article.html?articleId=20261204b48db90a29424b50a4c9b4ffcc0944cf",
-        "https://www.sport.gov.cn/n20001280/n20745751/c30213269/content.html",
-        "https://news.cyol.com/gb/tiyu/articles/2026-12/04/content_4wPKo3h26K.html"
+        "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20261205f921eb3c9f994b778e4f05f2c8005d6a",
+        "https://www.news.cn/politics/20261205/2c0e15a40ff841c395228216add1a15e/c.html",
+        "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
       ]
     },
     {
-      "slug": "12306",
+      "slug": "e2-a4fb5b",
       "urls": [
-        "https://www.china.com.cn/txt/2026-12/04/content_118800844.shtml",
-        "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6b123bd4e4b0e14252fcf52c.html",
-        "https://news.china.com.cn/2026-12/04/content_118799979.shtml"
+        "https://mp.weixin.qq.com/s?__biz=MzkyODE4MTEwNg==&mid=2247502591&idx=1&sn=94e580bfa8cc76fef9f5a30380431acd&chksm=c3f7e4365e566b0cb07e56267420e7592ee973e25592cdac2502d1e633c442bbcb9a5936e919#rd",
+        "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml",
+        "https://www.cnr.cn/newscenter/native/gd/20261205/t20261205_527893340.shtml"
       ]
     },
     {
-      "slug": "e3-13b302",
+      "slug": "ai",
       "urls": [
-        "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+        "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd",
+        "https://zhuyanzhao@stcn.com/article/detail/4368238.html",
+        "https://www.nfnews.com/content/A6EB7N9QoK.html"
       ]
     },
     {
-      "slug": "12-28",
+      "slug": "e4-c617f6",
       "urls": [
-        "https://zjnews.zjol.com.cn/zjnews/202612/t20261204_32067618.shtml",
-        "https://www.toutiao.com/a7715224008296137216"
+        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
+        "https://news.qq.com/rain/a/20261205A04N6F00",
+        "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html"
       ]
     },
     {
-      "slug": "1-5",
+      "slug": "13-5",
       "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MzI5NjM0NDQyMA==&mid=2247485381&idx=1&sn=0590fac74708c8209f3750e7eedb5e5b&chksm=edd67956b22258efab44d83c701dd2359ac7f26bd8f03aeb37e6360d5380a7cf892b163b8f74#rd",
-        "https://news.qq.com/rain/a/20261204A0BR7F00"
+        "https://mp.weixin.qq.com/s?__biz=MjIyNDQ5Nzc4MQ==&mid=2652621611&idx=4&sn=948ee15df166c7412791b0cb876839aa&chksm=b63e0e6c445db41361bc513602d0213c6338e7694b26f519640c2d8f38ad8b8e2bf5ff5cc216#rd",
+        "https://news.qq.com/rain/a/20261205A0CLAP00",
+        "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321067.shtml"
       ]
     },
     {
-      "slug": "fake-camera-ai-video",
+      "slug": "500-openai",
       "urls": [
-        "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
       ]
     },
     {
-      "slug": "300-2023-ai",
+      "slug": "1000-2650",
       "urls": [
-        "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-        "https://cognition.com/blog/cognition-at-78b"
+        "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+        "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
       ]
     },
     {
-      "slug": "e8-544084",
+      "slug": "12-openai",
       "urls": [
-        "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-        "https://labs.google/pillowfort"
+        "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
       ]
     },
     {
-      "slug": "4090-748b",
+      "slug": "6-4-10",
       "urls": [
-        "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "https://news.ycombinator.com/item?id=50751970"
+        "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html",
+        "https://news.qq.com/rain/a/20261205A04PC600",
+        "https://www.163.com/dy/article/LDBQTCBI051492LM.html"
       ]
     },
     {
-      "slug": "97-4",
+      "slug": "28-68",
       "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MzcwMzUwMzM0MQ==&mid=2247484045&idx=1&sn=56f694a553617754e98fc446cfe0b23f&chksm=f57cc694d35e7cf4a6ce7948b51b700b3ff0f5537b20ef591ec80f33f3961d513cc44a9cdbf9#rd",
-        "https://news.qq.com/rain/a/20261204A063EW00",
-        "https://m.gmw.cn/2026-12/04/content_1304591770.htm"
+        "https://mp.weixin.qq.com/s?__biz=MzY5MDUzNzU3NA==&mid=2247483658&idx=1&sn=dea16fe262210bd09ac137e176739a54&chksm=f2df0a0b359075bd6b51a1b310483649ba673820ede15abfa54b3a405bcb0b2de987702187ba#rd",
+        "https://news.qq.com/rain/a/20261205A0AWYF00",
+        "https://news.qq.com/rain/a/20261205A06XTB00"
       ]
     },
     {
-      "slug": "qwen4-35b-a3b",
+      "slug": "ai-anthropic",
       "urls": [
-        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "https://news.ycombinator.com/item?id=50755448"
+        "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
       ]
     },
     {
-      "slug": "openeurollm-prelude-9b",
+      "slug": "yo-app",
       "urls": [
-        "https://openeurollm.eu/blog/prelude-announcement",
-        "https://news.ycombinator.com/item?id=50749376"
+        "https://justyo.co/",
+        "https://techcrunch.com/2014/07/18/yo-raises-1-5m-in-funding-at-a-10m-valuation-investors-include-betaworks-and-pete-cashmore/",
+        "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
       ]
     },
     {
-      "slug": "minimax-m4",
+      "slug": "instagram-ai",
       "urls": [
-        "https://www.producthunt.com/products/minimax"
+        "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+      ]
+    },
+    {
+      "slug": "github",
+      "urls": [
+        "https://topgit.dev/trending",
+        "https://githubrepo.cloud/"
       ]
     }
   ]

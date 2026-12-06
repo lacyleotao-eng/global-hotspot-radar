@@ -1,0 +1,22 @@
+{
+  "slug": "yo-app",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/yo-app/raw-1.png",
+      "bytes": 27007,
+      "w": 1200,
+      "h": 630,
+      "url": "https://justyo.co/og/index.png",
+      "page": "https://justyo.co/",
+      "alt": "",
+      "md5": "1a9d7302fec4efe362c765143194abcd",
+      "status": "drop",
+      "reason": "体积过小（缩略图）",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

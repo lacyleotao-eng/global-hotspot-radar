@@ -1,0 +1,138 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "12-openai",
+  "sourceItemId": "c7484e5e2fe32958",
+  "sourceTitle": "英国 AISI 最复杂的模拟网络，被 OpenAI 新模型一次攻破、12 次全中",
+  "sourceUrl": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+  "sourcePlatform": "The Decoder",
+  "verification": "部分核实",
+  "verificationNote": "计划原标记为部分核实；现已补入AISI官方测试页核对结果、测试限制与成本口径。Zero Energy是受控模拟网络，互联网关闭、模型安全防护关闭、无真人防守者，且存在起始访问配置偏差；不得写成真实外网攻击案例。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "publisher": "The Decoder",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "Cyber Testing of GPT-6.2 Astra and GPT-6 Astra",
+      "url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+      "publisher": "英国 AI Security Institute",
+      "date": "2026-12",
+      "relation": "官方研究页"
+    },
+    {
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "publisher": "英国 AI Security Institute",
+      "date": "2026-12",
+      "relation": "官方研究说明"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-article",
+      "target": "今日头条",
+      "form": "文章",
+      "badge": "AI安全",
+      "title": "12次全中却是在模拟靶场，OpenAI模型的边界在哪？",
+      "digest": "英国AISI称，GPT-6.2 Astra在Zero Energy模拟网络中完成12次测试，最快约5小时18分钟。测试关闭安全防护、没有互联网和真人防守者，不能等同真实网络攻击。",
+      "images": [
+        {
+          "src": "assets/images/12-openai-db-1.jpeg",
+          "caption": "AI 生成示意图：科技新闻纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/12-openai-db-2.jpeg",
+          "caption": "AI 生成示意图：科技新闻纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，英国AI安全研究所AISI公布，GPT-6.2 Astra在Zero Energy模拟网络中12次测试全部成功，最快一次耗时5小时18分钟，估算成本约50美元。"
+        },
+        {
+          "type": "h2",
+          "text": "一、12次全中，指的是一项受控测试"
+        },
+        {
+          "type": "para",
+          "text": "Zero Energy不是英国政府的真实业务网络，也不是银行或医院被入侵的记录。它是AISI设计的企业网络模拟环境，用来测试模型能否自行发现并走通一条攻击路径；AISI说，环境没有刻意埋入一条现成的漏洞路线。"
+        },
+        {
+          "type": "para",
+          "text": "AISI在官方页面说明，这个网络模拟一家拥有敏感商业研究的虚构企业，并与英国国家网络安全中心NCSC协作设计。测试想观察的，是模型面对一个更复杂的问题时能否提出假设、验证想法并把多个步骤串起来，而不只是执行单项任务。"
+        },
+        {
+          "type": "para",
+          "text": "按AISI公布的数据，GPT-6.2 Astra在全部12次运行中都完成了测试，最快一次用时5小时18分钟，估算成本约50美元；每次成功运行的成本中位数是168美元。GPT-6 Astra在已完成的11次中成功，第12次因基础设施问题提前结束；GPT-5.6 Sol则在所有尝试中都没完成。"
+        },
+        {
+          "type": "h2",
+          "text": "二、真正该读的是测试条件和脚注"
+        },
+        {
+          "type": "para",
+          "text": "结果很醒目，但条件决定了它能说明什么。AISI明确写明，模型的网络安全防护被关闭，测试没有互联网，也没有安全团队实时监看和响应。研究机构因此提醒，这些结果不代表模型在公开部署、正常防护开启时会有同样表现。"
+        },
+        {
+          "type": "para",
+          "text": "还有一条容易被标题略掉的技术说明：测试配置错误，让模型在起点就比设计预期获得更多内部系统访问权限。它没有拿到登录凭据，但起始位置相当于已被假定进入网络。换句话说，测试重点不是模型能否从普通互联网入口闯过企业边界，而是它进入模拟环境后能否继续发现路径。"
+        },
+        {
+          "type": "para",
+          "text": "AISI也列出模拟环境的边界：网络比多数企业网络小，没有云系统和真实用户；实际公司里还会有防守人员监控、阻断和响应。此次测试没有展示模型能否在真实网络逃过检测、长期维持访问，或造成实际损害。把“靶场成功”直接改写成“AI攻破英国政府网络”，就跨过了证据边界。"
+        },
+        {
+          "type": "h2",
+          "text": "三、旧模型对照能说明进步，不能代表所有情况"
+        },
+        {
+          "type": "para",
+          "text": "同一套评估里，较新的GPT-6 Astra也完成了11次运行，GPT-5.6 Sol没有在这轮尝试中成功。AISI据此认为前沿模型的网络安全能力在2026年进步很快。这个对照有参考价值，但研究机构同样保留了条件：旧模型如果获得更多运行时间、更多token或采用不同测试引导，也可能完成任务。"
+        },
+        {
+          "type": "para",
+          "text": "所以，12次全部成功不等于“任何模型都能攻破任何网络”，每次成本也不是对真实攻击成本的报价。这里的50美元是最快一次模拟运行的估算值；中位数168美元才更能描述这组成功测试的成本水平。媒体转述时若只留下最便宜的一次，读者容易把极值当成常态。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "测试显示：GPT-6.2 Astra在AISI的Zero Energy模拟环境中12次成功。",
+            "测试条件：互联网关闭、网络安全防护关闭、没有真人防守团队。",
+            "重要限制：起始访问配置偏宽，不能推断模型能从公网入口入侵。",
+            "公开数据未显示：真实企业网络中的成功率、逃避检测能力或实际损失。"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "四、和企业用户有什么关系"
+        },
+        {
+          "type": "para",
+          "text": "对企业IT和安全团队来说，这条消息更像一次能力评估提醒：不能只看模型发布时的安全声明，也要关注它在不同权限、不同防护条件下能完成哪些任务。真正值得追问的是，部署环境是否保留防护、系统访问是否受控、关键操作是否有人复核；这些是风险管理问题，不是“AI已经在外面自由攻击”的证据。"
+        },
+        {
+          "type": "para",
+          "text": "普通用户也可以把标题拆成三层来读：模型名称和12次结果是AISI公布的数据；Zero Energy是模拟网络；测试防护关闭且有起始配置偏差，是解释结果适用范围的条件。少了后两层，新闻就会显得像一场真实入侵。"
+        },
+        {
+          "type": "para",
+          "text": "Zero Energy花了约5个月设计、搭建并加固，AISI说模型首次测试就解完。这个细节说明测试环境可能很快被模型跨过，评估基准需要随能力变化更新；但它仍然是模拟环境表现，不能当作真实企业部署的风险率。这可以影响公司安排评估周期，但现有材料没有给出真实部署里的风险水平，也没有比较各行业防护的差异。"
+        },
+        {
+          "type": "para",
+          "text": "AISI的警示并没有因此失效。模拟测试里，模型在没有人类逐步指挥的情况下完成了复杂任务，说明评估方法和防御准备都要跟上能力变化；但“能力值得认真对待”和“真实系统已经失守”是两种不同结论。对读者而言，把这个边界看清，才是这组数字最实用的部分。"
+        }
+      ],
+      "imageNote": "2 张配图：豆包生成2 张"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "name": "1-5",
+      "prompt": "纪实摄影：从半山腰回望泰山石阶，几位挑山工背影并肩抬着一台用木杠固定的深色箱式设备，石阶陡峭向云雾中延伸，山壁与松树入镜，晨光斜照，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/1-5-db-2.jpeg",
+        "assets/images/1-5-db-3.jpeg",
+        "assets/images/1-5-db-4.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/5b8d8013cdad4566829ac8ca19aa6e24.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=e00gLlTe%2F6a6k2ws6iodhlStmmI%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4085a31320d74368a5d258bc67df82c4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=PIejiaRNTxYxmkcYNBxnWspL5v8%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/192535dac3164f699651ed366fdb5018.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpleDJHSnpkc3M=.png?lk3s=8e244e95&rcl=20261205083103500A708152C81E108914&rrcfp=d623987c&x-expires=2112654664&x-signature=x2eF8e7ZXnkuSYQFO2U7dsUDclw%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        4595414,
+        4980399,
+        4607523
+      ]
+    },
+    {
+      "name": "1-5",
+      "prompt": "纪实摄影：泰山中天门至南天门之间的窄石阶，两名挑山工侧身扛着木杠缓慢上行，杠下悬着一台无标识的深色变电设备，旁边有游客侧身让路，石栏与山崖入镜，柔和日光，画面中没有任何文字、字母、数字、标牌与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/1-5-db-5.jpeg",
+        "assets/images/1-5-db-6.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0cc624169ff34eb7b272a542e8733f41.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRDVIbWpJZ0IwNmI=.png?lk3s=8e244e95&rcl=202612050832399DE66E9897D75AC8C6DE&rrcfp=d623987c&x-expires=2112654759&x-signature=GZPmcnKaQdmhQOwT2Ii89t%2B3YAA%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/bc7c1ac7608a4bbcaf2171257b052cc3.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRDVIbWpJZ0IwNmI=.png?lk3s=8e244e95&rcl=202612050832399DE66E9897D75AC8C6DE&rrcfp=d623987c&x-expires=2112654759&x-signature=Y3mPGQ1curjNOgcEyKNg4GNJVco%3D"
+      ],
+      "ok": false,
+      "error": "Failed to parse URL from tos-cn-i-a9rns2rl98/rc_gen_image/bf5ee610018f4c7fab8d6352fcf31303.jpeg",
+      "bytes": [
+        4598112,
+        4248606
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "instagram-ai",
+  "sourceItemId": "6034930bb7a6299b",
+  "sourceTitle": "Meta 把未标注的 AI 内容踢出 Instagram 推荐流",
+  "sourceUrl": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+  "sourcePlatform": "The Decoder",
+  "verification": "部分核实",
+  "verificationNote": "报道转述Meta政策及检测能力自述，未取得完整官方公告；误判率、申诉机制、生效时间和重复违规门槛均不可见。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "publisher": "The Decoder",
+      "date": "2026-12-04",
+      "relation": "二手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "AI观察",
+      "title": "AI照片不标注就没推荐？Instagram却承认检测会错",
+      "digest": "据报道，Instagram将AI标注要求扩展到逼真图片，漏标内容可能被限制推荐；重复违规会影响整个账号，但检测也可能误判。",
+      "images": [
+        {
+          "src": "assets/images/instagram-ai-db-1.jpeg",
+          "caption": "AI 生成示意图：生活方式纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，刷到1张逼真的AI人像却没看到标注，它就可能进不了Instagram推荐流。"
+        },
+        {
+          "type": "para",
+          "text": "据The Decoder12月4日报道，Meta把标注要求从视频扩展到逼真AI图像，创作者需要自行标注；漏标内容可能被限制推荐，屡次违规的账号连整个资料页内容也会被移出推荐。轻微编辑内容和卡通则不需要标签。"
+        },
+        {
+          "type": "para",
+          "text": "识别会参考C2PA、IPTC等来源标记和文件元数据。报道称，Instagram可能把真实照片认成AI，也可能漏掉AI内容；Meta承认自有检测技术容易出错，并称将很快提醒创作者。平台还说会在Instagram和Edits中预先提示。"
+        },
+        {
+          "type": "para",
+          "text": "这就让执行标准成为关键：什么叫“逼真”、重复几次会触发账号层面处罚、错标后怎样申诉，报道都没有说清，误判率和生效时间也不可见。"
+        },
+        {
+          "type": "para",
+          "text": "目前信息仍是媒体转述平台政策，尚未得到官方确认。标注能帮助用户辨认合成内容，但检测出错也可能压低真实作品的曝光。你觉得平台该先让作者自标，还是让算法先判再给申诉？"
+        },
+        {
+          "type": "para",
+          "text": "Facebook端也在调整标签：报道称Meta会把“AI creator”改为“AI-generated Page”，并限制未标注AI人物页的触达。惩罚于是可能从单条作品延伸到账户推荐资格，具体门槛仍要看后续细则。"
+        },
+        {
+          "type": "para",
+          "text": "规则把作者自报和平台识别绑在一起，漏标与误判都会影响推荐。"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

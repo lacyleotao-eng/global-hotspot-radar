@@ -1,0 +1,37 @@
+{
+  "slug": "github",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/github/raw-1.webp",
+      "bytes": 44416,
+      "w": 1200,
+      "h": 630,
+      "url": "https://topgit.dev/images/topgit/pages/trending-en.webp",
+      "page": "https://topgit.dev/trending",
+      "alt": "",
+      "md5": "518c7d28b9c0f9adb9fc74525b1dd0fb",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/github/raw-2.jpeg",
+      "bytes": 329575,
+      "w": 1080,
+      "h": 1920,
+      "url": "https://githubrepo.cloud/preview-cover.jpg",
+      "page": "https://githubrepo.cloud/",
+      "alt": "",
+      "md5": "fd074354ec66f875a9c70078210e2b0d",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

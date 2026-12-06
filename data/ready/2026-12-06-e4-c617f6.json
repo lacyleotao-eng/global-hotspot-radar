@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "e4-c617f6",
+  "sourceItemId": "c617f69746684e4f",
+  "sourceTitle": "首个牙膏强制性国家标准发布，2028年6月起实施，儿童牙膏单列管控",
+  "sourceUrl": "https://www.peopleapp.com/column/30053702338-500007816372",
+  "sourcePlatform": "人民日报客户端",
+  "verification": "已核实",
+  "verificationNote": "标准文本细节（如具体检验方法）未逐条核对原文；二𫫇烷限值数据来自新浪财经转述的官方发布会口径，建议成稿前再核标准正文。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "口袋百科丨牙膏强制性新国标出台 选购前这几项必看",
+      "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
+      "publisher": "央视新闻",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "首个牙膏强制性新国标出台！一支牙膏要过几道安全关？",
+      "url": "https://news.qq.com/rain/a/20261205A04N6F00",
+      "publisher": "腾讯新闻",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "早安，重庆｜牙膏强制性新国标发布，将于2028年6月开始实施",
+      "url": "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html",
+      "publisher": "新浪财经",
+      "date": "2026-12-05",
+      "relation": "转载"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "标准解读",
+      "title": "2028年牙膏国标落地：但儿童牙膏还要看这3处",
+      "digest": "首个牙膏强制性国家标准计划2028年6月实施，儿童牙膏警示、成分标注和限量要求更明确。选购时先看包装信息，别把标准误读成品牌判定。",
+      "images": [
+        {
+          "src": "assets/source/e4-c617f6/raw-4.jpeg",
+          "caption": "原文刊发的现场画面（图源：人民日报客户端）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/e4-c617f6/raw-6.jpeg",
+          "caption": "原文刊发的现场画面（图源：人民日报客户端）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/e4-c617f6/raw-7.jpeg",
+          "caption": "原文刊发的现场画面（图源：人民日报客户端）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/e4-c617f6-db-1.jpeg",
+          "caption": "AI 生成示意图：明亮简洁的家庭洗漱台静物摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-c617f6-db-2.jpeg",
+          "caption": "AI 生成示意图：明亮简洁的家庭洗漱台静物摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-c617f6-db-3.jpeg",
+          "caption": "AI 生成示意图：明亮简洁的家庭洗漱台静物摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，首个牙膏强制性国家标准发布，计划2028年6月1日起实施，并设置18个月过渡期。"
+        },
+        {
+          "type": "para",
+          "text": "新标准覆盖感官、理化指标、微生物和有害物质限量。媒体转述发布会口径称，二𫫇烷限值由每千克30毫克收紧至10毫克，菌落总数由每克500个降至100个；标准文本细节尚未逐条核对。"
+        },
+        {
+          "type": "para",
+          "text": "儿童牙膏要看警示：包装须标注单次使用限量、“不能食用”“谨防吞咽”等提示，不得宣称“可食用”；总氟含量上限为0.11%。新要求还强调应在成人监护下使用。"
+        },
+        {
+          "type": "para",
+          "text": "买的时候先看产品名称、全成分、净含量、使用期限和安全警示。含氟产品及儿童牙膏的标注要求更明确，但新标准设置的是实施后的安全底线，不能据此推断某个现售品牌不合格。"
+        },
+        {
+          "type": "para",
+          "text": "另外，《牙膏分类目录》把功效分为基础清洁、防龋、抑牙菌斑、抗敏、减轻牙龈问题、去渍美白、抗牙石和减轻口臭等8类，宣称用语也会按类别管理。"
+        },
+        {
+          "type": "para",
+          "text": "面向12岁及以下儿童的牙膏，只能宣称基础清洁和防龋功效；12岁以上人群适用的产品，才可覆盖目录中的其他功效类别。看宣传时，年龄范围和可用功效要一起读。"
+        },
+        {
+          "type": "para",
+          "text": "牙膏是口腔清洁护理产品，不是药品，不能治疗疾病。标准公布不等于立刻更换所有产品；实施日期是2028年6月1日。看包装信息、少信医疗化功效话术，比单凭“美白”“抗敏”等宣传词下结论更稳妥。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图3 张、豆包生成3 张"
+    }
+  ]
+}

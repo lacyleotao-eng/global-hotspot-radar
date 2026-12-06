@@ -1,0 +1,109 @@
+{
+  "results": [
+    {
+      "name": "26",
+      "prompt": "克制的新闻纪实摄影风格，空旷的现代高速公路隧道内部，远处可见明亮出口与清晰的应急通道灯，干燥路面、无人无车辆，表达隧道安全与逃生方向识别，不表现事故、火焰、伤亡或具体地点，16:9 横构图。画面中没有任何文字、字母、数字、标牌、logo、水印。",
+      "outs": [
+        "assets/images/26-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/98035bcdd5bc4aa7b5ec931d0aa56a8b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSVVRQ3liZjB2NUc=.png?lk3s=8e244e95&rcl=2026120608164573878D34761B662227C4&rrcfp=d623987c&x-expires=2112740205&x-signature=LOYynNueazTktMPACThhQIaaNfw%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3508173
+      ]
+    },
+    {
+      "name": "e2-a4fb5b",
+      "prompt": "高质感体育摄影，一张专业斯诺克球桌的宽幅近景，绿色台呢与彩色球清晰，球杆从画面边缘指向球阵，顶部赛场灯光形成戏剧性光影，观众席虚化，无人物面部特写，16:9 横构图。画面中没有任何文字、数字、记分牌、球员标识、logo、水印。",
+      "outs": [
+        "assets/images/e2-a4fb5b-db-1.jpeg",
+        "assets/images/e2-a4fb5b-db-2.jpeg",
+        "assets/images/e2-a4fb5b-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/8d2f08262cf34788974d802b79781be1.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNUVBWUpXTExYaEo=.png?lk3s=8e244e95&rcl=20261206081710C1AA75FF6EFD325FF9C2&rrcfp=d623987c&x-expires=2112740231&x-signature=iRFlUvoxoLecBz4p72L4U7Tjojk%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/44b288e3184a4559b22ffa81284fdef9.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNUVBWUpXTExYaEo=.png?lk3s=8e244e95&rcl=20261206081710C1AA75FF6EFD325FF9C2&rrcfp=d623987c&x-expires=2112740231&x-signature=uVfNGk%2FC66hspUAuVtzOD5HGG40%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/506d381c5a364be08ef436c2b0901c2c.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNUVBWUpXTExYaEo=.png?lk3s=8e244e95&rcl=20261206081710C1AA75FF6EFD325FF9C2&rrcfp=d623987c&x-expires=2112740231&x-signature=VldpfIlD%2B6RzQzaLM6ghA36aBLA%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2741512,
+        2750421,
+        2640881
+      ]
+    },
+    {
+      "name": "ai",
+      "prompt": "现代科技公司办公室的安静工作场景，两台电脑并列显示抽象的彩色几何界面与无字图形，桌面整洁，窗边自然光，画面传达员工在不同AI工具间自主选择的主题，纪实摄影，16:9 横构图。画面中没有任何文字、字母、数字、品牌标识、logo、水印。",
+      "outs": [
+        "assets/images/ai-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/bbba2f51479c4ee98d5dc70a8503776f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExS0ZzT0xyemN6OFc=.png?lk3s=8e244e95&rcl=202612060820247388397B7BA9CA6CBB10&rrcfp=d623987c&x-expires=2112740424&x-signature=Ou%2FNqVZvKThaLjQ030PRWQ4D12g%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2643582
+      ]
+    },
+    {
+      "name": "e4-c617f6",
+      "prompt": "明亮简洁的家庭洗漱台静物摄影，一支无标签的白色牙膏和儿童尺寸牙刷放在干净台面，柔和日光，背景轻微虚化，传达日常口腔护理与儿童产品安全，16:9 横构图。画面中没有任何文字、字母、数字、包装标签、品牌标识、logo、水印。",
+      "outs": [
+        "assets/images/e4-c617f6-db-1.jpeg",
+        "assets/images/e4-c617f6-db-2.jpeg",
+        "assets/images/e4-c617f6-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/ece2826dd9a245319eb812696e69b31b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQUE3eVoyalBOaXo=.png?lk3s=8e244e95&rcl=2026120608204901E43456D31D71214426&rrcfp=d623987c&x-expires=2112740450&x-signature=GhXEAY0PtWJ7uLZBKEnT7zzxpTU%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7724d30db7ee466ba79b90e95443cd0b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQUE3eVoyalBOaXo=.png?lk3s=8e244e95&rcl=2026120608204901E43456D31D71214426&rrcfp=d623987c&x-expires=2112740450&x-signature=pvmw88WGUDpwF0OPAr0sU2Nby78%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/7dd4a5c0c2ce4be0b2aea54ac4fd0bcc.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQUE3eVoyalBOaXo=.png?lk3s=8e244e95&rcl=2026120608204901E43456D31D71214426&rrcfp=d623987c&x-expires=2112740450&x-signature=a6tkZu0wwecNYLxfloODzMzdMGY%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        1415609,
+        1394163,
+        1446061
+      ]
+    },
+    {
+      "name": "13-5",
+      "prompt": "纪实摄影风格的现代摩托车制造车间，机械臂与装配线正在组装无品牌的运动摩托车，金属零件整齐，暖色工业灯光，画面宽阔并表现制造业扩产场景，16:9 横构图。车身和环境中没有任何文字、字母、数字、标牌、logo、水印。",
+      "outs": [
+        "assets/images/13-5-db-1.jpeg",
+        "assets/images/13-5-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/db62c18058834216b3ef92454a5c01c1.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExM3RoQ1hLVmREekg=.png?lk3s=8e244e95&rcl=202612060821168BCBF4766B8033A9805E&rrcfp=d623987c&x-expires=2112740476&x-signature=VPy49kLxTXKw5wAxppxME7ZNTPQ%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/4994977cd2714bc481056f449019dba8.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExM3RoQ1hLVmREekg=.png?lk3s=8e244e95&rcl=202612060821168BCBF4766B8033A9805E&rrcfp=d623987c&x-expires=2112740476&x-signature=kATXRmKsWwBzwvo4C6%2BBn%2F1juiU%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        6271717,
+        6008313
+      ]
+    },
+    {
+      "name": "500-openai",
+      "prompt": "概念科技摄影，深色机房内排列着发光的数据服务器机柜，前景是一片抽象的半透明上升曲线光影与轻微停顿的平台形态，不含具体图表数值，冷静克制的财经科技报道氛围，16:9 横构图。画面中没有任何文字、字母、数字、品牌标识、logo、水印。",
+      "outs": [
+        "assets/images/500-openai-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/58cf1e73346c4595bc8efb86d68d48b5.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExRWFXanVVeFBLTUY=.png?lk3s=8e244e95&rcl=20261206082154EB16E2A81E8A99314C05&rrcfp=d623987c&x-expires=2112740514&x-signature=vb2le0y%2B8A%2BhTDG1i2Z6wlTQQzQ%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3341959
+      ]
+    }
+  ]
+}

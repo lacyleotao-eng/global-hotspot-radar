@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "ai-anthropic",
+  "sourceItemId": "ae8bea9f54b7247c",
+  "sourceTitle": "Anthropic 拒绝向英国议会提交未删减的 METR 安全报告",
+  "sourceUrl": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+  "sourcePlatform": "The Decoder",
+  "verification": "部分核实",
+  "verificationNote": "已在英国议会公开信核实双方12月4日立场；METR报告未删减内容仍不可见，后续提交状态待12月11日。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "publisher": "The Decoder",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "Response to BIST letter 27 Nov 2026",
+      "url": "https://committees.parliament.uk/publications/56190/standard/pdf",
+      "publisher": "UK Parliament",
+      "date": "2026-12-04",
+      "relation": "官方"
+    },
+    {
+      "title": "Letter to Anthropic on confidential disclosure of the full unredacted METR report",
+      "url": "https://committees.parliament.uk/publications/56191/standard/pdf",
+      "publisher": "UK Parliament",
+      "date": "2026-12-04",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "AI监管",
+      "title": "英国议会索要1份未删报告，Anthropic却以商业机密拒交",
+      "digest": "Anthropic 12月4日拒绝向英国议会提交未删减的METR报告，称删去内容高度商业敏感；委员会同日要求其在保密条件下于12月11日前再提交。",
+      "images": [
+        {
+          "src": "assets/images/ai-anthropic-db-1.jpeg",
+          "caption": "AI 生成示意图：新闻纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，英国议会与Anthropic围绕1份METR报告僵持：委员会要未删版，公司称删去内容涉商业机密。"
+        },
+        {
+          "type": "para",
+          "text": "这份报告评估AI对Anthropic自身研发提速的程度。Anthropic在12月4日的公开信中表示，METR估计其模型在明确任务上的能力进步速度约为此前两倍，且结论有较大不确定性；公司总体认同报告。"
+        },
+        {
+          "type": "para",
+          "text": "Anthropic称，删去的材料高度商业敏感，若公开可能加速其他AI开发者；它也承认，删节会让外界更难核验METR的工作。这既是保护技术信息的理由，也让公开证据变少。"
+        },
+        {
+          "type": "para",
+          "text": "英国下议院相关委员会主席Liam Byrne同日回信，要求公司在12月11日前以保密方式提交完整报告。这个方案把公开披露和完全看不到区分开：公众不必看到全部细节，议员仍可查阅依据。"
+        },
+        {
+          "type": "para",
+          "text": "两封公开信确认了双方立场，但报告未删减内容仍不可见，也没有迹象显示Anthropic已经接受新期限。保密研究有边界，议会监督也需要证据；你觉得保密审阅能成为可行的折中吗？"
+        },
+        {
+          "type": "para",
+          "text": "时间线也要分清：委员会11月27日索要报告，Anthropic在12月4日回信，委员会当天提出保密提交的新期限，要求12月11日前答复。METR讨论的是AI如何加速Anthropic内部研发，不是已经发生的外部安全事故；焦点仍是证据透明度与商业保密如何平衡。"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

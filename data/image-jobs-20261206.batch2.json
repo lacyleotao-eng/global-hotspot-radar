@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "ai",
+      "prompt": "纪实摄影，现代科技公司会议室的工作场景：两位员工只拍到背影，在桌边交流，桌上摆放两台合起且屏幕完全不可见的笔记本电脑与空白便签纸，窗外自然光，克制真实，表达团队讨论工具选择，不出现任何屏幕、可读内容或标识，16:9 横构图。画面中没有任何文字、字母、数字、logo、水印、品牌。",
+      "outs": [
+        "assets/images/ai-db-2.jpeg",
+        "assets/images/ai-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6c4e435d714a4667a1e9a8e3261bc29e.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMzZGaDN6ZThRV0o=.png?lk3s=8e244e95&rcl=202612060825380E614EB2FA6ED85E94A8&rrcfp=d623987c&x-expires=2112740738&x-signature=%2BY7AHRB0YWvITSiqinwIBYlWW8U%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/06a206b75dbf4806b4ff42eedcc811a4.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMzZGaDN6ZThRV0o=.png?lk3s=8e244e95&rcl=202612060825380E614EB2FA6ED85E94A8&rrcfp=d623987c&x-expires=2112740738&x-signature=EU2ITr%2BNlKJoHNm%2Be4x%2FCNpBHc8%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2608233,
+        2669629
+      ]
+    },
+    {
+      "name": "500-openai",
+      "prompt": "高质感财经科技纪实摄影，宽敞的数据中心服务器机房，两排深色服务器机柜形成纵深，只有细小的纯色状态灯，整洁无人物，冷静中性的光线，不出现显示器或图表，16:9 横构图。画面中没有任何文字、字母、数字、可读界面、logo、水印、品牌。",
+      "outs": [
+        "assets/images/500-openai-db-2.jpeg",
+        "assets/images/500-openai-db-3.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/615f187d3dee4e79add9b6b2b1f4ba30.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSVV5UG5rOG8xR2c=.png?lk3s=8e244e95&rcl=20261206082846CB2EBE0B75F73B6C38D9&rrcfp=d623987c&x-expires=2112740927&x-signature=5f%2FCYiK7aDvdiG9NDrSNK%2FFHeBU%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/1a85aca0bd474c169e2fd54286ce40a2.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSVV5UG5rOG8xR2c=.png?lk3s=8e244e95&rcl=20261206082846CB2EBE0B75F73B6C38D9&rrcfp=d623987c&x-expires=2112740927&x-signature=hfI9DvOlLj71%2BaGLqQ0RqUnQGpY%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2647848,
+        2825329
+      ]
+    },
+    {
+      "name": "1000-2650",
+      "prompt": "半导体制造业纪实摄影，洁净室中一只戴白手套的手托起一片深色硅晶圆，晶圆表面反射彩虹般的微细光纹，背景有虚化的洁净室设备与远景工程师，专业克制，16:9 横构图。设备与防护服上没有任何文字、数字、标牌、logo、水印。",
+      "outs": [
+        "assets/images/1000-2650-db-1.jpeg",
+        "assets/images/1000-2650-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/a7e00c4ee0904a78b7ed37663061a01b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExS3pMc3RRVUxLOWM=.png?lk3s=8e244e95&rcl=202612060831549318251C41D6C725040A&rrcfp=d623987c&x-expires=2112741114&x-signature=lLalIHx5wtRwTWjDTd4EHo%2BUdwU%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/2ee0087a048844a5adfbef9a0afaf3db.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExS3pMc3RRVUxLOWM=.png?lk3s=8e244e95&rcl=202612060831549318251C41D6C725040A&rrcfp=d623987c&x-expires=2112741114&x-signature=4txwcCwDVLNoTeYybeIZXQRontM%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2891469,
+        2441208
+      ]
+    },
+    {
+      "name": "12-openai",
+      "prompt": "科技新闻纪实摄影，一辆无品牌的现代测试轿车行驶在封闭自动驾驶试验场，路边有少量交通锥与传感器设备，远景天空阴天，车辆正常行驶、无人特写，不出现车内屏幕或可读界面，16:9 横构图。画面中没有任何文字、字母、数字、车牌、标识、logo、水印。",
+      "outs": [
+        "assets/images/12-openai-db-1.jpeg",
+        "assets/images/12-openai-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/fbe94e4b0c844edda257b7d48d435f0d.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSG1Ta09UVlA5ZTI=.png?lk3s=8e244e95&rcl=2026120608350127764399C19150227C6E&rrcfp=d623987c&x-expires=2112741301&x-signature=%2F6RXJgsijWaGs2wtKJDMuaEfjI8%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6e5e7e7a1cc0483f89d1f834eda7588f.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExSG1Ta09UVlA5ZTI=.png?lk3s=8e244e95&rcl=2026120608350127764399C19150227C6E&rrcfp=d623987c&x-expires=2112741301&x-signature=xOKhHupb3k2gf1pTAoTWzAhm%2Fpg%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        1993259,
+        2198500
+      ]
+    }
+  ]
+}

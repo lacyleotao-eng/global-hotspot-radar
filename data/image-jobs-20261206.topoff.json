@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "name": "e2-a4fb5b",
+      "prompt": "高质感斯诺克赛场纪实摄影，镜头从球桌侧边低角度拍摄，绿色台呢、白色母球和几颗无标记的彩色球构成清晰构图，赛场灯光柔和，背景观众席虚化，无球员面部与记分牌，16:9 横构图。球上和场景中没有任何文字、数字、字母、标记、logo、水印。",
+      "outs": [
+        "assets/images/e2-a4fb5b-db-4.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/fdb18d3a7cbf4995b7be11aa5673c5f0.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExQTkxTVptMzRVTlY=.png?lk3s=8e244e95&rcl=202612060847519CB7F8B959F3F5278A05&rrcfp=d623987c&x-expires=2112742071&x-signature=nPfbI7loezCuoHxnzeMiXM%2BefFU%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2285418
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "500-openai",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/500-openai/raw-1.jpeg",
+      "bytes": 42068,
+      "w": 1280,
+      "h": 640,
+      "url": "https://images.wsj.net/im-23653435/social",
+      "page": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "alt": "",
+      "md5": "b6d529bd57f61c360255417332a04920",
+      "status": "approved",
+      "reason": "WSJ/TechCrunch原文配图均为OpenAI管理层或Sam Altman，主题相关；无可见平台或搬运水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/500-openai/raw-2.jpeg",
+      "bytes": 91705,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "alt": "",
+      "md5": "28669019ce799e9fbe489d96aaaaebdb",
+      "status": "approved",
+      "reason": "WSJ/TechCrunch原文配图均为OpenAI管理层或Sam Altman，主题相关；无可见平台或搬运水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/500-openai/raw-1.jpeg",
+      "bytes": 42068,
+      "w": 1280,
+      "h": 640,
+      "url": "https://images.wsj.net/im-23653435/social",
+      "page": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "alt": "",
+      "md5": "b6d529bd57f61c360255417332a04920",
+      "status": "approved",
+      "reason": "WSJ/TechCrunch原文配图均为OpenAI管理层或Sam Altman，主题相关；无可见平台或搬运水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/500-openai/raw-2.jpeg",
+      "bytes": 91705,
+      "w": 1200,
+      "h": 800,
+      "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "page": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "alt": "",
+      "md5": "28669019ce799e9fbe489d96aaaaebdb",
+      "status": "approved",
+      "reason": "WSJ/TechCrunch原文配图均为OpenAI管理层或Sam Altman，主题相关；无可见平台或搬运水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-06T04:58:29+08:00"
+}

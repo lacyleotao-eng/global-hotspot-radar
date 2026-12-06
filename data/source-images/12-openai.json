@@ -1,0 +1,52 @@
+{
+  "slug": "12-openai",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/12-openai/raw-1.png",
+      "bytes": 906252,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "page": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "alt": "",
+      "md5": "a02c99a329edf64bd268e47f3054de9b",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/12-openai/raw-2.png",
+      "bytes": 2285103,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave.png",
+      "page": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "alt": "Image description",
+      "md5": "632fd7c657213a7f732c6b62bc515022",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/12-openai/raw-3.png",
+      "bytes": 1559572,
+      "w": 1200,
+      "h": 670,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave-1200x670.png",
+      "page": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "alt": "",
+      "md5": "d169af15268af42ef37c4b2684022928",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

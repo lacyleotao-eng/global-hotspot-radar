@@ -1,0 +1,22 @@
+{
+  "slug": "instagram-ai",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/instagram-ai/raw-1.png",
+      "bytes": 117277,
+      "w": 1376,
+      "h": 768,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/instagram_ai_images.png",
+      "page": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "alt": "",
+      "md5": "2efb78069fdc1a5cde9965d9ac41248c",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

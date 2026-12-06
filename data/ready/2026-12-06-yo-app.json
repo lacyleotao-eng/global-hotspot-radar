@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "yo-app",
+  "sourceItemId": "36718fb0c0ebe359",
+  "sourceTitle": "2014 年那个只会发「Yo」的应用回来了，这次开源、端到端加密",
+  "sourceUrl": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "部分核实",
+  "verificationNote": "“获得原作者许可”仅见于新版网站自述，TechCrunch用apparently表述，无原作者公开确认；下载量、日活不可见，Android版仍为beta。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "publisher": "TechCrunch",
+      "date": "2026-12-04",
+      "relation": "二手"
+    },
+    {
+      "title": "YoAgain官网",
+      "url": "https://justyo.co/",
+      "publisher": "YoAgain",
+      "date": "2026-12",
+      "relation": "一手"
+    },
+    {
+      "title": "YoAgain/yo开源仓库",
+      "url": "https://github.com/YoAgain/yo",
+      "publisher": "GitHub",
+      "date": "2026-12",
+      "relation": "一手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "互联网",
+      "title": "只发1个“Yo”的App回来了，却把加密和开源加上了？",
+      "digest": "YoAgain重启了2014年靠“只发Yo”走红的应用，保留极简发送方式，并加入Signal协议端到端加密与开源代码；Android仍在beta。",
+      "images": [
+        {
+          "src": "assets/images/yo-app-db-1.jpeg",
+          "caption": "AI 生成示意图：极简科技静物摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，一款通讯App重新上架，点开后只要选好友、发1个“Yo”；它不要求手机号或邮箱注册。"
+        },
+        {
+          "type": "para",
+          "text": "TechCrunch于12月4日报道，开发者Christopher Eller用YoAgain品牌重启了它。2014年的原版凭“只发Yo”融资超过100万美元，随后在两年后关停。它曾支持链接、标签和API，Yo Store还给约150家服务商发送提醒；当年甚至被看作可能成为下一个十亿美元点子，最终却没实现。"
+        },
+        {
+          "type": "para",
+          "text": "新版本还是加好友、发送Yo的极简交互，但官网列出了Signal协议端到端加密、开源代码、Apple Watch和iOS小组件；Android版仍处于beta测试。它还支持实时活动和CarPlay，客户端共用Rust核心，并公布了YoIP协议规范。"
+        },
+        {
+          "type": "para",
+          "text": "官网称无需邮箱或手机号，只需用户名，邀请通过二维码网页完成。它还自述获得原作者许可，不过TechCrunch用了“apparently”，目前没有原作者公开确认；下载量和日活不可见。"
+        },
+        {
+          "type": "para",
+          "text": "反差在于，交互像回到2014年，底层却补上加密与开源。功能少不一定就好用，隐私设计也不自动带来用户；如果只想快速报平安，你愿意用一个只能发“Yo”的App吗？"
+        },
+        {
+          "type": "para",
+          "text": "官网页面还展示最多19人的好友群组，并示意按住好友名可发视频。也就是说，产品口号虽只有一句，展示出的互动已经不止纯文字；用户是否会因此留下，下载量和日活仍不可见。"
+        },
+        {
+          "type": "para",
+          "text": "是否有人愿意迁移，数据不可见。"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

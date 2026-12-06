@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T08:45:07",
+ "types": [
+  "law",
+  "money",
+  "health",
+  "parenting",
+  "study",
+  "gadget",
+  "pet"
+ ],
+ "candidates": [
+  {
+   "videoId": "o2qVt4irs9c",
+   "url": "https://www.youtube.com/watch?v=o2qVt4irs9c",
+   "title": "(一定要看，下一個中招的可能就是你！）這種新型騙局正在席捲互聯網，擺攤就能月入30萬？！背後套路深到你無法想像！[驚掉下巴 | 小烏]",
+   "channel": "驚掉下巴",
+   "duration": 607,
+   "views": 616156,
+   "publishedAt": "",
+   "categoryKey": "money",
+   "score": 0,
+   "hasSubs": null
+  },
+  {
+   "videoId": "6O6IrVFMr3U",
+   "url": "https://www.youtube.com/watch?v=6O6IrVFMr3U",
+   "title": "牛肉饼兄弟日流水过万，却被新品牌取代！两人转身楼下摆摊，联合多种小吃打通园区配送，把冷清街带成全城网红街！ #短劇 #逆襲 #drama #小吃创业 #男頻",
+   "channel": "微光漫剧",
+   "duration": 2396,
+   "views": 88640,
+   "publishedAt": "",
+   "categoryKey": "money",
+   "score": 0,
+   "hasSubs": null
+  },
+  {
+   "videoId": "257mEsu8lXg",
+   "url": "https://www.youtube.com/watch?v=257mEsu8lXg",
+   "title": "How to Start Calisthenics for Beginners (Weekly Workout Guide, Tips, and How to Progress)",
+   "channel": "STRIQfit",
+   "duration": 1370,
+   "views": 1220868,
+   "publishedAt": "",
+   "categoryKey": "health",
+   "score": 8,
+   "hasSubs": null
+  },
+  {
+   "videoId": "5iHQDUvR_vc",
+   "url": "https://www.youtube.com/watch?v=5iHQDUvR_vc",
+   "title": "How to Design an Effective Workout Plan: Ultimate Guide for Beginners | Joanna Soh",
+   "channel": "Joanna Soh Official",
+   "duration": 789,
+   "views": 2541513,
+   "publishedAt": "",
+   "categoryKey": "health",
+   "score": 6,
+   "hasSubs": null
+  },
+  {
+   "videoId": "gJ-LOVzyKtQ",
+   "url": "https://www.youtube.com/watch?v=gJ-LOVzyKtQ",
+   "title": "讓孩子找到最閃耀的自己：獨立、自信、成熟的3步驟 3 Steps to Your Child's Best Self | 翩翩 何 | TEDxZhubei",
+   "channel": "TEDx Talks",
+   "duration": 1045,
+   "views": 323657,
+   "publishedAt": "",
+   "categoryKey": "parenting",
+   "score": 2,
+   "hasSubs": null
+  },
+  {
+   "videoId": "gIT00pfzgSo",
+   "url": "https://www.youtube.com/watch?v=gIT00pfzgSo",
+   "title": "11/12/2026 Live: How to Motivate Students Who Lack the Drive to Learn 1080p",
+   "channel": "王宏哲教養育兒寶典",
+   "duration": 2200,
+   "views": 11270,
+   "publishedAt": "",
+   "categoryKey": "parenting",
+   "score": 2,
+   "hasSubs": null
+  },
+  {
+   "videoId": "WZQb7Rk7EeQ",
+   "url": "https://www.youtube.com/watch?v=WZQb7Rk7EeQ",
+   "title": "首战雅思8分是如何学的？ | 雅思备考经验分享 | 整体规划+每科详细介绍+额外tips | 短期雅思备考",
+   "channel": "ElenaLin_青青",
+   "duration": 840,
+   "views": 589048,
+   "publishedAt": "",
+   "categoryKey": "study",
+   "score": 4,
+   "hasSubs": null
+  },
+  {
+   "videoId": "EpGifgbNYiI",
+   "url": "https://www.youtube.com/watch?v=EpGifgbNYiI",
+   "title": "我看了網路上所有讀書考試的方法，這是我的結論  |  學習理論 心理學 腦神經學",
+   "channel": "奕維先生",
+   "duration": 764,
+   "views": 475252,
+   "publishedAt": "",
+   "categoryKey": "study",
+   "score": 2,
+   "hasSubs": null
+  },
+  {
+   "videoId": "TKQuUYkp-ig",
+   "url": "https://www.youtube.com/watch?v=TKQuUYkp-ig",
+   "title": "2026 MacBook Complete Buying Guide",
+   "channel": "橙红Iris",
+   "duration": 894,
+   "views": 109292,
+   "publishedAt": "",
+   "categoryKey": "gadget",
+   "score": 2,
+   "hasSubs": null
+  },
+  {
+   "videoId": "faEfdmJFqPQ",
+   "url": "https://www.youtube.com/watch?v=faEfdmJFqPQ",
+   "title": "Why do you really need an Apple computer if you're switching from Windows to Mac?",
+   "channel": "伊娃的科技生活Eva's Tech Life",
+   "duration": 927,
+   "views": 198289,
+   "publishedAt": "",
+   "categoryKey": "gadget",
+   "score": 0,
+   "hasSubs": null
+  },
+  {
+   "videoId": "oDX1ivwYj7w",
+   "url": "https://www.youtube.com/watch?v=oDX1ivwYj7w",
+   "title": "新手養貓，需要準備什麼？如何迎接一隻小貓咪到家？【養貓必看EP36】",
+   "channel": "靜靜養貓",
+   "duration": 652,
+   "views": 233803,
+   "publishedAt": "",
+   "categoryKey": "pet",
+   "score": 2,
+   "hasSubs": null
+  },
+  {
+   "videoId": "CVB3OuRQ6no",
+   "url": "https://www.youtube.com/watch?v=CVB3OuRQ6no",
+   "title": "幼貓照顧攻略!! 新手必睇～ 0-1歲的照顧完全不同! Part A▲貓奴雅軒小分享 [[中字]]",
+   "channel": "雅軒Ngahin",
+   "duration": 543,
+   "views": 97779,
+   "publishedAt": "",
+   "categoryKey": "pet",
+   "score": 2,
+   "hasSubs": null
+  }
+ ]
+}

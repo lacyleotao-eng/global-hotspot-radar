@@ -1,0 +1,881 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T04:45:26+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "26",
+   "sourceItemId": "d85650ecad7ae91f",
+   "sourceTitle": "沈海高速福鼎段吉坑隧道货车起火致26人死亡，国务院安委会挂牌督办",
+   "sourceUrl": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html",
+   "sourcePlatform": "新华网",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "死亡人数与时间点以5日14时官方口径为准，后续可能更新；事故原因与责任认定仍在调查，稿件不得做原因推断。发布日期页面仅显示12月5日，未显示具体时刻。",
+   "summary": "12月5日0时许，沈海高速A道1874公里400米处吉坑隧道内，一辆重型半挂牵引车轮胎起火，引燃车载编织袋等塑料制品产生大量浓烟，隧道内58辆车被困。据福鼎市应急管理局通报与新华社报道，22人现场确认无生命体征，4人送医抢救无效死亡，事故共造成26人死亡、10人受伤。5时25分明火扑灭，12时36分事故路段恢复单道通行。初步核查事故未发生车辆碰撞，起火货车司机分离车头先行驶离后逃生，目前客车及货车驾驶员等5人已被公安机关控制。国务院安委会决定挂牌督办，福建省政府已成立事故调查组。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "沈海高速隧道着火事故客车及货车驾驶员等5人被控制",
+     "url": "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20261205f921eb3c9f994b778e4f05f2c8005d6a",
+     "publisher": "新华社",
+     "date": "2026-12-05",
+     "relation": "一手"
+    },
+    {
+     "title": "沈海高速福鼎段隧道起火货车司机已被控制",
+     "url": "https://www.news.cn/politics/20261205/2c0e15a40ff841c395228216add1a15e/c.html",
+     "publisher": "新华网",
+     "date": "2026-12-05",
+     "relation": "一手"
+    },
+    {
+     "title": "记者直击｜沈海高速隧道着火事故善后工作正有序开展",
+     "url": "https://news.qq.com/rain/a/20261205A0A29B00",
+     "publisher": "腾讯新闻（新华社音视频）",
+     "date": "2026-12-05",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "隧道里货车轮胎起火，26人没能走出来：被浓烟困住的车，输在哪几分钟",
+   "angle": "以官方通报为事实底盘，拆解隧道火灾“浓烟比火更快致命”的物理机制，给出可执行的自救动作清单，不做原因推断与责任定性",
+   "outline": [
+    "事故通报事实：0时许起火、58辆车被困、26死10伤、5时25分明火扑灭",
+    "隧道火灾的特殊性：半封闭空间浓烟扩散快、能见度骤降、逃生方向判断难",
+    "关键动作：车靠边、人撤离、弃车逆风向上风侧洞口走、弯腰低姿、湿毛巾捂口鼻的边界",
+    "进隧道前的三个习惯：车况与轮胎检查、车距、记住隧道长度与出口方向",
+    "结尾给出权威求助渠道与事故调查仍在进行的事实边界"
+   ],
+   "audience": "私家车主、长途货运从业者、经常跑山区高速的家庭",
+   "risk": "重大伤亡事故，严禁推测起火原因、司机行为定性或责任归属；不拼接现场血腥画面；伤亡数字须标明“截至5日14时官方通报”；配图只用官方发布图或示意图。",
+   "basis": "新华网通报事实（26死10伤、58辆被困、明火5时25分扑灭）与福建初步核查“未发生车辆碰撞、轮胎起火”",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-06-26.json",
+   "auditScore": 86.9
+  },
+  {
+   "slug": "e2-a4fb5b",
+   "sourceItemId": "a4fb5b7389d4578f",
+   "sourceTitle": "常冰玉、吴宜泽、张安达同进斯诺克英锦赛四强，三大赛首次出现三名中国球员",
+   "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkyODE4MTEwNg==&mid=2247502591&idx=1&sn=94e580bfa8cc76fef9f5a30380431acd&chksm=c3f7e4365e566b0cb07e56267420e7592ee973e25592cdac2502d1e633c442bbcb9a5936e919#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "公众号为协会官方发布渠道，属一手；半决赛结果在采集时尚未产生（12月5日21:00开打），成稿时需按最新赛果更新。",
+   "summary": "北京时间12月5日，2026年斯诺克英国锦标赛在约克结束全部四分之一决赛。常冰玉6比0横扫马克·威廉姆斯，吴宜泽6比2战胜肖恩·墨菲，张安达6比4击败马克·艾伦，三人同时晋级四强。这是斯诺克三大赛历史上首次有三名中国球员跻身单届四强，吴宜泽与张安达会师下半区，中国球员已提前锁定一个决赛席位。常冰玉轰出两杆破百，张安达从资格赛起五连胜，吴宜泽若进决赛将首次登顶世界排名。半决赛常冰玉对阵特鲁姆普。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "常冰玉、吴宜泽、张安达携手跻身斯诺克英锦赛四强",
+     "url": "https://www.cnr.cn/newscenter/native/gd/20261205/t20261205_527893340.shtml",
+     "publisher": "央广网",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "斯诺克英锦赛：中国三将同进四强创历史",
+     "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml",
+     "publisher": "中国新闻网",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "吴宜泽等三名中国选手晋级斯诺克英锦赛四强",
+     "url": "https://sports.youth.cn/text_list/202612/t20261205_16999895.htm",
+     "publisher": "新华社（中国青年网转载）",
+     "date": "2026-12-05",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "三个中国人同时站进英锦赛四强：这次不是一个人的胜利",
+   "angle": "从“单点天才”到“集团厚度”，用三条不同的晋级路径说明中国斯诺克的结构变化",
+   "outline": [
+    "事实底盘：三场比分与单杆数据，三大赛首次三人同进四强",
+    "路径一：常冰玉零封威廉姆斯，两杆破百，对手最高单杆仅27分",
+    "路径二：张安达从资格赛五连胜、连过两位世界第一级对手",
+    "路径三：吴宜泽两轮决胜局过关，赢墨菲后距世界第一只差一场",
+    "落点：厚度来自赛程密度与德比强度，不是偶然爆发"
+   ],
+   "audience": "斯诺克球迷、体育泛兴趣读者、关注中国竞技体育群体突破的人",
+   "risk": "比分与单杆须以协会/央媒为准；不得提前写死半决赛或决赛结果；吴宜泽“将登顶世界第一”须写成条件句。",
+   "basis": "中国台球协会公众号赛果与新华社、中新社稿件",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-06-e2-a4fb5b.json",
+   "auditScore": 86.3
+  },
+  {
+   "slug": "ai",
+   "sourceItemId": "bd0ed972088afb03",
+   "sourceTitle": "腾讯向员工致歉：暂停Token额度试点，12月7日起取消外部模型额度比例限制",
+   "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "已核实",
+   "verificationNote": "内部通知原文由媒体转述，腾讯官方未公开发布；此前“非技术岗降至10%”为媒体引述消息人士说法，属待核实；知乎热榜排名与百度热搜数值为榜单快照。",
+   "summary": "12月5日，腾讯在内部社区乐问发帖，宣布暂停此前Token额度试点，自12月7日起取消对外部模型额度比例的限制，并就前期调研论证不充分、不够尊重员工选择权向员工致歉。原通知要求2027年1月1日起员工默认使用HY4模型，使用外部模型需额外申请额度，有消息称非技术岗外部模型额度曾降至10%。新方案改为在预算管理基础上由各部门按业务与员工实际情况分配，不限制模型使用类别，同时鼓励优先使用混元。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "百度热搜“腾讯向员工致歉”771万（榜单值）；知乎热榜同一问题排名第1"
+    }
+   },
+   "citations": [
+    {
+     "title": "腾讯道歉",
+     "url": "https://www.nfnews.com/content/A6EB7N9QoK.html",
+     "publisher": "21世纪经济报道",
+     "date": "2026-12-05",
+     "relation": "一手（获得通知原文）"
+    },
+    {
+     "title": "腾讯致歉！取消对外部模型额度比例的限制",
+     "url": "https://www.sfccn.com/2026/12-5/1OMDE0MDdfMjMyODQ1OQ.html",
+     "publisher": "南方财经网",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "腾讯致歉",
+     "url": "https://zhuyanzhao@stcn.com/article/detail/4368238.html",
+     "publisher": "证券时报网",
+     "date": "2026-12-05",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "一周之内从通知到道歉：一家大厂在AI工具上踩的坑",
+   "angle": "管理机制复盘：预算管理、岗位差异、员工选择权三者的冲突与修正",
+   "outline": [
+    "事件时间线：试点通知→员工在乐问反馈→暂停试点并致歉",
+    "争议点：按岗位限制模型类别，是否符合业务实际",
+    "修正方案：总额预算+部门自主分配，不限类别",
+    "可迁移的教训：AI工具推广不能只算成本，还要算替代成本",
+    "边界：官方未公开发布，结论以媒体获得的内部通知为限"
+   ],
+   "audience": "企业管理者、HR、技术团队负责人",
+   "risk": "涉及企业内部管理，不评价具体团队与个人；不引用内部截图；不把“降至10%”写成已确认事实；不做劳资对立引导。",
+   "basis": "21世纪经济报道获得的腾讯乐问发帖原文",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-06-ai.json",
+   "auditScore": 86.9
+  },
+  {
+   "slug": "e4-c617f6",
+   "sourceItemId": "c617f69746684e4f",
+   "sourceTitle": "首个牙膏强制性国家标准发布，2028年6月起实施，儿童牙膏单列管控",
+   "sourceUrl": "https://www.peopleapp.com/column/30053702338-500007816372",
+   "sourcePlatform": "人民日报客户端",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "标准文本细节（如具体检验方法）未逐条核对原文；二𫫇烷限值数据来自新浪财经转述的官方发布会口径，建议成稿前再核标准正文。",
+   "summary": "12月4日，由国家药监局组织起草、国家标准委发布我国首个牙膏强制性国家标准《牙膏 安全通用技术要求》，设置18个月过渡期，拟于2028年6月1日实施。标准对铅、砷、镉、汞等重金属及甲醇等有害物质设限，二𫫇烷限值由30毫克每千克收紧至10毫克每千克，菌落总数由每克500个收紧至100个，并限定霉菌与酵母菌总数。儿童牙膏总氟含量不得超过0.11%，须标注单次使用限量与“不能食用”“谨防吞咽”等警示。我国已是全球最大牙膏生产与消费国，2025年市场规模突破500亿元。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "口袋百科丨牙膏强制性新国标出台 选购前这几项必看",
+     "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
+     "publisher": "央视新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "首个牙膏强制性新国标出台！一支牙膏要过几道安全关？",
+     "url": "https://news.qq.com/rain/a/20261205A04N6F00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "早安，重庆｜牙膏强制性新国标发布，将于2028年6月开始实施",
+     "url": "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html",
+     "publisher": "新浪财经",
+     "date": "2026-12-05",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "牙膏有了强制国标：重金属限量、儿童牙膏单列，选购该看哪几行字",
+   "angle": "把标准翻译成“买牙膏时的动作”，用标签和成分表替代功效话术",
+   "outline": [
+    "新国标是什么：首个强制性国标、18个月过渡期、2028年6月实施",
+    "限值变化：二𫫇烷30→10mg/kg、菌落总数500→100CFU/g、重金属限量",
+    "儿童牙膏：总氟≤0.11%、单次使用限量、禁标“可食用”",
+    "为什么会有这些物质：原料带入与工艺副产物，不等于企业添加",
+    "选购清单：看氟含量、看全成分、看警示语，别只看“抗敏美白”"
+   ],
+   "audience": "家庭采购决策者、有儿童的父母、口腔护理关注者",
+   "risk": "健康类内容不得给出“某品牌不合格”的结论；不做医疗功效承诺；限值须标注来源与实施日期；不写“有毒牙膏”式标题。",
+   "basis": "人民日报客户端与央视新闻披露的限值与儿童牙膏条款",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-12-06-e4-c617f6.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "13-5",
+   "sourceItemId": "e5d1676e4c0672f7",
+   "sourceTitle": "张雪机车重庆工厂开工：投资约9.5亿元，规划年产能50万辆",
+   "sourceUrl": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321067.shtml",
+   "sourcePlatform": "中国经济网",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "“年产值100亿元”为企业规划口径，非已实现业绩；销量数据为企业提供、由媒体转述，属自述数据，成稿需标注来源。",
+   "summary": "12月5日，张雪机车研发生产基地在重庆两江新区开工，项目总投资约9.5亿元、占地约186.5亩，预计2027年底建成、2028年初投产，全面达产后年产能50万辆、年产值约100亿元。创始人张雪称这是公司成立以来第一家自有工厂，此前13年在重庆搬厂5次。据新华社报道，公司2025年出口摩托车仅100多台、国内销量约2.5万台；2026年1至10月国内销量超6.9万台，截至11月底1万台海外订单交付超6000台，500RR车型已取得欧盟整车型式认证。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "张雪机车有了自己的基地 张雪誓言：十年后，做到全球摩托车品牌前十",
+     "url": "https://news.qq.com/rain/a/20261205A0CLAP00",
+     "publisher": "腾讯新闻（封面新闻）",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "张雪机车重庆工厂正式开工，麻阳县委书记廖园熙特地赶来支持",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjIyNDQ5Nzc4MQ==&mid=2652621611&idx=4&sn=948ee15df166c7412791b0cb876839aa&chksm=b63e0e6c445db41361bc513602d0213c6338e7694b26f519640c2d8f38ad8b8e2bf5ff5cc216#rd",
+     "publisher": "极目新闻（微信公众号）",
+     "date": "2026-12-05",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "13年搬了5次厂，他终于在自己的练车场盖起了工厂",
+   "angle": "创业叙事+产业分析双线：个人史放在重庆摩托车产业链的坐标里",
+   "outline": [
+    "开工事实：9.5亿元、186.5亩、2028年初投产、50万辆产能",
+    "13年5次搬厂：从租厂房到自有基地的成本结构变化",
+    "销量曲线：2025年国内2.5万台到2026年前10月6.9万台",
+    "出海路径：欧盟整车型式认证、欧洲9款车型计划、波兰配件中心",
+    "冷静一段：规划产能≠订单，行业价格战与渠道能力才是真考验"
+   ],
+   "audience": "制造业从业者、创业公司管理者、摩托车爱好者",
+   "risk": "“全球前十”“年产值100亿”是企业目标，须明确写成规划而非事实；销量数据标企业自述；不写投资建议式判断。",
+   "basis": "新华社稿件中的投资、产能、销量与出海数据",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-12-06-13-5.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "500-openai",
+   "sourceItemId": "6e5c1aaf67d471a1",
+   "sourceTitle": "OpenAI 年化收入停在约 500 亿美元，季度增长不及预期",
+   "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-05T00:14:47+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "500 亿美元与『增长停滞』来自 WSJ 的匿名信源，OpenAI 未确认；计费错误、40%/25% 额度变化有 X 原帖支撑；30 亿美元广告年化是 CFO 公开讲话中的单日外推，她本人已提示不宜过度解读。1300 亿现金与融资缩减同样来自转述。",
+   "summary": "据《华尔街日报》12 月 4 日报道（TechCrunch 转述），OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，意味着该季度收入增长未达内部预期；OpenAI 未回应 TechCrunch 的置评请求。公司 11 月 17 日刚发布 GPT-6.2 Astra 与 Sol，收入未出现明显跃升。另有计费插曲：OpenAI 的 Tibo Sottiaux 11 月 25 日在 X 上承认 GPT-6.2 上线时计费出错，对多数用户错误地打了折，修复后订阅用户将『在 Astra 上快 40%、在 Sol 上快 25% 触及上限』。CFO Sarah Friar 称广告业务在『网络星期一』单日跑出 30 亿美元年化，但她本人提醒这只是单日外推、不宜过度解读。WSJ 称公司账上现金逾 1300 亿美元，原计划 300 亿美元融资已缩至 200 亿美元区间。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Anthropic IPO, OpenAI funding（WSJ 原始报道）",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+     "publisher": "The Wall Street Journal",
+     "date": "2026-12-04",
+     "relation": "一手"
+    },
+    {
+     "title": "Tibo Sottiaux 关于 GPT-6.2 计费错误的说明",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806",
+     "publisher": "X",
+     "date": "2026-11-25",
+     "relation": "一手"
+    },
+    {
+     "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+     "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+     "publisher": "Reuters",
+     "date": "2026-12-01",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "500 亿美元停住了：OpenAI 的增长故事开始讲不下去",
+   "angle": "用『两个月零增长 + 新模型没带来台阶 + 计费错误变相涨价』三条线，讲前沿 AI 公司的收入结构问题，而不是重复融资金额。",
+   "outline": [
+    "数字先摆清：500 亿年化、两个月持平、未达内部预期",
+    "GPT-6.2 上线为何没带来跃升：能力提升与付费意愿脱钩",
+    "一次『修 bug 式涨价』：额度消耗加快 40% 和 25% 意味着什么",
+    "广告成了新故事：单日 30 亿年化的水分在哪",
+    "对照面：1300 亿现金、融资从 300 亿缩到 200 亿，IPO 前必须给出增长叙事"
+   ],
+   "audience": "关注 AI 商业化的从业者、投资人、科技媒体读者",
+   "risk": "500 亿与增长停滞为匿名信源，须标注『据报道』；不得把广告单日外推写成稳定收入",
+   "basis": "TechCrunch 转述的 WSJ 数字；Sottiaux 的 X 原帖；Friar 公开讲话中的单日外推及其本人提示",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-06-500-openai.json",
+   "auditScore": 89.8
+  },
+  {
+   "slug": "1000-2650",
+   "sourceItemId": "3ecf5fe25e7ccd49",
+   "sourceTitle": "台积电再投 1000 亿美元扩建亚利桑那，累计承诺达 2650 亿",
+   "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-04T22:07:35+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "1000 亿为台积电在动土仪式上的公开宣布，属公司口径；2650 亿为官网累计口径，与单次宣布的 1000 亿是不同统计方式，勿相加误算。黄仁勋缺席来自 CNBC 观察，非台积电说明。",
+   "summary": "12 月 4 日，台积电在亚利桑那第五座晶圆厂动土仪式上宣布，将再向该园区追加 1000 亿美元投资。CEO 魏哲家在直播中回应现场欢呼时说，每次见支持者就得加 1000 亿美元，并称要在美国建最先进的生态。据台积电亚利桑那官网，该项目 2020 年以 120 亿美元起步，累计投资已达 2650 亿美元，园区目前已有五座工厂。苹果 Tim Cook、AMD 苏姿丰、博通陈福阳、高通 Cristiano Amon 到场并发言；据 CNBC 报道，英伟达黄仁勋明显缺席。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "TSMC Arizona 官方页面（累计投资口径）",
+     "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+     "publisher": "TSMC",
+     "date": "2026-12",
+     "relation": "官方"
+    },
+    {
+     "title": "台积电亚利桑那第五座晶圆厂动土仪式直播",
+     "url": "https://www.youtube.com/watch?v=1wjlJqF8XK0",
+     "publisher": "YouTube",
+     "date": "2026-12-04",
+     "relation": "一手"
+    },
+    {
+     "title": "TSMC Arizona groundbreaking（出席名单与黄仁勋缺席）",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "publisher": "CNBC",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "台积电又砸 1000 亿美元，美国工厂累计承诺 2650 亿",
+   "angle": "数字直给 + 客户站台名单，讲清这笔钱买的是什么产能、谁会先拿到货，以及为什么英伟达没到场。",
+   "outline": [
+    "一句话说清：第五座厂动土当天宣布追加 1000 亿美元",
+    "2650 亿是怎么累出来的：2020 年 120 亿起步，五年翻二十倍",
+    "到场的四个大客户：苹果、AMD、博通、高通各自图什么",
+    "缺席的那一个：英伟达既是最大买家又正被国会调查",
+    "对普通人的影响：先进制程产能搬家，最终会体现在手机和显卡的价格与供货上"
+   ],
+   "audience": "关注芯片、手机、显卡的普通读者与产业观察者",
+   "risk": "避免涉台表述争议，统一用『台积电』『中国台湾地区企业』口径需谨慎，只写企业行为不写政治判断；不得把承诺投资写成已投资",
+   "basis": "台积电动土仪式宣布的 1000 亿美元；官网 2650 亿累计口径；CNBC 出席名单",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-06-1000-2650.json",
+   "auditScore": 87.4
+  },
+  {
+   "slug": "12-openai",
+   "sourceItemId": "c7484e5e2fe32958",
+   "sourceTitle": "英国 AISI 最复杂的模拟网络，被 OpenAI 新模型一次攻破、12 次全中",
+   "sourceUrl": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-12-05T10:29:04+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "关键数字（12/12、5 小时、50 美元）为媒体转述 AISI 结果，本批未取得 AISI 官方报告原文，属二手；模拟环境为受控靶场，不等于真实网络攻击能力。GPT-5.6 Sol 全败的对照同样来自转述。",
+   "summary": "The Decoder 12 月 5 日报道，英国 AI 安全研究所（AISI）耗时五个月搭建的其最复杂的模拟网络环境，被 OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 均一次攻破。其中 GPT-6.2 Astra 在全部 12 次测试中成功，最快一次耗时 5 小时、成本约 50 美元；作为对照，GPT-5.6 Sol 全部失败。报道称这是该研究机构迄今最复杂的测试环境。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+     "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+     "publisher": "The Decoder",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals",
+     "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+     "publisher": "The Decoder",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "12 次全部攻破：OpenAI 新模型自己黑进了英国政府搭的网络",
+   "angle": "用『靶场里 12 次全中、一次只要 50 美元』制造具体感，再解释为什么这不等于『AI 能黑任何东西』，把猎奇和边界一起给。",
+   "outline": [
+    "事情本身：英国 AISI 花五个月搭的最复杂靶场，被一次攻破",
+    "数字有多扎眼：12 次全中、最快 5 小时、成本约 50 美元",
+    "对照组：上一代模型 12 次全败，差距在一个版本之间",
+    "边界在哪：靶场是防御方设定的，真实网络有情报和人为因素",
+    "为什么还是该紧张：攻击成本降到两位数美元，防御经济学被改写"
+   ],
+   "audience": "普通科技读者、企业 IT 与安全从业者",
+   "risk": "不得写成『AI 已具备攻击真实网络能力』；须标明为受控模拟环境、数字来自媒体转述 AISI 结果",
+   "basis": "The Decoder 对 AISI 测试结果的报道（12/12、5 小时、50 美元、GPT-5.6 Sol 全败）",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-06-12-openai.json",
+   "auditScore": 87.4
+  },
+  {
+   "slug": "6-4-10",
+   "sourceItemId": "a63698b7d55e7399",
+   "sourceTitle": "特斯拉辅助驾驶套件在华开放：6.4万元，首批10个车型版本可开通",
+   "sourceUrl": "https://news.qq.com/rain/a/20261205A0057T00",
+   "sourcePlatform": "腾讯新闻",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "“已获批”“正式落地”等表述各家不一，监管批复文件未公开取得；是否有全国范围推送、实际开通率均待核实。抖音热榜数字为第三方榜单快照。",
+   "summary": "12月4日至5日，特斯拉中国更新“特斯拉辅助驾驶套件”适用车型名单并开始分批推送OTA，对应海外FSD V14技术路线，国内统一命名为Tesla Assisted Driving。首批覆盖Model 3、Model Y、Model S、Model X四大车系共10个车型版本，仅限搭载AI4硬件车辆，购买后预计2至6周完成开通准备。套件售价6.4万元，原3.2万元EAP购买入口已下架。官方说明该功能属L2级组合驾驶辅助，需驾驶员全程监管，不会使车辆实现自动驾驶。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "特斯拉FSD面向中国大陆开放 抖音热榜热度1150.4万（榜单值，非本页数据）"
+    }
+   },
+   "citations": [
+    {
+     "title": "特斯拉中国辅助驾驶套件开放：售价6.4万元，10个车型版本可开通",
+     "url": "https://news.qq.com/rain/a/20261205A04PC600",
+     "publisher": "腾讯新闻（每日经济新闻）",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "Tesla Rolls Out Updated Driver-Assistance Software in China",
+     "url": "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html",
+     "publisher": "财新国际",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "特斯拉FSD国内落地！官网产品调整：3.2万元EAP下架",
+     "url": "https://www.163.com/dy/article/LDBQTCBI051492LM.html",
+     "publisher": "网易",
+     "date": "2026-12-05",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "特斯拉辅助驾驶套件国内开放：6.4万元，10款车型可开通",
+   "angle": "短快讯，价格与车型清单是核心信息",
+   "outline": [
+    "价格与推送版本",
+    "10个车型版本的生产时间要求",
+    "硬件限制与开通周期",
+    "一句提醒：属于辅助驾驶，不是自动驾驶"
+   ],
+   "audience": "头条汽车频道读者",
+   "risk": "标题不得写“FSD正式落地中国”作为既成事实；注明以官网为准；不引导私下交易或代开通。",
+   "basis": "腾讯新闻与网易报道的官方公示信息",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-06-6-4-10.json",
+   "auditScore": 87.3
+  },
+  {
+   "slug": "28-68",
+   "sourceItemId": "b180a7372df1c1bb",
+   "sourceTitle": "陈淑桦退圈28年后罕见露面，68岁满头银发与歌迷合影",
+   "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzY5MDUzNzU3NA==&mid=2247483658&idx=1&sn=dea16fe262210bd09ac137e176739a54&chksm=f2df0a0b359075bd6b51a1b310483649ba673820ede15abfa54b3a405bcb0b2de987702187ba#rd",
+   "sourcePlatform": "微信公众号",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "原始社交平台帖文未直接取得，露面具体日期与活动性质（佛法活动/公益活动）各家表述不一；“经济无忧”“仍进录音室练唱”为身边人说法，待核实。",
+   "summary": "近日一张活动的多人合影在网络流传，照片中68岁的歌手陈淑桦留着银白短发、穿米白色外套，对歌迷合影请求欣然应允。拍摄者为古筝老师许月梅，其在社交平台发文称“见到我最喜欢的歌星陈淑桦”，并称陈本人安静、有些害羞。这是陈淑桦1998年发行最后一张专辑《失乐园》退圈以来极为罕见的一次露面，上一次被媒体拍到为2008年5月。多年流传的失智、经济困顿等说法随之被证伪。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "百度热搜“陈淑桦退圈28年首露面”752万（榜单值）"
+    }
+   },
+   "citations": [
+    {
+     "title": "陈淑桦退圈二十八年罕见露面，满头银发与歌迷合影",
+     "url": "https://news.qq.com/rain/a/20261205A0AWYF00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "台湾歌手陈淑桦退圈28年后首露面，68岁满头银发素衣引关注",
+     "url": "https://news.qq.com/rain/a/20261205A06XTB00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "陈淑桦退圈28年首露面 岁月磨平棱角",
+     "url": "https://ent.china.com/movie/newszh/11005281/20261205/50006398.html",
+     "publisher": "中华网娱乐",
+     "date": "2026-12-05",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "陈淑桦退圈28年罕见露面，68岁满头银发与歌迷合影",
+   "angle": "人物快讯，主打“回忆杀”与近况澄清",
+   "outline": [
+    "露面事实：合影、银发、素衣、答应合影",
+    "时间线：1998年《失乐园》后退出，2008年后极少被拍",
+    "澄清：失智、经济困顿之说无实证",
+    "一句歌单：《梦醒时分》《滚滚红尘》《问》"
+   ],
+   "audience": "头条娱乐与文化频道读者",
+   "risk": "娱乐人物内容，避免渲染衰老与落魄；不使用未授权照片；不编造其回应或复出计划。",
+   "basis": "腾讯新闻12月5日报道",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-06-28-68.json",
+   "auditScore": 87.2
+  },
+  {
+   "slug": "ai-anthropic",
+   "sourceItemId": "ae8bea9f54b7247c",
+   "sourceTitle": "Anthropic 拒绝向英国议会提交未删减的 METR 安全报告",
+   "sourceUrl": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-12-05T10:12:38+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "属媒体转述议会与公司双方立场，未直接核对英国议会官网的听证材料；被删减内容、METR 报告结论均不可知。Anthropic 与委员会均未在本批检索到一手声明全文。",
+   "summary": "The Decoder 12 月 5 日报道，Anthropic 拒绝向英国下议院相关委员会提交未删减的 METR AI 加速安全评估报告，理由是内容涉及可能让竞争对手受益的商业机密。委员会主席 Liam Byrne 要求 Anthropic 以保密方式重新提供完整版本，并把这一僵局视为『需要新的 AI 安全立法』的证据。报道未说明被删减的具体内容范围。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+     "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+     "publisher": "The Decoder",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "Anthropic: Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "publisher": "Anthropic",
+     "date": "2026-12",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "英国议会要 AI 安全报告，Anthropic 说这是商业机密",
+   "angle": "用一场具体的『要文件被拒』讲 AI 监管落地时的真实阻力，比空谈立法更具体。",
+   "outline": [
+    "发生了什么：委员会要未删减版 METR 安全评估，Anthropic 只给了删减版",
+    "公司的理由：完整报告会泄露能力细节，等于给竞争对手路线图",
+    "委员会的反应：要求保密提交，并把拒交当成需要立法的证据",
+    "争议点：安全透明度和商业保密，哪个优先",
+    "更大的背景：各国都在抢 AI 立法节奏，但拿不到一手材料就无从监管"
+   ],
+   "audience": "关注科技政策的普通读者、AI 行业从业者",
+   "risk": "属媒体转述双方立场，须标注未取得议会一手材料；避免写成『Anthropic 隐瞒安全问题』的定性",
+   "basis": "The Decoder 对委员会主席 Liam Byrne 表态与 Anthropic 拒交理由的报道",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-06-ai-anthropic.json",
+   "auditScore": 96.9
+  },
+  {
+   "slug": "yo-app",
+   "sourceItemId": "36718fb0c0ebe359",
+   "sourceTitle": "2014 年那个只会发「Yo」的应用回来了，这次开源、端到端加密",
+   "sourceUrl": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-04T22:22:13+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "『获得原作者许可』仅见于新版网站自述，TechCrunch 用的是 apparently 措辞，无原作者公开确认。下载量、日活等数据均不可见。Android 版仍为 beta，测试通过 Google Group 组织。",
+   "summary": "TechCrunch 12 月 4 日报道，2014 年靠『只发一个 yo』融资超百万美元、两年后关停的 Yo，以 YoAgain 品牌重启。开发者 Christopher Eller 在 App Store 上线新版（Android 仍处 beta），网站称获得原作者许可。新版保留极简交互：加好友、发 yo，没有别的。新增能力包括基于 Signal 协议的端到端加密（含分享的图片，站点称『连我们也读不到你的 Yo』）、Apple Watch、iOS 小组件、实时活动与 CarPlay。使用不需手机号，只取用户名，邀请通过二维码网页完成；代码在 GitHub 开源，客户端共用 Rust 核心，配套可网状互联的 Signal 协议服务端 Oy，另有一份 YoIP 协议规范。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "YoAgain 官网",
+     "url": "https://justyo.co/",
+     "publisher": "YoAgain",
+     "date": "2026-12",
+     "relation": "一手"
+    },
+    {
+     "title": "YoAgain/yo 开源仓库",
+     "url": "https://github.com/YoAgain/yo",
+     "publisher": "GitHub",
+     "date": "2026-12",
+     "relation": "一手"
+    },
+    {
+     "title": "2014 年 Yo 融资报道（历史对照）",
+     "url": "https://techcrunch.com/2014/07/18/yo-raises-1-5m-in-funding-at-a-10m-valuation-investors-include-betaworks-and-pete-cashmore/",
+     "publisher": "TechCrunch",
+     "date": "2014-07-18",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "那个只会发一个「Yo」的 App 回来了，这次还开源了",
+   "angle": "轻话题，靠反差讲：史上最无用的应用，用上了最正经的加密技术。适合周末流量。",
+   "outline": [
+    "先回忆：2014 年融资百万美元、被称可能值十亿美元，两年后关停",
+    "新版是什么样：加好友、发 yo，多一个功能都没有",
+    "反差在哪：Signal 协议端到端加密、Rust 核心、自己写协议规范",
+    "不用手机号：只取用户名、二维码邀请，对隐私意味着什么",
+    "冷水：个人开发者重启、Android 还在 beta，能不能活下来另说"
+   ],
+   "audience": "普通网民、互联网老用户、产品爱好者",
+   "risk": "不得写成『原团队回归』，实为开发者 Christopher Eller 重启且授权仅见自述；不夸大用户量",
+   "basis": "TechCrunch 对新版功能与开发者的描述；YoAgain 官网与 GitHub 仓库的技术说明",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-06-yo-app.json",
+   "auditScore": 96.9
+  },
+  {
+   "slug": "instagram-ai",
+   "sourceItemId": "6034930bb7a6299b",
+   "sourceTitle": "Meta 把未标注的 AI 内容踢出 Instagram 推荐流",
+   "sourceUrl": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+   "sourcePlatform": "The Decoder",
+   "publishedAt": "2026-12-04T11:38:39+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "报道称 Meta 承认检测技术容易出错，但未给出误判率或申诉机制细节；『屡次违规整个资料页移出推荐』的判定门槛、生效时间均不明确。属媒体转述平台政策，非官方原文。",
+   "summary": "The Decoder 12 月 4 日报道，Meta 将阻止未标注的逼真 AI 生成内容进入 Instagram 推荐，并把标注要求从视频扩展到 AI 生成图像。屡次违规的账号，整个资料页会被移出推荐。Meta 同时承认，其自有检测技术容易出错。报道背景是『合成网红』大量涌入平台，逼真但虚假的人物账号正在影响用户对真实性的判断。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+     "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+     "publisher": "The Decoder",
+     "date": "2026-12-04",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Instagram 开始清理「假人」：不标注的 AI 内容不给推荐",
+   "angle": "从普通用户刷到『假网红』的体验切入，讲平台这次把处罚从单条内容升级到整个账号，并对照国内平台的同类规则。",
+   "outline": [
+    "现象先行：你刷到的『网红』可能整张脸都是生成的",
+    "新规是什么：未标注的逼真 AI 内容不进推荐，标注要求扩展到图像",
+    "狠在哪：屡次违规不是删帖，是整个资料页被移出推荐",
+    "Meta 自己承认的问题：检测会错，误判谁来承担",
+    "国内对照：AI 标注 + 限流 + 账号连坐，正在成为平台标配"
+   ],
+   "audience": "普通社交平台用户、内容创作者、MCN 从业者",
+   "risk": "属媒体转述平台政策，未取得官方公告，须写明『据报道』；不得编造误判率或生效日期",
+   "basis": "The Decoder 对 Meta 推荐流规则调整及『检测易出错』自述的报道",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-06-instagram-ai.json",
+   "auditScore": 96.7
+  },
+  {
+   "slug": "github",
+   "sourceItemId": "2748434fc686ecb5",
+   "sourceTitle": "GitHub当日趋势榜：智能体技能与编码代理项目占据前列",
+   "sourceUrl": "https://topgit.dev/trending",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "榜单聚合页快照，未逐一打开仓库原页；两站 star 口径不一致（总量/当日新增），同项目数值互有冲突，引用须注明来源与抓取时间",
+   "summary": "第三方镜像站 topgit.dev 抓取的 GitHub 当日趋势榜（更新于2026-12-04 00:04 UTC）显示，前列几乎被“AI 智能体技能/编码代理”类项目占满：elementalsouls/Claude-BugHunter（收录85个安全测试技能、681条已披露报告模式，页面示33.3k stars）、obra/superpowers（智能体技能框架，331.5k）、HKUDS/CLI-Anything（让软件可被智能体调用，65.0k）、jingyaogong/minimind（2小时从零训练64M小模型，74.9k）、cursor/plugins（21.1k）、firecrawl（215.5k）、zhouxiaoka/autoclip（开源长视频自动切片工具）。另一个镜像 githubrepo.cloud 同日按“今日新增 star”排序，前三位为 stablyai/orca、affaan-m/ECC、mattpocock/skills。两站排序口径不同（总 star 与当日新增），数字仅作榜单参考。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "stars 取榜单页所示总量（Claude-BugHunter 33.3k、CLI-Anything 65.0k、minimind 74.9k），非本页互动",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Daily GitHub Trending Repositories",
+     "url": "https://topgit.dev/trending",
+     "publisher": "TopGit",
+     "date": "2026-12-04",
+     "relation": "转载"
+    },
+    {
+     "title": "Trending Repositories (December 2026)",
+     "url": "https://githubrepo.cloud/",
+     "publisher": "GitHubRepo",
+     "date": "2026-12-04",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "GitHub今日趋势榜被“智能体技能”占满：三个项目值得点开看看",
+   "angle": "轻量盘点型，每个项目一句话说清“解决什么问题、适合谁”",
+   "outline": [
+    "趋势判断：从模型竞赛转向技能与编排",
+    "CLI-Anything：把软件变成智能体可调用的命令行",
+    "minimind：两小时训一个64M小模型的完整流程",
+    "autoclip：本地长视频自动切片，替代订阅制工具",
+    "提醒：star 数取榜单页，口径不同勿横比"
+   ],
+   "audience": "开发者、技术爱好者、想尝鲜的普通用户",
+   "risk": "不得虚构仓库链接与 star；两站数字冲突须说明来源；不推荐来源不明的“破解/绕过”类项目",
+   "basis": "topgit.dev 与 githubrepo.cloud 当日榜单页",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-06-github.json",
+   "auditScore": 96.9
+  }
+ ],
+ "syncedAt": "2026-12-06T08:50:53+08:00"
+}

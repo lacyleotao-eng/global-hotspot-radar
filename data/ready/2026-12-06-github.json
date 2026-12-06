@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "github",
+  "sourceItemId": "2748434fc686ecb5",
+  "sourceTitle": "GitHub当日趋势榜：智能体技能与编码代理项目占据前列",
+  "sourceUrl": "https://topgit.dev/trending",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "部分核实",
+  "verificationNote": "本文按两个聚合榜单2026年12月5日页面快照更新；排名会变化，TopGit总Star与GitHubRepo当天新增Star口径不同，不可横比。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Daily GitHub Trending Repositories",
+      "url": "https://topgit.dev/trending",
+      "publisher": "TopGit",
+      "date": "2026-12-05",
+      "relation": "第三方聚合"
+    },
+    {
+      "title": "Trending Repositories (December 2026)",
+      "url": "https://githubrepo.cloud/",
+      "publisher": "GitHubRepo",
+      "date": "2026-12-05",
+      "relation": "第三方聚合"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "开源项目",
+      "title": "两张GitHub榜单前3不一样，却都绕着AI工具转？",
+      "digest": "12月5日的两张第三方GitHub趋势榜前三项目不同，覆盖智能体运行、技能框架和本地模型推理；两页Star口径不同，不能直接横比。",
+      "images": [
+        {
+          "src": "assets/images/github-db-1.jpeg",
+          "caption": "AI 生成示意图：科技纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，12月5日更新的两张GitHub趋势榜里，前3名虽完全不同，却都绕着AI工具：从智能体运行、技能框架到本地模型推理。"
+        },
+        {
+          "type": "para",
+          "text": "TopGit榜前三包括Infisical、omlx和Unsloth：分别涉及密钥与AI Agent安全、Apple Silicon上的LLM推理、本地模型运行和训练。另一榜的前三则是Orca、ECC和mattpocock/skills，集中在智能体运行、编排和技能。"
+        },
+        {
+          "type": "para",
+          "text": "两张榜单像是把工具链拆成几层：有人做推理基础设施，有人让智能体调用工具，也有人整理可复用技能。榜位能提供发现线索，却不能直接证明项目成熟、代码可靠或适合生产。"
+        },
+        {
+          "type": "para",
+          "text": "统计口径也不同：TopGit展示仓库总Star；GitHubRepo页面列出当天新增Star。同一个项目会出现不同数字，不能把两张榜上的Star直接横向比较。TopGit页面标注的最近更新时间是12月5日17:18 UTC。"
+        },
+        {
+          "type": "para",
+          "text": "这些是第三方聚合榜，不是官方质量认证，排名会随抓取时间变化。想找工具，最好再看README、近期提交和使用限制。你看趋势榜时，最先点开模型、智能体，还是技能项目？排名只是一张即时快照。"
+        },
+        {
+          "type": "para",
+          "text": "TopGit对omlx的介绍还提到持续批处理与SSD缓存；另一榜的Orca则宣称可用用户已有订阅运行一组机器人。两条描述都来自项目榜页，想判断能否上手，仍要看仓库文档和维护记录。"
+        },
+        {
+          "type": "para",
+          "text": "榜单适合发现候选，不能直接替代开发者的选型审查。"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

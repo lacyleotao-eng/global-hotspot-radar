@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "slug": "500-openai",
+  "sourceItemId": "6e5c1aaf67d471a1",
+  "sourceTitle": "OpenAI 年化收入停在约 500 亿美元，季度增长不及预期",
+  "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "部分核实",
+  "verificationNote": "500 亿美元与『增长停滞』来自 WSJ 的匿名信源，OpenAI 未确认；计费错误、40%/25% 额度变化有 X 原帖支撑；30 亿美元广告年化是 CFO 公开讲话中的单日外推，她本人已提示不宜过度解读。1300 亿现金与融资缩减同样来自转述。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Anthropic IPO, OpenAI funding（WSJ 原始报道）",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "publisher": "The Wall Street Journal",
+      "date": "2026-12-04",
+      "relation": "一手"
+    },
+    {
+      "title": "Tibo Sottiaux 关于 GPT-6.2 计费错误的说明",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "publisher": "X",
+      "date": "2026-11-25",
+      "relation": "一手"
+    },
+    {
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+      "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+      "publisher": "Reuters",
+      "date": "2026-12-01",
+      "relation": "二手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "AI财务",
+      "title": "500亿美元年化收入停滞？但这不是OpenAI的公开账本",
+      "digest": "约500亿美元年化收入来自匿名信源；GPT-6.2计费修正和单日广告外推则各有不同口径。把数字来源分开，才能避免把媒体报道当成正式财报。",
+      "images": [
+        {
+          "src": "assets/source/500-openai/raw-1.jpeg",
+          "caption": "原文刊发的现场画面（图源：TechCrunch）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/500-openai/raw-2.jpeg",
+          "caption": "原文刊发的现场画面（图源：TechCrunch）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/500-openai-db-1.jpeg",
+          "caption": "AI 生成示意图：概念科技摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/500-openai-db-2.jpeg",
+          "caption": "AI 生成示意图：高质感财经科技纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/500-openai-db-3.jpeg",
+          "caption": "AI 生成示意图：高质感财经科技纪实摄影（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，TechCrunch转述《华尔街日报》报道称，OpenAI截至11月底年化收入约500亿美元，与两个月前基本持平。数字来自匿名消息源，OpenAI未确认，也未回应置评。"
+        },
+        {
+          "type": "para",
+          "text": "“年化收入”是按某阶段收入折算的速度，不等于公开审计后的全年营收。报道说增长未达内部预期，但公司没有披露完整财务数据供外界核对；这应被读作媒体报道，而非正式财报。"
+        },
+        {
+          "type": "para",
+          "text": "OpenAI在11月17日发布GPT-6.2 Astra和Sol，报道说截至月底年化收入没有明显跃升。先后发生不等于因果关系，公开信息也没有给出新模型带来的收入拆分。"
+        },
+        {
+          "type": "para",
+          "text": "OpenAI员工Tibo Sottiaux在X上说，GPT-6.2上线时计费出错，多数用户的Astra和Sol使用被错误打折。修复后，订阅用户会分别快40%和25%触及使用上限。这是额度消耗速度变化，不是订阅价格直接上涨。"
+        },
+        {
+          "type": "para",
+          "text": "广告也是一条收入线。CFO Sarah Friar称，“网络星期一”单日广告收入外推为30亿美元年化运行速度，同时提醒不要过度解读：这只来自一天，能否成为稳定水平还要观察。"
+        },
+        {
+          "type": "para",
+          "text": "因此要分开看三类数字：匿名信源提供的整体年化收入、公开账号解释的计费修正、管理层对单日广告表现的外推。它们来源和确定程度不同，不是同一类已审计财务指标。"
+        },
+        {
+          "type": "para",
+          "text": "目前公开信息不足以核验收入结构或增长速度。这则消息不宜被压缩成“收入停了”或“模型涨价”：可确认的是媒体报告约500亿美元年化数字，公司尚未确认；其他商业影响仍缺少公开数据。"
+        }
+      ],
+      "imageNote": "5 张配图：原文图2 张、豆包生成3 张"
+    }
+  ]
+}

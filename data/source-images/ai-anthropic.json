@@ -1,0 +1,37 @@
+{
+  "slug": "ai-anthropic",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06T04:55:37+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-anthropic/raw-1.png",
+      "bytes": 383894,
+      "w": 761,
+      "h": 384,
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/metr_anthropic_uk.png",
+      "page": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "alt": "",
+      "md5": "7c234b26983b5a56253816c8e4ac90e5",
+      "status": "drop",
+      "reason": "像素不足 761x384",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-anthropic/raw-2.jpeg",
+      "bytes": 206798,
+      "w": 1600,
+      "h": 840,
+      "url": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+      "page": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "alt": "",
+      "md5": "532e777fa6080da4724d6a6eceb70c6c",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}
