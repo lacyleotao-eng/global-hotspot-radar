@@ -1,0 +1,157 @@
+{
+  "slug": "2026-12-06-深圳-深圳-海洋主题亲子酒店",
+  "videoId": "Crt-ZJZvUxs",
+  "place": "深圳南山 · 华侨城洲际大酒店（InterContinental Shenzhen）",
+  "address": "深圳市南山区华侨城深南大道 9009 号",
+  "checkedAt": "2026-12-06T16:40:00+08:00",
+  "checkedBy": "本轮：IHG 深圳华侨城洲际大酒店官方酒店页与设施页；原片仅作画面观察，不采其旧价格/时段作当前事实。",
+  "tickets": [],
+  "heightRules": [
+    {
+      "rule": "每间客房最多 2 名成人 + 2 名儿童（儿童身高 1.4 米及以下）使用泳池。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    }
+  ],
+  "ageRules": [
+    {
+      "rule": "办理入住最低年龄 18 岁。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+    }
+  ],
+  "hours": [
+    {
+      "facility": "入住/退房",
+      "rule": "入住 15:00；退房 12:00。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+    },
+    {
+      "facility": "室内恒温泳池",
+      "rule": "每日 06:00–12:00；每月 15 日常规保养。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    },
+    {
+      "facility": "户外泳池及沙滩",
+      "rule": "常规时段 09:00–19:00；2026-11-09 至 2027-04-30 本季关闭。；每月25日常规保养。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    }
+  ],
+  "booking": "客房按入住日期实时报价，需在 IHG 官网选择日期和人数查询；当前无法给出适用于所有出行日的固定房价。儿童俱乐部活动时段、费用及住客可否免费参与需致电酒店确认。",
+  "transport": {
+    "metro": "地铁 1 号线华侨城站可达；官网列华侨城为公共交通站点，步行距离以地图/现场为准。",
+    "note": "地址为深圳市南山区华侨城深南大道 9009 号。",
+    "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+  },
+  "facilities": [
+    {
+      "name": "加勒比海式花园",
+      "detail": "官方列花园面积 10000 平方米；户外泳池与沙滩在本季关闭期间不可作为冬季游玩项目。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    },
+    {
+      "name": "户外泳池与沙滩",
+      "detail": "官方列户外泳池 2000 平方米，开放期外不得按可用设施安排行程。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    },
+    {
+      "name": "室内恒温泳池",
+      "detail": "官方列室内恒温泳池；开放时段见 hours。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities"
+    },
+    {
+      "name": "奇趣乌托邦亲子餐厅/儿童俱乐部",
+      "detail": "IHG 酒店设施页列示儿童俱乐部相关设施/活动；当前活动时段与收费政策未确认。总机 0755-33993388，亲子俱乐部转 8581。",
+      "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+    }
+  ],
+  "misc": {
+    "phone": "0755-33993388（亲子俱乐部转 8581）",
+    "source": "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail"
+  },
+  "unknown": [
+    "当前入住日期对应的客房价及套餐内容（官网按日期实时查询）",
+    "亲子俱乐部营业时间、活动价、是否只限住客及儿童年龄/身高规则",
+    "儿童早餐收费、加床/婴儿床政策、停车收费",
+    "儿童是否可在无成人陪同情况下进入室内泳池及额外入场规则"
+  ],
+  "sources": [
+    "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail",
+    "https://www.ihg.com/intercontinental/hotels/cn/zh/shenzhen/szxha/hoteldetail/amenities",
+    "https://www.youtube.com/watch?v=Crt-ZJZvUxs"
+  ],
+  "conflicts": [
+    {
+      "field": "客房房价",
+      "values": [
+        "原片口播提到约 HK$2400，来自 2025 年一次入住；IHG 官网按日期动态报价"
+      ],
+      "note": "不把旧口播、OTA 均价或套餐价当当前官方房价。"
+    },
+    {
+      "field": "儿童俱乐部时段",
+      "values": [
+        "原片字幕提及 10:00–20:00；IHG 当前页面未确认此时段"
+      ],
+      "note": "该时段不作为当前事实，建议预订前电话确认。"
+    }
+  ],
+  "riskNote": "这是住宿攻略，不以固定门票价为核心；以官方入住/退房、泳池季节性关闭、室内泳池开放窗口及人数身高规则支撑两天时间表。实际房价随入住日变化，稿件明确指向官方实时查询。",
+  "editorialSchedule": {
+    "kind": "编辑建议时段，不是酒店营业公告",
+    "blocks": [
+      "第1天 15:00–16:00 入住整理",
+      "第1天 16:00–18:00 先确认儿童俱乐部开放后再安排",
+      "第1天 18:00–20:00 晚餐或休息",
+      "第2天 06:00–08:00 室内泳池（官方开放时段内；遇保养先确认）",
+      "第2天 08:00–10:00 早餐（按餐厅实际时段调整）",
+      "第2天 10:00–12:00 回房整理并退房"
+    ],
+    "note": "所有区间仅为行程建议；俱乐部、餐厅与泳池临时安排需出发前确认。"
+  },
+  "mediaEvidence": {
+    "source": "https://www.youtube.com/watch?v=Crt-ZJZvUxs",
+    "uploaded": "2025-09-29",
+    "frames": [
+      {
+        "time": "00:01:10",
+        "image": "01-family-suite.jpg",
+        "observation": "空置亲子客房内景"
+      },
+      {
+        "time": "00:02:40",
+        "image": "02-room-toiletries.jpg",
+        "observation": "客房洗护用品近景；仅记录当时画面"
+      },
+      {
+        "time": "00:03:15",
+        "image": "03-room-welcome-card.jpg",
+        "observation": "客房提示卡与清洁用品；仅记录当时画面"
+      },
+      {
+        "time": "00:04:20",
+        "image": "04-breakfast-buffet.jpg",
+        "observation": "餐台食物"
+      },
+      {
+        "time": "00:04:55",
+        "image": "05-breakfast-fruit.jpg",
+        "observation": "餐台水果与饮品陈列"
+      },
+      {
+        "time": "00:05:20",
+        "image": "05-breakfast-desserts.jpg",
+        "observation": "餐台甜品杯"
+      },
+      {
+        "time": "00:05:45",
+        "image": "07-breakfast-detail.jpg",
+        "observation": "餐盘中的蒸蛋与水果"
+      },
+      {
+        "time": "00:08:15",
+        "image": "06-indoor-pool.jpg",
+        "observation": "室内泳池入口与池畔"
+      }
+    ],
+    "photoReview": "八张成图逐张检查；裁掉画面上缘频道标识及底部烧制字幕；未选博主出镜、近距离人脸或手部、带播放器界面的帧。原拍摄季节与当前设施开放状态不同，图片只辨认场景，不证明当前可用。"
+  }
+}
