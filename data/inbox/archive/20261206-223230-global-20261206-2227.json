@@ -1,0 +1,731 @@
+[
+  {
+    "title": "OpenAI与Anthropic称模型发现部分网络加密数学弱点，HN讨论升温",
+    "summary": "OpenAI与Anthropic于12月5日联合声明称，双方测试未公开模型时分别发现保护互联网通信的部分现有密码学存在数学弱点，并已向美国政府报告。两家公司称发现不影响NIST后量子标准、目前不构成公众即时威胁，并将自身迁移计划提前到2027年上半年；具体算法、测试方法与影响范围未公开。",
+    "type": "news",
+    "subtype": "科技/AI/网络安全",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50775641",
+    "publishedAt": "2026-12-05T17:22:31+00:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "成熟",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": 775,
+        "shares": "不可见",
+        "points": 1163
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "对照OpenAI与Anthropic于12月5日发布的联合声明及AP报道，并核对Hacker News原帖与页面互动数。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "弱点算法、测试方法及影响范围未公开；未见独立技术复现。公司称不影响NIST后量子标准且不是公众即时威胁，须保持归因。"
+    },
+    "citations": [
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "publisher": "OpenAI",
+        "date": "2026-12-05",
+        "relation": "官方"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "publisher": "Anthropic",
+        "date": "2026-12-05",
+        "relation": "官方"
+      },
+      {
+        "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+        "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592",
+        "publisher": "AP",
+        "date": "2026-12-05",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "报道重点应放在负责任披露、后量子迁移与模型网络安全评测，不应把“发现数学弱点”写成现行加密已被攻破。",
+      "community": "HN讨论集中于算法迁移、标准可信度和部署成本；评论观点不代表密码学专业共识。",
+      "sentiment": "争议",
+      "source": "Hacker News讨论页；OpenAI、Anthropic官方联合声明；AP转述"
+    },
+    "tags": [
+      "AI安全",
+      "密码学",
+      "后量子密码",
+      "网络安全",
+      "科技热点"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI发现加密弱点，互联网需要立刻换锁吗？",
+        "angle": "拆解联合声明中“存在数学弱点”与“当前不是公众即时威胁”的区别，解释后量子迁移为何提速。",
+        "outline": [
+          "两家实验室公布了什么、没有公布什么",
+          "为什么声明强调不影响NIST后量子标准",
+          "企业如何理解加密资产清点与迁移节奏"
+        ],
+        "audience": "科技从业者、企业安全与云服务读者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "避免写成现有互联网加密已被攻破；未披露的算法与方法不得推测。",
+        "basis": "OpenAI与Anthropic 2026-12-05官方联合声明；AP同日报道。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "OpenAI与Anthropic称发现部分加密弱点：暂不构成公众即时威胁",
+        "angle": "用清晰时间线说明发现、披露、政府协作和后量子迁移安排。",
+        "outline": [
+          "两家公司分别发现部分现有密码学数学弱点",
+          "官方称不影响NIST后量子标准",
+          "两家将自身迁移计划提前至2027年上半年"
+        ],
+        "audience": "关注AI与网络安全的普通读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "需明确这是公司声明，技术细节尚未公开且缺少独立复现。",
+        "basis": "OpenAI及Anthropic官方页面，发布于2026-12-05。"
+      }
+    ]
+  },
+  {
+    "title": "Reddit热帖聚焦Etsy卖家退出及AI训练条款争议",
+    "summary": "Reddit的r/technology用户转发Guardian报道，讨论Etsy卖家在圣诞旺季关店，争议涉及新条款允许平台及合作方使用平台内容开发、训练、测试及改进AI。条款将于12月16日生效；Etsy称不会用内容训练旨在替代创作者或复制商品的模型。帖子页面显示1080票，评论中有人提到转向本地及其他手作平台。",
+    "type": "discussion",
+    "subtype": "商业/创作者经济/平台规则",
+    "region": "海外",
+    "platform": "Reddit",
+    "url": "https://www.reddit.com/r/technology/comments/1ye5s4j/stab_in_the_back_sellers_close_shops_on_etsy_in/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见",
+        "upvotes": 1080
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Reddit公开帖、Guardian同日报道与Etsy现行Terms of Use生效日期及AI内容条款。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "Reddit页面仅显示日期与票数，未获取精确发布时间及评论总数。退店规模为媒体报道中的个案，不代表全体卖家。"
+    },
+    "citations": [
+      {
+        "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+        "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+        "publisher": "The Guardian",
+        "date": "2026-12-06",
+        "relation": "二手"
+      },
+      {
+        "title": "Terms of Use",
+        "url": "https://www.etsy.com/legal/terms-of-use",
+        "publisher": "Etsy",
+        "date": "2026-12-16生效",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "平台内容授权、创作者退出成本与旺季收入形成冲突；Reddit个别评论不能代表所有卖家或买家。",
+      "community": "评论讨论转向本地及其他手作平台，也有人担忧AI生成商品与低价转售降低平台信任；为匿名归纳。",
+      "sentiment": "争议",
+      "source": "Reddit公开讨论；Guardian报道；Etsy官方条款"
+    },
+    "tags": [
+      "Etsy",
+      "创作者经济",
+      "AI训练",
+      "电商平台",
+      "内容授权"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Etsy卖家为何在圣诞旺季关店：创作者内容授权的边界之争",
+        "angle": "从新AI条款切入，呈现平台效率诉求与手工创作者对内容控制权的冲突。",
+        "outline": [
+          "新条款何时生效、允许怎样使用内容",
+          "Etsy对AI训练用途作出的说明",
+          "卖家退出平台要承担的旺季机会成本",
+          "国内创作者如何看平台授权与独立站"
+        ],
+        "audience": "手工创作者、电商经营者与平台用户",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不要把个别退店案例外推为全体卖家；准确区分Etsy条款范围与卖家担忧。",
+        "basis": "Guardian 2026-12-06报道、Etsy官方Terms of Use及Reddit匿名讨论。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Etsy新AI条款引发卖家退店讨论，创作者担心作品被用于训练",
+        "angle": "用事件时间线解释争议条款和平台回应，并呈现社区替代选择。",
+        "outline": [
+          "Etsy新条款12月16日生效",
+          "部分受访卖家宣布关店或转到自有网站",
+          "Etsy称不会训练旨在复制创作者作品的模型",
+          "Reddit评论出现转向本地手作平台的声音"
+        ],
+        "audience": "关注电商、AI与手作消费的读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "不要暗示所有店铺已经退出；不能把社区担忧写成已发生的内容滥用事实。",
+        "basis": "Guardian报道、Etsy官方条款、Reddit帖子页面。"
+      }
+    ]
+  },
+  {
+    "title": "YouTube将全AI生成音乐排除在订阅分成之外，并推出歌声肖像检测",
+    "summary": "TechCrunch于12月5日报道，YouTube宣布陆续调整订阅收入分配，完全由AI生成的曲目不再参与音乐订阅分成；公司没有表示会取消相关曲目的广告收入。YouTube还开始向艺人及代表推出检测工具，用于发现模仿其歌声的AI内容并由艺人决定是否请求下架，同时称推荐将继续优先连接粉丝与人类创作的音乐。",
+    "type": "news",
+    "subtype": "商业/音乐平台/AI",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "publishedAt": "2026-12-05T10:51:00-08:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "对照TechCrunch报道与YouTube官方博客原文。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "官方未披露“完全AI生成”曲目的具体识别与结算标准；公告没有宣布取消广告收入。"
+    },
+    "citations": [
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-05",
+        "relation": "二手"
+      },
+      {
+        "title": "How we're protecting and rewarding artists as AI changes music",
+        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "publisher": "YouTube Blog",
+        "date": "2026-12-04",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "平台区分完全AI生成与含有AI元素的音乐，当前明确变化是订阅分成与歌声肖像检测；识别标准仍是报道重点。",
+      "community": "创作者生态关注收益归属、AI音乐定义与仿声内容控制；页面未显示可核互动数据。",
+      "sentiment": "争议",
+      "source": "TechCrunch报道与YouTube官方公告"
+    },
+    "tags": [
+      "YouTube",
+      "AI音乐",
+      "音乐版权",
+      "创作者收益",
+      "平台规则"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "YouTube调整AI音乐分成，争议关键是“完全由AI生成”怎么判",
+        "angle": "解释订阅分成、广告收益与仿声检测三项措施的边界。",
+        "outline": [
+          "全AI生成曲目不参与订阅分成",
+          "公告没有说广告收入被取消",
+          "艺人可用歌声检测工具选择是否请求下架",
+          "平台尚未公布具体识别标准"
+        ],
+        "audience": "音乐人、厂牌、数字内容创作者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不能写成YouTube全面封禁AI音乐或取消所有AI曲目收益。",
+        "basis": "YouTube官方博客2026-12-04及TechCrunch 2026-12-05报道。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "YouTube宣布全AI歌曲不再参与订阅分成，广告收入暂未提及",
+        "angle": "以普通创作者能理解的方式拆分平台新规影响范围。",
+        "outline": [
+          "订阅收入分配发生变化",
+          "AI参与创作但非全AI的曲目如何处理仍待细则",
+          "歌声仿冒检测工具开始推出",
+          "人类音乐推荐仍是平台方向"
+        ],
+        "audience": "音乐内容创作者及流媒体用户",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "避免推断尚未公布的判定和付款规则。",
+        "basis": "YouTube官方博客与TechCrunch报道。"
+      }
+    ]
+  },
+  {
+    "title": "Microsoft AI负责人在X警示自我维持型智能体可能先于AGI出现",
+    "summary": "12月6日，Microsoft AI负责人Mustafa Suleyman在X表示，自我维持型智能体明年可能产生收入、持有资产并用利润购买算力，不一定要先达到AGI或递归自我改进；他将Andon Labs测试15个模型经营真实小业务的基准列为值得关注的案例。这是对未来能力与风险的判断，不是已实现能力验证。",
+    "type": "idea",
+    "subtype": "科技/AI/智能体",
+    "region": "海外",
+    "platform": "X",
+    "url": "https://x.com/mustafasuleyman/status/2129423138874401075",
+    "publishedAt": "2026-12-06T03:50:13+00:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取X公开帖内容并与Andon Labs官方MMM-Bench页面核对其引用的基准背景。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "Suleyman关于“明年”智能体能力的描述属于个人预测，未被该短期基准验证；X互动数未通过官方页面确认，按不可见处理。"
+    },
+    "citations": [
+      {
+        "title": "Make Me a Million-Bench",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "publisher": "Andon Labs",
+        "date": "2026-12-05",
+        "relation": "官方"
+      },
+      {
+        "title": "Introducing Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://x.com/andonlabs/status/2129017340528660765",
+        "publisher": "Andon Labs on X",
+        "date": "2026-12-05",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "该帖提出超越AGI竞赛的经济自主性风险，但语气属于预测。应把真实业务测试的短期结果与未来推断分开呈现。",
+      "community": "原帖公开讨论规模与情绪无法从可靠X页面确认；不归纳个体评论。",
+      "sentiment": "争议",
+      "source": "Mustafa Suleyman的X公开帖；Andon Labs官方基准页面"
+    },
+    "tags": [
+      "AI智能体",
+      "自我维持型智能体",
+      "AI治理",
+      "商业实验",
+      "X观点"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI智能体不必达到AGI，也可能先学会为自己赚钱？",
+        "angle": "以Microsoft AI负责人对自我维持型智能体的预测为切口，对照真实商业实验尚未盈利的结果。",
+        "outline": [
+          "什么是能产生收入、持有资产并购买算力的智能体",
+          "Andon Labs的15个业务在77小时内都没有盈利",
+          "短期实验能说明什么、不能说明什么",
+          "企业需要哪些授权边界与停止机制"
+        ],
+        "audience": "AI从业者、创业者与关注智能体治理的读者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "明确这是个人预测；不可将“明年能做到”写成已证实能力。",
+        "basis": "Mustafa Suleyman 2026-12-06 X帖及Andon Labs MMM-Bench官方报告。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "微软AI负责人警示自我维持型智能体：赚钱买算力或早于AGI",
+        "angle": "并列展示风险预测与真实业务实验数据，避免把设想当成现状。",
+        "outline": [
+          "Suleyman提出自我维持型智能体概念",
+          "预测其可能生成收入并购买算力",
+          "Andon Labs短期测试中的15个业务均未盈利",
+          "长期能力仍需更长周期和独立评估"
+        ],
+        "audience": "关注AI产品、商业与安全的普通读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "预测与实验事实必须明确区分，实验数据来自研究方自报。",
+        "basis": "X原帖发布时间2026-12-06；Andon Labs官方测试页面。"
+      }
+    ]
+  },
+  {
+    "title": "Product Hunt今日发布SavedThat，主打把短视频收藏接入AI检索",
+    "summary": "Product Hunt页面将SavedThat标为当日发布。产品方称用户可收藏Instagram Reels、TikTok及YouTube视频，连接Claude或ChatGPT后用自然语言检索，并跳回视频对应时间点；页面列有iPhone、Android、网页和Chrome版本。创始人同期征求用户对隐私、价格和平台覆盖的反馈；发布页当前显示2个upvote点数，功能仍属产品方自述。",
+    "type": "resource",
+    "subtype": "产品工具/AI知识管理",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/savedthat",
+    "publishedAt": "2026-12-06T00:01:00-08:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见",
+        "upvotes": 2
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "检查Product Hunt当日发布页、产品简介和创始人公开发布说明。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "跨平台支持、逐字记忆及AI连接等功能尚未独立试用；上线时间据发布页及创始人所述。"
+    },
+    "citations": [
+      {
+        "title": "SavedThat: Make doomscrolling pay off: AI uses every video you saved",
+        "url": "https://www.producthunt.com/products/savedthat",
+        "publisher": "Product Hunt",
+        "date": "2026-12-06",
+        "relation": "一手"
+      },
+      {
+        "title": "SavedThat",
+        "url": "https://savedthat.app/",
+        "publisher": "SavedThat",
+        "date": "2026-12-06",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "产品切入点是把短视频收藏变成可搜索的个人知识库，主要待验证点包括平台覆盖、权限、索引准确性与版权边界。",
+      "community": "创始人在PH论坛征询用户会如何检索收藏内容，以及隐私、价格和平台覆盖会不会阻碍使用。",
+      "sentiment": "未知",
+      "source": "Product Hunt发布页与创始人说明"
+    },
+    "tags": [
+      "Product Hunt",
+      "AI工具",
+      "短视频",
+      "个人知识管理",
+      "产品发布"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "OpenSSH新增后量子组合签名支持，HN讨论迁移成本",
+    "summary": "OpenSSH portable提交加入ssh-mldsa87-p384组合签名算法（ML-DSA-87与ECDSA P-384）及对应证书类型，提交说明标注该能力暂不默认启用。Hacker News讨论围绕后量子迁移、旧密钥与设备兼容、组合方案验证和更换安全密钥成本展开；原帖页面当前显示283点和71条评论。该改动是实现支持，不等于默认切换或迁移建议。",
+    "type": "discussion",
+    "subtype": "科技/开源安全/后量子密码",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50781297",
+    "publishedAt": "2026-12-06T05:37:18+00:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": 71,
+        "shares": "不可见",
+        "points": 283
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对Hacker News原帖、官方OpenSSH提交记录与公开HN API互动数据。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "提交时间为2026-12-05 00:42 UTC；HN讨论帖发表于2026-12-06 05:37 UTC。新算法标注为未默认启用，安全效果仍需专业评估。"
+    },
+    "citations": [
+      {
+        "title": "upstream: Add support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "publisher": "OpenSSH portable on GitHub",
+        "date": "2026-12-05",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "提交增加了可供测试的组合签名，但不构成用户立即迁移指令；报道应区分代码合入、默认配置与生产环境适配。",
+      "community": "HN评论讨论老设备兼容、硬件密钥更新和密码学方案审查；其中部分观点属推测。",
+      "sentiment": "争议",
+      "source": "Hacker News讨论与OpenSSH官方提交"
+    },
+    "tags": [
+      "OpenSSH",
+      "后量子密码",
+      "开源",
+      "软件安全",
+      "密钥迁移"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "苏格兰反数据中心抗议升温，AI基建用电与社区收益引发争论",
+    "summary": "Guardian专栏于12月6日记录，苏格兰爱丁堡一次反数据中心游行约6000人参加，针对当地23个已规划或提议项目；Fife一个约40个足球场规模的拟建站点也引发村民反对。报道引述项目方估算，满负荷运行的该站点年用电量相当于160万户家庭。抗议者关注用电、用水与社区影响，项目仍处规划阶段。",
+    "type": "hotspot",
+    "subtype": "社会/AI基础设施/社区议题",
+    "region": "海外",
+    "platform": "The Guardian",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+    "publishedAt": "2026-12-06T01:00:00-05:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Guardian当日评论报道中现场叙述、提案规模与项目方估算来源。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "文章为专栏作者的报道与评论结合；用电量是满负荷项目估算，不是已发生的实际消耗。抗议规模及项目数量未在本次另行独立核验。"
+    },
+    "citations": [
+      {
+        "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+        "publisher": "The Guardian",
+        "date": "2026-12-06",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "事件呈现AI算力基础设施的电力、水资源、就业承诺与社区收益分配矛盾；需同时呈现项目方估算与居民观点。",
+      "community": "报道记录当地反对者对能源、水和土地使用的担忧；不能视为所有居民或英国公众的统一立场。",
+      "sentiment": "争议",
+      "source": "Guardian专栏及记者现场采访"
+    },
+    "tags": [
+      "数据中心",
+      "AI基础设施",
+      "能源",
+      "社区抗议",
+      "社会议题"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI数据中心建到家门口：算力需求与社区成本如何分账",
+        "angle": "从苏格兰居民抗议切入，解释数据中心的资源消耗、就业承诺和地方收益如何发生冲突。",
+        "outline": [
+          "Fife拟建项目规模及报道中的满负荷能耗估算",
+          "居民为什么担忧用水、用电和土地变化",
+          "项目方提出的就业与生态承诺",
+          "国内算力园区可参考的社区沟通问题"
+        ],
+        "audience": "关注AI产业、城市发展和能源议题的读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "文章是评论与现场报道结合；项目能耗为估算，不得写成现实已耗电量或英国统一民意。",
+        "basis": "The Guardian 2026-12-06专栏报道，项目参数归因于文中项目方说明。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "6000人参加苏格兰反数据中心游行，AI算力扩张遇上社区质疑",
+        "angle": "用具体抗议事件说明数据中心项目除算力外还需要回应能源和地方影响。",
+        "outline": [
+          "Guardian称爱丁堡游行约6000人参加",
+          "当地23个已规划或提议项目成为抗议背景",
+          "Fife拟建站点的规模与满负荷能耗估算",
+          "居民关切与项目就业承诺并列呈现"
+        ],
+        "audience": "关心AI产业、基础设施建设及地方生活的读者",
+        "timeliness": "当日",
+        "priority": "中",
+        "risk": "数字来自Guardian报道，拟建项目数据不可表述为已建成或已投运。",
+        "basis": "The Guardian 2026-12-06现场报道与项目估算。"
+      }
+    ]
+  },
+  {
+    "title": "GitHub Trending关注OMLX：面向Apple Silicon的本地LLM推理服务器",
+    "summary": "GitHub Trending每日榜单收录jundot/omlx。仓库自述这是面向Apple Silicon的LLM推理服务器，支持continuous batching与SSD缓存，并可从macOS菜单栏管理；采集时GitHub日榜显示当日新增307颗star、总计24632颗star。趋势数据与项目描述可直接查看，但榜单关注度不能证明推理性能、稳定性或不同设备上的实际收益。",
+    "type": "resource",
+    "subtype": "开源工具/本地推理",
+    "region": "海外",
+    "platform": "GitHub Trending",
+    "url": "https://github.com/jundot/omlx",
+    "publishedAt": null,
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见",
+        "starsToday": 307,
+        "totalStars": 24632
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "检查GitHub官方每日Trending页面及对应仓库页面显示的描述和星标数据。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "仓库描述属于项目方自述；星标增长是发现信号，未评估代码质量、硬件兼容或性能。榜单没有独立发布日期。"
+    },
+    "citations": [
+      {
+        "title": "GitHub Trending daily",
+        "url": "https://github.com/trending?since=daily",
+        "publisher": "GitHub",
+        "date": "2026-12-06",
+        "relation": "官方"
+      },
+      {
+        "title": "jundot/omlx",
+        "url": "https://github.com/jundot/omlx",
+        "publisher": "GitHub repository",
+        "date": "页面采集于2026-12-06",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "本地推理和Apple Silicon优化具有工具选题价值；star增长仅代表注意度，性能需按模型、内存和设备单独测试。",
+      "community": "GitHub公开榜单显示上升信号，未提取用户评论或真实部署反馈。",
+      "sentiment": "正面",
+      "source": "GitHub Trending官方榜单与项目仓库"
+    },
+    "tags": [
+      "GitHub Trending",
+      "开源",
+      "Apple Silicon",
+      "本地AI",
+      "LLM推理"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Pebble推出75美元AI戒指，按键录音并可把文字交给智能体",
+    "summary": "TechCrunch于12月5日报道，Pebble推出售价75美元的Index 01戒指，用户按住实体按键录音，可生成备忘、提醒或日历事件；语音模型可选本地方案，也可通过MCP Sandbox或webhook把转录交给其他智能体和应用。报道介绍其只在按键时录音、需连接手机传输，并称产品已可购买、预计数周内送达；长期使用表现尚待观察。",
+    "type": "news",
+    "subtype": "产品工具/可穿戴设备/AI",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "publishedAt": "2026-12-05T08:15:00-08:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch产品报道、价格与操作介绍。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "价格、功能、供货时间按报道与厂商信息归因；没有独立长期可靠性测试。"
+    },
+    "citations": [
+      {
+        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-05",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "产品将语音捕捉做成单按键硬件，并提供本地模型选项与MCP连接；选题可讨论穿戴AI是否比手机语音助手更低打扰。",
+      "community": "本次未取得可确认的公开互动数据或长期用户评价。",
+      "sentiment": "正面",
+      "source": "TechCrunch对Pebble产品的报道"
+    },
+    "tags": [
+      "AI硬件",
+      "智能戒指",
+      "语音备忘",
+      "MCP",
+      "消费电子"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "HN讨论微软MAI Transcribe 2.5：多语种会议转写能否进入工作流",
+    "summary": "Hacker News用户于12月6日围绕微软12月3日发布的MAI Transcribe 2.5展开讨论。微软称模型支持65种语言、最多1万关键词、说话人区分与时间戳，标价每小时音频0.10美元；一位高赞用户描述其用于日英混合会议转录，评论也有人关注录音授权与隐私。页面当前显示309点、94条评论，性能对比数据来自微软自有测试。",
+    "type": "discussion",
+    "subtype": "科技/AI/语音工具",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50780836",
+    "publishedAt": "2026-12-06T04:03:56+00:00",
+    "collectedAt": "2026-12-06T22:27:41+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": 94,
+        "shares": "不可见",
+        "points": 309
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "对照HN讨论帖与Microsoft AI官方产品发布说明。",
+      "verifiedAt": "2026-12-06T22:27:41+08:00",
+      "notes": "模型能力、价格和基准数据来自微软自述；评论者的使用体验是个人报告，不能视为独立性能评测。"
+    },
+    "citations": [
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "publisher": "Microsoft AI",
+        "date": "2026-12-03",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "产品发布早于本次采集，但HN讨论帖在近十小时内快速升温；选题适合呈现转写模型的企业场景、成本与录音隐私问题。",
+      "community": "讨论包含日英混合会议、说话人区分和录音授权等经验与担忧；均为匿名归纳的个人意见。",
+      "sentiment": "争议",
+      "source": "Hacker News 2026-12-06讨论与Microsoft AI官方发布"
+    },
+    "tags": [
+      "MAI Transcribe",
+      "语音识别",
+      "多语种",
+      "会议转写",
+      "企业AI"
+    ],
+    "needs": [],
+    "leads": []
+  }
+]

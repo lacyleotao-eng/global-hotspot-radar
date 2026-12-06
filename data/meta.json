@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T21:28:11+08:00",
-  "total": 380,
+  "updatedAt": "2026-12-06T22:32:30+08:00",
+  "total": 390,
   "byType": {
-    "demand": 22,
-    "idea": 33,
-    "resource": 69,
-    "news": 141,
-    "hotspot": 54,
-    "discussion": 61
+    "discussion": 64,
+    "idea": 34,
+    "hotspot": 55,
+    "resource": 71,
+    "news": 144,
+    "demand": 22
   },
   "sources": [
     "12306 / 自贡网",
@@ -53,6 +53,7 @@
     "Sierra 官方博客",
     "TechCrunch",
     "The Decoder",
+    "The Guardian",
     "The Verge",
     "Thunderbird Blog",
     "Tom's Hardware",
@@ -136,10 +137,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 353,
+  "leadsTotal": 363,
   "byTarget": {
-    "公众号": 186,
-    "今日头条": 167
+    "公众号": 191,
+    "今日头条": 172
   },
-  "lastBatch": 12
+  "lastBatch": 10
 }
