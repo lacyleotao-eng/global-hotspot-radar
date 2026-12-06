@@ -98,25 +98,33 @@ def check_one(d: Path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=date.today().strftime("%Y-%m-%d"))
-    ap.add_argument("--target", type=int, default=10)
+    ap.add_argument("--target", type=int, default=4)
     args = ap.parse_args()
 
     dirs = sorted([d for d in DIGEST.iterdir() if d.is_dir() and d.name.startswith(args.date)])
-    rows, yt_rows, bili_rows = [], [], []
+    rows, yt_rows, gd_rows, bili_rows = [], [], [], []
     for d in dirs:
         if not (d / "article.html").exists():
             continue
         r, _ = check_one(d)
         rows.append(r)
         try:
-            src = json.loads((d / "meta.json").read_text("utf-8")).get("source", "youtube")
+            meta = json.loads((d / "meta.json").read_text("utf-8"))
+            src = meta.get("source", "youtube")
+            series = meta.get("series", "")
         except Exception:
             src = "youtube"
-        # B 站稿是额外的第二条来源，不占 YouTube 的每日 10 篇名额
-        (bili_rows if src == "bilibili" else yt_rows).append(r)
+            series = ""
+        # 广东亲子与 B 站分别计数，不占普通 YouTube 攻略的每日 4 篇名额。
+        if src == "bilibili":
+            bili_rows.append(r)
+        elif series == "gd-family":
+            gd_rows.append(r)
+        else:
+            yt_rows.append(r)
 
     fails = [r for r in rows if r["problems"]]
-    print(f"== 视频拆解质检 {args.date} ==  成稿 {len(rows)} / 目标 {args.target} 篇")
+    print(f"== 视频拆解质检 {args.date} ==  普通攻略 {len(yt_rows)} / 目标 {args.target} 篇；全线检查 {len(rows)} 篇")
     for r in rows:
         flag = "FAIL" if r["problems"] else "ok  "
         print(f"[{flag}] {r['slug']}｜{r['category']}｜图 {r['images']}｜图注 {r['figs']}｜时间戳 {r['ts']}｜{r['steps']} 节")
@@ -126,8 +134,9 @@ def main():
             print(f"        ! {w}")
 
     gap = args.target - len(yt_rows)
-    print(f"\n合计：YouTube {len(yt_rows)} 篇（达标线 {args.target} 篇，" +
+    print(f"\n合计：普通 YouTube {len(yt_rows)} 篇（达标线 {args.target} 篇，" +
           (f"缺 {gap} 篇" if gap > 0 else "已达标") + f"）；B 站 {len(bili_rows)} 篇")
+    print(f"广东亲子独立计数：{len(gd_rows)} 篇（不占普通攻略名额）")
     if gap > 0:
         print("补齐提示：python3 scripts/yt_plan_next.py --stats 看还剩哪些选题没写")
     print("人工必查（脚本判不了）：画里有没有博主出镜/正脸/自拍/第一人称手持/手或筷子/路人儿童正脸/频道水印。")

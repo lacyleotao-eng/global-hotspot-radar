@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """从当天选题计划里取「下 N 篇还没写的」，或把已完成的标成 done。
 
-一天 10 篇要拆成 5 个轮次跑，每轮不该自己重新选题——统一读 inbox/<日期>-plan.json。
+普通攻略每天 4 篇，分 2 轮完成；每轮读 inbox/<日期>-plan.json，不另行选题。
 
 用法：
   python3 scripts/yt_plan_next.py --n 2      # 打印下 2 条的 JSON（给写稿任务消费）
@@ -35,6 +35,16 @@ def load_plan(day):
 
 def is_done(item):
     return (DIGEST / item["slug"] / "article.html").exists()
+
+
+def is_plain_guide(directory):
+    """Only count ordinary YouTube guides toward the four-article daily target."""
+    meta_path = directory / "meta.json"
+    try:
+        meta = json.loads(meta_path.read_text("utf-8"))
+    except Exception:
+        meta = {}
+    return meta.get("source", "youtube") != "bilibili" and meta.get("series") != "gd-family"
 
 
 def main():
@@ -72,11 +82,11 @@ def main():
             it["status"] = "done"
     dead = [it for it in items if it.get("status") == "abandoned"]
     pending = [it for it in items if it.get("status") not in ("done", "abandoned")]
-    target = plan.get("target") or 10
+    target = plan.get("target") or 4
 
     # 进度一律按磁盘上今天的稿子数算：计划重排会丢掉已完成条目，不能拿计划当账本
     on_disk = sorted(d.name for d in DIGEST.glob(f"{args.date}-*")
-                     if d.is_dir() and (d / "article.html").exists())
+                     if d.is_dir() and (d / "article.html").exists() and is_plain_guide(d))
     done_n = len(on_disk)
 
     if args.sync or args.stats:
