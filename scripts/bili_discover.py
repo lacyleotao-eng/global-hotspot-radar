@@ -92,7 +92,7 @@ def used_bvids():
         if not os.path.isfile(p):
             continue
         try:
-            m = json.load(open(p, "utf-8"))
+            m = json.load(open(p, encoding="utf-8"))
         except Exception:
             continue
         if m.get("bvid"):

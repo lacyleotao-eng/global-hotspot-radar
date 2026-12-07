@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T19:17:06+08:00",
+ "items": [
+  {
+   "bvid": "BV1oAZtYoETL",
+   "aid": 114260524928722,
+   "cid": 29175710445,
+   "title": "全世界最豪华的三层大巴，100元头等舱值不值？没想到竟是废铁改造",
+   "tname": "出行",
+   "pool": "生活经验",
+   "score": 69,
+   "duration": 633,
+   "view": 2454116,
+   "danmaku": 4507,
+   "pubdate": "2025-04-01",
+   "owner": "小钟Johnny",
+   "desc": "大巴我相信大家都坐过，但是三层的大巴你可能不一定坐过，巴基斯坦推出全球首辆三层豪华卧铺巴士，最下层似豪华轿车，设有6个独立门的客舱，每个客舱可容纳两名乘客，配备电视、USB端口、小桌子、迷你冰箱和对讲机。而这样一辆三层卧铺豪华巴士，居然是废",
+   "url": "https://www.bilibili.com/video/BV1oAZtYoETL",
+   "reason": "标题:改造/值不值",
+   "status": "abandoned",
+   "notes": "昨日已核对：单辆大巴展示为主，可复现步骤不足，且涉及敏感目的地安全细节"
+  },
+  {
+   "bvid": "BV1arZJYfE9h",
+   "aid": 114256766834513,
+   "cid": 29165882803,
+   "title": "校园网的神秘力量如何阻断你的连接？程序员用实验为你揭晓SNI阻断！",
+   "tname": "计算机技术",
+   "pool": "人工智能",
+   "score": 63,
+   "duration": 348,
+   "view": 499980,
+   "danmaku": 479,
+   "pubdate": "2025-04-01",
+   "owner": "赤川鹤鸣_Channel",
+   "desc": "本视频介绍了SNI阻断在校园网安全领域的重要作用。SNI阻断是一种保护网络安全的网络审查技术。在客户端与服务器建立安全的TLS连接时，通过检查ClientHello包中的SNI明文字段，从而识别服务器名称指示，进而在黑名单匹配相应规则，丢弃",
+   "url": "https://www.bilibili.com/video/BV1arZJYfE9h",
+   "reason": "标题:如何",
+   "status": "done",
+   "slug": "2026-12-07-sni-blocking-lab",
+   "notes": "已完成本地 ASR、8 张裁切配图、弹幕栏目与元数据；索引已重建。"
+  },
+  {
+   "bvid": "BV1N1oXYGE3i",
+   "aid": 114239368857934,
+   "cid": 29111683514,
+   "title": "用液压机压造出一枚硬币",
+   "tname": "野生技能协会",
+   "pool": "生活经验",
+   "score": 60,
+   "duration": 495,
+   "view": 1750892,
+   "danmaku": 1233,
+   "pubdate": "2025-03-30",
+   "owner": "疯狂实验室Hydraulic",
+   "desc": "",
+   "url": "https://www.bilibili.com/video/BV1N1oXYGE3i",
+   "reason": ""
+  }
+ ],
+ "candidates": 658
+}

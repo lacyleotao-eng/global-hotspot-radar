@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用 2 台电脑看懂校园网 SNI 阻断：从 TCP 握手到 TLS</title>
+<style>
+  :root{--ink:#1b1b1f;--ink-2:#4a4a55;--ink-3:#7c7c88;--line:#e6e3dc;--paper:#fbfaf6;--card:#fff;--accent:#2f6b3f;--accent-soft:#eaf3ec;--gold:#a8842c;--shadow:0 1px 2px rgba(24,20,12,.04),0 8px 24px rgba(24,20,12,.06)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px}
+  header.hero{padding:54px 0 26px;border-bottom:1px solid var(--line)}
+  .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+  .tag{background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-weight:600}
+  .src-tag{background:#fdeef0;color:#c0392b;padding:2px 9px;border-radius:999px;font-weight:600}
+  h1{font-size:31px;line-height:1.34;margin:16px 0 12px;letter-spacing:-.01em;font-weight:800}
+  .lede{font-size:16.5px;color:var(--ink-2);margin:0}
+  .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--ink-3)}
+  .meta b{color:var(--ink);font-weight:600}
+  h2{font-size:21px;margin:44px 0 14px;padding-top:6px;letter-spacing:-.01em;font-weight:750}
+  h2 .num{display:inline-flex;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px;font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 8px;font-weight:700}
+  p{margin:12px 0}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(47,107,63,.25)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:var(--shadow)}
+  .box h3{margin-top:0}
+  .box.warn{background:#fff9f0;border-color:#f0dfc0}
+  .box.calm{background:#f4f8f6;border-color:#d9e7e0}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f6f4ee;font-size:13px;color:var(--ink-2);font-weight:650}
+  tr:last-child td{border-bottom:none}
+  td.num-cell{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+  .ts{font-size:12px;color:var(--ink-3);background:#f1efe9;border-radius:6px;padding:1px 6px;font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:4px}
+  .quote{border-left:3px solid var(--gold);padding:2px 0 2px 14px;color:var(--ink-2);font-size:15px;margin:16px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .n{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .kpi .l{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+  .src{font-size:13px;color:var(--ink-2)}
+  .src li{margin:5px 0}
+  figure{margin:24px 0}
+  figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#f1efe9}
+  figcaption{font-size:12.5px;color:var(--ink-3);margin-top:7px;line-height:1.65}
+  figcaption b{color:var(--ink-2);font-weight:600}
+  .herofig{margin:26px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="kicker"><span class="src-tag">B 站</span><span class="tag">计算机技术 / 网络协议</span><span>·</span><span>TCP · TLS · SNI</span></div>
+  <h1>用 2 台电脑看懂校园网 SNI 阻断：从 TCP 握手到 TLS</h1>
+  <p class="lede">UP 主「赤川鹤鸣_Channel」用约 5 分 48 秒演示一个对照实验：客户端连校园网，另一台电脑走移动数据充当服务器。本文按 DNS、TCP、TLS/SNI 整理视频里的观察；结论只限这次演示，不把作者的判断推广到所有校园网。</p>
+  <div class="meta">
+    <span>素材：B 站视频 <b>《校园网的神秘力量如何阻断你的连接？程序员用实验为你揭晓SNI阻断！》</b></span>
+    <span>发布 <b>2025-04-01</b></span>
+    <span>时长 <b>5:48</b></span>
+    <span>播放 <b>499,980</b></span>
+    <span>弹幕 <b>479</b></span>
+  </div>
+  <figure class="herofig">
+    <img src="img/01-dns-response.jpg" alt="Wireshark 界面显示 DNS 请求返回的 IP 地址" loading="lazy">
+    <figcaption><b>作者从 DNS 请求开始追踪浏览器访问过程。</b>画面展示一次 DNS 响应和后续抓包内容。<span class="ts">视频截帧 00:00:55</span></figcaption>
+  </figure>
+</header>
+
+<h2><span class="num">0</span>先看结论：这次实验卡在 TCP 之后、TLS 完成之前</h2>
+<div class="grid">
+  <div class="kpi"><div class="n">2 台</div><div class="l">一台客户端，一台服务器</div></div>
+  <div class="kpi"><div class="n">8443</div><div class="l">视频中服务器监听的端口</div></div>
+  <div class="kpi"><div class="n">3 次</div><div class="l">TCP 握手完成后才开始 TLS</div></div>
+  <div class="kpi"><div class="n">SNI</div><div class="l">ClientHello 中可见的服务器名称字段</div></div>
+</div>
+<p><b>适合谁：</b>想分清一次 HTTPS 连接失败时，DNS、TCP 和 TLS 分别处在哪一步的人。视频给了抓包演示和作者的解释，没有给修复方案。</p>
+<p><b>先把结论边界记住：</b>作者根据一次双网络实验，把「ClientHello 后没有 ServerHello」解释为 SNI 阻断。本文只整理这条观察链，不据此判断其他学校、网站或网络设备。</p>
+
+<h2><span class="num">1</span>怎么开始：把客户端和服务器放在两条网络上</h2>
+<p>作者用两台电脑做对照：客户端接入校园网，服务器电脑接入移动数据，让服务器位于校园网之外。服务器先启动并监听 <b>8443 端口</b>，之后客户端再发起连接<span class="ts">00:04:06</span><span class="ts">00:04:13</span><span class="ts">00:04:17</span>。</p>
+<figure>
+  <img src="img/02-client-server-setup.jpg" alt="示意图中两台电脑分别标为客户端和服务器" loading="lazy">
+  <figcaption><b>两台电脑分工：客户端与服务器。</b>视频说客户端接校园网、服务器走移动数据。<span class="ts">视频截帧 00:04:16</span></figcaption>
+</figure>
+<figure>
+  <img src="img/03-server-listening.jpg" alt="开发工具终端显示服务器监听状态" loading="lazy">
+  <figcaption><b>终端画面对应服务器监听阶段。</b>作者口述服务器使用 8443 端口；转写没有保留完整程序配置，本文不补写命令。<span class="ts">视频截帧 00:04:23</span></figcaption>
+</figure>
+<p>视频接着做两次连接测试，只改变客户端使用的 SNI 名称。它没有给出完整的环境搭建清单，也没有讲如何修复连接失败；照着复现前，先确认你对所用设备和网络有授权。</p>
+
+<h2><span class="num">2</span>关键决策点：先判断失败停在 DNS、TCP 还是 TLS</h2>
+<p>抓包时按顺序检查三个阶段，不要把「能解析出 IP」当作「HTTPS 已经连通」。下面的时间点和解释来自原片转写。</p>
+<table>
+  <tr><th>阶段</th><th>视频里观察什么</th><th>能说明什么</th></tr>
+  <tr><td>DNS</td><td>客户端发出域名查询，随后收到 IP 地址<span class="ts">00:00:45</span><span class="ts">00:00:53</span></td><td>域名解析这一步有响应；还要继续看后续连接。</td></tr>
+  <tr><td>TCP</td><td>作者在校园网抓到三次握手完成<span class="ts">00:01:43</span><span class="ts">00:01:48</span></td><td>TCP 连接已经建立，不等于 TLS 握手完成。</td></tr>
+  <tr><td>TLS</td><td>抓到 ClientHello，却没有看到 ServerHello<span class="ts">00:02:38</span><span class="ts">00:02:43</span></td><td>作者把排查重点转到 ClientHello 与后续响应之间。</td></tr>
+</table>
+
+<h2><span class="num">3</span>先看 DNS：浏览器先把域名交给解析系统</h2>
+<p>视频把浏览器请求拆成一条简单链路：先把目标域名交给 DNS，换成 IP 地址，再与对应服务器交换数据<span class="ts">00:00:22</span><span class="ts">00:00:28</span>。作者随后用 Wireshark 展示访问时的 DNS 请求和返回结果<span class="ts">00:00:40</span><span class="ts">00:00:53</span>。</p>
+<p>读这段时只确认「查询有没有响应」。视频另提到校园网可以按 IP 或域名拦截<span class="ts">00:00:34</span>；但这次实验后续仍建立了 TCP 连接，所以作者把注意力放到 TLS 阶段，而不是把问题停在 DNS。</p>
+
+<h2><span class="num">4</span>再看 TCP：三次握手只是先把连接建起来</h2>
+<p>按作者的比喻，客户端先发起连接请求，服务器回应可以连接并询问客户端是否准备好，客户端再回复已准备好；这三个动作就是 TCP 三次握手<span class="ts">00:01:03</span><span class="ts">00:01:25</span>。</p>
+<figure>
+  <img src="img/04-tcp-handshake.jpg" alt="客户端和服务器之间的 TCP 三次握手示意图" loading="lazy">
+  <figcaption><b>客户端与服务器先完成三次握手。</b>原片用发送、接收和连接建立来解释 TCP 阶段。<span class="ts">视频截帧 00:01:30</span></figcaption>
+</figure>
+<p>视频接着说明，TCP 连接建立后才开始传输有效数据，HTTP 和 HTTPS 都建立在 TCP 连接之上<span class="ts">00:01:27</span><span class="ts">00:01:40</span>。因此，看到 TCP 成功只能说明这一层已经通了，不能据此判断 TLS 也成功。</p>
+
+<h2><span class="num">5</span>看 TLS 和 SNI：ClientHello 里会带服务器名称</h2>
+<p>TCP 建立后，客户端发送 ClientHello，表示要开始 TLS；按视频的说明，接下来服务器应返回 ServerHello<span class="ts">00:01:51</span><span class="ts">00:02:35</span>。作者用 TLS 解释 HTTPS 如何加密双方后续交换的数据，并对比 HTTP 明文传输的情形<span class="ts">00:01:57</span><span class="ts">00:02:21</span>。</p>
+<figure>
+  <img src="img/05-clienthello-packet.jpg" alt="Wireshark 抓包中选中 ClientHello 数据包" loading="lazy">
+  <figcaption><b>抓包列表中能看到 ClientHello。</b>作者把这一帧作为 TLS 开始协商的观察点。<span class="ts">视频截帧 00:01:52</span></figcaption>
+</figure>
+<p>视频随后指出，ClientHello 里有 SNI（服务器名称指示）字段，作者展示了一个明文可读的服务器名称<span class="ts">00:03:29</span><span class="ts">00:03:45</span><span class="ts">00:03:48</span>。他的解释是：网络设备可以读取这个名称，再按规则决定是否放行；这是视频对该机制的说明。</p>
+<figure>
+  <img src="img/06-clienthello-only.jpg" alt="抓包画面中连续显示 ClientHello 数据包" loading="lazy">
+  <figcaption><b>作者在抓包中指出只看到 ClientHello。</b>单看这一帧还不能确定数据包在哪个环节没有继续。<span class="ts">视频截帧 00:02:46</span></figcaption>
+</figure>
+<figure>
+  <img src="img/07-missing-serverhello.jpg" alt="示意图比较 ClientHello 未送达与 ServerHello 未返回两种情况" loading="lazy">
+  <figcaption><b>作者提出两种可能：ClientHello 被丢弃，或 ServerHello 没有返回。</b>他随后用双网络对照实验继续判断。<span class="ts">视频截帧 00:03:01</span></figcaption>
+</figure>
+<figure>
+  <img src="img/08-sni-field.jpg" alt="Wireshark 中突出显示 ClientHello 携带的 SNI 字段" loading="lazy">
+  <figcaption><b>高亮部分对应 ClientHello 中的 SNI 名称。</b>视频称该字段在这次 TLS 连接里是明文。<span class="ts">视频截帧 00:03:35</span></figcaption>
+</figure>
+
+<h2><span class="num">6</span>复盘两次测试：SNI 不同，响应结果也不同</h2>
+<p>服务端开始监听后，作者分别修改客户端使用的 SNI 名称再连接。为了避免把本地语音识别的不确定域名写成事实，下面只记两次实验的结果，不抄具体名称。</p>
+<table>
+  <tr><th>测试</th><th>视频里的操作</th><th>视频里的结果</th></tr>
+  <tr><td>A</td><td>客户端使用第一个 SNI 名称建立 TLS 连接</td><td>作者说服务器收到了 ClientHello，连接正常<span class="ts">00:04:25</span><span class="ts">00:04:36</span></td></tr>
+  <tr><td>B</td><td>把 SNI 换成第二个名称后再连接</td><td>作者说客户端和服务器都没有响应；客户端等待后失败，服务器也返回错误<span class="ts">00:04:37</span><span class="ts">00:04:50</span></td></tr>
+</table>
+<p>作者据此判断，TCP 虽然建立成功，后续 TLS 建立时 ClientHello 被中途丢弃，并把这种情况称为 SNI 阻断<span class="ts">00:04:52</span><span class="ts">00:05:14</span>。这是一条视频里的实验结论；原片没有把测试扩展到其他网络，也没有提供通用修复步骤。</p>
+
+<h2><span class="num">7</span>避坑清单</h2>
+<table>
+  <tr><th>容易误判</th><th>更稳妥的读法</th><th>视频依据</th></tr>
+  <tr><td>ClientHello 出现在本机抓包里，就认定服务器收到</td><td>视频专门用另一台外网服务器做对照，分别观察两端结果。</td><td>00:04:06–00:04:50</td></tr>
+  <tr><td>没有 ServerHello 就直接认定 SNI 阻断</td><td>视频先列出 ClientHello 丢失、ServerHello 丢失两种假设，再按自己的实验结果作判断。</td><td>00:02:45–00:03:04</td></tr>
+  <tr><td>把一次实验推广到所有校园网</td><td>只保留为作者对这次连接的解释；作者关于“许多学校”的说法没有在视频里逐一验证。</td><td>00:04:52–00:05:20</td></tr>
+  <tr><td>把视频当成修复或绕过教程</td><td>视频演示的是连接观察，没有给出解决步骤；本文也不补写绕过方法。</td><td>全片转写</td></tr>
+</table>
+
+<h2><span class="num">8</span>弹幕里观众在问什么</h2>
+<p>下面每项都来自弹幕，不是视频作者说的；评论只用于补充问题，不当作事实依据。</p>
+<table>
+  <tr><th>弹幕说什么</th><th>出现时间</th><th>值得听吗</th></tr>
+  <tr><td>“第三次握手是为了让服务端确认客户端已收到前一步。”<br><b>这是弹幕说的，不是视频作者说的。</b></td><td>00:01:30</td><td>属于对握手作用的补充说明；未独立核验，读者可把它当作进一步查证的线索。</td></tr>
+  <tr><td>“只关心怎么解决。”<br><b>这是弹幕说的，不是视频作者说的。</b></td><td>00:05:47</td><td>点出原片没有回答的后续问题；视频未提供修复方案。</td></tr>
+</table>
+
+<h2><span class="num">9</span>一页速查</h2>
+<div class="box calm">
+  <ul>
+    <li><b>先看 DNS：</b>视频里先观察客户端请求域名、DNS 返回 IP 的过程<span class="ts">00:00:45</span><span class="ts">00:00:53</span>。</li>
+    <li><b>再看 TCP：</b>确认三次握手是否完成；作者的校园网测试中 TCP 已建立<span class="ts">00:01:25</span><span class="ts">00:01:48</span>。</li>
+    <li><b>检查 TLS：</b>ClientHello 之后是否看到 ServerHello；不要把 TCP 成功等同于 TLS 成功<span class="ts">00:02:38</span><span class="ts">00:02:43</span>。</li>
+    <li><b>理解 SNI：</b>视频称 ClientHello 中的服务器名称字段可被读取，并以两个名称做对照<span class="ts">00:03:29</span><span class="ts">00:04:25</span>。</li>
+    <li><b>收住结论：</b>作者把这次失败解释为 SNI 阻断；原片没有证明其他校园网也使用同一规则。</li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>事实来源：</b>本文技术过程和作者判断来自 B 站视频《校园网的神秘力量如何阻断你的连接？程序员用实验为你揭晓SNI阻断！》（UP 主「赤川鹤鸣_Channel」，2025-04-01 发布，时长 5:48）的本地语音转写。关键事实旁的时间戳可回查原片。</p>
+  <p><b>转写说明：</b>事实源为本地 faster-whisper-small；没有采用 B 站 AI 字幕。转写中的测试域名识别不稳定，本文不列出具体域名；作者关于 SNI 阻断的结论按原片归属，不当作独立验证结果。</p>
+  <p><b>配图说明：</b>8 张图均从 1280×720 原片裁切；服务器终端局部裁 y=320–595，客户端/服务器示意图裁 y=215–595，其余裁 y=170–595，避开上方频道标记和底部字幕，并逐张检查未用露脸或手部画面。</p>
+  <p><b>原片：</b><a href="https://www.bilibili.com/video/BV1arZJYfE9h">B 站视频 BV1arZJYfE9h</a>。</p>
+</footer>
+</div>
+</body>
+</html>

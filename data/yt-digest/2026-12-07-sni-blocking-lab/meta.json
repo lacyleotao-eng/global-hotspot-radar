@@ -1,0 +1,31 @@
+{
+  "id": "BV1arZJYfE9h",
+  "bvid": "BV1arZJYfE9h",
+  "source": "bilibili",
+  "aid": 114256766834513,
+  "cid": 29165882803,
+  "title": "校园网的神秘力量如何阻断你的连接？程序员用实验为你揭晓SNI阻断！",
+  "channel": "赤川鹤鸣_Channel",
+  "channelMid": 1076299680,
+  "duration": 348,
+  "viewCount": 499980,
+  "uploadDate": "20250401",
+  "webpage": "https://www.bilibili.com/video/BV1arZJYfE9h",
+  "category": "计算机技术 / 网络协议",
+  "categoryKey": "tech",
+  "guideTitle": "用 2 台电脑看懂校园网 SNI 阻断：从 TCP 握手到 TLS",
+  "dek": "用双网络对照实验梳理 DNS、TCP 和 TLS/SNI 的观察顺序；只整理原片判断，不把一次演示推广到所有校园网。",
+  "city": "",
+  "steps": 10,
+  "images": 8,
+  "cover": "img/01-dns-response.jpg",
+  "digestAt": "2026-12-07",
+  "stats": {
+    "view": 499980,
+    "like": 20886,
+    "favorite": 20467,
+    "danmaku": 479
+  },
+  "transcriptSource": "local-asr:faster-whisper-small",
+  "note": "事实源为本地 ASR；未采信 B 站 AI 字幕。"
+}
