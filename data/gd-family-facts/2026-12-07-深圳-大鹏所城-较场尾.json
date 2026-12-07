@@ -1,0 +1,194 @@
+{
+  "slug": "2026-12-07-深圳-大鹏所城-较场尾",
+  "videoId": "K_U2ShYPAzI",
+  "place": "深圳大鹏 · 大鹏所城 + 较场尾岸上步行路线",
+  "checkedAt": "2026-12-07T13:10:00+08:00",
+  "checkedBy": "大鹏新区政府在线、深圳市公安局交通管理局公开信息；视频日期及播放量由 YouTube 页面复核；行程时间明确标注为编辑建议。",
+  "tickets": [
+    {
+      "name": "大鹏所城公共街区",
+      "price": null,
+      "note": "官方游客页未列统一门票金额或景区预约入口；本稿不承诺免费或收费。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11551556.html"
+    },
+    {
+      "name": "较场尾海滩公共步行空间",
+      "price": null,
+      "note": "官方游客页未列统一门票金额或景区预约入口；店铺与水上项目另计，价格未知。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "from": null,
+      "to": null,
+      "rule": "官方景点页未列公共步行路线的儿童年龄/身高门槛；古城石铺窄巷及沙滩推车适用性未说明。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11551556.html"
+    },
+    {
+      "from": null,
+      "to": null,
+      "rule": "较场尾页面提及海上活动，但未列当前年龄、身高、救生衣或天气限制；水上活动不纳入本文主线。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html"
+    }
+  ],
+  "hours": [
+    {
+      "place": "大鹏所城公共街区",
+      "open": "全天开放",
+      "close": null,
+      "note": "官方游客页列全天开放；馆内展陈另有开闭馆安排，本轮未核到当前时间。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11551556.html"
+    },
+    {
+      "place": "较场尾海滩步行空间",
+      "open": "全天开放",
+      "close": null,
+      "note": "官方游客页列全天开放；海上活动的营业时段未核。",
+      "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html"
+    }
+  ],
+  "booking": "官方景点页未列大鹏所城或较场尾公共步行空间的统一预约入口。自驾交通预约需与景区入场规则分开看：深圳交警2026-09-29公告称当年最后一轮大鹏半岛预约通行覆盖2026-10-01至2026-10-07；未来假期以新公告为准。",
+  "transport": {
+    "preferred": "大鹏新区2026-01-29公告称E91线路直达大鹏所城、较场尾两处热门点；公告未列票价、运营时刻或每班停站，需出行日查实时公交。",
+    "alternate": "官方景点页列E11或833至大鹏中心，再换M471至大鹏所城；较场尾页面列E11至大鹏中心，再换M45或M471至大鹏所城站。线路是否调整以出行日实时公交查询为准。",
+    "source": [
+      "https://www.dpxq.gov.cn/ztzl/mszt/gysy/wtxx/content/post_12624028.html",
+      "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11551556.html",
+      "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html"
+    ]
+  },
+  "parking": "当前可用停车位数量、开放状态与收费标准未查到权威当前信息；自驾前查询停车场实时状态。",
+  "route": [
+    {
+      "time": "09:30–11:30",
+      "place": "大鹏所城公共街区",
+      "status": "编辑建议",
+      "note": "按古城街巷慢走；馆内展陈只有在当日开放时作为可选点。"
+    },
+    {
+      "time": "11:30–12:30",
+      "place": "古城周边午餐",
+      "status": "编辑建议",
+      "note": "店铺价格与营业情况按当天菜单查询。"
+    },
+    {
+      "time": "12:30–13:30",
+      "place": "公交转场缓冲",
+      "status": "编辑建议",
+      "note": "按E91实时班次或当日公交方案调整，不代表官方车程。"
+    },
+    {
+      "time": "13:30–16:30",
+      "place": "较场尾岸上步行、看海与休息",
+      "status": "编辑建议",
+      "note": "水上活动价格、年龄规则和时段未知，不纳入路线。"
+    },
+    {
+      "time": "16:30–17:00",
+      "place": "返程缓冲",
+      "status": "编辑建议",
+      "note": "根据公交末班或自驾交通规则倒排。"
+    }
+  ],
+  "videoMetadata": {
+    "title": "【深圳】大鵬不只陽光與海灘！住私人沙灘酒店、大鵬所城古蹟、南澳海味街、雲海小火車、較場尾全攻略| 一日遊/兩日一夜度假避坑指南｜五洲山海灣酒店",
+    "channel": "嘉露",
+    "durationSeconds": 1097,
+    "uploadDate": "20260730",
+    "viewCount": 35451,
+    "pageDisplay": "约3.5万次观看",
+    "source": "https://www.youtube.com/watch?v=K_U2ShYPAzI"
+  },
+  "imageAudit": [
+    {
+      "file": "01-old-lane.jpg",
+      "sourceTime": "00:05:30",
+      "note": "石铺台阶，无人物。"
+    },
+    {
+      "file": "02-old-display.jpg",
+      "sourceTime": "00:05:45",
+      "note": "室内旧照片和地方纪念物，无现场人物近景。"
+    },
+    {
+      "file": "03-seaside-pier.jpg",
+      "sourceTime": "00:01:30",
+      "note": "海边步道和护栏，未见可辨认人脸。"
+    },
+    {
+      "file": "04-coastline.jpg",
+      "sourceTime": "00:02:30",
+      "note": "海岸线与步道，未见可辨认人脸。"
+    },
+    {
+      "file": "05-beach.jpg",
+      "sourceTime": "00:11:00",
+      "note": "岸边救生岗和远处访客，无可辨认人脸。"
+    }
+  ],
+  "unknown": [
+    "大鹏所城与较场尾当前统一门票/场馆预约",
+    "馆内展陈当前开闭馆时间",
+    "E91及替代公交的出行日票价、发车时刻与末班车",
+    "停车场费用及可用车位",
+    "住宿价格与酒店沙滩使用条件",
+    "水上活动的票价、年龄/身高和安全限制",
+    "老街石铺路、窄巷及沙滩的推车通行条件"
+  ],
+  "conflicts": [],
+  "sources": [
+    "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11551556.html",
+    "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html",
+    "https://www.dpxq.gov.cn/ztzl/mszt/gysy/wtxx/content/post_12624028.html",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13001958.html",
+    "https://www.youtube.com/watch?v=K_U2ShYPAzI"
+  ],
+  "riskNote": "不把候选标题中的酒店、云海小火车和促销作为本稿当前事实；只安排古城公共步行及岸上看海。官方游客页没有发布统一票价或水上项目儿童规则，正文明确标为未知，不估价。",
+  "address": {
+    "name": "较场尾海滩",
+    "text": "深圳大鹏区银滩路8号较场尾海滩",
+    "source": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566977.html"
+  },
+  "officialNotices": [
+    {
+      "name": "大鹏半岛地铁旅游接驳线",
+      "publishedAt": "2026-01-29",
+      "source": "https://www.dpxq.gov.cn/ztzl/mszt/gysy/wtxx/content/post_12624028.html"
+    },
+    {
+      "name": "2026年大鹏预约通行最后一轮",
+      "publishedAt": "2026-09-29",
+      "period": "2026-10-01至2026-10-07",
+      "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13001958.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "img/01-old-lane.jpg",
+      "frameSeconds": 330
+    },
+    {
+      "file": "img/02-old-display.jpg",
+      "frameSeconds": 345
+    },
+    {
+      "file": "img/03-seaside-pier.jpg",
+      "frameSeconds": 90
+    },
+    {
+      "file": "img/04-coastline.jpg",
+      "frameSeconds": 150
+    },
+    {
+      "file": "img/05-beach.jpg",
+      "frameSeconds": 660
+    },
+    {
+      "file": "img/06-stone-alley.jpg",
+      "frameSeconds": 390,
+      "caption": "古城石巷"
+    }
+  ]
+}
