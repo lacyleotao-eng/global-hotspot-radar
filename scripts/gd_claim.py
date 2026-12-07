@@ -6,6 +6,7 @@
   python3 scripts/gd_claim.py --peek          # 只看不认领
   python3 scripts/gd_claim.py --done <id> --slug <目录名>   # 标已完成
   python3 scripts/gd_claim.py --release <id>  # 写不出来，退回队列
+  python3 scripts/gd_claim.py --observe <id> --reason <原因>  # 过期或来源不明，不再进入生产队列
   python3 scripts/gd_claim.py --slot 2        # 标明第几轮（写进 claim 便于排查）
 
 认领超时：claim 超过 6 小时且目录里没有 article.html，视为废弃，可被重新取。
@@ -82,6 +83,8 @@ def main():
     ap.add_argument("--slot")
     ap.add_argument("--done")
     ap.add_argument("--release")
+    ap.add_argument("--observe")
+    ap.add_argument("--reason", default="")
     ap.add_argument("--slug")
     a = ap.parse_args()
     plan = load()
@@ -108,11 +111,23 @@ def main():
         print(json.dumps({"ok": True, "released": a.release}, ensure_ascii=False))
         return
 
+    if a.observe:
+        hit = next((i for i in plan["items"] if i["id"] == a.observe), None)
+        if not hit:
+            raise SystemExit(f"没这条: {a.observe}")
+        hit["status"] = "观察"
+        hit.pop("claim", None)
+        if a.reason:
+            hit["dateReview"] = a.reason
+        save(plan)
+        print(json.dumps({"ok": True, "observed": a.observe, "reason": a.reason}, ensure_ascii=False))
+        return
+
     it = pick(plan, a.slot, a.peek)
     if not it:
         print(json.dumps({"ok": False, "reason": "队列空了，先跑素材补给"}, ensure_ascii=False))
         raise SystemExit(0)
-    out = {k: it.get(k) for k in ("id", "url", "title", "channel", "duration", "region", "place", "form", "angle", "note", "subs", "photoRisk", "queue")}
+    out = {k: it.get(k) for k in ("id", "url", "title", "channel", "duration", "views", "publishedAt", "ageDays", "region", "place", "form", "angle", "note", "subs", "photoRisk", "queue")}
     out["slug"] = (it.get("claim") or {}).get("slug") or slugify(it)
     out["ok"] = True
     print(json.dumps(out, ensure_ascii=False, indent=1))

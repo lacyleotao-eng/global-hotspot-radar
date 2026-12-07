@@ -15,13 +15,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "data/gd-family-plan.json"
 FIELDS = ("id", "url", "title", "channel", "duration", "views", "region", "place",
-          "form", "angle", "subs", "photoRisk", "score", "note", "queueWhy")
+          "publishedAt", "ageDays", "form", "angle", "subs", "photoRisk", "score", "note", "queueWhy")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src")
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--front", action="store_true", help="新鲜候选排在现有待拆队列前，保留正在写的条目在前")
     a = ap.parse_args()
 
     plan = json.loads(PLAN.read_text(encoding="utf-8"))
@@ -31,11 +32,20 @@ def main():
     have = {i["id"] for i in plan["items"]}
     qmax = max([i.get("queue") or 0 for i in plan["items"]], default=0)
 
+    candidates = [c for c in new if c.get("id") and c["id"] not in have]
+    if a.front:
+        candidates.sort(key=lambda c: (c.get("publishedAt") or "", c.get("views") or 0), reverse=True)
+        writing = [i for i in plan["items"] if i.get("status") == "在写"]
+        pending = sorted((i for i in plan["items"] if i.get("status") == "待拆"),
+                         key=lambda i: i.get("queue") or 999)
+        qstart = max((i.get("queue") or 0 for i in writing), default=0) + 1
+        for offset, it in enumerate(pending, start=qstart + len(candidates)):
+            it["queue"] = offset
+        qmax = qstart - 1
+
     added = []
-    for c in new:
+    for c in candidates:
         vid = c.get("id")
-        if not vid or vid in have:
-            continue
         rec = {k: c.get(k) for k in FIELDS if c.get(k) is not None}
         rec["id"] = vid
         rec["status"] = "待拆"

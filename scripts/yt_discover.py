@@ -12,7 +12,7 @@
 
 注意：
   - 需要 /tmp/yt_cookies.txt（scripts/yt_export_cookies.js 生成），否则 YouTube 会要求登录验证。
-  - 只用 yt-dlp 的 flat search 拿元信息，速度快；个别条目缺 view_count 时按 0 处理。
+  - 搜索结果会展开视频元信息，以取得发布日期和播放量；日期或播放量未知的条目不入选。
   - 已经出过稿的 videoId 会自动排除（读 data/yt-digest/index.json），避免重复拆解。
 """
 import argparse
@@ -22,7 +22,7 @@ import re
 import subprocess
 import sys
 import zlib
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,7 +96,7 @@ def ymd(d):
 
 def run_search(query, n, cookie_args):
     cmd = [
-        "yt-dlp", "--flat-playlist", "-J", "--no-warnings",
+        "yt-dlp", "-J", "--no-warnings",
         *cookie_args,
         f"ytsearch{n}:{query}",
     ]
@@ -112,6 +112,23 @@ def run_search(query, n, cookie_args):
     except Exception:
         return []
     return data.get("entries") or []
+
+
+def upload_day(entry):
+    """取视频实际上传日期。搜索摘要可能没有日期，必须展开详情后再判断。"""
+    raw = entry.get("upload_date") or ""
+    for fmt in ("%Y%m%d", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(raw, fmt).date()
+        except (TypeError, ValueError):
+            pass
+    timestamp = entry.get("timestamp")
+    if timestamp is not None:
+        try:
+            return datetime.fromtimestamp(float(timestamp), tz=timezone.utc).date()
+        except (TypeError, ValueError, OverflowError, OSError):
+            pass
+    return None
 
 
 def probe_subs(url, cookie_args):
@@ -166,10 +183,11 @@ def main():
     ap.add_argument("--n-types", type=int, default=DAILY_TARGET, help="轮换多少个类型（=每天篇数）")
     ap.add_argument("--per", type=int, default=4, help="每个类型保留几条候选")
     ap.add_argument("--plan", action="store_true", help="产出选题计划 inbox/<日期>-plan.json")
+    ap.add_argument("--append-plan", action="store_true", help="补类型时保留当天已有且仍符合条件的计划条目")
     ap.add_argument("--no-probe", dest="probe", action="store_false", help="跳过字幕探测（快，但会把没字幕的片子排进计划）")
     ap.set_defaults(probe=True)
     ap.add_argument("--min-views", type=int, default=10000)
-    ap.add_argument("--max-days", type=int, default=45, help="只要最近 N 天发布的（0 = 不限）")
+    ap.add_argument("--max-days", type=int, default=365, help="只要最近 N 天发布的（0 = 不限；发布日期未知的条目始终跳过）")
     ap.add_argument("--min-dur", type=int, default=360)
     ap.add_argument("--max-dur", type=int, default=2400)
     args = ap.parse_args()
@@ -189,9 +207,10 @@ def main():
     else:
         print("[warn] 没有 cookie 文件，YouTube 很可能要求登录验证")
 
+    today = date.today()
     cutoff = None
     if args.max_days > 0:
-        cutoff = date.today() - timedelta(days=args.max_days)
+        cutoff = today - timedelta(days=args.max_days)
 
     used = used_video_ids()
     if used:
@@ -216,15 +235,15 @@ def main():
             dur = e.get("duration") or 0
             if dur and not (args.min_dur <= dur <= args.max_dur):
                 continue
+            published = upload_day(e)
+            if published is None:
+                print(f"    [skip] 无法确认发布日期：{(e.get('title') or '')[:36]}")
+                continue
+            age_days = (today - published).days
+            if age_days < 0 or (cutoff and published < cutoff):
+                continue
             views = e.get("view_count") or 0
-            up = e.get("upload_date") or ""
-            if cutoff and up:
-                try:
-                    if datetime.strptime(up, "%Y%m%d").date() < cutoff:
-                        continue
-                except Exception:
-                    pass
-            if views and views < args.min_views:
+            if views < args.min_views:
                 continue
             rows.append({
                 "videoId": vid,
@@ -233,13 +252,14 @@ def main():
                 "channel": e.get("channel") or e.get("uploader") or "",
                 "duration": dur,
                 "views": views,
-                "publishedAt": up,
+                "publishedAt": published.strftime("%Y%m%d"),
+                "ageDays": age_days,
                 "categoryKey": t,
             })
         for r in rows:
             r["score"] = title_score(r["title"])
-        # 先看是不是攻略型，再看播放量：纯热度会把 vlog 顶上来，抽帧时全是博主出镜
-        rows.sort(key=lambda x: (x["score"], x["views"]), reverse=True)
+        # 一年内按上传日期从新到旧；同一天优先攻略型标题和更高播放量。
+        rows.sort(key=lambda x: (x["publishedAt"], x["score"], x["views"]), reverse=True)
 
         kept = 0
         probed = 0
@@ -270,12 +290,13 @@ def main():
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
     print(f"[ok] {len(picks)} 条候选 → {path.relative_to(ROOT)}")
     for p in picks:
-        print(f"  · [{p['categoryKey']}] {p['views']:>7} 播放｜{p['duration']//60:>2} 分｜分 {p.get('score', 0):>2}｜{p['title'][:52]}")
+        print(f"  · [{p['categoryKey']}] {p['publishedAt']}（{p['ageDays']} 天前）｜{p['views']:>7} 播放｜{p['duration']//60:>2} 分｜分 {p.get('score', 0):>2}｜{p['title'][:52]}")
     if not picks:
         sys.exit(1)
 
     if args.plan:
-        write_plan(today, picks, types)
+        write_plan(today, picks, types, append_existing=args.append_plan,
+                   max_days=args.max_days, min_views=args.min_views)
 
 
 def plan_slug(today, item):
@@ -286,7 +307,7 @@ def plan_slug(today, item):
     return f"{ymd(today)}-{s}"
 
 
-def write_plan(today, picks, types):
+def write_plan(today, picks, types, append_existing=False, max_days=365, min_views=10000):
     """排当天计划：先给每个类型 1 条，再补到「目标 + 备胎」。
 
     - 类型按人物出镜风险排序（person-risk 的放后面），缺口优先落在这些类型上。
@@ -295,17 +316,28 @@ def write_plan(today, picks, types):
     """
     path = INBOX / f"{ymd(today)}-plan.json"
     old = {}
+    existing_items = []
     if path.exists():
         try:
             for it in (json.loads(path.read_text("utf-8")).get("items") or []):
                 old[it.get("videoId")] = it
+                published = upload_day({"upload_date": it.get("publishedAt")})
+                age_days = (today - published).days if published else -1
+                if (append_existing and it.get("status") != "abandoned" and published
+                        and age_days >= 0 and (not max_days or age_days <= max_days)
+                        and (it.get("views") or 0) >= min_views):
+                    existing_items.append({**it, "ageDays": age_days})
         except Exception:
             pass
 
+    merged = {it["videoId"]: it for it in existing_items if it.get("videoId")}
+    for c in picks:
+        merged[c["videoId"]] = {**merged.get(c["videoId"], {}), **c}
+
     by_type = {}
-    for p in picks:
+    for p in merged.values():
         by_type.setdefault(p["categoryKey"], []).append(p)
-    ordered = sorted(types, key=lambda t: (t in PERSON_RISK, t))
+    ordered = sorted(set(types) | set(by_type), key=lambda t: (t in PERSON_RISK, t))
 
     want = DAILY_TARGET + PLAN_BUFFER
     chosen = []

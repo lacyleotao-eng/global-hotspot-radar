@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "gd-family-candidates2.json"
+OUT = ROOT / "data" / "gd-family-candidates.json"
 COOKIES = "/tmp/yt_cookies.txt"
 
 QUERIES = [
@@ -57,6 +57,7 @@ QUERIES = [
     ("广东温泉", "广东 温泉 亲子 酒店"),
     ("广东两天一夜", "广东 亲子游 两天一夜"),
     ("广东周边游", "广东 周边游 攻略 亲子"),
+    ("广东亲子", "广东 亲子"),
     ("广东美食景点", "广东 美食 景点 亲子 攻略"),
     ("广东滑雪", "广东 室内 滑雪 冰雪 乐园"),
     ("广东免费公园", "广东 免费 公园 遛娃"),
@@ -67,23 +68,31 @@ QUERIES = [
     ("阳江湛江", "阳江 湛江 亲子 海边"),
 ]
 
-# 一次跑全部 33 个词要 25 分钟以上，改成每天轮换窗口：默认跑 22 个，按日序推进，
-# 三天覆盖全部词表，既保供给又不拖长 07:30 那一轮。
+# 每天固定检索「广东 亲子」，其余词表按日序轮换；22 词/天约两天覆盖全表。
 def pick_window(items, k):
     if k <= 0 or k >= len(items):
         return items
-    start = (datetime.date.today().toordinal() * k) % len(items)
-    return [items[(start + i) % len(items)] for i in range(k)]
+    pinned = [item for item in items if item[0] == "广东亲子"]
+    rotating = [item for item in items if item[0] != "广东亲子"]
+    slots = max(0, k - len(pinned))
+    if not rotating or slots == 0:
+        return pinned[:k]
+    start = (datetime.date.today().toordinal() * slots) % len(rotating)
+    return pinned + [rotating[(start + i) % len(rotating)] for i in range(slots)]
 
 
 def search(q, n, tries=3):
     cmd = [
-        "yt-dlp", "--cookies", COOKIES, "--flat-playlist", "-J",
+        "yt-dlp", "--cookies", COOKIES, "-J",
         "--no-warnings", f"ytsearch{n}:{q}",
     ]
     last = ""
     for i in range(tries):
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
+        try:
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
+        except subprocess.TimeoutExpired:
+            print(f"  [warn] {q}: 搜索详情超时，跳过此关键词", flush=True)
+            return []
         if p.returncode == 0:
             try:
                 return json.loads(p.stdout).get("entries") or []
@@ -98,6 +107,22 @@ def search(q, n, tries=3):
             continue
     print(f"  [warn] {q}: {last}")
     return []
+
+
+def upload_day(entry):
+    raw = entry.get("upload_date") or ""
+    for fmt in ("%Y%m%d", "%Y-%m-%d"):
+        try:
+            return datetime.datetime.strptime(raw, fmt).date()
+        except (TypeError, ValueError):
+            pass
+    timestamp = entry.get("timestamp")
+    if timestamp is not None:
+        try:
+            return datetime.datetime.fromtimestamp(float(timestamp), datetime.timezone.utc).date()
+        except (TypeError, ValueError, OverflowError, OSError):
+            pass
+    return None
 
 
 def main():
@@ -118,6 +143,7 @@ def main():
             vid = e.get("id")
             if not vid:
                 continue
+            published = upload_day(e)
             rows.append({
                 "q": tag,
                 "kw": q,
@@ -126,6 +152,8 @@ def main():
                 "channel": e.get("channel") or e.get("uploader") or "",
                 "duration": e.get("duration"),
                 "views": e.get("view_count"),
+                "publishedAt": published.strftime("%Y%m%d") if published else "",
+                "ageDays": (datetime.date.today() - published).days if published else None,
                 "url": f"https://www.youtube.com/watch?v={vid}",
             })
     OUT.write_text(json.dumps({"fetchedAt": datetime.date.today().isoformat(), "rows": rows}, ensure_ascii=False, indent=1), "utf-8")
