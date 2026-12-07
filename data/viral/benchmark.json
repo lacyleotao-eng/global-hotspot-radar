@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T11:05:17+08:00",
+  "updatedAt": "2026-12-07T17:48:35+08:00",
   "rows": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
-      "viralSample": 53,
+      "viralSample": 56,
       "selfSample": 49,
       "viral": {
-        "wordCount": 2884,
-        "images": 16,
-        "subheads": 1
+        "wordCount": 2888.5,
+        "images": 15.5,
+        "subheads": 1.0
       },
       "mine": {
         "wordCount": 2385,
@@ -40,12 +40,12 @@
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
-      "viralSample": 41,
+      "viralSample": 44,
       "selfSample": 64,
       "viral": {
-        "wordCount": 1640,
-        "images": 5,
-        "subheads": 0
+        "wordCount": 1677.0,
+        "images": 5.0,
+        "subheads": 0.0
       },
       "mine": {
         "wordCount": 1384.5,
@@ -58,10 +58,10 @@
     {
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
-      "viralSample": 28,
+      "viralSample": 30,
       "selfSample": 64,
       "viral": {
-        "wordCount": 505.5,
+        "wordCount": 495.0,
         "images": 1.0,
         "subheads": 0.0
       },
