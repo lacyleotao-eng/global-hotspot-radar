@@ -1,26 +1,97 @@
 {
   "slug": "2026-12-07-深圳-福田-笔架山公园-航天主题儿童乐园",
-  "checkedAt": "2026-12-07T09:19:00+08:00",
-  "tickets": [],
-  "heightRules": [],
-  "ageRules": [],
-  "hours": [
+  "checkedAt": "2026-12-07T09:32:00+08:00",
+  "tickets": [
     {
-      "date": "笔架山公园日常开放时间（深圳市城市管理和综合执法局公园目录）",
-      "open": "06:00",
-      "close": "23:00",
-      "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html"
+      "name": "笔架山公园入园门票",
+      "price": 0,
+      "unit": "元",
+      "note": "深圳市城管局官方目录将其列为城市公园，未列门票收费；2025年施行的深圳公园条例规定，除经市、区政府批准外公园不得售票。此结论仅指公园入园，不包含园内经营项目。",
+      "source": "https://www.sz.gov.cn/attachment/1/1543/1543034/11980241.pdf#page=7（深圳市人民政府公报：公园管理条例第40条，公园售票与活动功能区规则，2025-05-01施行）"
     }
   ],
-  "booking": "官方公园目录未说明普通入园预约要求，也未列航天主题儿童游乐设施的单独票务、预约或限流规则。",
+  "heightRules": [],
+  "hours": [
+    {
+      "place": "笔架山公园",
+      "open": "06:00–23:00",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html（深圳市城管局：开放时间、地址、主次峰海拔、交通指引）"
+    }
+  ],
+  "booking": "官方公园目录未列普通入园预约要求；体育场馆预约和园内经营项目规则不外推到公园步行入园。",
+  "transport": [
+    {
+      "mode": "地铁",
+      "station": "黄木岗站C口",
+      "distance": "约1公里",
+      "walk": "约15分钟",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html（深圳市城管局：开放时间、地址、主次峰海拔、交通指引）"
+    },
+    {
+      "mode": "地址",
+      "value": "深圳市福田区华富街道梅岗路26号",
+      "source": "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html（深圳市城管局：开放时间、地址、主次峰海拔、交通指引）"
+    }
+  ],
+  "parkFeatures": [
+    {
+      "name": "主峰",
+      "elevation": "178米"
+    },
+    {
+      "name": "次峰",
+      "elevation": "163米"
+    },
+    {
+      "name": "西南园林生态区",
+      "detail": "稀树草地、山塘湖泊；双砚湖列为特色景点"
+    },
+    {
+      "name": "东北山地郊野区",
+      "detail": "登山道、山顶平台、茶苑"
+    }
+  ],
   "sources": [
-    "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html（深圳市城市管理和综合执法局：公园地址、类别与开放时间）",
-    "https://www.sz.gov.cn/attachment/1/1543/1543034/11980241.pdf（深圳市人民政府公报：公园售票的一般规则；不是笔架山具体收费公告）"
+    "https://cgj.sz.gov.cn/xsmh/gysz/csgy/content/post_10775283.html（深圳市城管局：开放时间、地址、主次峰海拔、交通指引）",
+    "https://www.sz.gov.cn/attachment/1/1543/1543034/11980241.pdf#page=7（深圳市人民政府公报：公园管理条例第40条，公园售票与活动功能区规则，2025-05-01施行）",
+    "https://cgj.sz.gov.cn/zwgk/ztzl/ztzl1/wgkzl/glgk/qgxxgk/content/post_12855759.html（深圳市城管局：城市园林条例，公园与单项游乐收费边界）"
   ],
   "unknown": [
-    "当前公园入园是否收费：官方公园目录没有列出票价，不能沿用视频标题的“免费”描述。",
-    "视频所称航天主题儿童乐园目前是否运营、是否收费、适用身高/年龄和周末排队安排。",
-    "营地帐篷餐厅营业时间、预约与消费、登顶步道对婴儿车的适配路线。"
+    "航天主题儿童游乐设施的当前开放时间、收费、年龄/身高线及所在分区未找到官方现行说明；不按视频标题预设免费。",
+    "婴儿车可通行路线、台阶和坡度、停车位数量与停车预约方式未从本次官方页面核实。",
+    "园内部分区域是否因活动、施工临时封闭，以公园现场和官方最新公告为准。"
   ],
-  "conflicts": []
+  "conflicts": [],
+  "images": [
+    {
+      "file": "img/01-park-plaza.jpg",
+      "time": "00:06:20",
+      "caption": "园内铺装通行区与周边绿地"
+    },
+    {
+      "file": "img/02-shaded-path.jpg",
+      "time": "00:09:00",
+      "caption": "林荫步道"
+    },
+    {
+      "file": "img/03-garden-walk.jpg",
+      "time": "00:10:20",
+      "caption": "园内树荫路段和草地"
+    },
+    {
+      "file": "img/04-rest-plaza.jpg",
+      "time": "00:14:20",
+      "caption": "树荫下的休息平台"
+    },
+    {
+      "file": "img/05-covered-walkway.jpg",
+      "time": "00:15:40",
+      "caption": "有顶步道与遮阴空间"
+    },
+    {
+      "file": "img/06-lakeside.jpg",
+      "time": "00:17:00",
+      "caption": "双砚湖一带的园林景观"
+    }
+  ]
 }
