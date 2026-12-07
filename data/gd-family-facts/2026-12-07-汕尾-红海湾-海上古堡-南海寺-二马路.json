@@ -1,33 +1,147 @@
 {
   "slug": "2026-12-07-汕尾-红海湾-海上古堡-南海寺-二马路",
-  "checkedAt": "2026-12-07T09:19:00+08:00",
+  "checkedAt": "2026-12-07T09:24:00+08:00",
   "tickets": [
     {
-      "name": "红海湾旅游区景区门票政府指导价上限",
-      "price": 20,
-      "note": "汕尾市发展和改革局批复该旅游区门票最高限价为20元/人次，经营者可在限价内确定实际价格并提前公布；这不是当前实收价。该指导价是否覆盖视频中的海上古堡、南海寺具体入口，尚未由官方页面明确。",
-      "source": "https://www.shanwei.gov.cn/swsfgj/gkmlpt/content/0/987/post_987688.html"
+      "name": "红海湾旅游区成人票",
+      "price": 16,
+      "unit": "元/人/次",
+      "note": "景区官网当前票价页：适用于18–59周岁成人；购票须提前在线办理，限购票当日使用。政府指导价批复列最高限价20元，但本稿按官网现行票页列示16元。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    },
+    {
+      "name": "红海湾旅游区儿童票",
+      "price": 8,
+      "unit": "元/人/次",
+      "note": "景区官网当前票价页：适用于6–18周岁未成年人。官网同时写明6周岁（含）以下或身高1.2米（含）以下儿童免票，恰满6周岁且身高超过1.2米时两条口径重叠，购票前向景区确认。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    },
+    {
+      "name": "红海湾旅游区老人票",
+      "price": 8,
+      "unit": "元/人/次",
+      "note": "景区官网票价页适用于60周岁以上老人；同页优惠政策另列65周岁以上凭身份证免票，按证件和购票页核对。",
+      "source": "https://www.hhwlyq.cn/?services/="
     }
   ],
   "heightRules": [
     {
       "min": 0,
       "max": 1.2,
-      "rule": "身高1.2米（含）以下或6周岁（含）以下儿童可免红海湾旅游区门票；需核对该门票适用范围，不能直接外推至独立景点或项目。",
-      "source": "https://www.shanwei.gov.cn/swsfgj/gkmlpt/content/0/987/post_987688.html"
+      "rule": "身高1.2米（含）以下儿童免票；官网另列6周岁（含）以下免票。恰满6周岁且身高超过1.2米时，官网儿童票适用年龄与免票年龄边界重叠，购票前联系客服确认。",
+      "source": "https://www.hhwlyq.cn/?services/="
     }
   ],
-  "hours": [],
-  "booking": "未找到海上古堡、南海寺当前官方预约方式或当天开放时段。",
+  "hours": [
+    {
+      "place": "遮浪奇观景区",
+      "season": "淡季（10月8日—次年4月30日）",
+      "open": "08:00–17:30",
+      "note": "停止售票前1小时停止入园；停止售票后1小时至23:00仅可观景、禁止下海，23:00全面清场。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    },
+    {
+      "place": "海上古堡",
+      "open": "09:00–20:00",
+      "note": "具体开放可能随天气、活动调整，以景区当日公告为准。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    },
+    {
+      "place": "南海观世音",
+      "open": "09:00–19:00",
+      "note": "具体开放可能随天气、活动调整，以景区当日公告为准。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    }
+  ],
+  "booking": "景区官网要求提前在线购票，实名信息；门票限购票当日使用，一人一票，凭二维码或身份证入园。官网注明游玩日前一天18:00前可免费退改，当天不可退款；景区临时关闭可全额退款。",
+  "transport": [
+    {
+      "mode": "116路公交",
+      "from": "汕尾站",
+      "to": "红海湾旅游区/红坎村海边街",
+      "first": "08:30",
+      "last": "22:20",
+      "interval": "30分钟（汕尾市政府2024年公告）",
+      "duration": "景区官网约60分钟",
+      "source": "https://www.shanwei.gov.cn/slhwz/zjsw/content/post_1064448.html"
+    },
+    {
+      "mode": "景区停车场",
+      "small": "10元/次，最高50元/天",
+      "large": "20元/次，最高120元/天",
+      "capacity": "官网列车位2000+；进景区不超15分钟车辆不收费",
+      "source": "https://www.hhwlyq.cn/?transport/="
+    }
+  ],
+  "safety": [
+    "仅在指定游泳区域活动，儿童须成人陪同；留意海浪预警并听从救生员。",
+    "沿指定步道行走，勿攀爬危险区域或在悬崖边逗留拍照，注意湿滑。",
+    "当天潮汐、海况、临时封闭及各点开放变化以景区公告为准。"
+  ],
   "sources": [
-    "https://www.shanwei.gov.cn/swsfgj/gkmlpt/content/0/987/post_987688.html（汕尾市发展和改革局：指导价上限及优惠规则）",
-    "https://www.shanwei.gov.cn/shanwei/zwgk/jcxx/zwdt/qxxwa/content/post_943860.html（汕尾市政府：海上古堡由当地旅游部门利用旧楼打造）"
+    "https://www.hhwlyq.cn/?services/=（红海湾旅游区官网：现行票价、分景点时段、购票及优惠说明）",
+    "https://www.hhwlyq.cn/?transport/=（红海湾旅游区官网：116路、车程、停车收费）",
+    "https://www.hhwlyq.cn/?safety/=（红海湾旅游区官网：海边安全须知）",
+    "https://www.shanwei.gov.cn/slhwz/zjsw/content/post_1064448.html（汕尾市政府：116路站点、首末班及发班间隔，2024-08-05）",
+    "https://www.shanwei.gov.cn/swsfgj/gkmlpt/content/0/987/post_987688.html（汕尾市发改局：门票指导价及优惠政策批复，2023-12-01）"
   ],
   "unknown": [
-    "红海湾旅游区门票当前实收金额（20元为政府指导价上限，不是现行结算价）。",
-    "红海湾旅游区门票范围与海上古堡、南海寺各自入口的对应关系；不得把景区门票规则自动套到独立点位。",
-    "海上古堡及南海寺当前开放时段、预约要求、停车收费与推车通行范围。",
-    "深圳至汕尾高铁当天往返班次、末班车及打石澳礁石段潮汐/通行情况。"
+    "当天深圳至汕尾高铁班次及末班车：出发前查询铁路12306，选择能接上116路且留有返程余量的车次。",
+    "二马路美食街与红海湾之间的具体车程、营业时段和店铺价格未纳入本条半日路线。",
+    "海上古堡、南海观世音之外的打石澳礁石段潮汐、推车通行及局部封闭情况，出发前按现场公告确认。",
+    "精确年龄为6周岁且身高超过1.2米的门票分档，官网优惠文字有重叠，需购票前确认。",
+    "恰满18周岁的票档：官网成人票列18–59周岁，儿童票列6–18周岁，年龄边界重叠，购票前确认。"
   ],
-  "conflicts": []
+  "conflicts": [
+    {
+      "item": "儿童票年龄边界",
+      "officialSite": "儿童票适用于6–18周岁，同时6周岁（含）以下免票。",
+      "governmentApproval": "6周岁（不含）至18周岁（含）半价，6周岁（含）以下免票。",
+      "handling": "1.2米（含）以下可按官网口径免票；恰满6周岁且超过1.2米时先联系景区确认，不替读者推断。",
+      "source": "https://www.shanwei.gov.cn/swsfgj/gkmlpt/content/0/987/post_987688.html"
+    },
+    {
+      "item": "18周岁票档",
+      "officialSite": "成人票适用于18–59周岁，儿童票适用于6–18周岁。",
+      "handling": "恰满18周岁时不推断票档，购票前按预约页或客服口径确认。",
+      "source": "https://www.hhwlyq.cn/?services/="
+    }
+  ],
+  "images": [
+    {
+      "file": "img/01-nanhai-temple.jpg",
+      "time": "00:05:45",
+      "caption": "南海观世音景区外观"
+    },
+    {
+      "file": "img/02-sea-castle.jpg",
+      "time": "00:06:15",
+      "caption": "红海湾海上古堡外墙"
+    },
+    {
+      "file": "img/03-harbor-boardwalk.jpg",
+      "time": "00:06:30",
+      "caption": "渔港与海边步道"
+    },
+    {
+      "file": "img/04-tidal-path.jpg",
+      "time": "00:06:45",
+      "caption": "靠海步道与潮间带"
+    },
+    {
+      "file": "img/05-shore-rocks.jpg",
+      "time": "00:14:10",
+      "caption": "海岸礁石区"
+    },
+    {
+      "file": "img/06-castle-tower.jpg",
+      "time": "00:14:30",
+      "caption": "海上古堡塔楼与岸线"
+    },
+    {
+      "file": "img/07-castle-coast.jpg",
+      "time": "00:14:50",
+      "caption": "古堡一带海岸景观"
+    }
+  ]
 }
