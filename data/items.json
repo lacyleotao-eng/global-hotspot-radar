@@ -2,6 +2,738 @@
   "version": 2,
   "items": [
     {
+      "title": "Cognition推出Devin Red Teaming AI安全测试服务",
+      "summary": "Axios报道Cognition推出Devin Red Teaming服务，结合其网络安全模型、Anthropic Mythos及安全研究人员，对客户预先授权的目标开展攻防测试，并可让代理尝试生成修复补丁。公司称已发现数百个漏洞、部分获得奖励；该数量与服务效果来自公司介绍，未独立审计，客户范围和实际验证案例仍需追问。",
+      "type": "news",
+      "subtype": "AI安全/网络安全服务",
+      "region": "海外",
+      "platform": "Axios",
+      "url": "https://www.axios.com/2026/12/07/cognition-ai-hacking-business",
+      "publishedAt": "2026-12-07T22:00:48+08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取Axios公开报道；服务流程和漏洞数量按媒体对公司说明的转述记录。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "公司关于发现漏洞和奖励数量的说法未独立审计；安全测试范围需客户预先授权，服务成效未获第三方验证。"
+      },
+      "citations": [
+        {
+          "title": "Cognition brings Devin into the hacking business",
+          "url": "https://www.axios.com/2026/12/07/cognition-ai-hacking-business",
+          "publisher": "Axios",
+          "date": "2026-12-07",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "AI代理进入授权红队测试和补丁尝试环节，值得观察其验证流程；漏洞数量及服务效果仍是公司口径。",
+        "community": "公开报道以产品发布和公司说法为主，未见可核验的社区互动数字。",
+        "sentiment": "中性",
+        "source": "Axios公开报道。"
+      },
+      "tags": [
+        "AI安全",
+        "红队测试",
+        "网络安全",
+        "AI代理",
+        "软件修复"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "05a61f984939773a"
+    },
+    {
+      "title": "阿尔卑斯山小屋用LoRa搭建离网遥测方案",
+      "summary": "Hacker News上的项目文章介绍，作者为阿尔卑斯山一处无互联网、仅靠太阳能供电的家庭小屋设计LoRa遥测，计划监控温度、太阳能和电池状态；通过地形模型检查与父屋约3公里视距，并采用ESP32-C3、868MHz LoRa模块和MQTT仪表盘。数据方案来自作者记录，尚无独立运行评估。",
+      "type": "resource",
+      "subtype": "开源硬件/低功耗物联网",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50793627",
+      "publishedAt": "2026-12-07T18:46:20+08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": 56,
+          "shares": "不可见",
+          "points": 209
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取Hacker News原帖和作者项目文章，核对硬件方案及页面互动数。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "项目环境、链路质量和功耗数据来自作者描述，未见独立复测。"
+      },
+      "citations": [
+        {
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "publisher": "Jakob Maier",
+          "date": "2026-12-07",
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50793627",
+          "publisher": "Hacker News",
+          "date": "2026-12-07",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "真实离网场景把低功耗通信、地形和能源约束串在一起，适合工程实践类读者；链路可用性需现场测试。",
+        "community": "采集时页面显示209 points、56条评论，属于当时页面快照。",
+        "sentiment": "中性",
+        "source": "作者项目文章及Hacker News讨论页。"
+      },
+      "tags": [
+        "LoRa",
+        "物联网",
+        "离网通信",
+        "ESP32",
+        "开源硬件"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "6ab7100ec3e80fd8"
+    },
+    {
+      "title": "ASCII鹈鹕骑自行车小游戏在Hacker News走红",
+      "summary": "Hacker News项目展示一只骑自行车的ASCII鹈鹕，画面以单个HTML <pre> 元素渲染，作者提供浏览器演示。页面在采集时显示609 points、136条评论，属于创意编程作品热帖；代码规模和实现方式以作者页面描述为准，项目本身不涉及实用性能或安全结论。",
+      "type": "resource",
+      "subtype": "创意编程/网页实验",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50790743",
+      "publishedAt": "2026-12-07T11:41:28+08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "成熟",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": 136,
+          "shares": "不可见",
+          "points": 609
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取Hacker News原帖并打开作者公开演示页，记录可见互动数。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "页面实现方式按作者演示和描述记录，未对代码进行独立审阅。"
+      },
+      "citations": [
+        {
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle",
+          "url": "https://chetaslua.github.io/pelican-ride/",
+          "publisher": "作者演示页",
+          "date": "2026-12-07",
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50790743",
+          "publisher": "Hacker News",
+          "date": "2026-12-07",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "轻量创意编码作品展示了极简HTML元素也能承载交互表达，适合作为网页创作灵感；不宜包装成生产工具。",
+        "community": "采集时页面显示609 points、136条评论，互动数据是页面快照。",
+        "sentiment": "正面",
+        "source": "作者演示页及Hacker News讨论。"
+      },
+      "tags": [
+        "创意编程",
+        "ASCII艺术",
+        "网页开发",
+        "小游戏",
+        "Hacker News"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "a1ef98403fdb45c8"
+    },
+    {
+      "title": "Hacker News热议ARR年化口径，作者以“Fraud”质疑其误导性",
+      "summary": "Hacker News收录一篇作者观点文，质疑将短期收入年化为run-rate后称作ARR，可能让读者把年度化收入误解为持续性经常收入；作者用OpenAI广告收入相关说法举例。页面显示230 points、102条评论，但文章数据口径未独立核实，标题中的欺诈表述是作者修辞，不构成事实或法律认定。",
+      "type": "discussion",
+      "subtype": "商业观点/收入指标",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50789142",
+      "publishedAt": "2026-12-07T07:45:32+08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "成熟",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": 102,
+          "shares": "不可见",
+          "points": 230
+        }
+      },
+      "verification": {
+        "status": "待核实",
+        "method": "读取Hacker News帖子及其链接的作者文章。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "关于OpenAI收入及年化口径的具体说法未独立核实；“Fraud”是作者标题和观点，不能当作欺诈事实或法律结论。"
+      },
+      "citations": [
+        {
+          "title": "“ARR” Stands for “Fraud”",
+          "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+          "publisher": "Maddo",
+          "date": "2026-12-07",
+          "relation": "一手"
+        },
+        {
+          "title": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50789142",
+          "publisher": "Hacker News",
+          "date": "2026-12-07",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "可讨论ARR与run-rate的口径差别，但文章以强烈措辞提出观点，例证需独立核对，不能据此判定任何主体造假。",
+        "community": "页面显示230 points、102条评论；讨论热度不构成事实背书。",
+        "sentiment": "争议",
+        "source": "Hacker News帖子及作者链接的观点文章。"
+      },
+      "tags": [
+        "ARR",
+        "SaaS指标",
+        "创业融资",
+        "商业分析",
+        "收入确认"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "d9f594f4f450c115"
+    },
+    {
+      "title": "QIZ Security获1900万美元A轮融资，主攻企业加密资产盘点",
+      "summary": "TechCrunch报道，以色列网络安全初创公司QIZ Security宣布获得1900万美元A轮融资，由Team8领投；公司称本轮后累计融资达3600万美元。其产品面向企业盘点加密使用情况、识别风险并制定整改计划。融资金额和产品效果分别来自公司发布及媒体报道，尚无独立客户成效评估。",
+      "type": "news",
+      "subtype": "科技商业/网络安全融资",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "publishedAt": "2026-12-07T05:00:00-08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对TechCrunch报道及刊载公司新闻稿的融资信息。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "融资金额为公司公告并由媒体报道；平台覆盖率、风险识别效果和客户收益未独立验证。"
+      },
+      "citations": [
+        {
+          "title": "QIZ Security raises $19M Series A",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07",
+          "relation": "二手"
+        },
+        {
+          "title": "QIZ Security raises Series A led by Team8",
+          "url": "https://venturebeat.com/business/qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypto-agility-for-the-ai-and-quantum-era",
+          "publisher": "VentureBeat / BusinessWire",
+          "date": "2026-12-07",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "企业加密资产盘点是安全治理细分赛道，可观察其如何从发现资产转向风险整改；融资不等于产品效果已证实。",
+        "community": "公开报道主要呈现融资和产品定位，未见可核验的用户讨论数据。",
+        "sentiment": "中性",
+        "source": "TechCrunch报道及公司新闻稿转载。"
+      },
+      "tags": [
+        "网络安全",
+        "企业加密",
+        "创业融资",
+        "风险管理",
+        "AI安全"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "b6c0cd74fe48584f"
+    },
+    {
+      "title": "AI应用搭建平台Anything宣布关停，要求用户迁移项目",
+      "summary": "TechCrunch报道AI应用搭建平台Anything停止其AI app builder服务；官方关停说明称新注册已关闭，编辑器于12月11日停用、托管服务于2027年1月4日结束，未迁移内容将在2027年3月4日删除，并提供导出/迁移指引。TechCrunch称用户可转向Replit；具体项目迁移和恢复情况应以Anything官方页面为准。",
+      "type": "news",
+      "subtype": "科技创业/产品关停",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedAt": "2026-12-06T13:42:00-08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取TechCrunch报道并交叉核对Anything官方关停说明。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "关停日期和迁移步骤以官方页面为准；媒体关于估值及迁移目标的表述未作独立验证。"
+      },
+      "citations": [
+        {
+          "title": "Anything Closure Notice",
+          "url": "https://www.anything.com/docs/closure",
+          "publisher": "Anything",
+          "date": "2026-12-07",
+          "relation": "官方"
+        },
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-06",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "关停时间表明确，适合讨论AI工具的项目可迁移性和数据备份；迁移结果尚需用户逐项验证。",
+        "community": "公开报道聚焦关停安排和项目迁移，未见可核验的互动统计。",
+        "sentiment": "中性",
+        "source": "TechCrunch报道与Anything官方关停页。"
+      },
+      "tags": [
+        "AI应用",
+        "vibe coding",
+        "产品关停",
+        "数据迁移",
+        "备份"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "AI搭建工具关停倒计时：用AI做的App，如何准备迁移？",
+          "angle": "从服务关停切入，拆解用户如何降低工具停服带来的项目和数据风险。",
+          "outline": [
+            "Anything公布编辑器、托管和数据删除时间表",
+            "区分代码、数据库、素材和密钥等迁移对象",
+            "对照官方导出与迁移路径梳理检查项",
+            "给个人开发者和小团队列一份备份顺序"
+          ],
+          "audience": "使用无代码、低代码和AI开发工具的创作者及小团队",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "关停日期与迁移路径以官方公告为准；不要声称所有项目都能无损迁移。",
+          "basis": "Anything官方关停说明列出2026年12月11日、2027年1月4日和3月4日的节点，并提供迁移指引。"
+        },
+        {
+          "target": "今日头条",
+          "headline": "AI应用搭建平台宣布停服，未迁移项目将于明年3月删除",
+          "angle": "用清晰时间线提醒用户尽快导出项目，并说明公告中的具体期限。",
+          "outline": [
+            "Anything宣布停止AI应用搭建服务",
+            "编辑器和托管服务分别何时结束",
+            "官方说明的项目导出与迁移安排",
+            "用户应先核对哪些数据和依赖"
+          ],
+          "audience": "AI应用平台用户、独立开发者和小型创业团队",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "删除日期和迁移方式仅按官方说明转述；避免扩大成其他平台的普遍情况。",
+          "basis": "Anything Closure Notice及TechCrunch对停服安排的报道。"
+        }
+      ],
+      "id": "d14550014170dfcd"
+    },
+    {
+      "title": "Pangram CEO称AI文本检测器并非万无一失，混合文本尤其难判",
+      "summary": "TechCrunch援引Pangram CEO Max Spero在X上的说明称，AI文本检测器并非万无一失，尤其人类与AI混写时更难判断；报道指出该公司产品可能发生误判。原始X帖本次无法直读，因此仅确认媒体报道存在，不将其扩展为所有检测器的性能结论。",
+      "type": "discussion",
+      "subtype": "AI观点/内容检测",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06T08:32:00-08:00",
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取TechCrunch报道并核对其对Pangram CEO公开表态的转述。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "原始X公开帖本次无法直读；相关表述为媒体转述，不代表其他检测器或检测场景。"
+      },
+      "citations": [
+        {
+          "title": "Pangram CEO says we should not pretend its AI detector is infallible",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-06",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "检测工具开发者承认误判边界，适合讨论检测结果如何使用；原始发言未能直接核对。",
+        "community": "报道聚焦混合文本的检测难点，未见可核验的讨论互动数据。",
+        "sentiment": "争议",
+        "source": "TechCrunch对公司CEO表态的报道。"
+      },
+      "tags": [
+        "AI检测",
+        "生成式AI",
+        "内容审核",
+        "误判",
+        "教育科技"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "AI检测器也会误判：为什么人机混写最难判断？",
+          "angle": "借检测器开发者对误判边界的表态，解释检测分数的适用范围与使用风险。",
+          "outline": [
+            "Pangram CEO承认检测并非绝对可靠",
+            "人类与AI混合写作增加判断难度",
+            "检测结果不应单独作为作者身份结论",
+            "介绍人工复核和多证据交叉判断的思路"
+          ],
+          "audience": "教师、内容平台编辑、学生及使用AI写作工具的人",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "原始X帖未能直接核对；观点来自媒体转述，不能泛化为所有检测器的结论。",
+          "basis": "TechCrunch报道援引Pangram CEO关于检测器局限和混合文本误判的表述。"
+        },
+        {
+          "target": "今日头条",
+          "headline": "AI检测工具并非万无一失，混合文本更难判断",
+          "angle": "简明说明AI文本检测可能误判，提醒读者谨慎解释检测结果。",
+          "outline": [
+            "Pangram CEO公开谈检测器局限",
+            "混合文本为什么增加判断难度",
+            "检测分数不等于作者身份证明",
+            "哪些场景需要人工复核"
+          ],
+          "audience": "教育、媒体和内容审核从业者及普通AI用户",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "明确注明为媒体转述的公司CEO观点，避免写成行业统一结论。",
+          "basis": "TechCrunch关于Pangram CEO表态的报道。"
+        }
+      ],
+      "id": "0501e5088a666921"
+    },
+    {
+      "title": "Product Hunt推出Miga，可将短视频转成AI菜谱",
+      "summary": "Product Hunt页面显示Miga于12月7日上架，介绍称用户可分享TikTok、Reels或YouTube视频，由AI整理出食材、用量和步骤，并生成周计划与购物清单；页面显示69 points、支持14种语言并提供试用。上述能力和语言支持均为产品方自述，尚无独立评测。",
+      "type": "resource",
+      "subtype": "AI生活工具/菜谱",
+      "region": "海外",
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/miga",
+      "publishedAt": null,
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见",
+          "points": 69
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取Product Hunt公开产品页及其可见排名与points；功能按产品介绍记录。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "菜谱生成、用量准确性和语言支持为产品方自述，尚无独立评测；未测试外部视频兼容性。"
+      },
+      "citations": [
+        {
+          "title": "Miga on Product Hunt",
+          "url": "https://www.producthunt.com/products/miga",
+          "publisher": "Product Hunt / Miga",
+          "date": "2026-12-07",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "把短视频发现转为烹饪步骤和购物清单，切中收藏后难落地的问题；用量和步骤准确性仍需实测。",
+        "community": "Product Hunt页面显示69 points；不能据此推断留存或实际使用效果。",
+        "sentiment": "未知",
+        "source": "Product Hunt产品页。"
+      },
+      "tags": [
+        "AI工具",
+        "菜谱",
+        "短视频",
+        "生活方式",
+        "Product Hunt"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "收藏的美食视频终于能下厨房？AI菜谱工具开始补上这一步",
+          "angle": "从短视频收藏难以转化为实际烹饪切入，观察AI如何提取配料和步骤。",
+          "outline": [
+            "Miga产品页介绍的视频转菜谱流程",
+            "从食材识别到用量和步骤的使用链路",
+            "菜谱准确性和缺失信息需要人工校对",
+            "讨论内容来源授权与创作者署名"
+          ],
+          "audience": "喜欢短视频美食内容、家庭烹饪及效率工具用户",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "功能为产品方自述；不复制原视频或菜谱内容，提醒遵守平台使用规则。",
+          "basis": "Product Hunt产品页介绍Miga支持分享视频并生成食材、用量、步骤和购物清单。"
+        },
+        {
+          "target": "今日头条",
+          "headline": "新上架AI菜谱工具：短视频可转成食材、用量和烹饪步骤",
+          "angle": "按产品页展示的功能介绍工具，并标注能力尚未经独立评测。",
+          "outline": [
+            "Miga在Product Hunt上架",
+            "产品称可从公开视频提取菜谱信息",
+            "支持周计划与购物清单的介绍",
+            "提醒用户核对配料、用量及内容来源"
+          ],
+          "audience": "家庭烹饪人群和关注AI生活工具的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不把产品宣传当成实测结果；使用视频素材需遵守原平台与创作者规则。",
+          "basis": "Product Hunt公开列表显示Miga当日上架并列出相应功能。"
+        }
+      ],
+      "id": "b4697ad0e3db6a84"
+    },
+    {
+      "title": "Reddit讨论AI下一阶段：商业价值是否比模型更聪明更重要",
+      "summary": "Reddit r/technology一条转发帖引用《财富》印度版对Satya Nadella的报道，讨论AI下一阶段应关注可衡量的经济价值，而不只追求更强模型。报道将“成本转为成果”等观点归于Nadella；Reddit评论围绕商业回报、产品市场契合及就业影响展开，属于社区讨论，非共识调查。",
+      "type": "discussion",
+      "subtype": "AI商业观点/社区讨论",
+      "region": "海外",
+      "platform": "Reddit",
+      "url": "https://www.reddit.com/r/technology/comments/1yewo2l/ais_next_frontier_is_economic_value_not_just/",
+      "publishedAt": null,
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取Reddit公开讨论和其引用的Fortune India报道；评论仅作匿名主题归纳。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "Nadella观点来自媒体采访转述；帖子时间显示为相对时间；Reddit评论不代表行业共识。"
+      },
+      "citations": [
+        {
+          "title": "AI's next frontier is economic value, not just smarter models, says Microsoft's Satya Nadella",
+          "url": "https://www.fortuneindia.com/technology/ais-next-frontier-is-economic-value-not-just-smarter-models-says-microsofts-satya-nadella/174209",
+          "publisher": "Fortune India",
+          "date": "2026-12-07",
+          "relation": "二手"
+        },
+        {
+          "title": "Reddit r/technology discussion",
+          "url": "https://www.reddit.com/r/technology/comments/1yewo2l/ais_next_frontier_is_economic_value_not_just/",
+          "publisher": "Reddit",
+          "date": null,
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "从模型能力转向业务产出是企业AI落地讨论的重要视角，但观点归属个人，不能代替成本、收益和就业数据。",
+        "community": "评论涉及投资回报、产品市场契合与就业影响；为匿名归纳，不代表用户群体整体。",
+        "sentiment": "争议",
+        "source": "Fortune India访谈报道与Reddit讨论帖。"
+      },
+      "tags": [
+        "AI商业化",
+        "Satya Nadella",
+        "企业AI",
+        "产品市场契合",
+        "Reddit"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "AI竞争开始看投入产出？从“更聪明”转向“更有业务价值”",
+          "angle": "以Nadella关于经济价值的观点切入，梳理企业评估AI项目时应问的问题。",
+          "outline": [
+            "媒体报道中的“经济价值”观点及其语境",
+            "从模型能力转向任务结果和成本核算",
+            "区分演示效果、试点指标和长期收益",
+            "社区对回报和就业影响的不同看法"
+          ],
+          "audience": "关注AI转型的企业管理者、产品负责人和从业者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "观点来自采访转述，Reddit评论仅为讨论样本；不写成行业共识或确定就业结论。",
+          "basis": "Fortune India报道Nadella关于经济价值的看法，Reddit帖子及评论围绕回报展开讨论。"
+        },
+        {
+          "target": "今日头条",
+          "headline": "Satya Nadella谈AI下一阶段：关键看能否带来可衡量的业务价值",
+          "angle": "准确概括受访者观点，同时区分观点、指标和社区反应。",
+          "outline": [
+            "报道所述Nadella核心判断",
+            "AI项目如何衡量成本与产出",
+            "Reddit用户讨论的商业回报问题",
+            "哪些结论目前仍缺少数据支撑"
+          ],
+          "audience": "科技行业从业者、企业AI决策者和关注AI商业化的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "注明为媒体报道中的个人观点；不把社区评论当作市场调查。",
+          "basis": "Fortune India访谈文章及Reddit公开讨论。"
+        }
+      ],
+      "id": "506c5ec243e90292"
+    },
+    {
+      "title": "GitHub Trending项目Strata主打消费级设备本地运行AI模型",
+      "summary": "GitHub Trending项目Strata称可在Windows、Linux和macOS上以一键方式运行本地AI模型，支持Intel、AMD、Nvidia及Apple硬件；仓库显示MIT许可和约55.2k stars。不同模型包对显存和内存有各自门槛，项目兼容性、运行效果与性能数字尚未独立测试，stars按仓库页面抓取时可见值记录。",
+      "type": "resource",
+      "subtype": "开源工具/本地AI",
+      "region": "海外",
+      "platform": "GitHub Trending",
+      "url": "https://github.com/Niko1221/Strata",
+      "publishedAt": null,
+      "collectedAt": "2026-12-07T22:29:16+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见",
+          "stars": "55.2k"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取GitHub公开仓库、许可信息和可见star数；运行支持范围按项目文档记录。",
+        "verifiedAt": "2026-12-07T22:29:16+08:00",
+        "notes": "功能与硬件兼容性来自仓库自述；未实际测试不同操作系统、显卡和模型包。"
+      },
+      "citations": [
+        {
+          "title": "Niko1221/Strata repository",
+          "url": "https://github.com/Niko1221/Strata",
+          "publisher": "GitHub",
+          "date": "2026-12-07",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "本地模型部署降低了尝试门槛，但“支持硬件”不等于所有设备都能流畅运行；应同时关注模型大小和内存门槛。",
+        "community": "仓库页面采集时显示约55.2k stars；star数量不是性能或安全评测。",
+        "sentiment": "中性",
+        "source": "GitHub公开仓库页面。"
+      },
+      "tags": [
+        "本地AI",
+        "开源项目",
+        "模型推理",
+        "跨平台",
+        "GitHub Trending"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "本地跑大模型再降门槛？先看清消费级设备的硬件边界",
+          "angle": "从Strata的跨平台定位出发，拆解本地推理工具的便利性与硬件限制。",
+          "outline": [
+            "Strata仓库列出的操作系统和硬件平台",
+            "不同模型包对显存与内存的要求",
+            "本地部署在隐私、成本和维护上的权衡",
+            "如何先用小模型和实际任务验证兼容性"
+          ],
+          "audience": "AI开发者、开源用户和关注本地推理的普通电脑用户",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "支持范围和功能均为仓库自述；不能把兼容平台表述成所有设备均可流畅运行。",
+          "basis": "GitHub仓库说明Strata面向Windows、Linux、macOS及多类硬件，并列出不同模型包要求。"
+        },
+        {
+          "target": "今日头条",
+          "headline": "GitHub热门项目Strata主打消费级设备本地运行大模型",
+          "angle": "介绍项目公开定位，并提醒读者检查具体模型的显存与内存门槛。",
+          "outline": [
+            "Strata仓库的跨平台定位",
+            "项目列出的Intel、AMD、Nvidia和Apple硬件支持",
+            "模型包资源需求可能不同",
+            "实际体验需按设备和模型逐项验证"
+          ],
+          "audience": "关注AI工具、开源软件和个人电脑部署的读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "仓库自述尚未独立测试，避免宣称所有消费级设备都能运行任意大模型。",
+          "basis": "Strata官方GitHub仓库与其模型包说明。"
+        }
+      ],
+      "id": "2ec8dd2112f078b3"
+    },
+    {
       "title": "Pulsar 发布 macOS 原生进程、网络与端口监控工具更新",
       "summary": "V2EX于12月7日19时35分发布Pulsar工具介绍，作者称这是一款约3.2MB的原生Swift macOS应用，可查看进程、网络连接和端口，并在1.1.16版本增加浅色外观。页面显示560次浏览、24条回复；体积、功能和分发方式来自作者自述，未经过独立安全审计。",
       "type": "resource",

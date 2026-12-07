@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T21:28:12+08:00",
-  "total": 402,
+  "updatedAt": "2026-12-07T22:33:44+08:00",
+  "total": 412,
   "byType": {
-    "resource": 73,
+    "news": 152,
+    "resource": 77,
+    "discussion": 68,
     "idea": 35,
-    "discussion": 65,
     "demand": 23,
-    "hotspot": 57,
-    "news": 149
+    "hotspot": 57
   },
   "sources": [
     "12306 / 自贡网",
@@ -16,6 +16,7 @@
     "36氪",
     "AI Paper Digest",
     "Ars Technica",
+    "Axios",
     "BBC",
     "B站",
     "CrowdStrike 官方公告",
@@ -144,10 +145,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 373,
+  "leadsTotal": 383,
   "byTarget": {
-    "公众号": 196,
-    "今日头条": 177
+    "公众号": 201,
+    "今日头条": 182
   },
-  "lastBatch": 12
+  "lastBatch": 10
 }
