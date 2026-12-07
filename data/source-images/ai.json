@@ -13,28 +13,13 @@
       "page": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd",
       "alt": "",
       "md5": "4ad38979dde24a922d26f54e4d9bd756",
-      "status": "approved",
+      "status": "drop",
       "reason": "腾讯标识图，与企业内部Token政策报道相关；保留品牌标识，无搬运水印",
       "crop": "",
-      "approved": true
+      "approved": false
     }
   ],
-  "approved": [
-    {
-      "index": 1,
-      "file": "assets/source/ai/raw-1.jpeg",
-      "bytes": 50730,
-      "w": 1024,
-      "h": 436,
-      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/ibrevicNauKAXeIcgLjDYnibhiaweTvaota5KblqC5ZDLeEoTZnVAJKHtsxjUpCRDEFTNOweeQ3GRKCkJWqz7K14E2HBkhAYAUeiclcbhcy1zwzU/0?wx_fmt=jpeg",
-      "page": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd",
-      "alt": "",
-      "md5": "4ad38979dde24a922d26f54e4d9bd756",
-      "status": "approved",
-      "reason": "腾讯标识图，与企业内部Token政策报道相关；保留品牌标识，无搬运水印",
-      "crop": "",
-      "approved": true
-    }
-  ],
-  "approvedAt": "2026-12-06T04:58:29+08:00"
+  "approved": [],
+  "approvedAt": "2026-12-07T04:58:23+08:00",
+  "approvalNote": "原文图不可用；留给08:10段用豆包补图。"
 }

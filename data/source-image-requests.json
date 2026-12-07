@@ -1,111 +1,79 @@
 {
-  "builtAt": "2026-12-06T04:46:29+08:00",
+  "builtAt": "2026-12-07T04:49:17+08:00",
   "jobs": [
     {
-      "slug": "26",
+      "slug": "youtube-ai-ai",
       "urls": [
-        "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20261205f921eb3c9f994b778e4f05f2c8005d6a",
-        "https://www.news.cn/politics/20261205/2c0e15a40ff841c395228216add1a15e/c.html",
-        "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
       ]
     },
     {
-      "slug": "e2-a4fb5b",
+      "slug": "ai-agi",
       "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MzkyODE4MTEwNg==&mid=2247502591&idx=1&sn=94e580bfa8cc76fef9f5a30380431acd&chksm=c3f7e4365e566b0cb07e56267420e7592ee973e25592cdac2502d1e633c442bbcb9a5936e919#rd",
-        "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml",
-        "https://www.cnr.cn/newscenter/native/gd/20261205/t20261205_527893340.shtml"
+        "https://andonlabs.com/evals/mmm-bench"
       ]
     },
     {
-      "slug": "ai",
+      "slug": "crypto-math-weakness",
       "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd",
-        "https://zhuyanzhao@stcn.com/article/detail/4368238.html",
-        "https://www.nfnews.com/content/A6EB7N9QoK.html"
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
       ]
     },
     {
-      "slug": "e4-c617f6",
+      "slug": "etsy",
+      "urls": [
+        "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+        "https://www.etsy.com/legal/terms-of-use"
+      ]
+    },
+    {
+      "slug": "openai-exotic-four-sphere",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50769342"
+      ]
+    },
+    {
+      "slug": "dot-code-bound-633",
+      "urls": [
+        "https://echo.ls/dots-cwc/",
+        "https://news.ycombinator.com/item?id=50768834",
+        "https://tldr.tech/story/385be96d-b4a4-405c-b19f-6db5fdeb7e41"
+      ]
+    },
+    {
+      "slug": "u-21",
+      "urls": [
+        "https://www.thecfa.cn/qttz/20261206/38555.html"
+      ]
+    },
+    {
+      "slug": "6-4",
+      "urls": [
+        "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html",
+        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/"
+      ]
+    },
+    {
+      "slug": "6000-ai",
+      "urls": [
+        "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+      ]
+    },
+    {
+      "slug": "11",
+      "urls": [
+        "https://voice.hupu.com/bbs/642994840"
+      ]
+    },
+    {
+      "slug": "toothpaste-standard-2028",
       "urls": [
         "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
         "https://news.qq.com/rain/a/20261205A04N6F00",
         "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html"
-      ]
-    },
-    {
-      "slug": "13-5",
-      "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MjIyNDQ5Nzc4MQ==&mid=2652621611&idx=4&sn=948ee15df166c7412791b0cb876839aa&chksm=b63e0e6c445db41361bc513602d0213c6338e7694b26f519640c2d8f38ad8b8e2bf5ff5cc216#rd",
-        "https://news.qq.com/rain/a/20261205A0CLAP00",
-        "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321067.shtml"
-      ]
-    },
-    {
-      "slug": "500-openai",
-      "urls": [
-        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-        "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
-        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-      ]
-    },
-    {
-      "slug": "1000-2650",
-      "urls": [
-        "https://www.tsmc.com/static/abouttsmcaz/index.htm",
-        "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-      ]
-    },
-    {
-      "slug": "12-openai",
-      "urls": [
-        "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
-      ]
-    },
-    {
-      "slug": "6-4-10",
-      "urls": [
-        "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html",
-        "https://news.qq.com/rain/a/20261205A04PC600",
-        "https://www.163.com/dy/article/LDBQTCBI051492LM.html"
-      ]
-    },
-    {
-      "slug": "28-68",
-      "urls": [
-        "https://mp.weixin.qq.com/s?__biz=MzY5MDUzNzU3NA==&mid=2247483658&idx=1&sn=dea16fe262210bd09ac137e176739a54&chksm=f2df0a0b359075bd6b51a1b310483649ba673820ede15abfa54b3a405bcb0b2de987702187ba#rd",
-        "https://news.qq.com/rain/a/20261205A0AWYF00",
-        "https://news.qq.com/rain/a/20261205A06XTB00"
-      ]
-    },
-    {
-      "slug": "ai-anthropic",
-      "urls": [
-        "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-      ]
-    },
-    {
-      "slug": "yo-app",
-      "urls": [
-        "https://justyo.co/",
-        "https://techcrunch.com/2014/07/18/yo-raises-1-5m-in-funding-at-a-10m-valuation-investors-include-betaworks-and-pete-cashmore/",
-        "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
-      ]
-    },
-    {
-      "slug": "instagram-ai",
-      "urls": [
-        "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
-      ]
-    },
-    {
-      "slug": "github",
-      "urls": [
-        "https://topgit.dev/trending",
-        "https://githubrepo.cloud/"
       ]
     }
   ]

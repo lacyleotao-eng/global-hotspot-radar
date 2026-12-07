@@ -1,0 +1,15 @@
+{
+ "slug": "openai-exotic-four-sphere",
+ "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 106,
+ "paras": 79,
+ "subheads": 0,
+ "images": 2,
+ "mdChars": 4449,
+ "title": "paper.pdf",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-06T21:44:23.847Z"
+}

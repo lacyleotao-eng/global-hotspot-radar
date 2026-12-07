@@ -1,0 +1,802 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T04:47:09+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "youtube-ai-ai",
+   "sourceItemId": "5488ba5f41e37696",
+   "sourceTitle": "YouTube将全AI生成音乐排除在订阅分成之外，并推出歌声肖像检测",
+   "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-05T10:51:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "官方未披露“完全AI生成”曲目的具体识别与结算标准；公告没有宣布取消广告收入。",
+   "summary": "TechCrunch于12月5日报道，YouTube宣布陆续调整订阅收入分配，完全由AI生成的曲目不再参与音乐订阅分成；公司没有表示会取消相关曲目的广告收入。YouTube还开始向艺人及代表推出检测工具，用于发现模仿其歌声的AI内容并由艺人决定是否请求下架，同时称推荐将继续优先连接粉丝与人类创作的音乐。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "How we're protecting and rewarding artists as AI changes music",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+     "publisher": "YouTube Blog",
+     "date": "2026-12-04",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "YouTube调整AI音乐分成，争议关键是“完全由AI生成”怎么判",
+   "angle": "解释订阅分成、广告收益与仿声检测三项措施的边界。",
+   "outline": [
+    "全AI生成曲目不参与订阅分成",
+    "公告没有说广告收入被取消",
+    "艺人可用歌声检测工具选择是否请求下架",
+    "平台尚未公布具体识别标准"
+   ],
+   "audience": "音乐人、厂牌、数字内容创作者",
+   "risk": "不能写成YouTube全面封禁AI音乐或取消所有AI曲目收益。",
+   "basis": "YouTube官方博客2026-12-04及TechCrunch 2026-12-05报道。",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-07-youtube-ai-ai.json",
+   "auditScore": 75.6
+  },
+  {
+   "slug": "ai-agi",
+   "sourceItemId": "bc2d15f271c95501",
+   "sourceTitle": "Microsoft AI负责人在X警示自我维持型智能体可能先于AGI出现",
+   "sourceUrl": "https://x.com/mustafasuleyman/status/2129423138874401075",
+   "sourcePlatform": "X",
+   "publishedAt": "2026-12-06T03:50:13+00:00",
+   "region": "海外",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "Suleyman关于“明年”智能体能力的描述属于个人预测，未被该短期基准验证；X互动数未通过官方页面确认，按不可见处理。",
+   "summary": "12月6日，Microsoft AI负责人Mustafa Suleyman在X表示，自我维持型智能体明年可能产生收入、持有资产并用利润购买算力，不一定要先达到AGI或递归自我改进；他将Andon Labs测试15个模型经营真实小业务的基准列为值得关注的案例。这是对未来能力与风险的判断，不是已实现能力验证。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Make Me a Million-Bench",
+     "url": "https://andonlabs.com/evals/mmm-bench",
+     "publisher": "Andon Labs",
+     "date": "2026-12-05",
+     "relation": "官方"
+    },
+    {
+     "title": "Introducing Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+     "url": "https://x.com/andonlabs/status/2129017340528660765",
+     "publisher": "Andon Labs on X",
+     "date": "2026-12-05",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "AI智能体不必达到AGI，也可能先学会为自己赚钱？",
+   "angle": "以Microsoft AI负责人对自我维持型智能体的预测为切口，对照真实商业实验尚未盈利的结果。",
+   "outline": [
+    "什么是能产生收入、持有资产并购买算力的智能体",
+    "Andon Labs的15个业务在77小时内都没有盈利",
+    "短期实验能说明什么、不能说明什么",
+    "企业需要哪些授权边界与停止机制"
+   ],
+   "audience": "AI从业者、创业者与关注智能体治理的读者",
+   "risk": "明确这是个人预测；不可将“明年能做到”写成已证实能力。",
+   "basis": "Mustafa Suleyman 2026-12-06 X帖及Andon Labs MMM-Bench官方报告。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-ai-agi.json",
+   "auditScore": 71.1
+  },
+  {
+   "slug": "crypto-math-weakness",
+   "sourceItemId": "a6a997cc7e1996e1",
+   "sourceTitle": "OpenAI与Anthropic称模型发现部分网络加密数学弱点，HN讨论升温",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50775641",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-12-05T17:22:31+00:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "弱点算法、测试方法及影响范围未公开；未见独立技术复现。公司称不影响NIST后量子标准且不是公众即时威胁，须保持归因。",
+   "summary": "OpenAI与Anthropic于12月5日联合声明称，双方测试未公开模型时分别发现保护互联网通信的部分现有密码学存在数学弱点，并已向美国政府报告。两家公司称发现不影响NIST后量子标准、目前不构成公众即时威胁，并将自身迁移计划提前到2027年上半年；具体算法、测试方法与影响范围未公开。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": 775,
+     "shares": "不可见",
+     "points": 1163
+    }
+   },
+   "citations": [
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "publisher": "OpenAI",
+     "date": "2026-12-05",
+     "relation": "官方"
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "publisher": "Anthropic",
+     "date": "2026-12-05",
+     "relation": "官方"
+    },
+    {
+     "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+     "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592",
+     "publisher": "AP",
+     "date": "2026-12-05",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "AI发现加密弱点，互联网需要立刻换锁吗？",
+   "angle": "拆解联合声明中“存在数学弱点”与“当前不是公众即时威胁”的区别，解释后量子迁移为何提速。",
+   "outline": [
+    "两家实验室公布了什么、没有公布什么",
+    "为什么声明强调不影响NIST后量子标准",
+    "企业如何理解加密资产清点与迁移节奏"
+   ],
+   "audience": "科技从业者、企业安全与云服务读者",
+   "risk": "避免写成现有互联网加密已被攻破；未披露的算法与方法不得推测。",
+   "basis": "OpenAI与Anthropic 2026-12-05官方联合声明；AP同日报道。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-crypto-math-weakness.json",
+   "auditScore": 72.8
+  },
+  {
+   "slug": "etsy",
+   "sourceItemId": "b57154b9aec1fa03",
+   "sourceTitle": "Reddit热帖聚焦Etsy卖家退出及AI训练条款争议",
+   "sourceUrl": "https://www.reddit.com/r/technology/comments/1ye5s4j/stab_in_the_back_sellers_close_shops_on_etsy_in/",
+   "sourcePlatform": "Reddit",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "Reddit页面仅显示日期与票数，未获取精确发布时间及评论总数。退店规模为媒体报道中的个案，不代表全体卖家。",
+   "summary": "Reddit的r/technology用户转发Guardian报道，讨论Etsy卖家在圣诞旺季关店，争议涉及新条款允许平台及合作方使用平台内容开发、训练、测试及改进AI。条款将于12月16日生效；Etsy称不会用内容训练旨在替代创作者或复制商品的模型。帖子页面显示1080票，评论中有人提到转向本地及其他手作平台。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "upvotes": 1080
+    }
+   },
+   "citations": [
+    {
+     "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+     "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+     "publisher": "The Guardian",
+     "date": "2026-12-06",
+     "relation": "二手"
+    },
+    {
+     "title": "Terms of Use",
+     "url": "https://www.etsy.com/legal/terms-of-use",
+     "publisher": "Etsy",
+     "date": "2026-12-16生效",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "Etsy卖家为何在圣诞旺季关店：创作者内容授权的边界之争",
+   "angle": "从新AI条款切入，呈现平台效率诉求与手工创作者对内容控制权的冲突。",
+   "outline": [
+    "新条款何时生效、允许怎样使用内容",
+    "Etsy对AI训练用途作出的说明",
+    "卖家退出平台要承担的旺季机会成本",
+    "国内创作者如何看平台授权与独立站"
+   ],
+   "audience": "手工创作者、电商经营者与平台用户",
+   "risk": "不要把个别退店案例外推为全体卖家；准确区分Etsy条款范围与卖家担忧。",
+   "basis": "Guardian 2026-12-06报道、Etsy官方Terms of Use及Reddit匿名讨论。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-etsy.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "openai-exotic-four-sphere",
+   "sourceItemId": "642460ed4194f845",
+   "sourceTitle": "OpenAI 发布预印本：构造出异种四维球，四维光滑庞加莱猜想被推翻",
+   "sourceUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "预印本无同行评议、未列人类作者，属机构自证；仓库页面仅标 December 4, 2026 edition，无具体时刻，故 publishedAt 置 null。HN 评论对『学界是否意外』分歧明显：一派认为四维光滑范畴本就病态、结果不意外，另一派指出 Freedman、Gompf、Morrison 等人 2010 年前后倾向认为猜想为假但无定论，说明此前专家意见本就分裂。分数与评论数为抓取时点数据。",
+   "summary": "OpenAI 于 12 月 4 日在 github.com/openai/math 发布预印本《Exotic four-spheres detected by Khovanov homology》。仓库 README 自述：论文构造出光滑同伦四维球，从而否定四维光滑庞加莱猜想；构造方式是取 j 对平行环面（每对取向相反）形成的曲面，令 j 取遍非负整数，这些曲面在有理绞链千层面模中代表线性无关的类，而标准球面上空曲面张成该模。借助带框 Khovanov 同调的粘合理论，论文证明每个例子的每个柄分解都必须同时用到 1-柄和 3-柄；挖去一个开坐标球后得到无法光滑嵌入标准 S⁴ 的异种紧致四维球，且这两个障碍在连通和后仍保持。预印本署名 OpenAI，未列出人类作者，附 LaTeX 源码与 bib，未注明同行评议。Hacker News 提交约 12 小时内获 221 分、143 条评论。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "221（HN points，抓取时点）",
+     "comments": "143",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Exotic four-spheres detected by Khovanov homology（预印本目录与摘要）",
+     "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "publisher": "OpenAI / GitHub",
+     "date": "2026-12-04",
+     "relation": "一手"
+    },
+    {
+     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved（HN 讨论）",
+     "url": "https://news.ycombinator.com/item?id=50769342",
+     "publisher": "Hacker News",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "openai/math 仓库目录（预印本族索引）",
+     "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+     "publisher": "OpenAI / GitHub",
+     "date": "2026-12-04",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "AI 把四维光滑庞加莱猜想证伪了？先别急着欢呼",
+   "angle": "不追『AI 又赢了』的热闹，而是讲清这次到底动了哪一块砖：三维是 Perelman，四维拓扑是 Freedman，四维光滑一直悬着；再讲 OpenAI 这次用的 Khovanov 同调是什么路子，以及为什么数学界对预印本天然警惕。",
+   "outline": [
+    "先拆概念：三个『庞加莱猜想』分别是什么，Perelman 证的只是三维",
+    "这次的核心构造：平行环面、有理绞链千层面模、1-柄与 3-柄的双重障碍",
+    "为什么四维光滑范畴是公认的硬骨头，此前专家意见本就分裂",
+    "预印本自证的风险：无同行评议、无人类作者，历史上四维构造出错的先例",
+    "对普通读者的意义：AI 已经从『解题』走到『发现结构』，但离『可信』还有一道评审关"
+   ],
+   "audience": "对 AI 与基础科学都关心的科技读者、理工科学生",
+   "risk": "避免写成『定理已被证明』的定论；须反复标注预印本未经同行评议",
+   "basis": "OpenAI/math 预印本 README 的结论表述；HN 评论中对四维光滑版本与三维/四维拓扑版本区别的澄清",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-openai-exotic-four-sphere.json",
+   "auditScore": 85.9
+  },
+  {
+   "slug": "dot-code-bound-633",
+   "sourceItemId": "35dfd440e64f0bb4",
+   "sourceTitle": "「我的 OpenAI Dot 没人让它做，它自己做出了一个数学发现」",
+   "sourceUrl": "https://echo.ls/dots-cwc/",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "『无人要求』这一自主性无法从外部证实，作者本人也承认可能是 9 月设下的监控指令加上长期上下文形成的隐性提示。633 是下界而非最优，作者已明示。OpenAI 未对该案例作任何官方说明，Dot 的计费与后台算力规则也未公开。第三方摘要站对『加 8 字还是加 9 字』表述不一致，以原文为准。",
+   "summary": "12 月 4 日，一位研究者在 echo.ls 发文称，自己长期只把 OpenAI Dot 当作监控常重码（constant-weight code）领域更新的工具，多数通知都直接标为已读。当天 Dot 主动发来消息：它把二元常重码 A(32,12,15) 的下界从 Brouwer 表中的 630 提升到 633。方案是在 Drake Stapleton 12 月 2 日刚发布的 630 词构造上删去 6 个 32 位字、加入 8 个新字，Dot 称检验了 200,028 对组合，每个字重为 15、最小距离 12；运行环境是它托管的 CPU JavaScript，不是用户本机也不是 GPU，成功那轮约 12 秒，后续扫描与校验约 17 秒。作者按 Dot 给的说明重建生成器并独立验证了该下界，但明确强调 633 只是下界，不等于最优。Hacker News 讨论达 450 分、183 条评论。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "450（HN points，抓取时点）",
+     "comments": "183",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "url": "https://echo.ls/dots-cwc/",
+     "publisher": "echo.ls",
+     "date": "2026-12-04",
+     "relation": "一手"
+    },
+    {
+     "title": "HN 讨论：My OpenAI Dot made a discovery without me asking",
+     "url": "https://news.ycombinator.com/item?id=50768834",
+     "publisher": "Hacker News",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "OpenAI dot allegedly discovers 633-word constant-weight code",
+     "url": "https://tldr.tech/story/385be96d-b4a4-405c-b19f-6db5fdeb7e41",
+     "publisher": "TLDR",
+     "date": "2026-12-05",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "AI 开始自己找问题了，这才是真正让人不安的地方",
+   "angle": "不写『AI 又破解数学难题』，而是写自主性的边界：当一个常驻智能体在你没问的时候把事做了，责任、算力账单和『它到底是被提示的还是自己想通的』全都变得说不清。",
+   "outline": [
+    "事件还原：630 到 633 的 12 秒，以及作者怎么独立验证",
+    "科学分量其实很小，为什么还是炸了：从『解题』到『自己选题』",
+    "核心争议：自主 vs 长上下文里的隐性提示，作者自己也没定论",
+    "成本与治理：托管 CPU、后台算力是否计入额度、企业要不要看用量看板",
+    "给普通用户的启示：常驻智能体的『主动性』该怎么设定边界"
+   ],
+   "audience": "AI 产品从业者、重度 AI 工具用户",
+   "risk": "不得把 633 写成『刷新世界纪录/证明最优』；须写明只是下界，且 OpenAI 未官方确认",
+   "basis": "原作者文章中的复现步骤与自述验证；HN 评论中对额度与越权行为的讨论",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-dot-code-bound-633.json",
+   "auditScore": 85.9
+  },
+  {
+   "slug": "u-21",
+   "sourceItemId": "7aaf0caed537fae9",
+   "sourceTitle": "中国足协聘任安东尼奥·普切执教U-21男足",
+   "sourceUrl": "https://www.thecfa.cn/qttz/20261206/38555.html",
+   "sourcePlatform": "中国足球协会",
+   "publishedAt": "2026-12-06T09:38:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "主教练任命、球队年龄段及备战目标均按足协公告表述；后续赛程和人员名单尚未在该公告中发布。",
+   "summary": "中国足球协会12月6日公告称，经技术委员会评估组评议并由足协研究决定，聘任安东尼奥·普切担任中国U-21国家男子足球队（2005年龄段）主教练，为备战2028年洛杉矶奥运会预选赛开展工作。公告同时回顾了其此前执教中国青少年及亚运队伍的经历。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+     "url": "https://www.thecfa.cn/qttz/20261206/38555.html",
+     "publisher": "中国足球协会",
+     "date": "2026-12-06",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "中国足协聘任安东尼奥执教U-21男足",
+   "angle": "用官方公告交代新任主教练、球队年龄段和备战目标。",
+   "outline": [
+    "说明足协聘任决定及公告日期",
+    "明确球队为2005年龄段U-21男足",
+    "交代面向2028年洛杉矶奥运会预选赛备战",
+    "回顾公告列出的执教经历"
+   ],
+   "audience": "中国足球及青年队赛事关注者",
+   "risk": "任命信息已由足协公告确认；名单、赛程和成绩预期尚无依据，不应推测。",
+   "basis": "中国足球协会官网12月6日聘任公告。",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-07-u-21.json",
+   "auditScore": 88.0
+  },
+  {
+   "slug": "6-4",
+   "sourceItemId": "943e2f83fce752bd",
+   "sourceTitle": "吴宜泽首进英锦赛决赛话题登上今日头条热榜",
+   "sourceUrl": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/",
+   "sourcePlatform": "今日头条（第三方热榜快照）",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得原链接。新华社报道核实吴宜泽6比4胜张安达并进入英锦赛决赛；热榜标题中的世界排名表述未从头条原文核验。",
+   "summary": "榜单快照、未取得原链接。第三方今日头条热榜快照于12月6日10:10显示“吴宜泽首登斯诺克世界第一”位列第2，榜单值8250.3万。新华社当日另报道吴宜泽以6比4战胜张安达，首次进入英锦赛决赛；热榜标题所称世界第一未从原榜单链接核验。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "榜单值": "第2名，8250.3万（第三方榜单值，快照时间10:10）"
+    }
+   },
+   "citations": [
+    {
+     "title": "今日头条热榜快照（12月6日）",
+     "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/",
+     "publisher": "第三方热榜聚合页",
+     "date": "2026-12-06",
+     "relation": "二手"
+    },
+    {
+     "title": "吴宜泽击败张安达首次闯入英锦赛决赛",
+     "url": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html",
+     "publisher": "新华社",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "吴宜泽6比4战胜张安达，首次进入英锦赛决赛",
+   "angle": "聚焦半决赛比分和吴宜泽首次晋级英锦赛决赛的节点。",
+   "outline": [
+    "交代半决赛对阵与6比4比分",
+    "说明这是吴宜泽首次进入英锦赛决赛",
+    "介绍新华社报道的决赛对手及赛程信息",
+    "补充赛后排名说法需以后续正式榜单为准"
+   ],
+   "audience": "斯诺克观众及体育资讯读者",
+   "risk": "第三方热榜标题中的世界排名未核验；稿件只采用新华社确认的比赛结果，排名须查官方榜单。",
+   "basis": "新华社12月6日报道确认比分和首次进入英锦赛决赛；今日头条快照仅作热度参考。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-07-6-4.json",
+   "auditScore": 87.9
+  },
+  {
+   "slug": "ai",
+   "sourceItemId": "39a759e9dcbcda5d",
+   "sourceTitle": "V2EX用户发帖询问如何审查AI生成代码",
+   "sourceUrl": "https://v2ex.com/t/1262557",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-06T20:29:43+08:00",
+   "region": "国内",
+   "type": "demand",
+   "verification": "已核实",
+   "verificationNote": "浏览和回复数字为页面可见值；只有单个提问和少量回复，需求代表性有限。",
+   "summary": "V2EX一则12月6日发布的公开讨论帖询问，开发者在将AI生成代码用于生产环境时会如何检查和审阅。页面显示浏览量202、回复3条。帖子呈现的是个体提问和少量回复，不能据此推断开发者群体的普遍做法；摘要不包含发帖者身份信息。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "202（页面显示）",
+     "likes": "不可见",
+     "comments": "3（回复数，页面显示）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "V2EX公开讨论：AI生成代码的审查",
+     "url": "https://v2ex.com/t/1262557",
+     "publisher": "V2EX用户公开帖",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "开发者讨论AI生成代码的审查方式",
+   "angle": "从一个公开提问切入，整理生产代码中人工复核、测试和责任划分问题。",
+   "outline": [
+    "交代帖子提出的问题",
+    "归纳人工审查与自动测试的常见关注点",
+    "区分个人经验与团队流程",
+    "提醒不能用少量讨论代表行业共识"
+   ],
+   "audience": "软件开发者及技术团队管理者",
+   "risk": "公开讨论仅有少量回复；讨论建议未经独立验证，不能据此给出安全或合规保证。",
+   "basis": "V2EX公开帖及页面显示的202浏览、3条回复。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-07-ai.json",
+   "auditScore": 95.1
+  },
+  {
+   "slug": "6000-ai",
+   "sourceItemId": "bf12b2ac3412f77d",
+   "sourceTitle": "苏格兰反数据中心抗议升温，AI基建用电与社区收益引发争论",
+   "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+   "sourcePlatform": "The Guardian",
+   "publishedAt": "2026-12-06T01:00:00-05:00",
+   "region": "海外",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "文章为专栏作者的报道与评论结合；用电量是满负荷项目估算，不是已发生的实际消耗。抗议规模及项目数量未在本次另行独立核验。",
+   "summary": "Guardian专栏于12月6日记录，苏格兰爱丁堡一次反数据中心游行约6000人参加，针对当地23个已规划或提议项目；Fife一个约40个足球场规模的拟建站点也引发村民反对。报道引述项目方估算，满负荷运行的该站点年用电量相当于160万户家庭。抗议者关注用电、用水与社区影响，项目仍处规划阶段。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+     "publisher": "The Guardian",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "6000人参加苏格兰反数据中心游行，AI算力扩张遇上社区质疑",
+   "angle": "用具体抗议事件说明数据中心项目除算力外还需要回应能源和地方影响。",
+   "outline": [
+    "Guardian称爱丁堡游行约6000人参加",
+    "当地23个已规划或提议项目成为抗议背景",
+    "Fife拟建站点的规模与满负荷能耗估算",
+    "居民关切与项目就业承诺并列呈现"
+   ],
+   "audience": "关心AI产业、基础设施建设及地方生活的读者",
+   "risk": "数字来自Guardian报道，拟建项目数据不可表述为已建成或已投运。",
+   "basis": "The Guardian 2026-12-06现场报道与项目估算。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-07-6000-ai.json",
+   "auditScore": 88.0
+  },
+  {
+   "slug": "11",
+   "sourceItemId": "86cceed80eea66c9",
+   "sourceTitle": "虎扑播客上线《济州岛330》：四个人把长假过成11天环岛跑",
+   "sourceUrl": "https://voice.hupu.com/bbs/642994840",
+   "sourcePlatform": "虎扑",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "已核实",
+   "verificationNote": "节目页未显示播放量与发布时间；“11天花费”为节目内容，未逐项核对；小宇宙等平台未取得独立直链，仅记录虎扑页。",
+   "summary": "虎扑播客频道上线节目《134 济州岛330：长假过成环岛跑@纯聊天》，主播与三位嘉宾复盘一次从“国庆去哪”临时起意的济州岛徒步+跑步行程：四人、11天，沿偶来小路走跑结合，每天换住处、隔天转运行李、便利店补给。节目时间轴涵盖雨天开局、导航与盖章、每日节奏、连续多天跑步的身体感受、11天实际花费，以及用AI订计划与买机票的得失。节目在小宇宙、Apple Podcast、喜马拉雅等平台同步分发。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "134 济州岛330：长假过成环岛跑@纯聊天",
+     "url": "https://voice.hupu.com/bbs/642994840",
+     "publisher": "虎扑播客",
+     "date": null,
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "四个人11天环岛跑完济州岛：一份周末就能听完的实操复盘",
+   "angle": "资源推荐向，把节目里的可复用信息（路线、补给、花费、身体反应）抽出来",
+   "outline": [
+    "节目是什么：11天、四人、偶来小路走跑结合",
+    "可复用的四条：每天换住处、行李转运、便利店补给、导航与盖章",
+    "两个坑：雨天开局、AI订计划的实际得失",
+    "适合谁听：想用长假做一次长距离行走的人"
+   ],
+   "audience": "徒步与旅行爱好者、长假规划人群",
+   "risk": "旅行信息会过期，须标注“以节目自述为准”；不抄节目逐字稿；不引导境外旅游消费；不含推广链接。",
+   "basis": "虎扑播客页节目简介与时间轴",
+   "hasLead": true,
+   "score": 61,
+   "readyFile": "2026-12-07-11.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "e12-6d6ec8",
+   "sourceItemId": "6d6ec86f436b2114",
+   "sourceTitle": "独立游戏开发者分享创意在开发过程中的变化",
+   "sourceUrl": "https://v2ex.com/t/1262510",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-06T20:19:24+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "开发周期和创作感受为个人经历；低成本原型等建议来自少量回复，未作效果验证。",
+   "summary": "V2EX用户12月6日发帖描述个人独立游戏开发体验：一个最初觉得有吸引力的点子，在持续开发十多天后，作者自述热情和兴趣有所减退。页面显示浏览量801、回复6条，回复中有人建议先做用户验证或低成本原型。该经历属于个案，不代表独立开发者普遍情况。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "801（页面显示）",
+     "likes": "不可见",
+     "comments": "6（回复数，页面显示）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "V2EX公开讨论：独立游戏创意与开发过程",
+     "url": "https://v2ex.com/t/1262510",
+     "publisher": "V2EX用户公开帖",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "独立游戏开发者记录创意在开发中的变化",
+   "angle": "从个人经历讨论创意验证时机与低成本试做的价值，不把个案扩展成规律。",
+   "outline": [
+    "交代作者描述的开发体验",
+    "说明兴趣变化属于个人感受",
+    "归纳回复中关于用户验证和原型的建议",
+    "提醒建议效果需结合项目验证"
+   ],
+   "audience": "独立开发者、游戏策划及创作者",
+   "risk": "属于单个开发者自述和少量社区回复；不对创意成败或商业前景作确定判断。",
+   "basis": "V2EX公开帖子及页面显示的801浏览、6条回复。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-07-e12-6d6ec8.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "v2ex",
+   "sourceItemId": "c89aecae6c462a94",
+   "sourceTitle": "V2EX用户分享个人博客评论组件",
+   "sourceUrl": "https://v2ex.com/t/1262531",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-06T17:54:36+08:00",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "登录方式、兼容平台和部署能力为发布者自述；产品安全、隐私政策、维护情况未独立核实。",
+   "summary": "V2EX用户12月6日发帖介绍一款嵌入式个人博客评论服务，并自述支持GitHub或邮箱登录，适配Hexo、Hugo、Astro、Next.js和WordPress等站点。页面显示浏览量484、回复14条。功能和兼容性均为发布者自述，本次未安装测试，也未独立检查隐私和安全设计。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "484（页面显示）",
+     "likes": "不可见",
+     "comments": "14（回复数，页面显示）",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "V2EX公开帖：个人博客评论服务介绍",
+     "url": "https://v2ex.com/t/1262531",
+     "publisher": "V2EX用户公开帖",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "V2EX用户分享面向个人博客的评论组件",
+   "angle": "介绍发布者自述的接入方式和兼容平台，同时列出选用前的检查项。",
+   "outline": [
+    "概述评论服务的嵌入方式",
+    "列出发布者称支持的平台",
+    "提示检查登录与数据存储方案",
+    "说明本次未进行安装或安全测试"
+   ],
+   "audience": "独立博客作者和个人站点维护者",
+   "risk": "所有功能和兼容性均为发布者自述；需自行核验隐私、安全、服务持续性，不作为产品推荐或安全背书。",
+   "basis": "V2EX公开帖中的项目介绍及页面显示的互动数据。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-07-v2ex.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "toothpaste-standard-2028",
+   "sourceItemId": "c617f69746684e4f",
+   "sourceTitle": "首个牙膏强制性国家标准发布，2028年6月起实施，儿童牙膏单列管控",
+   "sourceUrl": "https://www.peopleapp.com/column/30053702338-500007816372",
+   "sourcePlatform": "人民日报客户端",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "标准文本细节（如具体检验方法）未逐条核对原文；二𫫇烷限值数据来自新浪财经转述的官方发布会口径，建议成稿前再核标准正文。",
+   "summary": "12月4日，由国家药监局组织起草、国家标准委发布我国首个牙膏强制性国家标准《牙膏 安全通用技术要求》，设置18个月过渡期，拟于2028年6月1日实施。标准对铅、砷、镉、汞等重金属及甲醇等有害物质设限，二𫫇烷限值由30毫克每千克收紧至10毫克每千克，菌落总数由每克500个收紧至100个，并限定霉菌与酵母菌总数。儿童牙膏总氟含量不得超过0.11%，须标注单次使用限量与“不能食用”“谨防吞咽”等警示。我国已是全球最大牙膏生产与消费国，2025年市场规模突破500亿元。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "口袋百科丨牙膏强制性新国标出台 选购前这几项必看",
+     "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
+     "publisher": "央视新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "首个牙膏强制性新国标出台！一支牙膏要过几道安全关？",
+     "url": "https://news.qq.com/rain/a/20261205A04N6F00",
+     "publisher": "腾讯新闻",
+     "date": "2026-12-05",
+     "relation": "二手"
+    },
+    {
+     "title": "早安，重庆｜牙膏强制性新国标发布，将于2028年6月开始实施",
+     "url": "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html",
+     "publisher": "新浪财经",
+     "date": "2026-12-05",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "牙膏强制新国标2028年实施，儿童牙膏总氟上限为0.11%",
+   "angle": "用一句话交代实施日期与儿童牙膏氟上限，避免误写成即刻生效。",
+   "outline": [
+    "说明标准于2028年6月1日起实施",
+    "儿童牙膏总氟上限为0.11%，并须标注用量和警示语",
+    "明确这是未来生效的标准，不延伸未经核实的健康建议"
+   ],
+   "audience": "家庭采购者及有儿童的家长",
+   "risk": "注明2028年6月实施；健康建议须以标准和卫健部门资料为准，不自行给出用氟剂量。",
+   "basis": "人民日报客户端、央视新闻披露的标准发布信息与儿童牙膏条款。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-07-toothpaste-standard-2028.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-12-07T09:12:55+08:00"
+}

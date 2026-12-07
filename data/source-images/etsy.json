@@ -1,0 +1,69 @@
+{
+  "slug": "etsy",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/etsy/raw-1.jpeg",
+      "bytes": 71863,
+      "w": 1240,
+      "h": 996,
+      "url": "https://i.guim.co.uk/img/media/d6f1b0f879d35b877a01c821ad78ffe25c63f5ea/0_0_1000_803/master/1000.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "alt": "Jonathan Kunz and Elizabeth Pich from the webcomic War and Peas with some of their merchandise",
+      "md5": "666174a70b85379a12ba2a6e46639cab",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/etsy/raw-2.webp",
+      "bytes": 45594,
+      "w": 1200,
+      "h": 630,
+      "url": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19ca0ec56e708a841607aae6e4f66824",
+      "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "alt": "",
+      "md5": "bc44b9dce4b40f04b26c944bdd7272ae",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/etsy/raw-3.webp",
+      "bytes": 45594,
+      "w": 1200,
+      "h": 630,
+      "url": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=932769389b5981838e47fe10358cce10",
+      "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "alt": "",
+      "md5": "bc44b9dce4b40f04b26c944bdd7272ae",
+      "status": "drop",
+      "reason": "与前面重复",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/etsy/raw-1.jpeg",
+      "bytes": 71863,
+      "w": 1240,
+      "h": 996,
+      "url": "https://i.guim.co.uk/img/media/d6f1b0f879d35b877a01c821ad78ffe25c63f5ea/0_0_1000_803/master/1000.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "alt": "Jonathan Kunz and Elizabeth Pich from the webcomic War and Peas with some of their merchandise",
+      "md5": "666174a70b85379a12ba2a6e46639cab",
+      "status": "approved",
+      "reason": "1为报道中的手作卖家与商品照；2带Guardian角标，3为重复截图",
+      "crop": "",
+      "approved": true
+    }
+  ]
+}

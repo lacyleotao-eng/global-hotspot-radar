@@ -1,0 +1,54 @@
+{
+  "slug": "6-4",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 3,
+      "file": "assets/source/6-4/raw-3.png",
+      "bytes": 252728,
+      "w": 1200,
+      "h": 630,
+      "url": "https://okdata.online/og/zh.png",
+      "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/",
+      "alt": "",
+      "md5": "b036d87e365fd774f4f7adbcdc4e0e5d",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/6-4/use-1.jpeg",
+      "bytes": 83593,
+      "w": 1020,
+      "h": 640,
+      "url": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/20261206ed5dede35cba4be4bc57dee3fedfa9fc_2026120641eca726a6f242b18edc6c10b2ebc616.jpg",
+      "page": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html",
+      "alt": "",
+      "md5": "c0e148fed56b91f94da9c32023851788",
+      "status": "approved",
+      "reason": "保留新华社原图署名角标作为图片出处（已裁底部6%）；3为热榜工具卡片，淘汰",
+      "crop": "top 0% bottom 6%",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/6-4/use-2.jpeg",
+      "bytes": 125720,
+      "w": 1020,
+      "h": 640,
+      "url": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/20261206ed5dede35cba4be4bc57dee3fedfa9fc_20261206689ddf5a73454afe844040882aa82aec.jpg",
+      "page": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html",
+      "alt": "",
+      "md5": "f1ec4597f09939c103616ff170678f03",
+      "status": "approved",
+      "reason": "保留新华社原图署名角标作为图片出处（已裁底部6%）；3为热榜工具卡片，淘汰",
+      "crop": "top 0% bottom 6%",
+      "approved": true
+    }
+  ]
+}

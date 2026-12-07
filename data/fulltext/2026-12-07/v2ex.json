@@ -1,0 +1,15 @@
+{
+ "slug": "v2ex",
+ "url": "https://v2ex.com/t/1262531",
+ "ok": true,
+ "source": "public-page-fetch",
+ "cjk": 162,
+ "words": 39,
+ "paras": 20,
+ "subheads": 0,
+ "images": 0,
+ "mdChars": 473,
+ "title": "做了个给独立博客用的评论系统 - V2EX",
+ "note": "公开原文通过HTTP读取；ego页提取不足",
+ "fetchedAt": "2026-12-07T07:37:32.377213+08:00"
+}

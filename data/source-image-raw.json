@@ -1,155 +1,246 @@
 {
-  "updatedAt": "2026-12-05T20:55:32.957Z",
+  "updatedAt": "2026-12-06T20:53:14.553Z",
   "items": {
-    "26": [
+    "11": [],
+    "youtube-ai-ai": [],
+    "ai-agi": [
       {
-        "file": "assets/source/26/raw-1.jpeg",
-        "bytes": 822835,
-        "url": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/bo3kY32169z1EelH.jpg",
-        "w": 1008,
-        "h": 756,
-        "alt": "",
+        "file": "assets/source/ai-agi/raw-1.jpeg",
+        "bytes": 115274,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/wexford.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of santapickedup.com",
         "from": "img",
-        "page": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
+        "page": "https://andonlabs.com/evals/mmm-bench"
       },
       {
-        "file": "assets/source/26/raw-2.jpeg",
-        "bytes": 1750248,
-        "url": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/m1jlJwP8bdkVSGwK.jpg",
-        "w": 1002,
-        "h": 751,
-        "alt": "",
+        "file": "assets/source/ai-agi/raw-2.jpeg",
+        "bytes": 228282,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/marsh.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of tackyandbright.com",
         "from": "img",
-        "page": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
+        "page": "https://andonlabs.com/evals/mmm-bench"
       },
       {
-        "file": "assets/source/26/raw-3.jpeg",
-        "bytes": 1671404,
-        "url": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/Zd6B6NtnNsuOMiJw.jpg",
-        "w": 1002,
-        "h": 751,
-        "alt": "",
+        "file": "assets/source/ai-agi/raw-3.jpeg",
+        "bytes": 134443,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/voss.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of translatedbytomorrow.com",
         "from": "img",
-        "page": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
+        "page": "https://andonlabs.com/evals/mmm-bench"
       },
       {
-        "file": "assets/source/26/raw-4.jpeg",
-        "bytes": 431538,
-        "url": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/hsEku9VLuRgL5W1A.jpg",
-        "w": 1022,
-        "h": 575,
-        "alt": "",
+        "file": "assets/source/ai-agi/raw-4.jpeg",
+        "bytes": 118836,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/brennan.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of samedayfuneralprograms.com",
         "from": "img",
-        "page": "https://www.news.cn/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html"
+        "page": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+        "file": "assets/source/ai-agi/raw-5.jpeg",
+        "bytes": 139105,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/nolan.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of nolandrawingoffice.com",
+        "from": "img",
+        "page": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+        "file": "assets/source/ai-agi/raw-6.jpeg",
+        "bytes": 130587,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/ellison.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of exhibitvolume.com",
+        "from": "img",
+        "page": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+        "file": "assets/source/ai-agi/raw-7.jpeg",
+        "bytes": 156940,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/pemberton.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of shackatlas.com",
+        "from": "img",
+        "page": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+        "file": "assets/source/ai-agi/raw-8.jpeg",
+        "bytes": 121285,
+        "url": "https://andonlabs.com/images/mmm-bench/sites/sinclair.jpg",
+        "w": 1200,
+        "h": 750,
+        "alt": "Homepage of jollytake.com",
+        "from": "img",
+        "page": "https://andonlabs.com/evals/mmm-bench"
       }
     ],
-    "e2-a4fb5b": [
+    "crypto-math-weakness": [
       {
-        "file": "assets/source/e2-a4fb5b/raw-1.jpeg",
-        "bytes": 81480,
-        "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/vWrK1Ts40bG9LueuSpiaA9yYsGBtXtoKXMicqOB54ibeIXGZJ5tvib6iabclc4tdyQX22kSVdgTL958rmIc8yZtGMBicl6OQ3NAe8yTL8VKuu9thM/0?wx_fmt=jpeg",
+        "file": "assets/source/crypto-math-weakness/raw-1.png",
+        "bytes": 1224078,
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://mp.weixin.qq.com/s?__biz=MzkyODE4MTEwNg==&mid=2247502591&idx=1&sn=94e580bfa8cc76fef9f5a30380431acd&chksm=c3f7e4365e566b0cb07e56267420e7592ee973e25592cdac2502d1e633c442bbcb9a5936e919#rd"
+        "page": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
       },
       {
-        "file": "assets/source/e2-a4fb5b/raw-2.jpeg",
-        "bytes": 50607,
-        "url": "https://www.chinanews.com.cn/tp/2026/11-28/U574P4T8D10739333F5012DT20261128191946.jpg",
-        "w": 845,
-        "h": 475,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-3.jpeg",
-        "bytes": 53642,
-        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261203/53f3f580-5aad-4bc9-95c1-e63573b9caa2_700x1000_zsite_sl.jpg",
-        "w": 700,
-        "h": 467,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-4.jpeg",
-        "bytes": 71477,
-        "url": "https://www.chinanews.com.cn/tp/2026/12-02/U1066P4T8D10741486F5012DT20261203091727.jpg",
-        "w": 700,
-        "h": 467,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-5.jpeg",
-        "bytes": 45343,
-        "url": "https://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/11-30/U1132P4T8D10740123F5012DT20261130180550.jpg",
-        "w": 700,
-        "h": 467,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-6.jpeg",
-        "bytes": 44729,
-        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261203/e2daa26d-497b-412f-b969-1ad721b69cfa_700x1000_zsite_sl.jpg",
-        "w": 700,
-        "h": 466,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-7.jpeg",
-        "bytes": 58311,
-        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261203/d473e8fe-df27-45e1-9298-61c084b895a6_zsite_sl.jpg",
-        "w": 700,
-        "h": 466,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-8.jpeg",
-        "bytes": 51772,
-        "url": "https://i2.chinanews.com.cn/simg/ypt/2026/261203/db0ca1e1-7910-4a7e-9c0f-eb1f1cc18462_700x1000_zsite_sl.jpg",
-        "w": 700,
-        "h": 466,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      },
-      {
-        "file": "assets/source/e2-a4fb5b/raw-9.jpeg",
-        "bytes": 59342,
-        "url": "https://www.chinanews.com.cn/2026/11-25/U992P4T8D10737818F5012DT20261125215252.jpg",
-        "w": 700,
-        "h": 466,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml"
-      }
-    ],
-    "ai": [
-      {
-        "file": "assets/source/ai/raw-1.jpeg",
-        "bytes": 50730,
-        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/ibrevicNauKAXeIcgLjDYnibhiaweTvaota5KblqC5ZDLeEoTZnVAJKHtsxjUpCRDEFTNOweeQ3GRKCkJWqz7K14E2HBkhAYAUeiclcbhcy1zwzU/0?wx_fmt=jpeg",
+        "file": "assets/source/crypto-math-weakness/raw-2.jpeg",
+        "bytes": 30702,
+        "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651005885&idx=1&sn=596d2671084c60b283a3ec81f7c98f53&chksm=bc04cbdbb26d778f20057a36469efe5f4c36866aa799a67748b385891b6af45920af28e80ca5#rd"
+        "page": "https://www.anthropic.com/news/joint-statement-cryptography"
       }
     ],
-    "e4-c617f6": [
+    "etsy": [
       {
-        "file": "assets/source/e4-c617f6/raw-1.jpeg",
+        "file": "assets/source/etsy/raw-1.jpeg",
+        "bytes": 71863,
+        "url": "https://i.guim.co.uk/img/media/d6f1b0f879d35b877a01c821ad78ffe25c63f5ea/0_0_1000_803/master/1000.jpg?width=620&dpr=2&s=none&crop=none",
+        "w": 1240,
+        "h": 996,
+        "alt": "Jonathan Kunz and Elizabeth Pich from the webcomic War and Peas with some of their merchandise",
+        "from": "img",
+        "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+      },
+      {
+        "file": "assets/source/etsy/raw-2.webp",
+        "bytes": 45594,
+        "url": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19ca0ec56e708a841607aae6e4f66824",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+      },
+      {
+        "file": "assets/source/etsy/raw-3.webp",
+        "bytes": 45594,
+        "url": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=932769389b5981838e47fe10358cce10",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+      }
+    ],
+    "openai-exotic-four-sphere": [],
+    "dot-code-bound-633": [
+      {
+        "file": "assets/source/dot-code-bound-633/raw-1.png",
+        "bytes": 451088,
+        "url": "https://echo.ls/dots-cwc/dot-conversation.png",
+        "w": 1206,
+        "h": 1912,
+        "alt": "Screenshot of conversation with OpenAI Dot. Transcript is below.",
+        "from": "img",
+        "page": "https://echo.ls/dots-cwc/"
+      }
+    ],
+    "u-21": [
+      {
+        "file": "assets/source/u-21/raw-1.png",
+        "bytes": 56205,
+        "url": "https://imageoss.thecfa.cn/uploads/new_upload/image/20261030/20261030172343_99323.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.thecfa.cn/qttz/20261206/38555.html"
+      }
+    ],
+    "6-4": [
+      {
+        "file": "assets/source/6-4/raw-1.jpeg",
+        "bytes": 957400,
+        "url": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/20261206ed5dede35cba4be4bc57dee3fedfa9fc_2026120641eca726a6f242b18edc6c10b2ebc616.jpg",
+        "w": 1020,
+        "h": 680,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html"
+      },
+      {
+        "file": "assets/source/6-4/raw-2.jpeg",
+        "bytes": 1311897,
+        "url": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/20261206ed5dede35cba4be4bc57dee3fedfa9fc_20261206689ddf5a73454afe844040882aa82aec.jpg",
+        "w": 1020,
+        "h": 680,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html"
+      },
+      {
+        "file": "assets/source/6-4/raw-3.png",
+        "bytes": 252728,
+        "url": "https://okdata.online/og/zh.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/"
+      }
+    ],
+    "6000-ai": [
+      {
+        "file": "assets/source/6000-ai/raw-1.jpeg",
+        "bytes": 46474,
+        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+        "w": 1240,
+        "h": 992,
+        "alt": "Graphic illustration showing green land being encroached by dark blue blocks of datacentres",
+        "from": "img",
+        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+      },
+      {
+        "file": "assets/source/6000-ai/raw-2.jpeg",
+        "bytes": 40155,
+        "url": "https://i.guim.co.uk/img/media/7d840104dbbc4f1c5831ffa11b881134c8c67e78/1_0_1918_1080/1918.jpg?width=620&dpr=2&s=none&crop=none",
+        "w": 1240,
+        "h": 698,
+        "alt": "Behind the lines in Britain's new AI datacentres battle – video",
+        "from": "img",
+        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+      },
+      {
+        "file": "assets/source/6000-ai/raw-3.webp",
+        "bytes": 85410,
+        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5a63ef3fbb3cb93b9a8b52a042c3a34f",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+      },
+      {
+        "file": "assets/source/6000-ai/raw-4.webp",
+        "bytes": 85410,
+        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=2aa1726b88bead9d2fc82c03051f48e0",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+      }
+    ],
+    "toothpaste-standard-2028": [
+      {
+        "file": "assets/source/toothpaste-standard-2028/raw-1.jpeg",
         "bytes": 31969,
         "url": "https://cms-emer-res.cctvnews.cctv.com/image/1005/process/d1f83db7bd8d44168a104b20dee1455c.jpg",
         "w": 0,
@@ -157,586 +248,6 @@
         "alt": "",
         "from": "meta",
         "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-2.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-3.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-4.jpeg",
-        "bytes": 147347,
-        "url": "https://inews.gtimg.com/om_bt/OO3j8UMkTjrS-Bgdyc1VPnXwNKDkl7BZf6K-6m3D8CUoEAA/641",
-        "w": 960,
-        "h": 505,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-5.jpeg",
-        "bytes": 106696,
-        "url": "https://inews.gtimg.com/om_bt/OUKAzD_DKR4BjmYzG_l42UtLrg5h-OYD1CorWMm8BN5b4AA/641",
-        "w": 960,
-        "h": 504,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-6.jpeg",
-        "bytes": 192005,
-        "url": "https://inews.gtimg.com/om_bt/OiR25a4TgoFvN7D3tk2kYdJK2tGwmp81pNYo8aewNgJ_wAA/641",
-        "w": 960,
-        "h": 503,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-7.jpeg",
-        "bytes": 184986,
-        "url": "https://inews.gtimg.com/om_bt/OLEcWYjV755EQI3alAgmbPuhXiee4_GXN-6rAX-lW7laAAA/641",
-        "w": 960,
-        "h": 502,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-8.jpeg",
-        "bytes": 59755,
-        "url": "https://inews.gtimg.com/om_ls/OkW2gc-298dyHAsIj0yjKL6VD35veynlSCm_mH4knbomUAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261205A04N6F00"
-      },
-      {
-        "file": "assets/source/e4-c617f6/raw-9.jpeg",
-        "bytes": 373434,
-        "url": "https://k.sinaimg.cn/n/sinakd20261205s/82/w1080h602/20261205/a065-88bd1f342cbca95c326a5e78204b63b4.png/w700d1q75cms.jpg?by=cms_fixed_width",
-        "w": 700,
-        "h": 390,
-        "alt": "重庆游乐园城市更新项目一期预计将于2027年底建成。受访单位供图",
-        "from": "img",
-        "page": "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html"
-      }
-    ],
-    "13-5": [
-      {
-        "file": "assets/source/13-5/raw-1.jpeg",
-        "bytes": 31971,
-        "url": "https://mmbiz.qpic.cn/mmbiz_jpg/PgRkTl1vbu8vNMYHwT9NHibYHVxSlnLCtHHsU4ibic841IOIHZAXbAJvrG5nCibBMibtstwtdPToEge21JgH3yES4s7IrJrx8Hs29hLbBZZ5PyAY/0?wx_fmt=jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://mp.weixin.qq.com/s?__biz=MjIyNDQ5Nzc4MQ==&mid=2652621611&idx=4&sn=948ee15df166c7412791b0cb876839aa&chksm=b63e0e6c445db41361bc513602d0213c6338e7694b26f519640c2d8f38ad8b8e2bf5ff5cc216#rd"
-      },
-      {
-        "file": "assets/source/13-5/raw-2.jpeg",
-        "bytes": 58766,
-        "url": "https://inews.gtimg.com/news_bt/OoHSWFzTXAaVp622t8qROOJ5zj0zmEcrSJsKszCTY1v-UAA/641",
-        "w": 960,
-        "h": 1639,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-3.jpeg",
-        "bytes": 84370,
-        "url": "https://inews.gtimg.com/news_bt/OmunxiNj68stC_g2TCwEvXPpJa1n77fcMhdNzlm-kkKYUAA/641",
-        "w": 960,
-        "h": 1627,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-4.jpeg",
-        "bytes": 69268,
-        "url": "https://inews.gtimg.com/news_bt/O9t7Rwt3MDp38sE5TPn_444mcVeG2fjrQWBpmskjwEKBUAA/641",
-        "w": 960,
-        "h": 640,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-5.jpeg",
-        "bytes": 89737,
-        "url": "https://inews.gtimg.com/news_bt/Ox4ui-1Y5BKITkdYIjnYebPRUafV9Yp9bqVdzixNcBOmoAA/641",
-        "w": 960,
-        "h": 640,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-6.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-7.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-8.jpeg",
-        "bytes": 100368,
-        "url": "https://inews.gtimg.com/news_bt/OGo2pE_sKdzT8gPEiuKrH3oClPIXZ39cH-MnAAYzKpYmkAA/641",
-        "w": 960,
-        "h": 600,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-9.jpeg",
-        "bytes": 141131,
-        "url": "https://inews.gtimg.com/news_ls/OVEEvAirZitZUJRCipU-hw8FITXETzwWMzgXElqHgp488AA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261205A0CLAP00"
-      },
-      {
-        "file": "assets/source/13-5/raw-10.jpeg",
-        "bytes": 59127,
-        "url": "http://i.ce.cn/ce/xwzx/gnsz/gdxw/202612/W020261205735465434669.JPG",
-        "w": 1013,
-        "h": 708,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321067.shtml"
-      },
-      {
-        "file": "assets/source/13-5/raw-11.jpeg",
-        "bytes": 149318,
-        "url": "http://i.ce.cn/ce/xwzx/gnsz/gdxw/202612/W020261205735467552882.JPG",
-        "w": 1016,
-        "h": 699,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261205_3321067.shtml"
-      }
-    ],
-    "500-openai": [
-      {
-        "file": "assets/source/500-openai/raw-1.jpeg",
-        "bytes": 42068,
-        "url": "https://images.wsj.net/im-23653435/social",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
-      },
-      {
-        "file": "assets/source/500-openai/raw-2.jpeg",
-        "bytes": 91705,
-        "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-      }
-    ],
-    "1000-2650": [
-      {
-        "file": "assets/source/1000-2650/raw-1.jpeg",
-        "bytes": 521721,
-        "url": "https://www.tsmc.com/static/abouttsmcaz/img/community/202609_TSMC_Arizona_Celebrates_Women_in_STEM_with_the_Fresh_Start.jpg",
-        "w": 1440,
-        "h": 960,
-        "alt": "TSMC Arizona Celebrates Women in STEM",
-        "from": "img",
-        "page": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-2.jpeg",
-        "bytes": 450829,
-        "url": "https://www.tsmc.com/static/abouttsmcaz/img/community/202609_Benefits_and_Boba_Veterans_ERG_Build_Community_and_Connection.jpg",
-        "w": 1440,
-        "h": 960,
-        "alt": "Benefits and Boba: Veterans ERG Builds Community and Connection",
-        "from": "img",
-        "page": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-3.jpeg",
-        "bytes": 234798,
-        "url": "https://www.tsmc.com/static/abouttsmcaz/img/about_arizona.jpg",
-        "w": 1280,
-        "h": 684,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-4.webp",
-        "bytes": 170802,
-        "url": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1480&h=833&ffmt=webp&vtcrop=y",
-        "w": 1480,
-        "h": 833,
-        "alt": "PHOENIX, ARIZONA - DECEMBER 04: TSMC CEO C.C. Wei (2nd-R) and U.S. President Donald Trump participate in the groundbreak",
-        "from": "img",
-        "page": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-5.jpeg",
-        "bytes": 29361,
-        "url": "https://image.cnbcfm.com/api/v1/image/108075524-1734067517345-TSMC_13.jpg?v=1734067630&w=750&h=422&vtcrop=y",
-        "w": 750,
-        "h": 422,
-        "alt": "TSMC says first advanced U.S. chip fab 'dang near back' on schedule. Here's an inside look.",
-        "from": "img",
-        "page": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-6.jpeg",
-        "bytes": 258622,
-        "url": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-      },
-      {
-        "file": "assets/source/1000-2650/raw-7.webp",
-        "bytes": 31792,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-      }
-    ],
-    "12-openai": [
-      {
-        "file": "assets/source/12-openai/raw-1.png",
-        "bytes": 906252,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
-      },
-      {
-        "file": "assets/source/12-openai/raw-2.png",
-        "bytes": 2285103,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave.png",
-        "w": 1376,
-        "h": 768,
-        "alt": "Image description",
-        "from": "img",
-        "page": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
-      },
-      {
-        "file": "assets/source/12-openai/raw-3.png",
-        "bytes": 1559572,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave-1200x670.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
-      }
-    ],
-    "6-4-10": [
-      {
-        "file": "assets/source/6-4-10/raw-1.jpeg",
-        "bytes": 299809,
-        "url": "https://img.caixin.com/2026-12-04/179639360836248_1280_720.jpg",
-        "w": 840,
-        "h": 560,
-        "alt": "A Tesla Model 3 undergoes a test of its Full Self-Driving (FSD) system under human supervision. Photo: VCG",
-        "from": "img",
-        "page": "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html"
-      },
-      {
-        "file": "assets/source/6-4-10/raw-2.jpeg",
-        "bytes": 388052,
-        "url": "https://img.caixin.com/2026-12-04/179637720200065_1280_720.jpg",
-        "w": 840,
-        "h": 560,
-        "alt": "Vanke issued a notice on Dec. 3 through its lead underwriter, disclosing the proposals for the",
-        "from": "img",
-        "page": "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html"
-      },
-      {
-        "file": "assets/source/6-4-10/raw-3.jpeg",
-        "bytes": 157656,
-        "url": "https://img.caixin.com/2026-12-04/179639360836248_560_373.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.caixinglobal.com/2026-12-05/tesla-rolls-out-updated-driver-assistance-software-in-china-102511937.html"
-      },
-      {
-        "file": "assets/source/6-4-10/raw-4.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04PC600"
-      },
-      {
-        "file": "assets/source/6-4-10/raw-5.png",
-        "bytes": 197418,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793268429979.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A04PC600"
-      },
-      {
-        "file": "assets/source/6-4-10/raw-6.jpeg",
-        "bytes": 69450,
-        "url": "https://inews.gtimg.com/om_ls/OasaYjceQEXVaGhM1g7kSua5NM7py0zDWp11QgJ1QHKeAAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261205A04PC600"
-      }
-    ],
-    "28-68": [
-      {
-        "file": "assets/source/28-68/raw-1.jpeg",
-        "bytes": 62677,
-        "url": "https://inews.gtimg.com/news_bt/OTKy3Kw0KKvxYe0UlmP6AV9tj4uUND11c39dfvxKoInfcAA/641",
-        "w": 960,
-        "h": 720,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-2.jpeg",
-        "bytes": 59728,
-        "url": "https://inews.gtimg.com/news_bt/O88DoiBAQM6DRUqzi_5goh22dV_D4y01KVGwV6EP6HxvoAA/641",
-        "w": 960,
-        "h": 720,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-3.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-4.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-5.jpeg",
-        "bytes": 53260,
-        "url": "https://inews.gtimg.com/news_bt/OkQMrH5TRCWhjV-hj0MsSjOAJMX2LM_v1Yq5blcS4Q0N0AA/641",
-        "w": 750,
-        "h": 750,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-6.jpeg",
-        "bytes": 80476,
-        "url": "https://inews.gtimg.com/news_bt/OOsFw9_ftKg4ZM4HWvKkCUazj39SlbUDowMEcCPkhLVhcAA/641",
-        "w": 750,
-        "h": 750,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-7.jpeg",
-        "bytes": 73948,
-        "url": "https://inews.gtimg.com/om_ls/OZ0rXX0d-bWQ5M6hJZ52NIFH3UgWH62rqVuHWxAew-1_wAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261205A0AWYF00"
-      },
-      {
-        "file": "assets/source/28-68/raw-8.png",
-        "bytes": 209236,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793199373638.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      },
-      {
-        "file": "assets/source/28-68/raw-9.png",
-        "bytes": 180546,
-        "url": "https://mat1.gtimg.com/qqcdn/tupload/1793252832637.png",
-        "w": 1020,
-        "h": 573,
-        "alt": "趣玩游戏",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      },
-      {
-        "file": "assets/source/28-68/raw-10.png",
-        "bytes": 242543,
-        "url": "https://inews.gtimg.com/news_bt/OhmhIjZZ3qSb-CnpZv2_bHEXR3n1wQgLZ0OoSPbQE0DPEAA/641",
-        "w": 700,
-        "h": 549,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      },
-      {
-        "file": "assets/source/28-68/raw-11.png",
-        "bytes": 528064,
-        "url": "https://inews.gtimg.com/news_bt/O10THRnUL_CbM3oqbtgGG8fdzI16a2L6GqHE2mRJ2I4qMAA/641",
-        "w": 874,
-        "h": 434,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      },
-      {
-        "file": "assets/source/28-68/raw-12.png",
-        "bytes": 458773,
-        "url": "https://inews.gtimg.com/news_bt/O1stzrbEuxwHdG1lXs8MOb58GZH0lqfYqu4JHy23UJDu4AA/641",
-        "w": 715,
-        "h": 469,
-        "alt": "图片",
-        "from": "img",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      },
-      {
-        "file": "assets/source/28-68/raw-13.jpeg",
-        "bytes": 125715,
-        "url": "https://inews.gtimg.com/om_ls/OOKFG99omDuO61qhniBsPbrGTbhuPt1jHgYDVgz7b_iDcAA_330330/0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.qq.com/rain/a/20261205A06XTB00"
-      }
-    ],
-    "ai-anthropic": [
-      {
-        "file": "assets/source/ai-anthropic/raw-1.png",
-        "bytes": 383894,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/12/metr_anthropic_uk.png",
-        "w": 761,
-        "h": 384,
-        "alt": "",
-        "from": "img",
-        "page": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
-      },
-      {
-        "file": "assets/source/ai-anthropic/raw-2.png",
-        "bytes": 206798,
-        "url": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-      }
-    ],
-    "yo-app": [
-      {
-        "file": "assets/source/yo-app/raw-1.png",
-        "bytes": 27007,
-        "url": "https://justyo.co/og/index.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://justyo.co/"
-      }
-    ],
-    "instagram-ai": [
-      {
-        "file": "assets/source/instagram-ai/raw-1.png",
-        "bytes": 117277,
-        "url": "https://the-decoder.com/wp-content/uploads/2026/12/instagram_ai_images.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
-      }
-    ],
-    "github": [
-      {
-        "file": "assets/source/github/raw-1.webp",
-        "bytes": 44416,
-        "url": "https://topgit.dev/images/topgit/pages/trending-en.webp",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://topgit.dev/trending"
-      },
-      {
-        "file": "assets/source/github/raw-2.jpeg",
-        "bytes": 329575,
-        "url": "https://githubrepo.cloud/preview-cover.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://githubrepo.cloud/"
       }
     ]
   }

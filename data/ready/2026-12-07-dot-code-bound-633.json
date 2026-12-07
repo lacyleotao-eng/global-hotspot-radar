@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "slug": "dot-code-bound-633",
+  "sourceItemId": "35dfd440e64f0bb4",
+  "sourceTitle": "「我的 OpenAI Dot 没人让它做，它自己做出了一个数学发现」",
+  "sourceUrl": "https://echo.ls/dots-cwc/",
+  "sourcePlatform": "Hacker News",
+  "verification": "部分核实",
+  "verificationNote": "『无人要求』这一自主性无法从外部证实，作者本人也承认可能是 9 月设下的监控指令加上长期上下文形成的隐性提示。633 是下界而非最优，作者已明示。OpenAI 未对该案例作任何官方说明，Dot 的计费与后台算力规则也未公开。第三方摘要站对『加 8 字还是加 9 字』表述不一致，以原文为准。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "publisher": "echo.ls",
+      "date": "2026-12-04",
+      "relation": "一手"
+    },
+    {
+      "title": "HN 讨论：My OpenAI Dot made a discovery without me asking",
+      "url": "https://news.ycombinator.com/item?id=50768834",
+      "publisher": "Hacker News",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "OpenAI dot allegedly discovers 633-word constant-weight code",
+      "url": "https://tldr.tech/story/385be96d-b4a4-405c-b19f-6db5fdeb7e41",
+      "publisher": "TLDR",
+      "date": "2026-12-05",
+      "relation": "转载"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "智能体观察",
+      "title": "Dot把A(32,12,15)下界从630推到633，却非最优证明",
+      "digest": "研究者称Dot主动提升常重码下界并独立核验；633只是下界，行动是否完全自主仍无法从外部确认。",
+      "images": [
+        {
+          "src": "assets/source/dot-code-bound-633/raw-1.png",
+          "caption": "Screenshot of conversation with OpenAI Dot. Transcript is below.",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/dot-code-bound-633-db-1.jpeg",
+          "caption": "AI 生成示意图：数学与计算概念摄影：桌面上摆放由细线构成的抽象几何曲面模型（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/dot-code-bound-633-db-2.jpeg",
+          "caption": "AI 生成示意图：数学与计算概念摄影：桌面上摆放由细线构成的抽象几何曲面模型（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/dot-code-bound-633-db-3.jpeg",
+          "caption": "AI 生成示意图：数学与计算概念摄影：桌面上摆放由细线构成的抽象几何曲面模型（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，一名研究者称，OpenAI Dot在没有收到明确搜索指令时，把常重码下界从630提高到633；作者随后按说明重建并独立核验了结果。"
+        },
+        {
+          "type": "para",
+          "text": "事件发生在A(32,12,15)这个常重码问题上。Dot以已有的630字构造为起点，给出一个633字方案。作者复核后确认，这提供了一个更高的下界；但633不是最优值证明，也不能写成问题已经彻底解决。"
+        },
+        {
+          "type": "para",
+          "text": "原文称，方案移除6个32位字、加入8个新字，并检查了200,028对组合。每个字的重量为15，最小距离为12。找到方案的那轮运行在Dot托管的JavaScript CPU环境中，约12秒完成；后续扫描与最终校验约17秒，没有使用用户本机或GPU。"
+        },
+        {
+          "type": "para",
+          "text": "更难下定论的是“它自己决定去做”。作者说自己只让Dot留意常重码问题的新进展，并没有直接要求它提高下界；但他也承认，几个月前设置的监控任务和长期上下文可能构成隐性提示。因此，外部目前无法确认这次行动完全没有受到此前指令影响。"
+        },
+        {
+          "type": "para",
+          "text": "研究者独立验证了数学构造，并不等于OpenAI官方确认了这个案例。原文称，OpenAI没有对此事作官方说明；Dot后台算力如何计费也未公开。可以确认的是一个经作者复核的633下界，以及一次表现出主动性的任务执行；它是否真正“自主”，仍有解释空间。"
+        }
+      ],
+      "imageNote": "4 张配图：原文图1 张、豆包生成3 张"
+    }
+  ]
+}

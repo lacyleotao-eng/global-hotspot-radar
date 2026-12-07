@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-06-肇庆-端州-七星岩-星湖景区",
+  "checkedAt": "2026-12-06T20:15:00+08:00",
+  "tickets": [
+    {
+      "name": "七星岩成人门票",
+      "price": 70,
+      "note": "星湖旅游景区官方首页列门市价70元/人/次。",
+      "source": "https://qykapi.xhglj.com.cn/index.shtml"
+    },
+    {
+      "name": "七星岩半价票",
+      "price": 35,
+      "note": "官方票务指南列半票35元；1.2–1.5米儿童按此票价并出示有效证件。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "name": "蝴蝶谷游船成人票",
+      "price": 35,
+      "note": "景区官方票务指南列35元/人；在蝴蝶谷码头购票。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "name": "蝴蝶谷游船儿童票",
+      "price": 17.5,
+      "note": "1.2–1.5米儿童票价17.5元/人，依官方票务指南。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "name": "七星岩观光车单程",
+      "price": 15,
+      "note": "单程15元/人次，全景游30元/人次；购票指南列价，按现场路线售票。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "heightRules": [
+    {
+      "min": 0,
+      "max": 1.2,
+      "rule": "儿童6周岁（含）以下或身高1.2米（含）以下免景区门票，须凭本人有效身份证；免门票不代表船票或其他项目免票。",
+      "source": "https://zw.xhglj.com.cn/zwgk/lm1/234206.shtml"
+    },
+    {
+      "min": 1.2,
+      "max": 1.5,
+      "rule": "半价门票35元；蝴蝶谷游船儿童票17.5元；景区指南要求持有效优惠证件。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "hours": [
+    {
+      "date": "七星岩景区日常开放/售票时间",
+      "open": "",
+      "close": "",
+      "note": "官方可检索页面没有明确列出七星岩日常开放时段；票务指南中08:00–18:00的句子属鼎湖山，不能套用于七星岩。按出行日景区公告确认。",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "booking": "景区官方购票可通过“微星湖”微信公众号/平台购票，官方说明二维码即买即用；也可查看官方在线预订。活动及节假日优惠以当天公示为准。",
+  "sources": [
+    "https://qykapi.xhglj.com.cn/index.shtml",
+    "https://t.xhglj.com.cn/pwzn/index.shtml",
+    "https://zw.xhglj.com.cn/zwgk/lm1/234206.shtml",
+    "https://gw.xhglj.com.cn/doc/2024/02/02/1293.shtml"
+  ],
+  "unknown": [
+    "星湖湿地公园与七星岩门票的当前联票/入园规则未在已检索的官方页明确；本篇不把湿地园列作必到。",
+    "七星岩售票、停止入园、开放时段及各入口当天运营以出行日官方公告为准。",
+    "观光车全景游所涵盖站点、发车时刻、实际步行和游船航程时长未在页面列全。",
+    "高铁肇庆站到景区的当日公共交通接驳班次与停车收费未核。"
+  ],
+  "conflicts": []
+}

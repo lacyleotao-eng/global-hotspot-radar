@@ -1,0 +1,98 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "slug": "etsy",
+  "sourceItemId": "b57154b9aec1fa03",
+  "sourceTitle": "Reddit热帖聚焦Etsy卖家退出及AI训练条款争议",
+  "sourceUrl": "https://www.reddit.com/r/technology/comments/1ye5s4j/stab_in_the_back_sellers_close_shops_on_etsy_in/",
+  "sourcePlatform": "Reddit",
+  "verification": "部分核实",
+  "verificationNote": "Reddit页面仅显示日期与票数，未获取精确发布时间及评论总数。退店规模为媒体报道中的个案，不代表全体卖家。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "publisher": "The Guardian",
+      "date": "2026-12-06",
+      "relation": "二手"
+    },
+    {
+      "title": "Terms of Use",
+      "url": "https://www.etsy.com/legal/terms-of-use",
+      "publisher": "Etsy",
+      "date": "2026-12-16生效",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "创作权益",
+      "title": "Etsy 12月16日启用AI条款，卖家却在圣诞前关店",
+      "digest": "Etsy新条款允许平台及合作方将内容用于AI开发改进；卖家担心授权范围，平台称不会训练复制创作者的模型。",
+      "images": [
+        {
+          "src": "assets/source/etsy/raw-1.jpeg",
+          "caption": "Jonathan Kunz and Elizabeth Pich from the webcomic War and Peas with some of their merchandise",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/etsy-db-1.jpeg",
+          "caption": "AI 生成示意图：手作纪实摄影：创作者的双手在木质工作台上制作手工陶器与布艺小物（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/etsy-db-2.jpeg",
+          "caption": "AI 生成示意图：手作纪实摄影：创作者的双手在木质工作台上制作手工陶器与布艺小物（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/etsy-db-3.jpeg",
+          "caption": "AI 生成示意图：手作纪实摄影：创作者的双手在木质工作台上制作手工陶器与布艺小物（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/etsy-db-4.jpeg",
+          "caption": "AI 生成示意图：手作纪实摄影：创作者的双手在木质工作台上制作手工陶器与布艺小物（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/etsy-db-5.jpeg",
+          "caption": "AI 生成示意图：手作纪实摄影：创作者的双手在木质工作台上制作手工陶器与布艺小物（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Etsy的新条款定于12月16日生效，授权平台及第三方合作方用卖家内容开发、训练、测试和改进AI。"
+        },
+        {
+          "type": "para",
+          "text": "争议的焦点，是创作者把作品放上平台后，内容能被怎样使用。Guardian报道，新条款新增了AI与机器学习用途；原有条款已经授予Etsy较广泛的内容使用权，因此不少卖家担心授权范围变得更宽。"
+        },
+        {
+          "type": "para",
+          "text": "Etsy对媒体解释，相关用途包括推广商品、开发卖家工具和识别欺诈。平台还表示，不会用卖家内容训练旨在取代创作者、或复制其商品的模型。卖家仍认为新条款对用途的说明不够具体，担心作品被用于训练AI。"
+        },
+        {
+          "type": "para",
+          "text": "有人选择在圣诞旺季关闭店铺，即使这意味着放弃节日销售机会。Guardian记录了数位创作者和小商家的决定：有人转向自己的独立站，也有人改到其他手作平台。报道呈现的是具体个案，没有给出全平台关店人数或比例。"
+        },
+        {
+          "type": "para",
+          "text": "这件事的拉扯很具体：平台希望把内容用于工具、推广与风控，创作者则在意授权是否清楚、作品能否成为训练材料。Etsy的限制性说明与卖家的担忧同时存在；目前公开信息还不足以证明每位卖家的内容会进入哪种AI流程。"
+        },
+        {
+          "type": "para",
+          "text": "读这条消息时，先分清“条款允许使用内容”和“平台承诺不用于某类模型训练”是两层表述。新条款生效日是12月16日，实际使用方式、卖家选择空间和后续执行细节，仍要以平台条款及后续说明为准。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}

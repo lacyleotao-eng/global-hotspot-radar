@@ -1,0 +1,15 @@
+{
+ "slug": "ai-agi-andon-official",
+ "url": "https://andonlabs.com/evals/mmm-bench",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 6649,
+ "paras": 543,
+ "subheads": 0,
+ "images": 20,
+ "mdChars": 43801,
+ "title": "Make Me a Million-Bench",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-06T21:45:46.943Z"
+}

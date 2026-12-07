@@ -1,0 +1,39 @@
+{
+  "slug": "dot-code-bound-633",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/dot-code-bound-633/raw-1.png",
+      "bytes": 451088,
+      "w": 1206,
+      "h": 1912,
+      "url": "https://echo.ls/dots-cwc/dot-conversation.png",
+      "page": "https://echo.ls/dots-cwc/",
+      "alt": "Screenshot of conversation with OpenAI Dot. Transcript is below.",
+      "md5": "82a249ac424279303b2057714cd4965f",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/dot-code-bound-633/raw-1.png",
+      "bytes": 451088,
+      "w": 1206,
+      "h": 1912,
+      "url": "https://echo.ls/dots-cwc/dot-conversation.png",
+      "page": "https://echo.ls/dots-cwc/",
+      "alt": "Screenshot of conversation with OpenAI Dot. Transcript is below.",
+      "md5": "82a249ac424279303b2057714cd4965f",
+      "status": "approved",
+      "reason": "原文中的Dot对话截图，与报道案例直接相关",
+      "crop": "",
+      "approved": true
+    }
+  ]
+}

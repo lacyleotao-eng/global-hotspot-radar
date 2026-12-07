@@ -1,0 +1,22 @@
+{
+  "slug": "u-21",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/u-21/raw-1.png",
+      "bytes": 56205,
+      "w": 255,
+      "h": 255,
+      "url": "https://imageoss.thecfa.cn/uploads/new_upload/image/20261030/20261030172343_99323.png",
+      "page": "https://www.thecfa.cn/qttz/20261206/38555.html",
+      "alt": "",
+      "md5": "4b2235c80f5e826f7d60a5b45df6b2c9",
+      "status": "drop",
+      "reason": "像素不足 255x255",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T09:01:18",
+ "types": [
+  "gadget",
+  "home",
+  "diy"
+ ],
+ "candidates": [
+  {
+   "videoId": "qW_t-xd_dxU",
+   "url": "https://www.youtube.com/watch?v=qW_t-xd_dxU",
+   "title": "[Buying Guide] The hottest full-frame cameras: A7M5 vs R63 vs Z63 - how to choose?",
+   "channel": "橙红Iris",
+   "duration": 952,
+   "views": 76801,
+   "publishedAt": "",
+   "categoryKey": "gadget",
+   "score": 6,
+   "hasSubs": true
+  },
+  {
+   "videoId": "v8NMf_XZqXo",
+   "url": "https://www.youtube.com/watch?v=v8NMf_XZqXo",
+   "title": "How to Estimate Renovation Costs (2025 Formula)",
+   "channel": "BiggerPockets",
+   "duration": 2064,
+   "views": 21608,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 4,
+   "hasSubs": true
+  },
+  {
+   "videoId": "cCe5CFAxxSM",
+   "url": "https://www.youtube.com/watch?v=cCe5CFAxxSM",
+   "title": "I Renovated a House, Here's What it Cost (Full Breakdown UK)",
+   "channel": "Joe Hiscott",
+   "duration": 542,
+   "views": 49185,
+   "publishedAt": "",
+   "categoryKey": "home",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "dvOdPZi2Iwg",
+   "url": "https://www.youtube.com/watch?v=dvOdPZi2Iwg",
+   "title": "自己在家也能DIY做钣金喷漆，完美修复任何剐蹭！完整车漆修复补漆教程，车身喷漆，汽车喷漆技巧。镜面效果，无橘皮。 KENDI DIY。 KENDI DIY",
+   "channel": "KENDI的DIY频道",
+   "duration": 1791,
+   "views": 681592,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 2,
+   "hasSubs": true
+  },
+  {
+   "videoId": "eMnUY7-WFKc",
+   "url": "https://www.youtube.com/watch?v=eMnUY7-WFKc",
+   "title": "木工DIY 教学 17 | 必看! 木工新手做家具搞装修需要掌握的五种木工连接方法 看完今天就上手 | 5 Easy Woodworking Joints",
+   "channel": "Ding's Workshop 老螺工坊",
+   "duration": 696,
+   "views": 591064,
+   "publishedAt": "",
+   "categoryKey": "diy",
+   "score": 2,
+   "hasSubs": true
+  }
+ ]
+}

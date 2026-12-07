@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "slug": "crypto-math-weakness",
+  "sourceItemId": "a6a997cc7e1996e1",
+  "sourceTitle": "OpenAI与Anthropic称模型发现部分网络加密数学弱点，HN讨论升温",
+  "sourceUrl": "https://news.ycombinator.com/item?id=50775641",
+  "sourcePlatform": "Hacker News",
+  "verification": "部分核实",
+  "verificationNote": "弱点算法、测试方法及影响范围未公开；未见独立技术复现。公司称不影响NIST后量子标准且不是公众即时威胁，须保持归因。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "publisher": "OpenAI",
+      "date": "2026-12-05",
+      "relation": "官方"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic",
+      "date": "2026-12-05",
+      "relation": "官方"
+    },
+    {
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592",
+      "publisher": "AP",
+      "date": "2026-12-05",
+      "relation": "二手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-article",
+      "target": "公众号",
+      "form": "文章",
+      "badge": "网络安全",
+      "title": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
+      "digest": "OpenAI与Anthropic称在未发布模型测试中发现部分密码学弱点，已向美国政府报告；具体算法与影响范围尚未公开。",
+      "images": [
+        {
+          "src": "assets/source/crypto-math-weakness/raw-1.png",
+          "caption": "原文刊发的现场画面（图源：Hacker News）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/crypto-math-weakness-db-1.jpeg",
+          "caption": "AI 生成示意图：网络安全概念摄影：一枚透明玻璃锁置于蓝色光纤与抽象几何网格之间（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/crypto-math-weakness-db-2.jpeg",
+          "caption": "AI 生成示意图：网络安全概念摄影：一枚透明玻璃锁置于蓝色光纤与抽象几何网格之间（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/crypto-math-weakness-db-3.jpeg",
+          "caption": "AI 生成示意图：网络安全概念摄影：一枚透明玻璃锁置于蓝色光纤与抽象几何网格之间（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "12月5日，OpenAI与Anthropic在联合声明中称，测试未发布模型时分别发现互联网密码学存在数学弱点；这两天，两家公司强调发现不影响NIST后量子标准，目前也不是公众即时威胁。"
+        },
+        {
+          "type": "h2",
+          "text": "联合声明确认了什么"
+        },
+        {
+          "type": "para",
+          "text": "两家公司的说法有几个清楚的限定：研究人员是在测试尚未发布的模型时发现问题；发现涉及保护互联网通信的部分现有密码学；弱点存在于底层数学中，并非最近才出现。声明还称，双方分别发现问题，随后向美国政府报告，并与政府沟通披露的内容和时机。"
+        },
+        {
+          "type": "para",
+          "text": "声明没有把发现描述成“所有加密都失效”，也没有列出具体算法、测试方法或影响范围。OpenAI与Anthropic表示，相关细节暂不公开，并限制发现信息的访问。这些空白不是可以由外部猜测补齐的部分；在公司没有披露以前，外界无法据此判断哪类网站、账户或设备受到怎样的影响。"
+        },
+        {
+          "type": "para",
+          "text": "联合声明还说明，这次发现与Anthropic近期发布的格密码学论文无关。这个区分很窄，却能避免把不同研究线索混为一谈。由于双方没有公布所涉算法和方法，读者目前也无法从公开材料独立判断它与其他加密研究之间的技术关系。"
+        },
+        {
+          "type": "h2",
+          "text": "“不是即时威胁”有明确归因"
+        },
+        {
+          "type": "para",
+          "text": "关于现实风险，现阶段可复述的判断来自两家公司的联合声明：发现不影响NIST的后量子密码标准，也不是公众的即时威胁。这是发布方对当前情况的表述，不是第三方已经拿到细节后完成复现的独立结论。计划中标记的核实状态也是部分核实，具体弱点尚未公开，尚无独立技术复现。"
+        },
+        {
+          "type": "para",
+          "text": "因此，标题和正文都需要保留“公司称”这层归属。若把消息写成“AI已经破解互联网加密”，会把未披露的方法、未知的影响范围，夸大成对所有网络通信都可实际利用的攻击。联合声明没有提供支持这种推断的数据，也没有指出哪一种现有算法已经被攻破。"
+        },
+        {
+          "type": "para",
+          "text": "反过来，也不能只因为声明称不是即时威胁，就把它当成无关紧要。公司仍向政府报告，并强调需要负责任、快速地推进迁移；这说明发布方把发现视作需要处置的安全事项。只是处置优先级和受影响系统清单目前都不可见，公开信息还不足以评估具体紧迫程度。"
+        },
+        {
+          "type": "para",
+          "text": "两家公司支持政府加快后量子迁移的呼吁，并解释说，相关新标准采用不同的数学原理，不共享这次发现涉及的弱点。这是发布方给出的迁移理由；它并没有披露新发现的完整证明，也没有给出传统方案与新标准的逐项比较。"
+        },
+        {
+          "type": "h2",
+          "text": "迁移时间为什么提前"
+        },
+        {
+          "type": "para",
+          "text": "两家实验室称，后量子标准依赖不同的数学原理，不共享这次发现所涉及的弱点；它们支持加快转向后量子密码。声明还说，OpenAI和Anthropic正把自身系统的迁移计划从原先数年后提前到2027年上半年，并计划更早完成关键系统迁移。"
+        },
+        {
+          "type": "para",
+          "text": "这项计划描述的是两家公司的内部系统，不应直接改写成面向所有组织的统一截止日期。声明没有给出每种产品或系统的迁移排期，也没有公布受影响算法与替换方案。对外界来说，能确认的是这两家公司提早了自己的迁移时间，不能据此断言所有互联网服务都必须在同一日期完成切换。"
+        },
+        {
+          "type": "h2",
+          "text": "最重要的仍是未知边界"
+        },
+        {
+          "type": "para",
+          "text": "公开细节不足时，最有用的阅读方式是把“已确认”和“仍未知”分开。已确认的内容包括两家公司分别在未发布模型测试中发现问题、已向美国政府报告、以及正加速自身迁移；未知的内容则包括具体算法、复现方式、影响范围和发现时间线。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "已公开：问题涉及部分现有密码学的数学基础，且不影响NIST后量子标准。",
+            "发布方判断：目前不是公众即时威胁；这一点仍需按声明归因。",
+            "尚不可见：具体算法、测试方法、影响对象与独立复现结果。"
+          ]
+        },
+        {
+          "type": "para",
+          "text": "OpenAI还表示，限制了相关发现的访问，加强对能力最强模型的安全措施，并提高商业与内部模型的防护，以免模型帮助开发针对常用密码学的新攻击。公司称，测试能力是为了在模型发布前了解风险、给防御方留出应对时间。实际措施的覆盖范围未公开，不能进一步补写成已经完成全行业防护。"
+        },
+        {
+          "type": "para",
+          "text": "对读者而言，现阶段既不必把它解读为日常上网马上失去保护，也不适合把它当作一个已被证明无影响的技术新闻。更准确的结论是：两家实验室报告了一项重要但细节受限的发现，并把自己的后量子迁移提前；外界要等待技术信息、政府指引和独立验证逐步公开，再判断具体影响。"
+        }
+      ],
+      "imageNote": "4 张配图：原文图1 张、豆包生成3 张"
+    }
+  ]
+}

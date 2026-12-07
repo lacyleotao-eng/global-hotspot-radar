@@ -1,0 +1,15 @@
+{
+ "slug": "crypto-math-weakness-official",
+ "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 585,
+ "paras": 127,
+ "subheads": 0,
+ "images": 3,
+ "mdChars": 3998,
+ "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-06T21:45:53.799Z"
+}

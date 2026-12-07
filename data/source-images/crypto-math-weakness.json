@@ -1,0 +1,54 @@
+{
+  "slug": "crypto-math-weakness",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/crypto-math-weakness/raw-1.png",
+      "bytes": 1224078,
+      "w": 1600,
+      "h": 900,
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "page": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "alt": "",
+      "md5": "5864172dec87da1fa9afbe853e831c24",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/crypto-math-weakness/raw-2.jpeg",
+      "bytes": 30702,
+      "w": 2400,
+      "h": 1260,
+      "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "page": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "alt": "",
+      "md5": "8595c9a24cc454009063b49499d25160",
+      "status": "drop",
+      "reason": "体积过小（缩略图）",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/crypto-math-weakness/raw-1.png",
+      "bytes": 1224078,
+      "w": 1600,
+      "h": 900,
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "page": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "alt": "",
+      "md5": "5864172dec87da1fa9afbe853e831c24",
+      "status": "approved",
+      "reason": "1为OpenAI与Anthropic联合声明头图；2为小于35KB的Anthropic标识图",
+      "crop": "",
+      "approved": true
+    }
+  ]
+}

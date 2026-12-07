@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "slug": "youtube-ai-ai",
+  "sourceItemId": "5488ba5f41e37696",
+  "sourceTitle": "YouTube将全AI生成音乐排除在订阅分成之外，并推出歌声肖像检测",
+  "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "已核实",
+  "verificationNote": "官方未披露“完全AI生成”曲目的具体识别与结算标准；公告没有宣布取消广告收入。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publisher": "TechCrunch",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "How we're protecting and rewarding artists as AI changes music",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "publisher": "YouTube Blog",
+      "date": "2026-12-04",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-article",
+      "target": "公众号",
+      "form": "文章",
+      "badge": "音乐观察",
+      "title": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
+      "digest": "YouTube将完全由AI生成的曲目排除在音乐订阅分成外，并推出歌声肖像检测；广告收入是否变化、曲目如何认定仍未披露。",
+      "images": [
+        {
+          "src": "assets/images/youtube-ai-ai-db-1.jpeg",
+          "caption": "AI 生成示意图：概念纪实摄影：录音棚里一位音乐创作者的背影站在麦克风前（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/youtube-ai-ai-db-2.jpeg",
+          "caption": "AI 生成示意图：概念纪实摄影：录音棚里一位音乐创作者的背影站在麦克风前（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/youtube-ai-ai-db-3.jpeg",
+          "caption": "AI 生成示意图：概念纪实摄影：录音棚里一位音乐创作者的背影站在麦克风前（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/youtube-ai-ai-db-4.jpeg",
+          "caption": "AI 生成示意图：概念纪实摄影：录音棚里一位音乐创作者的背影站在麦克风前（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/youtube-ai-ai-db-5.jpeg",
+          "caption": "AI 生成示意图：概念纪实摄影：录音棚里一位音乐创作者的背影站在麦克风前（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，YouTube在12月4日发布音乐政策更新，宣布陆续调整收入分配：完全由AI生成的曲目将不再参与音乐订阅分成；但它没有宣布把AI音乐赶下平台，也没有说要取消相关曲目的广告收入。"
+        },
+        {
+          "type": "h2",
+          "text": "这次调整管的是哪笔钱？"
+        },
+        {
+          "type": "para",
+          "text": "先把“订阅分成”这几个字看清。YouTube说，粉丝支付音乐订阅费用后，相关收入应当惠及创作音乐的人，因此正在陆续调整分配方式，让完全由AI生成的曲目不再进入这部分款项的分配。公告谈的是音乐订阅收入，不是平台上所有音乐内容的统一收益规则。"
+        },
+        {
+          "type": "para",
+          "text": "TechCrunch对公告的梳理也强调了“完全由AI生成”这个范围。它区别于歌曲里只含有AI生成的某些元素。也就是说，不能看到“AI音乐”四个字，就把所有使用过AI工具的歌曲都理解成同一类，更不能把这项变化改写成全面封禁。"
+        },
+        {
+          "type": "para",
+          "text": "目前最关键的空白，是平台没有公开怎样判断一首歌属于“完全由AI生成”，也没有给出具体识别标准和结算细则。遇到人声、编曲或局部素材由AI参与的作品，边界怎么划，现有公告无法回答。写稿时如果把这个边界说得很确定，就超出了已公开信息。"
+        },
+        {
+          "type": "h2",
+          "text": "订阅收入和广告收入要分开看"
+        },
+        {
+          "type": "para",
+          "text": "这次讨论容易被一句“AI歌曲不再赚钱”带偏。YouTube和TechCrunch都没有说要取消相关曲目的广告收入。没有宣布取消，不等于已确认广告收入今后如何结算；准确的表述应是，现有公告指向订阅分成，没有公布广告收益同步变化。"
+        },
+        {
+          "type": "para",
+          "text": "对音乐人和发行方来说，这个区别会影响判断作品的收入来源。订阅款是一条分配路径，广告收益是另一项问题；如果只把标题压缩成“平台断了AI音乐收入”，读者就会误以为所有变现都被关掉。现阶段能确定的是一项订阅分配调整，其他收入边界仍不可见。"
+        },
+        {
+          "type": "para",
+          "text": "YouTube把这轮措施称为保护并回报艺人的三项更新：订阅收入排除完全AI曲目、推出歌声肖像检测，并把推荐系统与AI标记纳入治理。“三项”指的是公告整体安排，不是三种新收费。把它们压缩成一条“AI音乐封杀令”，会让各项动作的范围失真。"
+        },
+        {
+          "type": "h2",
+          "text": "仿声检测不是自动删除按钮"
+        },
+        {
+          "type": "para",
+          "text": "YouTube同时开始向艺人及其代表推出歌声肖像检测工具。官方说，系统会扫描平台内容，寻找模拟参与艺人歌声的AI生成内容；发现匹配后，由艺人决定是否请求移除，或者让内容继续留在平台。工具处理的是疑似仿声的内容，不等同于所有AI参与歌曲的统一审核。"
+        },
+        {
+          "type": "para",
+          "text": "这里还有一个常被省略的前提：艺人拥有选择权，页面出现匹配并不意味着视频自动下架。公告也没有给出完整覆盖范围、识别阈值和申诉流程。对使用者而言，检测工具是一种新增的处置入口；它的实际效果仍要等更多规则和执行细节公开后才能判断。"
+        },
+        {
+          "type": "para",
+          "text": "官方还提到，艺人已经使用YouTube的面部肖像检测工具寻找利用其面孔制作的AI视频；此次新增的是歌声模拟检测。这让治理从影像扩展到声音，但工具目前是向参与的艺人及代表推出。公告没有说明参与名单、开放顺序和识别准确率，不能据此推断每位音乐人已能立即使用。"
+        },
+        {
+          "type": "h2",
+          "text": "推荐、标记与分成是三条不同的线"
+        },
+        {
+          "type": "para",
+          "text": "歌曲标签和订阅分成也不是同一条规则。官方称，当AI在歌曲制作中发挥重要作用时会加标签；但没有说所有带标签作品都会失去收入，也没有把标签直接等同于“完全由AI生成”。创作者仍需等平台解释两者的边界，不能把标记机制当作结算公式。"
+        },
+        {
+          "type": "para",
+          "text": "YouTube还把推荐和透明标记列为应对AI音乐变化的一部分。官方称，YouTube及YouTube Music的推荐会连接粉丝与高质量的人类创作音乐，并减少低质量AI生成曲目的传播；当AI在歌曲制作中发挥重要作用时，平台也会给歌曲加标签。推荐排序、内容标记和订阅结算彼此相关，却不是同一项规则。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "订阅：公告称完全由AI生成的曲目不参与音乐订阅分成。",
+            "仿声：工具先检测模拟参与艺人歌声的内容，是否请求移除由艺人选择。",
+            "广告与标准：广告收益的变化、识别算法和结算细则，目前都没有披露。"
+          ]
+        },
+        {
+          "type": "para",
+          "text": "因此，理解这轮更新可以先记住三条边界：它没有宣布移除全部AI音乐，没有说广告收益一并取消，也没有公开“完全AI生成”的识别方法。后续真正值得关注的，是平台如何处理人类与AI共同完成的歌曲，以及相关创作者能否清楚知道作品进入哪种分配方式。"
+        },
+        {
+          "type": "para",
+          "text": "对创作者来说，现在适合做的是保存作品制作与授权记录，留意平台规则后续如何解释；但这不代表YouTube已经要求某种特定的申报流程。对读者来说，判断消息也可以回到原公告的动词：正在推出、排除订阅分成、艺人可以请求移除。范围之外的结果，暂时不要替平台补写。"
+        }
+      ],
+      "imageNote": "5 张配图：豆包生成5 张"
+    }
+  ]
+}

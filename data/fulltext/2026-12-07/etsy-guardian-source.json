@@ -1,0 +1,15 @@
+{
+ "slug": "etsy-guardian-source",
+ "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+ "ok": true,
+ "source": "ego",
+ "cjk": 0,
+ "words": 967,
+ "paras": 106,
+ "subheads": 0,
+ "images": 9,
+ "mdChars": 6074,
+ "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-06T21:46:01.719Z"
+}

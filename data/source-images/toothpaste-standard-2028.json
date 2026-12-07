@@ -1,0 +1,22 @@
+{
+  "slug": "toothpaste-standard-2028",
+  "date": "2026-12-07",
+  "builtAt": "2026-12-07T08:52:05+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/toothpaste-standard-2028/raw-1.jpeg",
+      "bytes": 31969,
+      "w": 683,
+      "h": 683,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/image/1005/process/d1f83db7bd8d44168a104b20dee1455c.jpg",
+      "page": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
+      "alt": "",
+      "md5": "b629861b23e756d12a6c58410493ea4d",
+      "status": "drop",
+      "reason": "像素不足 683x683",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

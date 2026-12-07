@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "slug": "openai-exotic-four-sphere",
+  "sourceItemId": "642460ed4194f845",
+  "sourceTitle": "OpenAI 发布预印本：构造出异种四维球，四维光滑庞加莱猜想被推翻",
+  "sourceUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "sourcePlatform": "Hacker News",
+  "verification": "部分核实",
+  "verificationNote": "预印本无同行评议、未列人类作者，属机构自证；仓库页面仅标 December 4, 2026 edition，无具体时刻，故 publishedAt 置 null。HN 评论对『学界是否意外』分歧明显：一派认为四维光滑范畴本就病态、结果不意外，另一派指出 Freedman、Gompf、Morrison 等人 2010 年前后倾向认为猜想为假但无定论，说明此前专家意见本就分裂。分数与评论数为抓取时点数据。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Exotic four-spheres detected by Khovanov homology（预印本目录与摘要）",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "publisher": "OpenAI / GitHub",
+      "date": "2026-12-04",
+      "relation": "一手"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved（HN 讨论）",
+      "url": "https://news.ycombinator.com/item?id=50769342",
+      "publisher": "Hacker News",
+      "date": "2026-12-05",
+      "relation": "二手"
+    },
+    {
+      "title": "openai/math 仓库目录（预印本族索引）",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "publisher": "OpenAI / GitHub",
+      "date": "2026-12-04",
+      "relation": "一手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "数学观察",
+      "title": "OpenAI预印本称4维光滑猜想被推翻？却还没过评议",
+      "digest": "OpenAI预印本声称构造出异种四维球并推翻四维光滑庞加莱猜想；论证尚未同行评审，仍待独立核验。",
+      "images": [
+        {
+          "src": "assets/images/openai-exotic-four-sphere-db-1.jpeg",
+          "caption": "AI 生成示意图：数学概念摄影：白色半透明的抽象曲面在深蓝背景中呈现复杂的环绕与穿插结（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/openai-exotic-four-sphere-db-2.jpeg",
+          "caption": "AI 生成示意图：数学概念摄影：白色半透明的抽象曲面在深蓝背景中呈现复杂的环绕与穿插结（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/openai-exotic-four-sphere-db-3.jpeg",
+          "caption": "AI 生成示意图：数学概念摄影：白色半透明的抽象曲面在深蓝背景中呈现复杂的环绕与穿插结（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/openai-exotic-four-sphere-db-4.jpeg",
+          "caption": "AI 生成示意图：抽象数学概念摄影：由半透明乳白色材料构成的复杂闭合曲面雕塑（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，OpenAI在GitHub发布一篇预印本，称构造出异种四维球，从而推翻四维光滑庞加莱猜想；论文目前尚未经过同行评议。"
+        },
+        {
+          "type": "para",
+          "text": "这项主张针对的是“四维光滑”这一特定问题。按论文摘要，作者构造了光滑同伦四维球，并声称其中的例子不能光滑嵌入标准四维球面S⁴。它不是对所有维度的庞加莱猜想作统一结论，准确范围要跟着论文标题和证明对象走。"
+        },
+        {
+          "type": "para",
+          "text": "论文给出的证明路线相当技术化：先用成对平行环面构造一系列曲面，再借助带框Khovanov同调的粘合理论，论证每个例子的柄分解都必须同时出现1柄和3柄。随后挖去一个开坐标球，得到论文所称无法光滑嵌入标准S⁴的异种紧致四维球。"
+        },
+        {
+          "type": "para",
+          "text": "普通读者不必把每个术语都当成已经独立确认的结果。现在能说的是：OpenAI发布了一份声称给出反例的预印本，并公开了论文与源码；摘要和仓库说明了构造主张，但尚未看到独立复现或同行评审结论。"
+        },
+        {
+          "type": "para",
+          "text": "这份稿件署名为OpenAI，没有列出人类作者。这个信息值得关注，却不等于作者身份本身能够替代证明审查。数学主张最终要看论证能否被其他研究者逐步检查、复现并认可；在此之前，不能把新闻标题直接写成“数学界已确认猜想被推翻”。"
+        },
+        {
+          "type": "para",
+          "text": "所以，最稳妥的表述是“OpenAI预印本声称推翻四维光滑庞加莱猜想”。预印本公开了具体论证路线，给后续核验留下材料；它距离正式共识还缺同行检验。后续应关注研究者是否指出证明漏洞、独立确认构造，或对结论作出修正。"
+        }
+      ],
+      "imageNote": "4 张配图：豆包生成4 张"
+    }
+  ]
+}

@@ -151,7 +151,9 @@ try {
     await page.waitForTimeout(2000);
   }
 
-  await task.finish({ keep: "all" });
+  // Reuse this same TaskSpace across image batches; keep its managed page
+  // available for the next run. The caller closes it after all batches finish.
+  await task.finish({ keep: [page.label] });
 } catch (e) {
   const msg = String((e && e.message) || e);
   console.log("[fatal]", msg);
