@@ -58,12 +58,14 @@ def validate_platform(raw):
         return False, "平台与形态冲突：标称" + plat + "，但" + form + "只能属于" + expect_plat
     u = str(raw.get("url") or "").strip()
     if not u:
-        # 唯一例外：公众号贴图无公开直链，若明确标注为客户端人工补录则放行，
-        # 但必须在 verification.notes 里说明来源，绝不用其他平台链接冒名。
+        # 公众号贴图人工补录仅在显式给出平台 sourceHost 时放行；
+        # 没有可核验域名的样本不能进入对标库。
         notes = str((raw.get("verification") or {}).get("notes", ""))
-        if form == "gzh-poster" and "客户端" in notes and "补录" in notes:
+        source_host = str(raw.get("sourceHost") or "").strip().lower()
+        if (form == "gzh-poster" and "客户端" in notes and "补录" in notes
+                and source_host == "mp.weixin.qq.com"):
             return True, ""
-        return False, "缺少原文直链，无法核验平台归属"
+        return False, "缺少原文直链或平台 sourceHost，无法核验平台归属"
     host = url_host(u)
     allowed = PLATFORM_HOSTS[form]
     if host not in allowed and not any(host.endswith("." + h) for h in allowed if h != "toutiao.com"):
@@ -302,7 +304,7 @@ def main():
     for i in items:
         by_form[i["form"]] = by_form.get(i["form"], 0) + 1
         by_platform[i["platform"]] = by_platform.get(i["platform"], 0) + 1
-        i["sourceHost"] = url_host(i.get("url"))
+        i["sourceHost"] = url_host(i.get("url")) or str(i.get("sourceHost") or "").lower()
         by_tier[i["viralScore"]["tier"]] += 1
         src = i["signals"].get("source", "不可见")
         by_source[src] = by_source.get(src, 0) + 1

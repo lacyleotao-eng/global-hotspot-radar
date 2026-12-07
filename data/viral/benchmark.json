@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-06T17:50:12+08:00",
+  "updatedAt": "2026-12-07T11:05:17+08:00",
   "rows": [
     {
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
       "viralSample": 53,
-      "selfSample": 46,
+      "selfSample": 49,
       "viral": {
         "wordCount": 2884,
         "images": 16,
         "subheads": 1
       },
       "mine": {
-        "wordCount": 2370.5,
-        "images": 5.0,
-        "subheads": 7.0
+        "wordCount": 2385,
+        "images": 5,
+        "subheads": 6
       },
       "verdict": "字数偏少",
       "advice": "写技术突破，先写「这个榜有多难进」再写「我们进了」，比直接报分数更有说服力"
@@ -22,33 +22,33 @@
     {
       "form": "gzh-poster",
       "formLabel": "微信公众号 · 贴图",
-      "viralSample": 7,
-      "selfSample": 46,
+      "viralSample": 5,
+      "selfSample": 49,
       "viral": {
-        "wordCount": 400,
+        "wordCount": 408,
         "images": 9,
         "subheads": 0
       },
       "mine": {
-        "wordCount": 433.0,
-        "images": 6.0,
-        "subheads": 0.0
+        "wordCount": 435,
+        "images": 6,
+        "subheads": 0
       },
       "verdict": "字数达标",
-      "advice": "贴图封面决定 90% 点击，先定封面再做内容，固定 2-3 类模板形成视觉记忆"
+      "advice": "我们做行业贴图可复用「疯传+X」标题+具体数据兑现的结构"
     },
     {
       "form": "tt-article",
       "formLabel": "今日头条 · 文章",
       "viralSample": 41,
-      "selfSample": 60,
+      "selfSample": 64,
       "viral": {
         "wordCount": 1640,
         "images": 5,
         "subheads": 0
       },
       "mine": {
-        "wordCount": 1374.0,
+        "wordCount": 1384.5,
         "images": 3.0,
         "subheads": 5.0
       },
@@ -59,14 +59,14 @@
       "form": "tt-micro",
       "formLabel": "今日头条 · 微头条",
       "viralSample": 28,
-      "selfSample": 60,
+      "selfSample": 64,
       "viral": {
         "wordCount": 505.5,
         "images": 1.0,
         "subheads": 0.0
       },
       "mine": {
-        "wordCount": 388.0,
+        "wordCount": 388.5,
         "images": 1.0,
         "subheads": 0.0
       },

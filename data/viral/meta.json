@@ -1,28 +1,27 @@
 {
-  "updatedAt": "2026-12-06T17:50:12+08:00",
-  "total": 129,
+  "updatedAt": "2026-12-07T11:05:17+08:00",
+  "total": 127,
   "incoming": 134,
   "byForm": {
     "tt-article": 41,
-    "gzh-poster": 7,
     "tt-micro": 28,
-    "gzh-article": 53
+    "gzh-article": 53,
+    "gzh-poster": 5
   },
   "byPlatform": {
     "今日头条": 69,
-    "微信公众号": 60
+    "微信公众号": 58
   },
   "byTier": {
     "S": 0,
     "A": 0,
-    "B": 5,
+    "B": 3,
     "C": 124
   },
   "bySignalSource": {
     "页面可见（评论区存在，计数未渲染）": 1,
     "页面可见（正文自述，非平台后台数据）": 1,
     "不可见": 108,
-    "第三方拆解": 2,
     "页面可见": 10,
     "微信客户端页面可见(自动复制链接)": 3,
     "微信客户端页面可见(用户截图+自动复制链接)": 1,
@@ -30,6 +29,22 @@
     "榜单数据": 2
   },
   "rejected": [
+    {
+      "file": "gzh-poster-cases-20261122.json",
+      "title": "美术老师转型贴图号：第8天跑出110万阅读的单条贴图",
+      "form": "gzh-poster",
+      "platform": "微信公众号",
+      "url": "",
+      "reason": "缺少原文直链或平台 sourceHost，无法核验平台归属"
+    },
+    {
+      "file": "gzh-poster-cases-20261122.json",
+      "title": "0 粉素人做贴图 3 个月涨 6000 粉、变现 8000：AI 工具方向的贴图打法",
+      "form": "gzh-poster",
+      "platform": "微信公众号",
+      "url": "",
+      "reason": "缺少原文直链或平台 sourceHost，无法核验平台归属"
+    },
     {
       "file": "seed-20261122.json",
       "title": "演都不演了，全红婵再破天花板，这一次，她让整个泳坛刮目相看",
@@ -63,6 +78,6 @@
       "reason": "原文域名 www.toutiao.com 不属于微信公众号（允许：mp.weixin.qq.com）"
     }
   ],
-  "rejectedCount": 4,
+  "rejectedCount": 6,
   "gate": "形态决定平台，平台决定原文域名：公众号仅 mp.weixin.qq.com，头条仅 toutiao.com 系；转载页/拆解文章不入库"
 }
