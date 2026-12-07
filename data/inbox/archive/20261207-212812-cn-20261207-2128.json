@@ -1,0 +1,853 @@
+[
+  {
+    "title": "成都混团世界杯决赛中国队8比1战胜日本队，连续第四次夺冠",
+    "summary": "新华社体育报道，2026年12月6日成都混合团体世界杯决赛，中国队以8比1击败日本队，取得赛事四连冠；新华社页面于12月7日刊发赛后战报，央视网亦报道决赛结果。今日头条、抖音、知乎相关榜单页出现同主题，属榜单快照、未取得原链接。",
+    "type": "hotspot",
+    "subtype": "体育赛事",
+    "region": "国内",
+    "platform": "新华社（含今日头条、抖音、知乎榜单快照）",
+    "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
+    "publishedAt": "2026-12-07T10:51:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "对照新华社赛后报道与央视网报道；另查看今日头条、抖音、知乎当日榜单快照。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "榜单快照、未取得原链接；排名和互动量无法从原始发布页核对，比赛结果由新华社、央视网确认。"
+    },
+    "citations": [
+      {
+        "title": "成都混团世界杯决赛赛后报道",
+        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
+        "publisher": "新华社",
+        "date": "2026-12-07",
+        "relation": "一手"
+      },
+      {
+        "title": "中国队夺得成都混团世界杯冠军",
+        "url": "https://sports.cctv.cn/2026/12/06/ARTIg23rLrqHCkgHy5BBh4Db261206.shtml",
+        "publisher": "央视网",
+        "date": "2026-12-06",
+        "relation": "二手"
+      },
+      {
+        "title": "今日头条2026年12月7日热榜快照",
+        "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-07/",
+        "publisher": "今日头条榜单聚合",
+        "date": "2026-12-07",
+        "relation": "榜单快照"
+      },
+      {
+        "title": "抖音2026年12月7日热榜快照",
+        "url": "https://zyzwz.cn/d/resou.php?day=2026-12-07&platform=%E6%8A%96%E9%9F%B3&type=search",
+        "publisher": "抖音榜单聚合",
+        "date": "2026-12-07",
+        "relation": "榜单快照"
+      },
+      {
+        "title": "知乎2026年12月7日热榜快照",
+        "url": "https://okdata.online/zh/tools/hot-search/zhihu/2026-12-07/",
+        "publisher": "知乎榜单聚合",
+        "date": "2026-12-07",
+        "relation": "榜单快照"
+      }
+    ],
+    "evaluation": {
+      "editor": "比赛结果明确，适合赛果复盘；榜单只能说明主题出现，不能代表全平台热度。",
+      "community": "公开讨论以赛事表现和阵容为主，未把榜单讨论视为专业评价。",
+      "sentiment": "正面",
+      "source": "新华社赛后报道与央视网交叉确认；榜单仅用于发现话题。"
+    },
+    "tags": [
+      "乒乓球",
+      "混团世界杯",
+      "体育"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "国乒混团世界杯四连冠，决赛8比1击败日本队",
+        "angle": "以决赛比分和四连冠为主线，简要回顾赛事结果与赛制。",
+        "outline": [
+          "交代成都混团世界杯决赛时间与对阵",
+          "列出中国队8比1获胜及四连冠事实",
+          "补充赛制和关键场次的官方信息",
+          "区分赛果与榜单热度"
+        ],
+        "audience": "乒乓球观众及综合体育读者",
+        "timeliness": "次日早间",
+        "priority": "高",
+        "risk": "使用新华社、央视网赛果；不从热榜推导赛事影响或运动员评价。",
+        "basis": "新华社12月7日赛后报道及央视网12月6日报道。"
+      }
+    ]
+  },
+  {
+    "title": "北京降雪影响早高峰，地铁延长运力投放并提示机场航班情况",
+    "summary": "北京市政府门户12月7日早间提示降雪影响北京通勤，地铁将最大运力投放延长一小时，部分线路按天气采取限速措施；11时43分的机场提示称首都机场启动运行响应、大兴机场开展除雪，个别航班可能排队除冰或延误。交通与航班信息仍会随天气调整。",
+    "type": "news",
+    "subtype": "城市出行/天气",
+    "region": "国内",
+    "platform": "北京市人民政府网",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261207_4972573.html",
+    "publishedAt": "2026-12-07T08:46:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对北京市政府门户早间通勤提示及机场运行提示。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "两条提示发布时间不同；航班延误和除冰排队为可能情况，需按出行时间查询承运人与机场最新信息。"
+    },
+    "citations": [
+      {
+        "title": "北京降雪影响早高峰出行提示",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261207_4972573.html",
+        "publisher": "北京市人民政府网",
+        "date": "2026-12-07",
+        "relation": "官方"
+      },
+      {
+        "title": "北京两机场开展除雪作业及航班提示",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261207_4973185.html",
+        "publisher": "北京市人民政府网",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "对次日早间读者有直接出行价值，成稿应按交通方式拆分并复查实时信息。",
+      "community": "面向市民的通勤与航班提醒；没有推断全市交通中断。",
+      "sentiment": "中性",
+      "source": "北京市政府公开交通提示。"
+    },
+    "tags": [
+      "北京",
+      "降雪",
+      "通勤",
+      "机场"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "北京降雪影响早高峰：地铁延长运力投放，机场开展除雪",
+        "angle": "按地铁、机场和出行提示组织信息，突出官方发布时间。",
+        "outline": [
+          "说明北京市政府发布的降雪出行提示",
+          "交代地铁延长运力投放及部分线路限速",
+          "补充首都机场运行响应和大兴机场除雪",
+          "提醒出发前查询实时地铁、机场与航班信息"
+        ],
+        "audience": "北京通勤者及旅客",
+        "timeliness": "次日早间",
+        "priority": "高",
+        "risk": "天气和交通安排会变化；发稿前复核，不把“可能延误”写成已发生。",
+        "basis": "北京市政府12月7日早间出行提示及机场提示。"
+      }
+    ]
+  },
+  {
+    "title": "江阴“最江阴”微信公众号发布大雪节气及本地天气提示",
+    "summary": "江阴网转载的“最江阴”微信公众号文章称，2026年大雪节气交节时间为12月7日10时52分14秒，并列出江阴12月7日至9日降雨预报。该文还介绍节气习俗；生活及健康建议不作为已核实结论，天气预报需以当地后续更新为准。",
+    "type": "hotspot",
+    "subtype": "节气/本地天气",
+    "region": "国内",
+    "platform": "微信公众号（最江阴；江阴网转载页）",
+    "url": "https://www.cnjsjy.cn/article?from=bdj&id=623638",
+    "publishedAt": "2026-12-07T11:59:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取标注来源为最江阴微信公众号的公开转载页，并核对节气时间及天气内容。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "榜单快照、未取得原链接；未定位公众号原文入口。预报会更新，转载文章中的健康建议未经本次核实，成稿应剔除。"
+    },
+    "citations": [
+      {
+        "title": "今天，江阴“大雪”",
+        "url": "https://www.cnjsjy.cn/article?from=bdj&id=623638",
+        "publisher": "江阴网（转载最江阴微信公众号）",
+        "date": "2026-12-07",
+        "relation": "转载"
+      },
+      {
+        "title": "抖音2026年12月7日节气热榜快照",
+        "url": "https://okdata.online/zh/tools/hot-search/douyin/2026-12-07/",
+        "publisher": "抖音榜单聚合",
+        "date": "2026-12-07",
+        "relation": "榜单快照"
+      }
+    ],
+    "evaluation": {
+      "editor": "可做本地节气和天气服务内容，需用最新预报，避免将习俗包装为普遍健康结论。",
+      "community": "榜单快照只用于发现节气话题，未将其作为互动量证据。",
+      "sentiment": "中性",
+      "source": "最江阴微信公众号公开转载页；天气信息需发布前复核。"
+    },
+    "tags": [
+      "大雪节气",
+      "江阴",
+      "天气"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "江阴大雪节气时间与本周降雨预报",
+        "angle": "以本地节气时间和短期天气为核心，提供轻量生活服务。",
+        "outline": [
+          "说明12月7日大雪节气交节时间",
+          "列出转载页所载江阴12月7日至9日降雨预报",
+          "提醒关注气象部门后续更新",
+          "只介绍节气文化，不延伸未经核实的健康功效"
+        ],
+        "audience": "江阴本地居民",
+        "timeliness": "次日早间",
+        "priority": "中",
+        "risk": "未取得公众号原文链接；天气需重新核实，不搬转载页图片；剔除未核实健康建议。",
+        "basis": "江阴网标注来源为最江阴微信公众号的转载文章。"
+      }
+    ]
+  },
+  {
+    "title": "国家能源局：截至10月底全国海上风电累计并网装机容量5127万千瓦",
+    "summary": "中证网12月7日转载标注为新华社微信公众号的能源信息称，国家能源局数据显示，截至2026年10月底，全国海上风电累计并网装机容量为5127万千瓦。国家能源局于12月6日发布相关信息。该数字是累计装机口径，不能直接等同于当月新增装机或实际发电量。",
+    "type": "news",
+    "subtype": "能源/行业数据",
+    "region": "国内",
+    "platform": "新华社微信公众号（中证网转载页）",
+    "url": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
+    "publishedAt": "2026-12-07T09:27:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对中证网标注的新华社微信公众号来源与国家能源局公开页面中的同一累计装机数据。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "中证网转载页标注新华社微信公众号来源，未定位原公众号链接；统计时点为10月底，国家能源局网页发布日期为12月6日。"
+    },
+    "citations": [
+      {
+        "title": "能源信息转载页",
+        "url": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
+        "publisher": "中证网（转载新华社微信公众号）",
+        "date": "2026-12-07",
+        "relation": "转载"
+      },
+      {
+        "title": "国家能源局相关信息",
+        "url": "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html",
+        "publisher": "国家能源局",
+        "date": "2026-12-06",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "适合解释海上风电规模和统计口径；扩展趋势应补充新增装机、利用小时和区域分布数据。",
+      "community": "互动信息不可见；社区评价未取得。",
+      "sentiment": "中性",
+      "source": "新华社微信公众号转载信息与国家能源局公开数据。"
+    },
+    "tags": [
+      "海上风电",
+      "能源",
+      "装机容量"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "截至10月底中国海上风电累计并网装机达5127万千瓦",
+        "angle": "用官方统计值解释海上风电规模，并明确统计口径与时点。",
+        "outline": [
+          "交代国家能源局数据及发布时间",
+          "解释累计并网装机容量口径",
+          "说明该数字不等于单月新增或发电量",
+          "补充行业趋势需查阅的官方指标"
+        ],
+        "audience": "能源行业读者及关注新能源的公众",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "转载页未提供原公众号链接；不外推发电量、增长率或投资回报。",
+        "basis": "国家能源局12月6日公开信息及中证网转载页。"
+      }
+    ]
+  },
+  {
+    "title": "地瓜机器人称计划于2027年上半年推出三款自研芯片",
+    "summary": "澎湃新闻12月7日报道，在地瓜机器人开发者大会上，公司负责人介绍计划于2027年上半年推出三款自研芯片，基于同一NPU架构覆盖三个算力档位，面向消费级设备与机器人等场景，并更新软硬件开发平台。芯片仍属未来计划，报道未给出量产、售价或独立性能测试结果。",
+    "type": "news",
+    "subtype": "科技/机器人/芯片",
+    "region": "国内",
+    "platform": "澎湃新闻",
+    "url": "https://m.thepaper.cn/expressNews?contId=34369811",
+    "publishedAt": "2026-12-07",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "对照澎湃新闻与证券时报报道中的公司计划描述。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "路线图来自企业负责人发言，尚非已发布或量产事实；规格、售价、性能及交付仍待核实。"
+    },
+    "citations": [
+      {
+        "title": "地瓜机器人开发者大会报道",
+        "url": "https://m.thepaper.cn/expressNews?contId=34369811",
+        "publisher": "澎湃新闻",
+        "date": "2026-12-07",
+        "relation": "二手"
+      },
+      {
+        "title": "地瓜机器人芯片计划报道",
+        "url": "https://www.stcn.com/article/detail/4369171.html",
+        "publisher": "证券时报",
+        "date": "2026-12-07",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "计划具备科技产品线索价值，成稿要区分公司路线图、正式发布和量产交付。",
+      "community": "互动信息不可见；行业评价未取得。",
+      "sentiment": "中性",
+      "source": "澎湃新闻与证券时报对企业负责人公开表述的报道。"
+    },
+    "tags": [
+      "机器人",
+      "芯片",
+      "NPU",
+      "科技创业"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "地瓜机器人称计划明年上半年推出三款自研芯片",
+        "angle": "围绕芯片档位规划和机器人开发平台，解释企业路线图。",
+        "outline": [
+          "交代开发者大会与公司提出的时间表",
+          "介绍同一NPU架构覆盖三个算力档位的说法",
+          "说明消费设备和机器人等目标场景",
+          "列出正式规格、量产与开发者支持待观察"
+        ],
+        "audience": "机器人及智能硬件从业者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "来自企业负责人及媒体转述；芯片尚属计划，勿写成已发布或量产。",
+        "basis": "澎湃新闻及证券时报12月7日相关报道。"
+      }
+    ]
+  },
+  {
+    "title": "Kimi Code 桌面版新增 Remote SSH 远程开发能力",
+    "summary": "Kimi Code官方产品页于12月7日更新Remote SSH说明：桌面端可以连接远程开发机器并管理项目会话、文件和差异；代码执行与Agent工作仍在开发者配置的远程机器上进行。页面介绍连接和使用方式，但适配范围、权限配置及版本具体限制仍应以产品文档为准。",
+    "type": "resource",
+    "subtype": "开发工具/远程开发",
+    "region": "国内",
+    "platform": "Kimi官方产品页",
+    "url": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+    "publishedAt": null,
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取Kimi官方产品说明页，核对远程连接、执行位置和桌面端管理范围。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "页面标注12月7日更新但无精确时间；兼容系统、网络要求和账户权限需按最新文档确认。"
+    },
+    "citations": [
+      {
+        "title": "Kimi Code Remote SSH",
+        "url": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+        "publisher": "Kimi",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "功能边界清晰，适合介绍远程开发工作流；上手内容要按官方文档补充环境要求。",
+      "community": "页面公开互动数据不可见。",
+      "sentiment": "正面",
+      "source": "Kimi官方产品说明页。"
+    },
+    "tags": [
+      "Kimi Code",
+      "SSH",
+      "远程开发",
+      "开发工具"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "Kimi Code 支持 Remote SSH，代码仍在远程机器执行",
+        "angle": "解释远程连接后桌面端与远程机器分别承担的工作。",
+        "outline": [
+          "说明桌面端新增Remote SSH连接能力",
+          "列出会话、文件和差异管理功能",
+          "说明代码及Agent仍在远程开发机执行",
+          "提醒核对兼容、权限和网络配置"
+        ],
+        "audience": "开发者及远程协作团队",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "以官方产品页为准；兼容范围和安全配置须复核。",
+        "basis": "Kimi官方Remote SSH说明页，页面更新于12月7日。"
+      }
+    ]
+  },
+  {
+    "title": "腾讯云 TokenHub 调整后付费文本生成模型用量计费周期",
+    "summary": "腾讯云公告称，TokenHub后付费文本生成模型用量结算将自12月10日起逐步调整，预计12月31日前完成：计费由按小时汇总改为按分钟汇总。公告称列表价、计费公式和费用不变，变化主要是扣费更频繁、账单粒度更细；具体账户生效时间以控制台通知为准。",
+    "type": "news",
+    "subtype": "云服务/计费",
+    "region": "国内",
+    "platform": "腾讯云公告",
+    "url": "https://cloud.tencent.com/announce/detail/2608",
+    "publishedAt": "2026-12-07",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对腾讯云公告原文，并用虎嗅与钛媒体当日信息交叉确认主题。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "账户分批生效时间可能不同；费用不变为公告说明，实际账单需结合模型用量与账户记录。"
+    },
+    "citations": [
+      {
+        "title": "TokenHub后付费模型计费调整公告",
+        "url": "https://cloud.tencent.com/announce/detail/2608",
+        "publisher": "腾讯云",
+        "date": "2026-12-07",
+        "relation": "官方"
+      },
+      {
+        "title": "2026年12月7日午间信息汇总",
+        "url": "https://xiuxiu.huxiu.com/hxgpt_agent/noon_daily/2026-12-07.html",
+        "publisher": "虎嗅（AI生成信息汇总）",
+        "date": "2026-12-07",
+        "relation": "二手"
+      },
+      {
+        "title": "TokenHub计费周期调整快讯",
+        "url": "https://www.tmtpost.com/nictation/8231152.html",
+        "publisher": "钛媒体",
+        "date": "2026-12-07",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "对使用按量付费文本模型的开发者有账单管理价值；说明扣费节奏变化，不渲染成价格上涨。",
+      "community": "开发者关心账单频次与成本核算；社区反馈未独立收集。",
+      "sentiment": "中性",
+      "source": "腾讯云官方计费公告；虎嗅及钛媒体用于发现和交叉确认。"
+    },
+    "tags": [
+      "腾讯云",
+      "TokenHub",
+      "云计费",
+      "AI模型"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "腾讯云 TokenHub 将由小时汇总改为按分钟计费",
+        "angle": "解释官方公告中的计费周期变化、分批时间和对账注意事项。",
+        "outline": [
+          "说明调整适用的后付费文本生成模型",
+          "列出12月10日起、预计12月31日前完成的安排",
+          "说明公告称列表价和公式不变、扣费频次提高",
+          "提醒查看控制台生效通知及账户账单"
+        ],
+        "audience": "使用腾讯云模型服务的开发者和企业用户",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "实际支出取决于用量；复核模型范围，避免概括为统一涨价。",
+        "basis": "腾讯云2026年12月7日TokenHub官方公告。"
+      }
+    ]
+  },
+  {
+    "title": "吴宜泽获英锦赛亚军，决赛6比10负于特鲁姆普",
+    "summary": "中国新闻社12月7日报道，吴宜泽在斯诺克英锦赛决赛以6比10不敌贾德·特鲁姆普，获得亚军。报道还称吴宜泽借本次赛事成绩升至世界第一；该排名按滚动奖金榜口径计算，具体更新时点应以世界斯诺克巡回赛最新排名为准，不能理解为固定排名。",
+    "type": "news",
+    "subtype": "体育/斯诺克",
+    "region": "国内",
+    "platform": "中国新闻网",
+    "url": "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
+    "publishedAt": "2026-12-07",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对中国新闻社赛果报道，并查看北京日报对决赛及排名变化的报道。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "决赛比分由媒体赛后报道确认；世界排名动态更新，未取得采集时点官方排名页面，发稿前需复核。"
+    },
+    "citations": [
+      {
+        "title": "吴宜泽英锦赛决赛报道",
+        "url": "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
+        "publisher": "中国新闻网",
+        "date": "2026-12-07",
+        "relation": "二手"
+      },
+      {
+        "title": "吴宜泽英锦赛表现及排名报道",
+        "url": "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+        "publisher": "北京日报",
+        "date": "2026-12-07",
+        "relation": "二手"
+      },
+      {
+        "title": "中国台球协会赛前赛事信息",
+        "url": "https://www.cbsa.org.cn/MobileAdaptations/NewListDetails.aspx?id=F1891F322DA8AF16",
+        "publisher": "中国台球协会",
+        "date": "2026-12-06",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "赛果和年轻选手的赛事表现有体育资讯价值；排名应写清口径和时间。",
+      "community": "社区讨论和页面互动数据不可见。",
+      "sentiment": "中性",
+      "source": "中国新闻网赛后报道及北京日报报道；协会页面提供赛事背景。"
+    },
+    "tags": [
+      "斯诺克",
+      "吴宜泽",
+      "英锦赛",
+      "体育"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "吴宜泽英锦赛获亚军，决赛6比10不敌特鲁姆普",
+        "angle": "准确交代决赛结果，再解释报道中的排名变化口径。",
+        "outline": [
+          "列出决赛比分与亚军结果",
+          "介绍对手及赛事背景",
+          "说明世界第一为滚动奖金榜排名",
+          "发稿前核对世界斯诺克巡回赛最新榜单"
+        ],
+        "audience": "体育及斯诺克观众",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "排名需用官方榜单复核并注明口径和时点，避免写成长期固定头衔。",
+        "basis": "中国新闻网和北京日报12月7日赛后报道。"
+      }
+    ]
+  },
+  {
+    "title": "IFA CEO谈欧洲消费者购买科技产品更看重可见收益",
+    "summary": "36氪12月7日18时53分刊发对IFA CEO莱夫·林德纳的采访。受访者谈及欧洲消费者对科技产品的考量，认为节能、可持续性、生态整合和可感知的使用收益更重要，并介绍IFA Frontier 2027平台计划。这些是受访者观点与活动安排，不是代表性消费者调查结果。",
+    "type": "idea",
+    "subtype": "科技/消费趋势观点",
+    "region": "国内",
+    "platform": "36氪",
+    "url": "https://eu.36kr.com/zh/p/4102042111640840",
+    "publishedAt": "2026-12-07T18:53:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取36氪采访，核对受访者身份、采访观点与活动计划。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "消费者偏好属于受访者判断，未见代表性调查数据；IFA Frontier 2027安排需以主办方信息为准。"
+    },
+    "citations": [
+      {
+        "title": "IFA CEO谈欧洲消费科技市场",
+        "url": "https://eu.36kr.com/zh/p/4102042111640840",
+        "publisher": "36氪",
+        "date": "2026-12-07",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "可作为欧洲市场观察切口，需明确观点来自IFA负责人，不能概括为所有消费者的实际选择。",
+      "community": "互动数据不可见；未收集独立消费者样本。",
+      "sentiment": "中性",
+      "source": "36氪对IFA CEO的公开采访。"
+    },
+    "tags": [
+      "IFA",
+      "欧洲市场",
+      "消费科技",
+      "科技出海"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "IFA CEO：欧洲消费者买科技产品更关注实际收益",
+        "angle": "从采访中提及的节能、生态整合和可持续性切入并标注观点来源。",
+        "outline": [
+          "交代受访者身份与采访背景",
+          "归纳其提出的产品价值考量",
+          "介绍IFA Frontier 2027平台安排",
+          "说明采访观点不等同消费者调查结论"
+        ],
+        "audience": "关注消费电子与出海市场的读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "市场判断仅为受访者观点，不代表普遍偏好；活动计划以主办方信息为准。",
+        "basis": "36氪12月7日对IFA CEO莱夫·林德纳的采访。"
+      }
+    ]
+  },
+  {
+    "title": "V2EX 用户讨论 2027 年 AI slop 内容是否会增加",
+    "summary": "V2EX于12月7日17时31分发布一则讨论，提出2027年是否会出现更多低质量AI生成内容。页面显示2215次浏览、29条回复；回复围绕内容供给、质量控制和平台饱和等个人看法展开。帖子没有提供行业统计或可验证预测依据，互动数字为采集时页面值。",
+    "type": "discussion",
+    "subtype": "AI内容/社区讨论",
+    "region": "国内",
+    "platform": "V2EX",
+    "url": "https://www.v2ex.com/t/1262788",
+    "publishedAt": "2026-12-07T17:31:44+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": 2215,
+        "likes": "不可见",
+        "comments": 29,
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取V2EX公开原帖及页面显示的浏览、回复数字；只归纳讨论主题。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "页面互动数会变化，仅代表采集时页面值；关于2027年的内容是讨论，不是已证实趋势。"
+    },
+    "citations": [
+      {
+        "title": "V2EX关于2027年AI slop的讨论",
+        "url": "https://www.v2ex.com/t/1262788",
+        "publisher": "V2EX",
+        "date": "2026-12-07",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "适合整理社区对生成内容质量的不同担忧，不宜包装为行业共识或趋势预测。",
+      "community": "回复关注内容质量、供给过剩与治理，观点未作代表性抽样。",
+      "sentiment": "争议",
+      "source": "V2EX单帖公开讨论。"
+    },
+    "tags": [
+      "AI内容",
+      "社区讨论",
+      "内容治理"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "今日头条",
+        "headline": "V2EX讨论2027年AI生成内容质量与供给问题",
+        "angle": "以社区帖子为切口，整理观点维度并说明缺少行业证据。",
+        "outline": [
+          "说明帖子提出的讨论问题",
+          "归纳回复涉及的内容供给与质量控制",
+          "介绍平台饱和和治理方面的担忧",
+          "区分社区判断与可验证的行业数据"
+        ],
+        "audience": "关注AI工具、内容平台与创作者的读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "样本仅为单个帖子及回复，不代表行业共识；不复制用户身份信息。",
+        "basis": "V2EX 12月7日公开讨论帖，采集时显示2215浏览、29回复。"
+      }
+    ]
+  },
+  {
+    "title": "V2EX 用户求推荐可在微信群运行的机器人项目",
+    "summary": "V2EX微信节点12月7日出现一则项目求推荐帖，发帖者希望找到可在微信群中运行的机器人项目。公开页面能够确认求助主题和发帖日期；具体群聊场景、平台接口权限、合规授权、预算及交付期限均未说明，不能据此推断需求方已选定技术方案或具备部署条件。",
+    "type": "demand",
+    "subtype": "软件/社群机器人需求",
+    "region": "国内",
+    "platform": "V2EX",
+    "url": "https://www.v2ex.com/t/1262787",
+    "publishedAt": "2026-12-07T15:20:00+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "查看V2EX微信节点与公开原帖，核对发布日期及求推荐主题。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "需求为发帖者自述；具体微信群场景、平台条款、授权范围与技术要求待核实。"
+    },
+    "citations": [
+      {
+        "title": "求推荐可在微信群运行的机器人项目",
+        "url": "https://www.v2ex.com/t/1262787",
+        "publisher": "V2EX",
+        "date": "2026-12-07",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "可作为开发者需求观察样本；介绍方案前需核实平台接口与群聊授权条件。",
+      "community": "求助主题面向开发者；未推断需求规模。",
+      "sentiment": "中性",
+      "source": "V2EX公开求助帖。"
+    },
+    "tags": [
+      "微信群",
+      "机器人",
+      "开发者需求"
+    ],
+    "needs": [
+      "微信群机器人项目推荐；需确认使用场景、平台权限、合规授权及预算"
+    ],
+    "leads": []
+  },
+  {
+    "title": "Pulsar 发布 macOS 原生进程、网络与端口监控工具更新",
+    "summary": "V2EX于12月7日19时35分发布Pulsar工具介绍，作者称这是一款约3.2MB的原生Swift macOS应用，可查看进程、网络连接和端口，并在1.1.16版本增加浅色外观。页面显示560次浏览、24条回复；体积、功能和分发方式来自作者自述，未经过独立安全审计。",
+    "type": "resource",
+    "subtype": "macOS工具/系统监控",
+    "region": "国内",
+    "platform": "V2EX",
+    "url": "https://www.v2ex.com/t/1262764",
+    "publishedAt": "2026-12-07T19:35:40+08:00",
+    "collectedAt": "2026-12-07T21:28:03+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": 560,
+        "likes": "不可见",
+        "comments": 24,
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "读取V2EX公开项目介绍和页面互动数；功能和版本说明按作者自述记录。",
+      "verifiedAt": "2026-12-07T21:28:03+08:00",
+      "notes": "体积、功能与版本信息未独立测试；未做安全审计，安装来源、权限和隐私行为需自行核验。"
+    },
+    "citations": [
+      {
+        "title": "Pulsar macOS进程与网络监控工具介绍",
+        "url": "https://www.v2ex.com/t/1262764",
+        "publisher": "V2EX",
+        "date": "2026-12-07",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "具备工具发现价值，应把作者自述与独立验证区分；安装建议需补查主页、签名及权限。",
+      "community": "页面显示560浏览、24回复；互动内容不代表安全或性能评测。",
+      "sentiment": "中性",
+      "source": "V2EX公开项目介绍帖。"
+    },
+    "tags": [
+      "macOS",
+      "Swift",
+      "进程监控",
+      "网络工具"
+    ],
+    "needs": [],
+    "leads": []
+  }
+]
