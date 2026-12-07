@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T09:12:30+08:00",
+  "updatedAt": "2026-12-07T09:29:48+08:00",
   "coverage": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "total": 14,
     "covered": 14,
     "ok": true,
@@ -31,10 +31,10 @@
   "duplicates": [],
   "benchmarkUpdatedAt": "2026-12-06T17:50:12+08:00",
   "total": 226,
-  "avgScore": 90.8,
+  "avgScore": 91.0,
   "grades": {
-    "达标": 171,
-    "接近": 53,
+    "达标": 174,
+    "接近": 50,
     "不达标": 2
   },
   "byForm": [
@@ -42,7 +42,7 @@
       "form": "gzh-article",
       "formLabel": "微信公众号 · 文章",
       "count": 49,
-      "avgScore": 80.9,
+      "avgScore": 81.7,
       "min": 62.9,
       "max": 86.2,
       "grade": "接近"
@@ -288,222 +288,6 @@
         {
           "dim": "配图",
           "gap": "5 张 / 基准 16 张",
-          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-12-07-ai-agi.json",
-      "date": "2026-12-07",
-      "form": "gzh-article",
-      "formLabel": "微信公众号 · 文章",
-      "target": "公众号",
-      "title": "智能体明年能自养？15个AI生意77小时却没盈利",
-      "score": 71.1,
-      "grade": "接近",
-      "viralSample": 53,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 2884,
-        "images": 16,
-        "subheads": 1
-      },
-      "metrics": {
-        "wordCount": 1495,
-        "images": 3,
-        "subheads": 4,
-        "paragraphs": 14,
-        "lists": 1,
-        "quotes": 0,
-        "numbers": 35,
-        "firstParaLen": 53,
-        "firstParaAnchor": true,
-        "titleLen": 17,
-        "titleHasNumber": true,
-        "titleHasQuestion": true,
-        "avgParaLen": 107,
-        "imageCaptions": 3
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 14.4,
-          "weight": 25,
-          "target": 2884,
-          "value": 1495,
-          "notes": [
-            "为基准的 52%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 6.7,
-          "weight": 25,
-          "target": 16,
-          "value": 3,
-          "notes": [
-            "为基准的 19%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 1,
-          "value": 4,
-          "notes": [
-            "小标题 4 个，分节清晰",
-            "段落 14 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "智能体明年能自养？15个AI生意77小时却没盈利",
-          "notes": [
-            "标题 17 字，长度合适",
-            "标题带疑问，制造信息缺口",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 53,
-          "notes": [
-            "首段 53 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1495 字 / 基准 2884 字，差 1389 字",
-          "fix": "补到 2739–3605 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "3 张 / 基准 16 张",
-          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-12-07-crypto-math-weakness.json",
-      "date": "2026-12-07",
-      "form": "gzh-article",
-      "formLabel": "微信公众号 · 文章",
-      "target": "公众号",
-      "title": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
-      "score": 72.8,
-      "grade": "接近",
-      "viralSample": 53,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 2884,
-        "images": 16,
-        "subheads": 1
-      },
-      "metrics": {
-        "wordCount": 1438,
-        "images": 4,
-        "subheads": 4,
-        "paragraphs": 13,
-        "lists": 1,
-        "quotes": 0,
-        "numbers": 3,
-        "firstParaLen": 64,
-        "firstParaAnchor": true,
-        "titleLen": 24,
-        "titleHasNumber": false,
-        "titleHasQuestion": true,
-        "avgParaLen": 111,
-        "imageCaptions": 4
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 13.9,
-          "weight": 25,
-          "target": 2884,
-          "value": 1438,
-          "notes": [
-            "为基准的 50%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 8.9,
-          "weight": 25,
-          "target": 16,
-          "value": 4,
-          "notes": [
-            "为基准的 25%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 1,
-          "value": 4,
-          "notes": [
-            "小标题 4 个，分节清晰",
-            "段落 13 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
-          "notes": [
-            "标题 24 字，长度合适",
-            "标题带疑问，制造信息缺口",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 64,
-          "notes": [
-            "首段 64 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1438 字 / 基准 2884 字，差 1446 字",
-          "fix": "补到 2739–3605 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "4 张 / 基准 16 张",
           "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
         }
       ]
@@ -936,114 +720,6 @@
         {
           "dim": "配图",
           "gap": "4 张 / 基准 16 张",
-          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
-        }
-      ]
-    },
-    {
-      "file": "2026-12-07-youtube-ai-ai.json",
-      "date": "2026-12-07",
-      "form": "gzh-article",
-      "formLabel": "微信公众号 · 文章",
-      "target": "公众号",
-      "title": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
-      "score": 75.6,
-      "grade": "接近",
-      "viralSample": 53,
-      "benchmarkReliable": true,
-      "bench": {
-        "wordCount": 2884,
-        "images": 16,
-        "subheads": 1
-      },
-      "metrics": {
-        "wordCount": 1495,
-        "images": 5,
-        "subheads": 4,
-        "paragraphs": 14,
-        "lists": 1,
-        "quotes": 0,
-        "numbers": 2,
-        "firstParaLen": 72,
-        "firstParaAnchor": true,
-        "titleLen": 20,
-        "titleHasNumber": true,
-        "titleHasQuestion": false,
-        "avgParaLen": 107,
-        "imageCaptions": 5
-      },
-      "checks": {
-        "wordCount": {
-          "label": "字数",
-          "score": 14.4,
-          "weight": 25,
-          "target": 2884,
-          "value": 1495,
-          "notes": [
-            "为基准的 52%"
-          ],
-          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
-        },
-        "images": {
-          "label": "配图",
-          "score": 11.2,
-          "weight": 25,
-          "target": 16,
-          "value": 5,
-          "notes": [
-            "为基准的 31%"
-          ],
-          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
-        },
-        "structure": {
-          "label": "结构",
-          "score": 20,
-          "weight": 20,
-          "target": 1,
-          "value": 4,
-          "notes": [
-            "小标题 4 个，分节清晰",
-            "段落 14 段，节奏可读",
-            "有列表/引用块，信息可扫读"
-          ],
-          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
-        },
-        "title": {
-          "label": "标题",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
-          "notes": [
-            "标题 20 字，长度合适",
-            "标题带具体数字，有确定感",
-            "标题有转折/悬念词"
-          ],
-          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
-        },
-        "hook": {
-          "label": "开头钩子",
-          "score": 15,
-          "weight": 15,
-          "target": null,
-          "value": 72,
-          "notes": [
-            "首段 72 字，开场利落",
-            "首段有具体事实/数字锚点",
-            "首段有时间锚，贴近热点"
-          ],
-          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
-        }
-      },
-      "gaps": [
-        {
-          "dim": "字数",
-          "gap": "1495 字 / 基准 2884 字，差 1389 字",
-          "fix": "补到 2739–3605 字：优先加具体案例、逐条解释、反方观点与回应"
-        },
-        {
-          "dim": "配图",
-          "gap": "5 张 / 基准 16 张",
           "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
         }
       ]
@@ -5309,6 +4985,315 @@
           "value": 68,
           "notes": [
             "首段 68 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 16 张",
+          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-07-ai-agi.json",
+      "date": "2026-12-07",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "智能体明年能自养？15个AI生意77小时却没盈利",
+      "score": 86.2,
+      "grade": "达标",
+      "viralSample": 53,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2884,
+        "images": 16,
+        "subheads": 1
+      },
+      "metrics": {
+        "wordCount": 2757,
+        "images": 5,
+        "subheads": 5,
+        "paragraphs": 25,
+        "lists": 1,
+        "quotes": 0,
+        "numbers": 54,
+        "firstParaLen": 53,
+        "firstParaAnchor": true,
+        "titleLen": 17,
+        "titleHasNumber": true,
+        "titleHasQuestion": true,
+        "avgParaLen": 110,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 2884,
+          "value": 2757,
+          "notes": [
+            "为基准的 96%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 11.2,
+          "weight": 25,
+          "target": 16,
+          "value": 5,
+          "notes": [
+            "为基准的 31%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 25 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "智能体明年能自养？15个AI生意77小时却没盈利",
+          "notes": [
+            "标题 17 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 53,
+          "notes": [
+            "首段 53 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 16 张",
+          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-07-crypto-math-weakness.json",
+      "date": "2026-12-07",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
+      "score": 86.2,
+      "grade": "达标",
+      "viralSample": 53,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2884,
+        "images": 16,
+        "subheads": 1
+      },
+      "metrics": {
+        "wordCount": 2883,
+        "images": 5,
+        "subheads": 5,
+        "paragraphs": 24,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 7,
+        "firstParaLen": 64,
+        "firstParaAnchor": true,
+        "titleLen": 24,
+        "titleHasNumber": false,
+        "titleHasQuestion": true,
+        "avgParaLen": 120,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 2884,
+          "value": 2883,
+          "notes": [
+            "为基准的 100%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 11.2,
+          "weight": 25,
+          "target": 16,
+          "value": 5,
+          "notes": [
+            "为基准的 31%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 24 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
+          "notes": [
+            "标题 24 字，长度合适",
+            "标题带疑问，制造信息缺口",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 64,
+          "notes": [
+            "首段 64 字，开场利落",
+            "首段有具体事实/数字锚点",
+            "首段有时间锚，贴近热点"
+          ],
+          "fix": "首段 120 字内给出时间锚 + 具体事实，别先讲道理"
+        }
+      },
+      "gaps": [
+        {
+          "dim": "配图",
+          "gap": "5 张 / 基准 16 张",
+          "fix": "补到 16 张左右：一张封面 + 每 2–3 段一张场景图，图间要有信息递进而非重复"
+        }
+      ]
+    },
+    {
+      "file": "2026-12-07-youtube-ai-ai.json",
+      "date": "2026-12-07",
+      "form": "gzh-article",
+      "formLabel": "微信公众号 · 文章",
+      "target": "公众号",
+      "title": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
+      "score": 86.2,
+      "grade": "达标",
+      "viralSample": 53,
+      "benchmarkReliable": true,
+      "bench": {
+        "wordCount": 2884,
+        "images": 16,
+        "subheads": 1
+      },
+      "metrics": {
+        "wordCount": 2728,
+        "images": 5,
+        "subheads": 5,
+        "paragraphs": 24,
+        "lists": 2,
+        "quotes": 0,
+        "numbers": 3,
+        "firstParaLen": 72,
+        "firstParaAnchor": true,
+        "titleLen": 20,
+        "titleHasNumber": true,
+        "titleHasQuestion": false,
+        "avgParaLen": 114,
+        "imageCaptions": 5
+      },
+      "checks": {
+        "wordCount": {
+          "label": "字数",
+          "score": 25,
+          "weight": 25,
+          "target": 2884,
+          "value": 2728,
+          "notes": [
+            "为基准的 95%"
+          ],
+          "fix": "补具体案例与逐条解释，不要靠形容词堆字数"
+        },
+        "images": {
+          "label": "配图",
+          "score": 11.2,
+          "weight": 25,
+          "target": 16,
+          "value": 5,
+          "notes": [
+            "为基准的 31%"
+          ],
+          "fix": "封面定调 + 每 2–3 段一张场景图，图要有信息增量"
+        },
+        "structure": {
+          "label": "结构",
+          "score": 20,
+          "weight": 20,
+          "target": 1,
+          "value": 5,
+          "notes": [
+            "小标题 5 个，分节清晰",
+            "段落 24 段，节奏可读",
+            "有列表/引用块，信息可扫读"
+          ],
+          "fix": "长文按 3–5 个小标题分节，每节一个结论；贴图控制短段、多图"
+        },
+        "title": {
+          "label": "标题",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
+          "notes": [
+            "标题 20 字，长度合适",
+            "标题带具体数字，有确定感",
+            "标题有转折/悬念词"
+          ],
+          "fix": "标题 12–30 字，带数字或疑问，再加一个转折词"
+        },
+        "hook": {
+          "label": "开头钩子",
+          "score": 15,
+          "weight": 15,
+          "target": null,
+          "value": 72,
+          "notes": [
+            "首段 72 字，开场利落",
             "首段有具体事实/数字锚点",
             "首段有时间锚，贴近热点"
           ],

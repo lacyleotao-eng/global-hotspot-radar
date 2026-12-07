@@ -50,7 +50,7 @@
    "target": "公众号",
    "form": "gzh-article",
    "formLabel": "公众号文章",
-   "status": "rejected",
+   "status": "done",
    "leadHeadline": "YouTube调整AI音乐分成，争议关键是“完全由AI生成”怎么判",
    "angle": "解释订阅分成、广告收益与仿声检测三项措施的边界。",
    "outline": [
@@ -65,7 +65,7 @@
    "hasLead": true,
    "score": 83,
    "readyFile": "2026-12-07-youtube-ai-ai.json",
-   "auditScore": 75.6
+   "auditScore": 86.2
   },
   {
    "slug": "ai-agi",
@@ -107,7 +107,7 @@
    "target": "公众号",
    "form": "gzh-article",
    "formLabel": "公众号文章",
-   "status": "rejected",
+   "status": "done",
    "leadHeadline": "AI智能体不必达到AGI，也可能先学会为自己赚钱？",
    "angle": "以Microsoft AI负责人对自我维持型智能体的预测为切口，对照真实商业实验尚未盈利的结果。",
    "outline": [
@@ -122,7 +122,7 @@
    "hasLead": true,
    "score": 75,
    "readyFile": "2026-12-07-ai-agi.json",
-   "auditScore": 71.1
+   "auditScore": 86.2
   },
   {
    "slug": "crypto-math-weakness",
@@ -172,7 +172,7 @@
    "target": "公众号",
    "form": "gzh-article",
    "formLabel": "公众号文章",
-   "status": "rejected",
+   "status": "done",
    "leadHeadline": "AI发现加密弱点，互联网需要立刻换锁吗？",
    "angle": "拆解联合声明中“存在数学弱点”与“当前不是公众即时威胁”的区别，解释后量子迁移为何提速。",
    "outline": [
@@ -186,7 +186,7 @@
    "hasLead": true,
    "score": 75,
    "readyFile": "2026-12-07-crypto-math-weakness.json",
-   "auditScore": 72.8
+   "auditScore": 86.2
   },
   {
    "slug": "etsy",
@@ -798,5 +798,5 @@
    "auditScore": 100
   }
  ],
- "syncedAt": "2026-12-07T09:12:55+08:00"
+ "syncedAt": "2026-12-07T09:30:06+08:00"
 }

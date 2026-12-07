@@ -1,7 +1,7 @@
 {
   "version": 2,
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T09:12:55+08:00",
+  "generatedAt": "2026-12-07T09:30:10+08:00",
   "source": "ready",
   "totalScored": 363,
   "topPerTarget": {
@@ -12,79 +12,13 @@
   "groups": {
     "公众号": [
       {
-        "itemId": "5488ba5f41e37696",
-        "target": "公众号",
-        "pieceId": "gzh-article",
-        "form": "公众号文章",
-        "rank": 1,
-        "score": 75.6,
-        "grade": "接近",
-        "sourceTitle": "YouTube将全AI生成音乐排除在订阅分成之外，并推出歌声肖像检测",
-        "platform": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "region": "海外",
-        "verification": "已核实",
-        "heatStage": "未知",
-        "lead": {
-          "target": "公众号",
-          "headline": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
-          "angle": "YouTube将完全由AI生成的曲目排除在音乐订阅分成外，并推出歌声肖像检测；广告收入是否变化、曲目如何认定仍未披露。",
-          "outline": [
-            "这次调整管的是哪笔钱？",
-            "订阅收入和广告收入要分开看",
-            "仿声检测不是自动删除按钮",
-            "推荐、标记与分成是三条不同的线"
-          ],
-          "audience": "音乐人、厂牌、数字内容创作者",
-          "timeliness": "本周",
-          "priority": "高",
-          "risk": "不能写成YouTube全面封禁AI音乐或取消所有AI曲目收益。",
-          "basis": "YouTube官方博客2026-12-04及TechCrunch 2026-12-05报道。"
-        },
-        "breakdown": [],
-        "docFile": "2026-12-07-youtube-ai-ai.json"
-      },
-      {
-        "itemId": "a6a997cc7e1996e1",
-        "target": "公众号",
-        "pieceId": "gzh-article",
-        "form": "公众号文章",
-        "rank": 2,
-        "score": 72.8,
-        "grade": "接近",
-        "sourceTitle": "OpenAI与Anthropic称模型发现部分网络加密数学弱点，HN讨论升温",
-        "platform": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50775641",
-        "region": "海外",
-        "verification": "部分核实",
-        "heatStage": "成熟",
-        "lead": {
-          "target": "公众号",
-          "headline": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
-          "angle": "OpenAI与Anthropic称在未发布模型测试中发现部分密码学弱点，已向美国政府报告；具体算法与影响范围尚未公开。",
-          "outline": [
-            "联合声明确认了什么",
-            "“不是即时威胁”有明确归因",
-            "迁移时间为什么提前",
-            "最重要的仍是未知边界"
-          ],
-          "audience": "科技从业者、企业安全与云服务读者",
-          "timeliness": "本周",
-          "priority": "高",
-          "risk": "避免写成现有互联网加密已被攻破；未披露的算法与方法不得推测。",
-          "basis": "OpenAI与Anthropic 2026-12-05官方联合声明；AP同日报道。"
-        },
-        "breakdown": [],
-        "docFile": "2026-12-07-crypto-math-weakness.json"
-      },
-      {
         "itemId": "bc2d15f271c95501",
         "target": "公众号",
         "pieceId": "gzh-article",
         "form": "公众号文章",
-        "rank": 3,
-        "score": 71.1,
-        "grade": "接近",
+        "rank": 1,
+        "score": 86.2,
+        "grade": "达标",
         "sourceTitle": "Microsoft AI负责人在X警示自我维持型智能体可能先于AGI出现",
         "platform": "X",
         "url": "https://x.com/mustafasuleyman/status/2129423138874401075",
@@ -99,7 +33,8 @@
             "“自己养活自己”仍是一种预测",
             "15项业务做了77小时，结果是什么？",
             "实验能说明什么，不能说明什么",
-            "讨论重点应落在收入链条和控制权"
+            "讨论重点应落在收入链条和控制权",
+            "订单不等于自我维持，项目明细更能说明问题"
           ],
           "audience": "AI从业者、创业者与关注智能体治理的读者",
           "timeliness": "本周",
@@ -109,6 +44,74 @@
         },
         "breakdown": [],
         "docFile": "2026-12-07-ai-agi.json"
+      },
+      {
+        "itemId": "a6a997cc7e1996e1",
+        "target": "公众号",
+        "pieceId": "gzh-article",
+        "form": "公众号文章",
+        "rank": 2,
+        "score": 86.2,
+        "grade": "达标",
+        "sourceTitle": "OpenAI与Anthropic称模型发现部分网络加密数学弱点，HN讨论升温",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50775641",
+        "region": "海外",
+        "verification": "部分核实",
+        "heatStage": "成熟",
+        "lead": {
+          "target": "公众号",
+          "headline": "网络加密弱点会影响上网吗？两家实验室称暂非即时威胁",
+          "angle": "OpenAI与Anthropic称在未发布模型测试中发现部分密码学弱点，已向美国政府报告；具体算法与影响范围尚未公开。",
+          "outline": [
+            "联合声明确认了什么",
+            "“不是即时威胁”有明确归因",
+            "迁移时间为什么提前",
+            "最重要的仍是未知边界",
+            "把公开信息与未知边界分开"
+          ],
+          "audience": "科技从业者、企业安全与云服务读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "避免写成现有互联网加密已被攻破；未披露的算法与方法不得推测。",
+          "basis": "OpenAI与Anthropic 2026-12-05官方联合声明；AP同日报道。"
+        },
+        "breakdown": [],
+        "docFile": "2026-12-07-crypto-math-weakness.json"
+      },
+      {
+        "itemId": "5488ba5f41e37696",
+        "target": "公众号",
+        "pieceId": "gzh-article",
+        "form": "公众号文章",
+        "rank": 3,
+        "score": 86.2,
+        "grade": "达标",
+        "sourceTitle": "YouTube将全AI生成音乐排除在订阅分成之外，并推出歌声肖像检测",
+        "platform": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "region": "海外",
+        "verification": "已核实",
+        "heatStage": "未知",
+        "lead": {
+          "target": "公众号",
+          "headline": "3项AI音乐新规：全AI曲目不分订阅钱，却未被全面封禁",
+          "angle": "YouTube将完全由AI生成的曲目排除在音乐订阅分成外，并推出歌声肖像检测；广告收入是否变化、曲目如何认定仍未披露。",
+          "outline": [
+            "这次调整管的是哪笔钱？",
+            "订阅收入和广告收入要分开看",
+            "仿声检测不是自动删除按钮",
+            "推荐、标记与分成是三条不同的线",
+            "把三项措施拆开看，才能判断影响"
+          ],
+          "audience": "音乐人、厂牌、数字内容创作者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "不能写成YouTube全面封禁AI音乐或取消所有AI曲目收益。",
+          "basis": "YouTube官方博客2026-12-04及TechCrunch 2026-12-05报道。"
+        },
+        "breakdown": [],
+        "docFile": "2026-12-07-youtube-ai-ai.json"
       },
       {
         "itemId": "b57154b9aec1fa03",

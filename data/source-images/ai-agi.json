@@ -13,10 +13,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of santapickedup.com",
       "md5": "dcc604af91030061cb9d665997bcec4e",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 2,
@@ -28,10 +28,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of tackyandbright.com",
       "md5": "3064c4fa7028f8b9de975ebc0675ded6",
-      "status": "drop",
-      "reason": "无关商品网页截图，不用于本稿",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 3,
@@ -43,10 +43,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of translatedbytomorrow.com",
       "md5": "b74da3fcf71c344f463d7c7ad3bcabab",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 4,
@@ -58,10 +58,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of samedayfuneralprograms.com",
       "md5": "518ff28a2a2e1b1ea9bae94a220a9eb0",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 5,
@@ -73,10 +73,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of nolandrawingoffice.com",
       "md5": "c4f4ea3be809ff80bbf817cf3fa130d7",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 6,
@@ -88,10 +88,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of exhibitvolume.com",
       "md5": "e83ba69df85608cc29301c116921264a",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 7,
@@ -103,10 +103,10 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of shackatlas.com",
       "md5": "1985af5557f68ff52f3a93f3cd0595c6",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     },
     {
       "index": 8,
@@ -118,11 +118,133 @@
       "page": "https://andonlabs.com/evals/mmm-bench",
       "alt": "Homepage of jollytake.com",
       "md5": "d33c1aa0e9e931567e9b7bca5d838f54",
-      "status": "candidate",
-      "reason": "",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
       "crop": "",
-      "approved": false
+      "approved": true
     }
   ],
-  "approved": []
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-agi/raw-1.jpeg",
+      "bytes": 115274,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/wexford.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of santapickedup.com",
+      "md5": "dcc604af91030061cb9d665997bcec4e",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-agi/raw-2.jpeg",
+      "bytes": 228282,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/marsh.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of tackyandbright.com",
+      "md5": "3064c4fa7028f8b9de975ebc0675ded6",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/ai-agi/raw-3.jpeg",
+      "bytes": 134443,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/voss.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of translatedbytomorrow.com",
+      "md5": "b74da3fcf71c344f463d7c7ad3bcabab",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 4,
+      "file": "assets/source/ai-agi/raw-4.jpeg",
+      "bytes": 118836,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/brennan.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of samedayfuneralprograms.com",
+      "md5": "518ff28a2a2e1b1ea9bae94a220a9eb0",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 5,
+      "file": "assets/source/ai-agi/raw-5.jpeg",
+      "bytes": 139105,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/nolan.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of nolandrawingoffice.com",
+      "md5": "c4f4ea3be809ff80bbf817cf3fa130d7",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 6,
+      "file": "assets/source/ai-agi/raw-6.jpeg",
+      "bytes": 130587,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/ellison.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of exhibitvolume.com",
+      "md5": "e83ba69df85608cc29301c116921264a",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 7,
+      "file": "assets/source/ai-agi/raw-7.jpeg",
+      "bytes": 156940,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/pemberton.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of shackatlas.com",
+      "md5": "1985af5557f68ff52f3a93f3cd0595c6",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 8,
+      "file": "assets/source/ai-agi/raw-8.jpeg",
+      "bytes": 121285,
+      "w": 1200,
+      "h": 750,
+      "url": "https://andonlabs.com/images/mmm-bench/sites/sinclair.jpg",
+      "page": "https://andonlabs.com/evals/mmm-bench",
+      "alt": "Homepage of jollytake.com",
+      "md5": "d33c1aa0e9e931567e9b7bca5d838f54",
+      "status": "approved",
+      "reason": "Andon Labs MMM-Bench 业务首页截图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-07T09:25:14+08:00"
 }
