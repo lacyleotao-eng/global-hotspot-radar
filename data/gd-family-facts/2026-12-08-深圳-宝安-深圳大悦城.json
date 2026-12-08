@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-08-深圳-宝安-深圳大悦城",
+  "checkedAt": "2026-12-08T08:02:46+08:00",
+  "series": "gd-family",
+  "subject": "深圳宝安·大悦城商圈亲子半日路线",
+  "tickets": [
+    {
+      "name": "商场公共区域入场",
+      "price": null,
+      "unit": "元",
+      "note": "所查项目页未列统一入场票价；不写“免费”或推定收费。",
+      "source": "https://www.grandjoy.com/detail/350.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "place": "深圳大悦城",
+      "open": "10:00",
+      "close": "22:00",
+      "date": "周日至周四；政务号开业信息公布的常规时段，出行日需复核",
+      "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
+    },
+    {
+      "place": "深圳大悦城",
+      "open": "10:00",
+      "close": "22:30",
+      "date": "周五、周六及法定节假日；政务号开业信息公布的常规时段，出行日需复核",
+      "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
+    }
+  ],
+  "booking": "所查大悦城项目页未说明普通商场动线的预约要求。店铺、亲子游乐项目与临时展览各自的预订规则需按官方店铺/活动公告核实。",
+  "parking": {
+    "spaces": "近2500个",
+    "note": "大悦城控股项目页公布的车位数量，不代表实时空位；停车收费标准未在该页列出。",
+    "source": "https://www.grandjoy.com/detail/350.html"
+  },
+  "unknown": [
+    "商场公共区域是否有统一入场收费；游乐项目、影院、活动及各店票价。",
+    "当前停车收费、实时空位、儿童游乐项目身高/年龄规则。",
+    "开业公告发布的常规营业时段是否有后续调整，写稿/出行当天需复核。"
+  ],
+  "conflicts": [],
+  "sources": [
+    "https://www.grandjoy.com/detail/350.html",
+    "https://m.thepaper.cn/newsDetail_forward_31158860",
+    "https://www.youtube.com/watch?v=kj8QqI_fqE8"
+  ],
+  "videoMeta": {
+    "id": "kj8QqI_fqE8",
+    "title": "大悅城｜靈芝站｜星廚花園｜大悅食集｜食玩買齊全｜7層全面睇｜深圳商場",
+    "channel": "熙遊記",
+    "durationSeconds": 1458,
+    "uploadDate": "20260918",
+    "viewCount": 58697,
+    "source": "https://www.youtube.com/watch?v=kj8QqI_fqE8"
+  },
+  "notes": [
+    "“近2500个车位”是项目页公开的总量介绍，非实时车位或停车费。",
+    "开业公告发布时间为2025-07-11；出行日营业时间需看商场最新官方公告。"
+  ]
+}
