@@ -1,59 +1,164 @@
 {
   "slug": "2026-12-08-深圳-宝安-前海博物馆",
-  "checkedAt": "2026-12-08T08:02:46+08:00",
-  "series": "gd-family",
-  "subject": "深圳宝安·前海博物馆分时预约半日路线",
-  "tickets": [
+  "place": "深圳宝安 · 前海博物馆",
+  "checkedAt": "2026-12-08T09:28:00+08:00",
+  "video": {
+    "id": "igl06Phbwj0",
+    "publishedAt": "2026-10-24T03:01:09-07:00",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=igl06Phbwj0"
+  },
+  "hours": {
+    "days": "周二至周日",
+    "open": "10:00",
+    "close": "18:00",
+    "lastEntry": "17:00",
+    "closed": "周一（法定节假日和特殊情况除外）",
+    "source": "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0"
+  },
+  "booking": {
+    "method": "前海博物馆官方微信小程序实名预约；预约人须填写姓名、有效身份证件号及联系手机号等信息",
+    "release": "提前7天（不含参观当日）17:00起放号，票量有限，约满即止",
+    "slots": [
+      "10:00–12:00",
+      "12:00–14:00",
+      "14:00–17:00"
+    ],
+    "credential": "免费参观预约按预约时段凭本人预约二维码，从观众参观入口（1号门）核验入馆",
+    "limit": "一个账号每日可预约一次，单次最多预约5人",
+    "source": "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0"
+  },
+  "exhibitions": {
+    "free": [
+      "简明中国古代通史陈列",
+      "瑶光映世——中国古代玉器",
+      "窑火凝珍——中国古代瓷器",
+      "心澜澄澈——造像艺术特展",
+      "文明之光·生生不息——数字展"
+    ],
+    "paid": [
+      "青花青——千年淬炼青花瓷特展",
+      "长风万里——丝路文明特展"
+    ],
+    "paidPrice": "FAQ价格以图片展示，本稿未录入具体金额；以官方微信小程序当日票面为准",
+    "source": "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0"
+  },
+  "ageRules": {
+    "specificAgeRule": "官方票务答疑未列一般免费展的儿童年龄限制；预约仍按参观者实名信息办理，未核到专门儿童免预约口径。",
+    "source": "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0"
+  },
+  "address": {
+    "street": "深圳市前海合作区前湾四路272号",
+    "source": "https://wtl.sz.gov.cn/ztzl_78228/zdly/ssbwg/gzdt_81829/content/post_13027642.html"
+  },
+  "transport": {
+    "metro": "地铁5号线至前湾公园站，换乘接驳公交抵达；具体站点和班次以实时公交信息为准",
+    "source": "https://wtl.sz.gov.cn/gkmlpt/content/13/13027/post_13027659.html"
+  },
+  "parking": {
+    "status": "官方政府报道建议导航至前海博物馆停车场；当前停车预约规则、车位余量与收费金额未在本次可访问的官方资料摘要中核实，不写具体价格或可停保证",
+    "source": "https://wtl.sz.gov.cn/ztzl_78228/zdly/ssbwg/gzdt_81829/content/post_13027642.html"
+  },
+  "recommendedSchedule": [
     {
-      "name": "免费展览实名预约",
-      "price": 0,
-      "unit": "元",
-      "note": "官方列明的基础展览免费预约参观；按所选场次入馆。",
-      "source": "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=14b26eea8e2a4581bd0539fb969ad672&type=1"
+      "time": "预约前7天17:00起",
+      "plan": "在前海博物馆官方微信小程序为每位参观者填实名信息，优先选10:00–12:00入馆时段",
+      "kind": "预约规定"
     },
     {
-      "name": "收费特展",
-      "price": null,
-      "unit": "元",
-      "note": "官方文章说明收费特展需购票，但本次所查公开页未列当前价格；不套用旧票价。",
-      "source": "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=14b26eea8e2a4581bd0539fb969ad672&type=1"
-    }
-  ],
-  "heightRules": [],
-  "ageRules": [],
-  "hours": [
+      "time": "09:00后出发",
+      "plan": "按出发地查询实时公交；若乘地铁，5号线至前湾公园站后换乘接驳公交",
+      "kind": "编辑建议；不声称固定耗时"
+    },
     {
-      "place": "前海博物馆",
-      "open": "10:00",
-      "close": "18:00",
-      "lastEntry": "17:00",
-      "date": "周二至周日；周一闭馆，法定节假日和特殊情况除外",
-      "source": "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0"
+      "time": "10:00–10:30",
+      "plan": "凭预约二维码由1号门按预约时段核验入馆并安检",
+      "kind": "预约规定＋编辑建议"
+    },
+    {
+      "time": "10:30–12:00",
+      "plan": "先看简明中国古代通史陈列，按孩子兴趣选看重点展柜",
+      "kind": "编辑建议"
+    },
+    {
+      "time": "12:00–12:30",
+      "plan": "预留饮水、如厕与休息时间；馆内餐饮及二次入馆规则出发前向服务台核实",
+      "kind": "编辑建议；服务细节未核"
+    },
+    {
+      "time": "12:30–14:30",
+      "plan": "选玉器、瓷器、造像或数字展中的一至两项继续参观",
+      "kind": "编辑建议；展览为官方列出的免费展"
+    },
+    {
+      "time": "14:30–15:00",
+      "plan": "回到孩子最感兴趣的展区或按导览收尾；预约入馆不代表展厅内容当天不变",
+      "kind": "编辑建议"
     }
   ],
-  "booking": "实行实名预约、限流、错峰。免费展通过“前海博物馆”官方微信小程序预约；每日分10:00–12:00、12:00–14:00、14:00–17:00三个入馆时段。官方答疑说明可提前7天（不含参观当日）每天17:00起预约/购买，票量有限。收费特展须在官方小程序购票；具体价格以小程序展示为准。",
   "unknown": [
-    "收费特展当前票价（官方票务答疑中的票价表以图片呈现，文本检索无法读取；以官方小程序下单页为准）、优惠票年龄/证件规则。",
-    "当日预约余票、婴儿车路线、停车位与收费。"
+    "馆内餐饮、休息及母婴设施的当前开放信息",
+    "推车可否进入各展厅及馆内借用规则",
+    "接驳公交当前站点、班次及候车时长",
+    "停车场收费、预约规则和实时余位",
+    "收费特展的当前票价图片具体金额",
+    "免费预约二维码以外是否新增现场核验要求"
   ],
   "conflicts": [],
   "sources": [
-    "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=14b26eea8e2a4581bd0539fb969ad672&type=1",
     "https://mobile.shenzhenmuseum.com/qian-hai/detail?resId=14b26eea8e2a4581bd0539fb969ad672&type=0",
+    "https://wtl.sz.gov.cn/gkmlpt/content/13/13027/post_13027659.html",
+    "https://wtl.sz.gov.cn/ztzl_78228/zdly/ssbwg/gzdt_81829/content/post_13027642.html",
     "https://www.youtube.com/watch?v=igl06Phbwj0"
   ],
-  "videoMeta": {
-    "id": "igl06Phbwj0",
-    "title": "【深圳新景點推介】前海博物館超壯觀開箱！免費參觀預約攻略＋AI魔鏡導覽",
-    "channel": "Joyce的留白日常 and 熊熊吃貨生活",
-    "durationSeconds": 1034,
-    "uploadDate": "20261024",
-    "viewCount": 34517,
-    "source": "https://www.youtube.com/watch?v=igl06Phbwj0"
-  },
-  "notes": [
-    "免费展和收费特展分开记价；视频标题“免费参观”不能外推到全部特展。",
-    "官方票务答疑给出的票价图未能通过可读网页文本核价，未引用二手价格，也不估算。",
-    "按官方预约时段拆出的路线为编辑建议，不代表馆方推荐停留时长。"
+  "imageCaptures": [
+    {
+      "file": "img/01-early-history-gallery.jpg",
+      "seconds": 345,
+      "timestamp": "00:05:45",
+      "caption": "简明通史展厅中的器物与墙面图示",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    },
+    {
+      "file": "img/02-gallery-display.jpg",
+      "seconds": 405,
+      "timestamp": "00:06:45",
+      "caption": "展柜中的小型文物与说明牌",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    },
+    {
+      "file": "img/03-porcelain-vase.jpg",
+      "seconds": 525,
+      "timestamp": "00:08:45",
+      "caption": "瓷器展区中的彩绘瓷瓶",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    },
+    {
+      "file": "img/04-porcelain-tableware.jpg",
+      "seconds": 645,
+      "timestamp": "00:10:45",
+      "caption": "展台上的瓷器餐具陈列",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    },
+    {
+      "file": "img/05-small-artefacts.jpg",
+      "seconds": 705,
+      "timestamp": "00:11:45",
+      "caption": "展台上的玉石与小型器物",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    },
+    {
+      "file": "img/06-sculpture-gallery.jpg",
+      "seconds": 765,
+      "timestamp": "00:12:45",
+      "caption": "造像展区中的小型雕塑陈列",
+      "reviewed": true,
+      "crop": "left 1560px × top 1020px; watermark edge and subtitle band removed"
+    }
   ]
 }

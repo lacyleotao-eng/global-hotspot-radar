@@ -11,9 +11,9 @@
  },
  "counts": {
   "total": 86,
-  "待拆": 14,
-  "观察": 31,
-  "已拆": 41
+  "已拆": 43,
+  "待拆": 12,
+  "观察": 31
  },
  "items": [
   {
@@ -36,8 +36,8 @@
    "queueWhy": "近期广州博物馆题材；画面有多组展厅与文物空镜，能按两展区和预约时段排半日表。官方开放时段、10元全票/5元半价、免费预约及实名预约均见[南越王博物院参观页](https://www.nywmuseum.org.cn/News/VisitIndex/Visit)。",
    "freshnessTier": "qualified",
    "fallbackReason": "",
-   "status": "待拆",
-   "queue": 1
+   "status": "已拆",
+   "slug": "2026-12-08-广州-越秀-南越王博物院"
   },
   {
    "id": "igl06Phbwj0",
@@ -59,8 +59,8 @@
    "queueWhy": "新馆视频画面含展品、展厅与空中花园，能写预约时段＋参观顺序；官方明示免费展实名预约、收费特展需购票，入馆时段和闭馆日可核。[前海博物馆票务答疑](https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=14b26eea8e2a4581bd0539fb969ad672&type=1)。",
    "freshnessTier": "qualified",
    "fallbackReason": "",
-   "status": "待拆",
-   "queue": 2
+   "status": "已拆",
+   "slug": "2026-12-08-深圳-宝安-前海博物馆"
   },
   {
    "id": "kj8QqI_fqE8",
@@ -216,7 +216,7 @@
    "status": "待拆",
    "note": "2026-11 新片，字幕拿不到",
    "score": 6,
-   "queue": 7,
+   "queue": 15,
    "queueWhy": "雨天备选，横琴室内乐园；12-05 16:40 提到双月湾之前：双月湾条是 36 分钟酒店开箱、无人像可控画面、酒店名与房价都没有官方口径，做不出「固定票价 + 身高线」",
    "dateReview": "原视频页核实：2026-11-27；已恢复待拆",
    "publishedAt": "20261127",

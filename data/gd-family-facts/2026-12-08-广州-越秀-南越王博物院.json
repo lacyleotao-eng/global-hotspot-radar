@@ -1,73 +1,207 @@
 {
   "slug": "2026-12-08-广州-越秀-南越王博物院",
-  "checkedAt": "2026-12-08T08:02:46+08:00",
-  "series": "gd-family",
-  "subject": "广州越秀·南越王博物院亲子半日路线",
+  "place": "广州越秀 · 南越王博物院（王墓展区＋王宫展区）",
+  "checkedAt": "2026-12-08T09:00:17+08:00",
+  "video": {
+    "id": "dp3D8ztKpnM",
+    "publishedAt": "2026-12-03T02:30:17-08:00",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=dp3D8ztKpnM"
+  },
+  "hours": [
+    {
+      "days": "周二至周日",
+      "open": "09:00",
+      "close": "17:30",
+      "stopEntry": "17:00",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "days": "周一",
+      "note": "闭馆；遇国家法定假期照常开放",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    }
+  ],
   "tickets": [
     {
-      "name": "王宫展区",
-      "price": 0,
-      "unit": "元",
-      "note": "免费参观，实行实名预约；预约成功后按证件或二维码入场。",
-      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
-    },
-    {
-      "name": "王墓展区全票",
+      "place": "王墓展区",
+      "name": "全票",
       "price": 10,
-      "unit": "元/人",
-      "note": "常规全票；不包含墓室下层参观。",
       "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
     },
     {
-      "name": "王墓展区半价票",
+      "place": "王墓展区",
+      "name": "半价票",
       "price": 5,
-      "unit": "元/人",
-      "note": "适用人群以院方票务细则为准；不包含墓室下层参观。",
+      "note": "全日制大学本科及以下学历学生、60–64周岁人士等符合条件者",
       "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "place": "王墓展区",
+      "name": "免费票",
+      "price": 0,
+      "note": "未满18周岁未成年人等符合条件者；免费不免票，需线上预约或凭证件到人工窗口领票",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "place": "王宫展区",
+      "name": "免费预约参观",
+      "price": 0,
+      "note": "官方公众号菜单“参观预约”→“王宫预约”；预约成功无需取票",
+      "source": "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12622"
     }
   ],
   "heightRules": [],
   "ageRules": [
     {
-      "rule": "未满18周岁未成年人可申领免费票；免费不免票，入场前须预约或按院方规则在窗口申领。",
+      "rule": "未满18周岁未成年人可申领免费票；需线上预约或凭有效证件到人工窗口领免费票",
       "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
     },
     {
-      "rule": "年满65周岁人士可申领免费票；免费不免票，入场前须预约或按院方规则在窗口申领。",
-      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+      "rule": "未满14周岁（含）参观王墓墓室下层须由成年人陪同",
+      "source": "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12469"
     }
   ],
-  "hours": [
+  "lowerChamber": {
+    "booking": "免费实名预约；提前1天预约；每日09:00放票；一人一票；凭身份证原件核验；每小时上限25人；按预约时段参观，每人停留不超过20分钟",
+    "hours": "09:00–17:00，分时段动态管理",
+    "minorRule": "未满14周岁（含）须成年人陪同",
+    "unknown": [
+      "预约余量",
+      "是否遇维护期暂停"
+    ],
+    "source": "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12469"
+  },
+  "areas": [
     {
-      "place": "王宫展区、王墓展区",
-      "open": "09:00",
-      "close": "17:30",
-      "lastEntry": "17:00",
-      "date": "周二至周日；周一闭馆，国家法定假日照常开放",
+      "place": "王墓展区",
+      "address": "广州市越秀区解放北路867号",
+      "metro": "地铁2号线越秀公园站E出口",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "place": "王宫展区",
+      "currentEntry": "西门：北京路374号（近广东省财政厅）",
+      "currentOpenAreas": [
+        "南汉宫殿馆",
+        "户外区域",
+        "陈列楼",
+        "古代水井馆"
+      ],
+      "currentlyClosed": [
+        "南越宫苑馆",
+        "东门"
+      ],
+      "note": "因展陈调整，自2026-10-08起暂停开放，恢复时间另行通知",
+      "source": "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12622"
+    },
+    {
+      "place": "王宫展区",
+      "address": "广州市越秀区中山四路316号（常规地址）",
+      "metro": "地铁1、2号线公园前站F出口（常规指引；目前按临时西门北京路374号导航）",
       "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
     }
   ],
-  "booking": "全员实名预约。王宫展区免费预约、王墓展区门票及墓室下层参观均通过“南越王博物院”官方微信公众号办理；墓室下层可提前一天预约。请按所约时段入场。",
-  "unknown": [
-    "王宫展区及墓室下层当日余票、临时闭展信息。",
-    "停车位及停车收费；官网仅说明提供婴儿车租借，不代表全线无障碍。"
+  "services": [
+    {
+      "service": "王墓展区自助行李寄存柜；王宫展区免费行李寄存",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "service": "可咨询租借婴儿车、轮椅等；租借费用未核到",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    },
+    {
+      "service": "两展区每天09:30有免费定时定点讲解，限20人，额满即止",
+      "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit"
+    }
   ],
-  "conflicts": [],
+  "recommendedSchedule": [
+    {
+      "time": "09:00",
+      "plan": "到王墓展区，按当日预约时段入场；先问服务台09:30免费讲解余位",
+      "kind": "编辑建议（以预约时段为准）"
+    },
+    {
+      "time": "09:30",
+      "plan": "有名额则听免费讲解；无名额按展区指引自行参观",
+      "kind": "建议安排；官方讲解时刻及名额见来源"
+    },
+    {
+      "time": "10:00–12:00",
+      "plan": "参观王墓展区；墓室下层仅在提前一天抢到免费预约时加入",
+      "kind": "编辑建议"
+    },
+    {
+      "time": "12:00–13:30",
+      "plan": "午餐并预留转场时间；两展区分址，单独导航",
+      "kind": "编辑建议，未声称固定交通时长"
+    },
+    {
+      "time": "13:30–16:30",
+      "plan": "从王宫展区当前开放的西门进入，参观开放区域；给闭馆前留出缓冲",
+      "kind": "编辑建议"
+    }
+  ],
+  "unknown": [
+    "王墓展区与王宫展区之间的实时交通时长",
+    "墓室下层预约实时余量及维护暂停日期",
+    "婴儿车租借费用和数量",
+    "假期具体延长开放安排（以当日公告为准）"
+  ],
+  "conflicts": [
+    {
+      "item": "王宫展区入馆门",
+      "olderGeneralGuide": "参观页常规介绍为东门（中山四路316号）进入",
+      "currentNotice": "2026-10-08起东门及南越宫苑馆暂停开放；目前由西门（北京路374号）出入",
+      "handling": "稿件采用较新的王宫展区参观指南，出发前再看当日公告",
+      "sources": [
+        "https://www.nywmuseum.org.cn/News/VisitIndex/Visit",
+        "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12622"
+      ]
+    }
+  ],
   "sources": [
     "https://www.nywmuseum.org.cn/News/VisitIndex/Visit",
+    "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12622",
+    "https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12469",
     "https://www.youtube.com/watch?v=dp3D8ztKpnM"
   ],
-  "videoMeta": {
-    "id": "dp3D8ztKpnM",
-    "title": "广州旅游必去！南越王博物馆全攻略：2200年历史的第二代南越王赵眜陵墓到底看什么？",
-    "channel": "PPPaul 食光之旅",
-    "durationSeconds": 1372,
-    "uploadDate": "20261203",
-    "viewCount": 149,
-    "source": "https://www.youtube.com/watch?v=dp3D8ztKpnM"
-  },
-  "notes": [
-    "官網原文将免费票称为“免费不免票”；不要把王宫、王墓两区拼成一张通票。",
-    "官方时段可作为编辑排程边界；建议行程时间不是院方保证的游览时长。"
+  "imageCaptures": [
+    {
+      "file": "img/01-king-tomb-gallery.jpg",
+      "seconds": 225,
+      "timestamp": "00:03:45"
+    },
+    {
+      "file": "img/02-ceramic-pillows.jpg",
+      "seconds": 395,
+      "timestamp": "00:06:35"
+    },
+    {
+      "file": "img/03-gallery-case.jpg",
+      "seconds": 480,
+      "timestamp": "00:08:00"
+    },
+    {
+      "file": "img/04-blue-gallery.jpg",
+      "seconds": 650,
+      "timestamp": "00:10:50"
+    },
+    {
+      "file": "img/05-open-air-ruins.jpg",
+      "seconds": 735,
+      "timestamp": "00:12:15"
+    },
+    {
+      "file": "img/06-bronze-display.jpg",
+      "seconds": 990,
+      "timestamp": "00:16:30"
+    },
+    {
+      "file": "img/07-bronze-vessels.jpg",
+      "seconds": 1075,
+      "timestamp": "00:17:55"
+    }
   ]
 }
