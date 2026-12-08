@@ -28,7 +28,7 @@ const page = (await task.pages())[0] || await task.adopt((await task.tabs())[0].
 
 // 先确保在 youtube.com 域名下，cookie 才是新鲜的
 if (!/youtube\.com/.test(page.url ? page.url() : "")) {
-  await page.goto("https://www.youtube.com/", { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.goto("https://www.youtube.com/", { waitUntil: "domcontentloaded", timeout: 2147483647 });
   await page.waitForTimeout(1500);
 }
 

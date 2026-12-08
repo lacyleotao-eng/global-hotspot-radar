@@ -1,0 +1,33 @@
+{
+ "id": "BV1VpZpYzEGE",
+ "bvid": "BV1VpZpYzEGE",
+ "source": "bilibili",
+ "aid": 114257085597301,
+ "cid": 29167846827,
+ "title": "白酒暴跌67%！啤酒式微， 强爽8度如何撬动80亿市场？",
+ "channel": "财经不眠姐",
+ "channelMid": 531131239,
+ "duration": 493,
+ "viewCount": 1133578,
+ "uploadDate": "20250331",
+ "webpage": "https://www.bilibili.com/video/BV1VpZpYzEGE",
+ "category": "商业 / 消费品牌",
+ "categoryKey": "other",
+ "guideTitle": "8度强爽怎么切开市场：8步拆解预调酒产品策略",
+ "dek": "把视频里的强爽8度和80亿市场说法拆成可复用的产品分析步骤，并用公司披露与统计口径核对；不把播放量、行业估算、公司营收和酒类总销量混为一谈。",
+ "steps": 9,
+ "images": 8,
+ "cover": "img/01-strong-brand.jpg",
+ "digestAt": "2026-12-08",
+ "stats": {
+  "view": 1133578,
+  "like": 20136,
+  "favorite": 2640,
+  "coin": 1153,
+  "share": 2315,
+  "danmaku": 1744,
+  "danmakuSampled": 1200
+ },
+ "transcriptSource": "local-asr:faster-whisper-small",
+ "note": "公司披露和国家统计局答复用于限定视频中的市场叙事；本稿不提供饮酒、医疗或投资建议。"
+}

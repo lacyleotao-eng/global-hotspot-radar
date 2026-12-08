@@ -102,11 +102,7 @@ def search(q, n, tries=3):
     ]
     last = ""
     for i in range(tries):
-        try:
-            p = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
-        except subprocess.TimeoutExpired:
-            print(f"  [warn] {q}: 搜索详情超时，跳过此关键词", flush=True)
-            return []
+        p = subprocess.run(cmd, capture_output=True, text=True)
         if p.returncode == 0:
             try:
                 return json.loads(p.stdout).get("entries") or []

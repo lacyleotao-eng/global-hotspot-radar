@@ -6,7 +6,7 @@ import urllib.error
 import urllib.request
 
 
-def youtube_published_date(video_id, url=None, timeout=18):
+def youtube_published_date(video_id, url=None):
     if not video_id and not url:
         return None
     target = url or f"https://www.youtube.com/watch?v={video_id}"
@@ -20,7 +20,7 @@ def youtube_published_date(video_id, url=None, timeout=18):
         },
     )
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as response:
+        with urllib.request.urlopen(req) as response:
             html = response.read(2_500_000).decode("utf-8", "replace")
     except (urllib.error.URLError, TimeoutError, OSError):
         return None

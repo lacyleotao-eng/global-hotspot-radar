@@ -55,11 +55,7 @@ def fetch_mhtml(video_id: str, work: Path) -> Path | None:
            f"https://www.youtube.com/watch?v={video_id}"]
     if Path(COOKIES).exists():
         cmd[1:1] = ["--cookies", COOKIES]
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
-    except subprocess.TimeoutExpired:
-        print(f"  [timeout] {video_id}")
-        return None
+    r = subprocess.run(cmd, capture_output=True, text=True)
     if not out.exists():
         msg = (r.stderr or "").strip().splitlines()[-1:] or ["?"]
         print(f"  [fail] {video_id}｜{msg[0][:110]}")

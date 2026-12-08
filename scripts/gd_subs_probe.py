@@ -10,7 +10,7 @@ COOKIES = "/tmp/yt_cookies.txt"
 def probe(vid):
     cmd = ["yt-dlp", "--cookies", COOKIES, "-J", "--no-warnings",
            "-f", "sb0", "--skip-download", f"https://www.youtube.com/watch?v={vid}"]
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+    p = subprocess.run(cmd, capture_output=True, text=True)
     if p.returncode != 0:
         return {"id": vid, "err": ((p.stderr or "").strip().splitlines() or ["fail"])[-1][:90]}
     d = json.loads(p.stdout)

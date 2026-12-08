@@ -17,6 +17,7 @@
   - 已经出过稿的 videoId 会自动排除（读 data/yt-digest/index.json），避免重复拆解。
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import random
 import re
@@ -30,7 +31,6 @@ ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "data" / "yt-digest" / "inbox"
 INDEX = ROOT / "data" / "yt-digest" / "index.json"
 COOKIES = "/tmp/yt_cookies.txt"
-SEARCH_TIMEOUT_SECONDS = 180
 
 # 每天要发的篇数（站点、选题、质检都读这个口径）
 DAILY_TARGET = 4   # 2026-12-03：普通攻略 10 → 4 篇（省下的产能给广东亲子线）
@@ -97,24 +97,46 @@ def ymd(d):
 
 
 def run_search(query, n, cookie_args):
-    cmd = [
-        "yt-dlp", "-J", "--no-warnings",
-        *cookie_args,
-        f"ytsearch{n}:{query}",
-    ]
-    try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=SEARCH_TIMEOUT_SECONDS)
-    except subprocess.TimeoutExpired:
-        print(f"  [warn] 搜索超时（{SEARCH_TIMEOUT_SECONDS} 秒）：{query}")
-        return []
+    # Keep the established yt-dlp query and keyword rotation, but use flat
+    # playlist results: current YouTube search cards often have no downloadable
+    # format, so resolving every result's formats can fail the entire query.
+    cmd = ["yt-dlp", "-J", "--flat-playlist", "--no-warnings", *cookie_args,
+           f"ytsearch{n}:{query}"]
+    out = subprocess.run(cmd, capture_output=True, text=True)
     if out.returncode != 0:
-        print(f"  [warn] 搜索失败：{query}｜{out.stderr.strip().splitlines()[-1][:120] if out.stderr.strip() else ''}")
+        err = (out.stderr or "").strip().splitlines()
+        print(f"  [warn] 搜索失败：{query}｜{err[-1][:120] if err else ''}")
         return []
     try:
         data = json.loads(out.stdout)
     except Exception:
         return []
     return data.get("entries") or []
+
+
+def resolve_metadata(entry, cookie_args):
+    """Fetch exact metadata for one shortlisted result without a run timeout."""
+    video_id = entry.get("id")
+    if not video_id:
+        return entry
+    url = entry.get("webpage_url") or f"https://www.youtube.com/watch?v={video_id}"
+    cmd = ["yt-dlp", "-J", "--no-warnings", "-f", "sb0", "--skip-download",
+           *cookie_args, url]
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    if result.returncode != 0:
+        err = (result.stderr or "").strip().splitlines()
+        print(f"    [meta] 详情读取失败 {video_id}：{err[-1][:120] if err else '未知错误'}")
+        return entry
+    try:
+        detail = json.loads(result.stdout)
+    except Exception:
+        return entry
+    merged = dict(entry)
+    for key in ("id", "title", "channel", "uploader", "duration", "upload_date",
+                "timestamp", "view_count", "webpage_url"):
+        if detail.get(key) is not None:
+            merged[key] = detail[key]
+    return merged
 
 
 def upload_day(entry):
@@ -137,10 +159,7 @@ def upload_day(entry):
 def probe_subs(url, cookie_args):
     """探一下这支片子有没有字幕轨（人工或自动）。实测 5 秒/条，比写完稿才发现没字幕便宜得多。"""
     cmd = ["yt-dlp", "--list-subs", "--skip-download", "--no-warnings", *cookie_args, url]
-    try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-    except subprocess.TimeoutExpired:
-        return None
+    out = subprocess.run(cmd, capture_output=True, text=True)
     txt = (out.stdout or "") + (out.stderr or "")
     if "has no subtitles" in txt and "has no automatic captions" in txt:
         return False
@@ -183,13 +202,15 @@ def slugify(text, maxlen=42):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--types", default="", help="逗号分隔的类型 key，默认按日期轮换 10 类")
+    ap.add_argument("--query", default="", help="单类型补搜时覆盖当天轮换词；不传时沿用原关键词轮换")
     ap.add_argument("--n-types", type=int, default=DAILY_TARGET, help="轮换多少个类型（=每天篇数）")
     ap.add_argument("--per", type=int, default=4, help="每个类型保留几条候选")
     ap.add_argument("--search-results", type=int, default=30,
                     help="每个轮换关键词展开的 YouTube 搜索结果数（默认 30，减少前排旧稿/已用稿耗尽候选）")
     ap.add_argument("--plan", action="store_true", help="产出选题计划 inbox/<日期>-plan.json")
     ap.add_argument("--append-plan", action="store_true", help="补类型时保留当天已有且未作废的计划条目")
-    ap.add_argument("--no-probe", dest="probe", action="store_false", help="跳过字幕探测（快，但会把没字幕的片子排进计划）")
+    ap.add_argument("--no-probe", dest="probe", action="store_false",
+                    help="跳过 yt-dlp 字幕列表探测；写稿前仍需在 YouTube 转写面板核实")
     ap.set_defaults(probe=True)
     ap.add_argument("--min-views", type=int, default=10000, help="优先播放量门槛；首选候选不足时允许标注回退项")
     ap.add_argument("--max-days", type=int, default=365, help="优先最近 N 天；首选候选不足时允许标注回退项（0 = 不限；日期未知始终跳过）")
@@ -226,11 +247,27 @@ def main():
             print(f"[warn] 未知类型 {t}")
             continue
         # 用 crc32 而不是内置 hash：内置 hash 每个进程都变，同一天跑两次会选到不同搜索词
-        q = random.Random(int(date.today().strftime("%Y%m%d")) + zlib.crc32(t.encode()) % 999).choice(qs)
+        q = args.query or random.Random(int(date.today().strftime("%Y%m%d")) + zlib.crc32(t.encode()) % 999).choice(qs)
         print(f"[search] {t} ← {q}")
         entries = run_search(q, args.search_results, cookie_args)
+        search_count = len(entries)
+        # Search cards already include title, duration and views. Resolve exact
+        # upload dates only for likely usable long-form candidates instead of
+        # making detail requests for all 30 results before filtering.
+        detail_candidates = [e for e in entries
+                             if e.get("id") and e.get("id") not in seen
+                             and (not e.get("duration") or args.min_dur <= int(e.get("duration") or 0) <= args.max_dur)]
+        detail_candidates.sort(key=lambda e: (title_score(e.get("title") or ""),
+                                               int(e.get("view_count") or 0)), reverse=True)
+        detail_limit = min(len(detail_candidates), max(12, args.per * 6))
+        to_resolve = [e for e in detail_candidates[:detail_limit] if upload_day(e) is None]
+        if to_resolve:
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                resolved = list(pool.map(lambda e: resolve_metadata(e, cookie_args), to_resolve))
+            resolved_by_id = {e.get("id"): e for e in resolved}
+            entries = [resolved_by_id.get(e.get("id"), e) for e in entries]
         counters = {"重复/已出稿": 0, "日期未知": 0, "未来日期": 0,
-                    "时长不符": 0, "无字幕": 0, "候选": 0}
+                    "时长不符": 0, "字幕列表为空待核": 0, "候选": 0}
         rows = []
         for e in entries:
             vid = e.get("id")
@@ -284,19 +321,26 @@ def main():
                                  x["score"], x["views"]), reverse=True)
 
         kept = 0
-        probed = 0
-        for r in rows:
-            if kept >= args.per or probed >= args.per * 3:
+        probe_rows = rows[:args.per * 3]
+        if args.probe:
+            # Probe the same first six ranked candidates concurrently so a
+            # slow subtitle response cannot stall the whole category.
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                probe_results = list(pool.map(lambda r: probe_subs(r["url"], cookie_args), probe_rows))
+        else:
+            probe_results = [None] * len(probe_rows)
+        for r, has in zip(probe_rows, probe_results):
+            if kept >= args.per:
                 break
             if args.probe:
-                probed += 1
-                has = probe_subs(r["url"], cookie_args)
-                if has is False:
-                    print(f"    [skip] 无字幕：{r['title'][:36]}")
-                    counters["无字幕"] += 1
-                    seen.add(r["videoId"])
-                    continue
                 r["hasSubs"] = has
+                if has is False:
+                    # yt-dlp's subtitle list can be empty while the YouTube
+                    # transcript panel still exposes captions. Keep the lead;
+                    # the writing step must verify the actual transcript before
+                    # drafting, then abandon it only if that panel is also empty.
+                    r["transcriptCheck"] = "yt-dlp字幕列表为空；写稿前核对YouTube转写面板"
+                    counters["字幕列表为空待核"] += 1
             seen.add(r["videoId"])
             picks.append(r)
             kept += 1
@@ -304,9 +348,9 @@ def main():
 
         if entries:
             summary = "，".join(f"{name} {count}" for name, count in counters.items())
-            print(f"  [scan] {t} 搜索结果 {len(entries)} 条；{summary}")
+            print(f"  [scan] {t} 搜索结果 {search_count} 条；{summary}")
         else:
-            print(f"  [scan] {t} 无搜索结果（详情见上方超时/错误提示）")
+            print(f"  [scan] {t} 无搜索结果（详情见上方读取错误提示）")
 
     INBOX.mkdir(parents=True, exist_ok=True)
     today = date.today()
@@ -431,7 +475,7 @@ def write_plan(today, picks, types, append_existing=False, max_days=365, min_vie
         "items": items,
     }
     path.write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")
-    print(f"[plan] {len(items)} 条（目标 {DAILY_TARGET} + 备胎 {len(items) - DAILY_TARGET}）→ {path.relative_to(ROOT)}")
+    print(f"[plan] {len(items)} 条（目标 {DAILY_TARGET} + 备胎 {max(0, len(items) - DAILY_TARGET)}）→ {path.relative_to(ROOT)}")
     preferred_n = sum(1 for it in items if it.get("freshnessTier") == "preferred")
     if preferred_n < len(items):
         print(f"[plan] 优先条件 {preferred_n} 条；回退候选 {len(items) - preferred_n} 条，原因见 freshnessTier/fallbackReason")

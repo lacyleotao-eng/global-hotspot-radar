@@ -9,7 +9,7 @@
   python3 scripts/gd_claim.py --observe <id> --reason <原因>  # 过期或来源不明，不再进入生产队列
   python3 scripts/gd_claim.py --slot 2        # 标明第几轮（写进 claim 便于排查）
 
-认领超时：claim 超过 6 小时且目录里没有 article.html，视为废弃，可被重新取。
+认领不会按经过时间自动过期。任务中断后，先确认原任务已经结束，再用 --release 手动退回队列。
 """
 import argparse
 import json
@@ -20,9 +20,7 @@ from gd_video_meta import youtube_published_date
 
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "data/gd-family-plan.json"
-DIGEST = ROOT / "data/yt-digest"
 TZ = timezone(timedelta(hours=8))
-STALE = timedelta(hours=6)
 
 
 def now():
@@ -50,19 +48,6 @@ def save(plan):
     PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def claim_expired(it):
-    c = it.get("claim")
-    if not c:
-        return True
-    try:
-        at = datetime.fromisoformat(c["at"])
-    except Exception:
-        return True
-    if (DIGEST / c.get("slug", "_none")).joinpath("article.html").exists():
-        return False
-    return now() - at > STALE
-
-
 def published_day(it):
     raw = it.get("publishedAt") or ""
     for fmt in ("%Y%m%d", "%Y-%m-%d"):
@@ -79,6 +64,10 @@ def pick(plan, slot=None, peek=False):
     changed = False
     eligible = []
     for it in cands:
+        # A claimed item stays owned by its current run until it is completed
+        # or explicitly released; elapsed wall-clock time never reassigns it.
+        if it["status"] == "在写":
+            continue
         published = published_day(it)
         if published is None:
             published = youtube_published_date(it.get("id"), it.get("url"))
@@ -101,8 +90,6 @@ def pick(plan, slot=None, peek=False):
             continue
         it["ageDays"] = age_days
         changed = True
-        if it["status"] == "在写" and not claim_expired(it):
-            continue
         eligible.append(it)
 
     # Queue numbers already encode the date/heat ranking from the scan. Keep

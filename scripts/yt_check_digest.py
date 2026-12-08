@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""视频拆解稿机械质检：一天 10 篇靠人眼盯不住，能自动判的全自动。
+"""视频拆解稿机械质检：普通攻略每日目标 4 篇，并检查广东亲子与 B 站稿件。
 
 查这些（硬性，任一不过即 fail）：
   1. article.html / meta.json / img/ 存在
@@ -8,7 +8,7 @@
   4. 正文不同时间戳 ≥ 5 个（<span class="ts">）
   5. 每张 <img> 都在 <figure> 里且有 <figcaption>
   6. meta.cover 指向的文件存在
-  7. meta.steps 与正文 <h2><span class="num"> 数量一致
+  7. meta.steps 与正文步骤标题数一致（支持 <h2><span class="num"> 和普通 <h2>）
   8. 封面/正文里出现频道名当图注时提示人工复核
 
 查不了的（必须人工）：画面里有没有博主出镜/自拍/手持/筷子/路人正脸。
@@ -16,7 +16,7 @@
 用法：
   python3 scripts/yt_check_digest.py               # 今天
   python3 scripts/yt_check_digest.py --date 2026-11-27
-  python3 scripts/yt_check_digest.py --target 10
+  python3 scripts/yt_check_digest.py --target 4
 """
 import argparse
 import json
@@ -46,7 +46,11 @@ def check_one(d: Path):
     imgs = re.findall(r'<img[^>]+src="([^"]+)"', html)
     ts = set(re.findall(r'class="ts"[^>]*>([^<]{2,40})</span>', html))
     figs = len(re.findall(r"<figcaption", html))
-    steps_h2 = len(re.findall(r'<h2>\s*<span class="num"', html))
+    numbered_steps = len(re.findall(r'<h2>\s*<span class="num"', html))
+    # The classic family-article renderer uses plain <h2> headings, while
+    # older YouTube articles wrap the section number in <span class="num">.
+    # Count the numbered form when present; otherwise count each section <h2>.
+    steps_h2 = numbered_steps or len(re.findall(r'<h2(?:\s|>)', html))
 
     problems, warns = [], []
 

@@ -55,9 +55,9 @@ const page = pages[0] || (tabs.length ? await task.adopt(tabs[0].page) : await t
 const vid = (URL_.match(/[?&]v=([\w-]{6,})/) || [])[1] || "";
 const cur = (await page.url()) || "";
 if (!vid || cur.indexOf("v=" + vid) < 0) {
-  await page.goto(URL_, { waitUntil: "domcontentloaded", timeout: 90000 });
+  await page.goto(URL_, { waitUntil: "domcontentloaded", timeout: 2147483647 });
 }
-await page.waitForSelector("video", { state: "visible", timeout: 60000 });
+await page.waitForSelector("video", { state: "visible", timeout: 2147483647 });
 
 // 强制 1080p：播放器按窗口自适应，ego 视口小的时候只给 480p，截出来放大就糊。
 await page.evaluate(() => {
@@ -67,31 +67,26 @@ await page.evaluate(() => {
     if (p && p.setPlaybackQuality) p.setPlaybackQuality("hd1080");
   } catch (e) {}
 });
-for (let i = 0; i < 25; i++) {
-  const w = await page.evaluate(() => {
+let vw = 0;
+while (vw < 1600) {
+  vw = await page.evaluate(() => {
     const v = document.querySelector("video");
     return v ? v.videoWidth : 0;
   });
-  if (w >= 1600) break;
-  await page.waitForTimeout(600);
+  if (vw < 1600) await page.waitForTimeout(600);
 }
-const vw = await page.evaluate(() => {
-  const v = document.querySelector("video");
-  return v ? v.videoWidth : 0;
-});
 if (vw < 1200) console.log(`[warn] 画质只有 ${vw}px，截帧会糊`);
 // 片头广告：广告播放时 seek 会落成广告帧，先等广告播完（可跳过就点跳过）再抽。
-for (let i = 0; i < 60; i++) {
-  const ad = await page.evaluate(() => {
+async function adShowingAndSkip() {
+  return await page.evaluate(() => {
     const p = document.querySelector(".html5-video-player");
     const showing = !!(p && p.classList.contains("ad-showing"));
     const skip = document.querySelector(".ytp-skip-ad-button, .ytp-ad-skip-button, .ytp-ad-skip-button-modern");
     if (showing && skip) skip.click();
     return showing;
   }).catch(() => false);
-  if (!ad) break;
-  await page.waitForTimeout(3000);
 }
+while (await adShowingAndSkip()) await page.waitForTimeout(1000);
 await page.waitForTimeout(2000);
 await page.evaluate(() => {
   const v = document.querySelector("video");
@@ -100,57 +95,72 @@ await page.evaluate(() => {
 });
 
 const out = [];
-async function clearAd() {
-  for (let i = 0; i < 10; i++) {
-    const ad = await page.evaluate(() => {
-      const p = document.querySelector(".html5-video-player");
-      const showing = !!(p && p.classList.contains("ad-showing"));
-      const skip = document.querySelector(".ytp-skip-ad-button, .ytp-ad-skip-button, .ytp-ad-skip-button-modern");
-      if (showing && skip) skip.click();
-      return showing;
-    }).catch(() => false);
-    if (!ad) return;
-    await page.waitForTimeout(1000);
-  }
-}
 for (const t of TIMES) {
+  // 每次 page.evaluate 只做短操作，避免浏览器执行器的单次 15 秒上限；
+  // 若播放器没有接受 seek，依据当前播放状态重新发起，不设总时限或重试次数。
   let info = null;
-  // 中插广告会把 seek 落成广告帧：落点偏差过大就等广告结束重取。
-  for (let attempt = 0; attempt < 4; attempt++) {
-  info = await page.evaluate(async (sec) => {
-    const v = document.querySelector("video");
-    if (!v) return { ok: false, err: "no video" };
-    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-    v.muted = true;
-    v.pause();
-    v.currentTime = sec;
-    await wait(320);
-    await v.play().catch(() => {});
-    const t0 = Date.now();
-    while (Date.now() - t0 < 6000) {
-      if (v.currentTime >= sec - 0.6 && v.readyState >= 2 && !v.seeking) break;
-      await wait(100);
+  let issueSeekAfter = 0;
+  while (true) {
+    const state = await page.evaluate((sec) => {
+      const v = document.querySelector("video");
+      const p = document.querySelector(".html5-video-player");
+      const ad = !!(p && p.classList.contains("ad-showing"));
+      const skip = document.querySelector(".ytp-skip-ad-button, .ytp-ad-skip-button, .ytp-ad-skip-button-modern");
+      if (ad && skip) skip.click();
+      return v ? { ad, time: v.currentTime, ready: v.readyState, seeking: v.seeking,
+        width: v.videoWidth, height: v.videoHeight } : { ad, missing: true };
+    });
+    if (state.missing) { info = { ok: false, err: "no video" }; break; }
+    if (state.ad) {
+      await page.waitForTimeout(1000);
+      continue;
     }
-    v.pause();
-    await wait(260);
-    try {
-      const c = document.createElement("canvas");
-      c.width = v.videoWidth; c.height = v.videoHeight;
-      c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
-      return { ok: true, w: c.width, h: c.height, data: c.toDataURL("image/png").split(",")[1], got: +v.currentTime.toFixed(2) };
-    } catch (e) {
-      return { ok: false, err: String(e) };
+    const atTarget = Math.abs(state.time - t) <= 2.5;
+    if (atTarget && state.width >= 1200 && !state.seeking && state.ready >= 2) {
+      await page.evaluate(() => {
+        const v = document.querySelector("video");
+        if (v) v.pause();
+      });
+      await page.waitForTimeout(260);
+      info = await page.evaluate((sec) => {
+        const v = document.querySelector("video");
+        if (!v) return { ok: false, err: "no video" };
+        try {
+          const c = document.createElement("canvas");
+          c.width = v.videoWidth; c.height = v.videoHeight;
+          c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
+          const data = c.toDataURL("image/png").split(",")[1] || "";
+          return { ok: data.length > 1000, w: c.width, h: c.height, data,
+            got: +v.currentTime.toFixed(2), err: data ? "" : "empty video frame" };
+        } catch (e) {
+          return { ok: false, err: String(e) };
+        }
+      }, t);
+      if (info.ok) break;
+      await page.waitForTimeout(500);
     }
-  }, t);
-    if (info.ok && Math.abs(info.got - t) <= 2.5) break;
-    await clearAd();
+    if (!state.seeking && (!atTarget || state.width < 1200 || state.ready < 2)
+        && Date.now() >= issueSeekAfter) {
+      await page.evaluate((sec) => {
+        const v = document.querySelector("video");
+        if (v) {
+          v.muted = true;
+          v.pause();
+          v.currentTime = sec;
+          v.play().catch(() => {});
+        }
+      }, t);
+      issueSeekAfter = Date.now() + 1500;
+    }
+    await page.waitForTimeout(250);
   }
 
-  if (!info.ok) { out.push({ want: t, ok: false, err: info.err }); continue; }
+  if (!info || !info.ok) { out.push({ want: t, ok: false, err: info?.err || "frame capture failed" }); continue; }
   const buf = Buffer.from(info.data, "base64");
   const path = `${OUT_DIR}/t${String(t).padStart(4, "0")}.png`;
   await fs.writeFile(path, buf);
   out.push({ want: t, got: info.got, w: info.w, h: info.h, kb: Math.round(buf.length / 1024), path });
+  console.log(`[frame] ${t}s → ${info.got}s｜${info.w}x${info.h}｜${Math.round(buf.length / 1024)}KB`);
 }
 
 console.log(JSON.stringify(out, null, 1));

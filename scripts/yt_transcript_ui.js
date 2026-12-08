@@ -33,7 +33,7 @@ if (exist) {
 const pages = await task.pages();
 const page = pages.find(p => p.label === "p1") || pages[0] || await task.newPage();
 
-await page.goto(url, { waitUntil: "domcontentloaded", timeout: 90000 });
+await page.goto(url, { waitUntil: "domcontentloaded", timeout: 2147483647 });
 await page.waitForTimeout(4500);
 
 // 元信息 + 展开描述
@@ -70,16 +70,17 @@ if (!clicked) {
 
 // 等面板真的把分段渲染出来（首次点开可能还是空的，实测最长要十几秒）
 let n = 0;
-for (let i = 0; i < 45; i++) {
+while (n === 0) {
   n = await page.evaluate(`(() => document.querySelectorAll('transcript-segment-view-model').length)()`);
-  if (n > 0) break;
-  await page.waitForTimeout(1000);
+  if (n === 0) await page.waitForTimeout(1000);
 }
 await page.waitForTimeout(1200);
 console.log(JSON.stringify({ step: "panel", clicked, n, hasPanel: await page.evaluate(`(() => !!document.querySelector('#panels ytd-engagement-panel-section-list-renderer[target-id*="transcript"]'))()`) }));
 
 // 滚到底，把懒加载的分段都逼出来
-for (let i = 0; i < 60; i++) {
+let stableRounds = 0;
+let previousCount = -1;
+while (stableRounds < 4) {
   const r = await page.evaluate(`(async () => {
     const panel = document.querySelector('#panels ytd-engagement-panel-section-list-renderer[target-id*="transcript"]');
     if (!panel) return { n: 0 };
@@ -91,7 +92,9 @@ for (let i = 0; i < 60; i++) {
     await new Promise(r => setTimeout(r, 500));
     return { n: panel.querySelectorAll('transcript-segment-view-model').length, moved: sc.scrollTop !== before };
   })()`);
-  if (r.n === n && !r.moved && i > 1) break;
+  if (r.n === previousCount && !r.moved) stableRounds++;
+  else stableRounds = 0;
+  previousCount = r.n;
   n = r.n;
   await page.waitForTimeout(300);
 }

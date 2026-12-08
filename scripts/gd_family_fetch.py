@@ -36,7 +36,7 @@ def run(vid, slug, region):
         "out": str(d / "transcript-ui.json"),
     }, ensure_ascii=False), "utf-8")
     p = subprocess.run(["ego-browser", "nodejs"], input=SCRIPT, text=True,
-                       capture_output=True, timeout=420, cwd=str(ROOT))
+                       capture_output=True, cwd=str(ROOT))
     tail = (p.stdout or "").strip().splitlines()[-1:] or ["(no output)"]
     print(f"  {vid} → {tail[0][:150]}")
     if not (d / "transcript-ui.json").exists():

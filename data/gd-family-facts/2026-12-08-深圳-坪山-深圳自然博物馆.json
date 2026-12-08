@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-08-深圳-坪山-深圳自然博物馆",
+  "place": "深圳坪山 · 深圳自然博物馆",
+  "checkedAt": "2026-12-08T20:40:00+08:00",
+  "video": {
+    "id": "bhrwmPbqfbg",
+    "publishedAt": "2026-07-28",
+    "verifiedOnOriginalPage": true,
+    "views": 35643,
+    "source": "https://www.youtube.com/watch?v=bhrwmPbqfbg"
+  },
+  "hours": {
+    "regular": "周二至周日9:30–18:00；17:30停止入馆",
+    "closed": "周一闭馆；法定节假日及寒暑假例外",
+    "source": "https://www.sz.gov.cn/en_szgov/news/infocus/public/news/content/post_13057170.html"
+  },
+  "tickets": {
+    "regular": "80元/人",
+    "concession": "60元/人；市政府页面未列资格细则，按官方预约页核对",
+    "booking": "搜索官方微信公众号“深圳自然博物馆”→“购票”→“预约票”→选择日期与时段→实名填写",
+    "source": "https://www.sz.gov.cn/en_szgov/news/infocus/public/news/content/post_13057170.html"
+  },
+  "address": {
+    "street": "深圳市坪山区文祥路6号",
+    "source": "https://www.sz.gov.cn/en_szgov/news/infocus/public/news/content/post_13057170.html"
+  },
+  "transport": {
+    "metro": "深圳地铁16号线沙壆站D出口",
+    "skyShuttle": "深圳云巴自然博物馆西站",
+    "source": "https://www.sz.gov.cn/en_szgov/aboutsz/whatson/content/post_12855133.html"
+  },
+  "halls": {
+    "names": [
+      "宇宙",
+      "地球",
+      "演化",
+      "恐龙",
+      "人类",
+      "生物",
+      "生态",
+      "家园"
+    ],
+    "source": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12913366.html",
+    "note": "按主题兴趣组合是编辑建议，不代表官方动线或展厅开放顺序。"
+  },
+  "unknown": [
+    "优惠票适用人群及证明材料",
+    "预约放票时间、余票和退改规则",
+    "停车收费与当日余位",
+    "馆内餐饮、母婴室、婴儿车与寄存服务",
+    "每日展厅、影院及互动项目实际开放状态"
+  ],
+  "sources": [
+    "https://www.sz.gov.cn/en_szgov/news/infocus/public/news/content/post_13057170.html",
+    "https://www.sz.gov.cn/en_szgov/aboutsz/whatson/content/post_12855133.html",
+    "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12913366.html"
+  ],
+  "imageCaptures": [
+    {
+      "file": "img/01-museum-exterior.jpg",
+      "seconds": 120,
+      "timestamp": "00:02:00",
+      "caption": "深圳自然博物馆白色起伏外立面与入口区域",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁切，去除画面边缘、底部字幕与右上频道标记；远处行人不可辨认。"
+    },
+    {
+      "file": "img/02-crystal-specimen.jpg",
+      "seconds": 480,
+      "timestamp": "00:08:00",
+      "caption": "展柜内浅绿色晶体标本；类别以展签为准",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁切为430×650，进一步去掉晶体左侧的暗色背景，避开人物、手部、字幕与标记。"
+    },
+    {
+      "file": "img/03-plant-exhibit.jpg",
+      "seconds": 750,
+      "timestamp": "00:12:30",
+      "caption": "展墙上的植物模型与叶片展示",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁为1530×910，避开人物与频道标记。"
+    },
+    {
+      "file": "img/04-floor-projection.jpg",
+      "seconds": 840,
+      "timestamp": "00:14:00",
+      "caption": "地面投影中的行星轨迹和环形装置",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁切，移除手部、脚部、字幕及频道标记。"
+    },
+    {
+      "file": "img/05-indoor-wayfinding.jpg",
+      "seconds": 1020,
+      "timestamp": "00:17:00",
+      "caption": "室内“影院检票通道”标识；不据此推定开放或包含在票内",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁为770×330，保留标牌，避开人物、手部、字幕与频道标记。"
+    },
+    {
+      "file": "img/06-museum-aerial.jpg",
+      "seconds": 1380,
+      "timestamp": "00:23:00",
+      "caption": "高处俯瞰博物馆屋顶、园区道路和周边街区",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁为1530×910，远处行人不可辨认，无水印与播放器界面。"
+    }
+  ]
+}
