@@ -11,8 +11,8 @@
  },
  "counts": {
   "total": 86,
-  "已拆": 43,
-  "待拆": 12,
+  "已拆": 45,
+  "待拆": 10,
   "观察": 31
  },
  "items": [
@@ -82,8 +82,8 @@
    "queueWhy": "大悦城视频覆盖商场动线、餐饮和亲子玩乐，可直接落成半日表。大悦城控股官方页列主要店铺及近2500个车位；深圳发布政务号给出周日至周四10:00–22:00、周五周六及法定节假日10:00–22:30。[官方项目页](https://www.grandjoy.com/detail/350.html)、[深圳发布开放信息](https://m.thepaper.cn/newsDetail_forward_31158860)。",
    "freshnessTier": "qualified",
    "fallbackReason": "",
-   "status": "待拆",
-   "queue": 3
+   "status": "已拆",
+   "slug": "2026-12-08-深圳-宝安-深圳大悦城"
   },
   {
    "id": "VgPf2om0caI",
@@ -106,7 +106,7 @@
    "freshnessTier": "qualified",
    "fallbackReason": "",
    "status": "待拆",
-   "queue": 4
+   "queue": 16
   },
   {
    "id": "-70FKVq3Sng",
@@ -129,7 +129,7 @@
    "freshnessTier": "qualified",
    "fallbackReason": "",
    "status": "待拆",
-   "queue": 5
+   "queue": 17
   },
   {
    "id": "FSONngPRcic",
@@ -151,8 +151,8 @@
    "queueWhy": "视频描述给出两日顺序、亲子房设施和商场DIY节点，适合做住店与商圈的时间表。IHG官方页列入住人须年满18岁；大悦城时段由深圳发布政务号公布。亲子房是否每日可订、酒店房价、DIY项目费及南头古城展馆当前时段需另外核对，见[IHG酒店官方页](https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail/amenities)和[大悦城营业信息](https://m.thepaper.cn/newsDetail_forward_31158860)。",
    "freshnessTier": "qualified",
    "fallbackReason": "",
-   "status": "待拆",
-   "queue": 6
+   "status": "已拆",
+   "slug": "2026-12-08-深圳-南山-海德酒店-大悦城-南头古城"
   },
   {
    "id": "BsxcpAgXEOc",

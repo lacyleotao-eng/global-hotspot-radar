@@ -1,0 +1,241 @@
+{
+  "slug": "2026-12-08-深圳-南山-海德酒店-大悦城-南头古城",
+  "checkedAt": "2026-12-08T13:27:03+08:00",
+  "checkedBy": "IHG深圳南山假日酒店官方页面与官方订房结果、南头古城官网、大悦城控股官网、深圳市政府新闻办公室公开信息、原始页面资料；时间表均标为编辑建议。",
+  "hotel": {
+    "name": "Holiday Inn 深圳南山假日酒店",
+    "address": "深圳市南山区南山大道3186号",
+    "checkIn": "15:00起",
+    "checkOut": "12:00前",
+    "minimumCheckInAge": 18,
+    "metro": "IHG称酒店出门可达地铁12号线；未核到酒店至各景点的固定通勤分钟数。",
+    "nearby": "IHG列南头古城、中山公园为附近地点。",
+    "parking": "IHG列住店客人免费停车；地下停车区有97个充电位。",
+    "breakfastWeekend": "07:00-10:30",
+    "pool": {
+      "status": "季节性临时关闭",
+      "closedFrom": "2026-10-31",
+      "reopenDateShown": "2027-05-01",
+      "note": "IHG页面列出临时关闭期；开放安排以酒店当日确认。"
+    },
+    "source": "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail/amenities",
+    "generalSource": "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail"
+  },
+  "roomRateSnapshot": {
+    "checkIn": "2026-12-12",
+    "checkOut": "2026-12-13",
+    "roomType": "开放式套房 儿童主题",
+    "sizeSquareMeters": 48,
+    "listedCapacity": 4,
+    "displayedMemberRateCNYPerRoomPerNight": 1755,
+    "displayedReferenceRateCNYPerRoomPerNight": 1847,
+    "taxesIncluded": true,
+    "availabilityShown": "页面显示仅剩1间",
+    "query": "1间房、1位宾客（官方页面默认查询口径）；不代表家庭入住最终报价。",
+    "note": "2026-12-08查价快照，价格、会员优惠和库存会变化；预订时按实际入住成人和儿童年龄重新查询。官方房型名含“儿童主题”，当前官方页未列滑梯或双层床设施，不对该配置作保证。",
+    "source": "https://www.ihg.com/holidayinn/hotels/cn/zh/find-hotels/select-roomrate?fromRedirect=true&qSrt=sBR&qErm=false&qSlH=SZXNA&qRms=1&qAdlt=1&qChld=0&qCiD=12&qCiMy=112026&qCoD=13&qCoMy=112026&qAAR=6CBARC&qRtP=6CBARC&setPMCookies=true&qSHBrC=HI&qDest=No.3186%20Nanshan%20Avenue,%20Nanshan%20District,%20Shenzhen,%20GD,%20CN&qpMbw=0&qpMn=1&srb_u=1"
+  },
+  "tickets": [
+    {
+      "name": "深圳大悦城公共区域",
+      "price": null,
+      "note": "项目页未列统一入场票价；场内游乐、DIY、影院和店铺消费分别核价。",
+      "source": "https://www.grandjoy.com/detail/350.html"
+    },
+    {
+      "name": "南头古城历史建筑点",
+      "price": null,
+      "note": "官网开放时间页未列统一票价或统一预约入口；本文不写免费或免预约。",
+      "source": "https://www.nantoucity.com/building"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "from": null,
+      "to": null,
+      "rule": "IHG官方列办理入住的最低年龄为18岁；儿童主题房的儿童年龄、滑梯配置和具体入住规则未在当前页面明确，订房前向酒店确认。",
+      "source": "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail/amenities"
+    }
+  ],
+  "hours": [
+    {
+      "place": "南头古城官网列出的历史建筑点（如报德祠、信国公文氏祠、东莞会馆）",
+      "open": "10:00",
+      "close": "17:00",
+      "note": "官网标示周一闭馆，节假日除外；古城商铺各自营业时间不同。",
+      "source": "https://www.nantoucity.com/building"
+    },
+    {
+      "place": "深圳大悦城",
+      "open": "10:00",
+      "close": "22:00（周日至周四）；22:30（周五、周六及法定节假日）",
+      "note": "深圳发布2025-07-11开业信息公布的时段；临时活动、店铺和节假日时段出发前复核。",
+      "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
+    },
+    {
+      "place": "深圳南山假日酒店周末早餐",
+      "open": "07:00",
+      "close": "10:30",
+      "note": "IHG官网周末早餐说明；具体是否含在房价内，按所选房价方案确认。",
+      "source": "https://www.ihg.com/holidayinn/hotels/us/en/shenzhen/szxna/hoteldetail"
+    }
+  ],
+  "booking": "酒店房价和库存按住宿日期、实际人数及会员价变化；南头古城官网未列统一预约入口，个别展览或商户另行确认。",
+  "transport": {
+    "hotel": "深圳市南山区南山大道3186号；IHG称酒店出门可达地铁12号线，并列南头古城为附近地点。",
+    "nantou": "南头古城官网列公交“南头古城站”“南头①站”“南头②站”“南山公安分局站”；地铁12号线中山公园站、南头古城站，1号线桃园站、大新站。",
+    "grandjoy": "深圳市宝安区新安街道创业二路与前进一路交汇处；5号线、12号线灵芝站F口直达。",
+    "source": [
+      "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail",
+      "https://www.nantoucity.com/",
+      "https://m.thepaper.cn/newsDetail_forward_31158860",
+      "https://www.grandjoy.com/detail/350.html"
+    ]
+  },
+  "parking": {
+    "hotel": "IHG列住店客人免费停车，地下停车区有97个充电位；使用条件以酒店确认。",
+    "grandjoy": "项目官网列近2500个停车位；当前收费、免费时长与余位未核实。",
+    "source": [
+      "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail/amenities",
+      "https://www.grandjoy.com/detail/350.html"
+    ]
+  },
+  "route": [
+    {
+      "time": "Day 1｜15:00后",
+      "place": "到酒店办理入住",
+      "status": "编辑建议",
+      "note": "酒店官方入住时间为15:00起；办理人须年满18岁。"
+    },
+    {
+      "time": "Day 1｜15:30-17:00",
+      "place": "步行/导航至南头古城，挑开放的历史建筑点",
+      "status": "编辑建议",
+      "note": "只把官网列明的历史建筑点排入时段；周一闭馆，节假日例外。"
+    },
+    {
+      "time": "Day 1｜17:00后",
+      "place": "古城街巷用餐、休息",
+      "status": "编辑建议",
+      "note": "商户时间不同，不预设店铺营业或菜价。"
+    },
+    {
+      "time": "Day 2｜07:00-10:30",
+      "place": "周末早餐与收拾行李",
+      "status": "编辑建议",
+      "note": "IHG官网列周末早餐时段；房价是否含早按所选房价方案确认。"
+    },
+    {
+      "time": "Day 2｜10:30-12:00",
+      "place": "回房整理并在12:00前退房",
+      "status": "编辑建议",
+      "note": "官方退房截止时间为12:00。"
+    },
+    {
+      "time": "Day 2｜12:00后",
+      "place": "按实时导航前往宝安深圳大悦城，用餐后室内慢逛",
+      "status": "编辑建议",
+      "note": "通勤时间随起点与路况变化；商场公布时段10:00起，单项儿童规则和价格需分别核。"
+    }
+  ],
+  "videoMetadata": {
+    "title": "【深圳南山】深圳親子遊首選！開箱南山假日酒店滑梯房 🛝 兩日一夜玩轉大悅城、壹方城、南頭古城 🏮 #深圳親子好去處",
+    "channel": "Jiu Jiu 蕉媽俱樂部",
+    "durationSeconds": 1796,
+    "uploadDate": "2026-04-01",
+    "viewCount": 17035,
+    "pageDisplay": "17,035次观看（2026-12-08页面）",
+    "source": "https://www.youtube.com/watch?v=FSONngPRcic"
+  },
+  "imageAudit": [
+    {
+      "file": "01-hotel-exterior.jpg",
+      "sourceTime": "01:00",
+      "note": "南山假日酒店外观。右侧边缘与底部字幕裁除；无人物。"
+    },
+    {
+      "file": "02-breakfast-pastry.jpg",
+      "sourceTime": "06:20",
+      "note": "酒店餐饮区点心陈列。右侧边缘与底部字幕裁除；无手部和人脸。"
+    },
+    {
+      "file": "03-breakfast-fruit.jpg",
+      "sourceTime": "07:45",
+      "note": "冷藏水果陈列。右侧边缘与底部字幕裁除；无人物。"
+    },
+    {
+      "file": "04-grandjoy-exterior.jpg",
+      "sourceTime": "08:20",
+      "note": "商场外立面。右侧边缘与底部字幕裁除；行人已避开。"
+    },
+    {
+      "file": "05-mall-interior.jpg",
+      "sourceTime": "17:40",
+      "note": "室内店铺与通道；远景行人不可辨认。右侧边缘与底部字幕裁除。"
+    },
+    {
+      "file": "06-mall-atrium.jpg",
+      "sourceTime": "20:00",
+      "note": "商场中庭俯视空间；行人远景不可辨认。右侧边缘与底部字幕裁除。"
+    },
+    {
+      "file": "07-nantou-lane.jpg",
+      "sourceTime": "29:00",
+      "note": "南头古城街巷商户外观；无可辨认人物。右侧边缘与底部字幕裁除。"
+    }
+  ],
+  "unknown": [
+    "儿童主题房是否在目标入住日提供滑梯、双层床及其适用年龄、身高和安全规则",
+    "实际家庭入住人数与儿童年龄下的最终房价、是否含早餐及房间库存",
+    "南头古城历史建筑点的统一票价、预约入口和节假日具体开放安排",
+    "南头古城各商户的当日营业时间、菜单价格及儿童配套",
+    "深圳大悦城场内游乐与DIY项目价格、预约、年龄/身高线及推车路线",
+    "深圳大悦城停车收费、免费时长和实时余位",
+    "酒店与南头古城、深圳大悦城之间的实时通勤时间"
+  ],
+  "conflicts": [
+    "素材页面介绍儿童房有滑梯和双层床；IHG当前订房结果仅列“开放式套房 儿童主题”，未列滑梯或双层床配置，本文不把素材描述当作酒店官方承诺。"
+  ],
+  "sources": [
+    "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail/amenities",
+    "https://www.ihg.com/holidayinn/hotels/cn/zh/shenzhen/szxna/hoteldetail",
+    "https://www.ihg.com/holidayinn/hotels/cn/zh/find-hotels/select-roomrate?fromRedirect=true&qSrt=sBR&qErm=false&qSlH=SZXNA&qRms=1&qAdlt=1&qChld=0&qCiD=12&qCiMy=112026&qCoD=13&qCoMy=112026&qAAR=6CBARC&qRtP=6CBARC&setPMCookies=true&qSHBrC=HI&qDest=No.3186%20Nanshan%20Avenue,%20Nanshan%20District,%20Shenzhen,%20GD,%20CN&qpMbw=0&qpMn=1&srb_u=1",
+    "https://www.nantoucity.com/building",
+    "https://www.nantoucity.com/",
+    "https://www.grandjoy.com/detail/350.html",
+    "https://m.thepaper.cn/newsDetail_forward_31158860",
+    "https://www.youtube.com/watch?v=FSONngPRcic"
+  ],
+  "riskNote": "内容为酒店、街区与商场的编辑规划，不是亲子实测。价格按指定日期作快照；房型滑梯细节未在官方页确认。只以官方已核信息安排入住、退房、餐饮和公共空间时段，单项消费及儿童要求另核。",
+  "images": [
+    {
+      "file": "img/01-hotel-exterior.jpg",
+      "frameSeconds": 60
+    },
+    {
+      "file": "img/02-breakfast-pastry.jpg",
+      "frameSeconds": 380
+    },
+    {
+      "file": "img/03-breakfast-fruit.jpg",
+      "frameSeconds": 465
+    },
+    {
+      "file": "img/04-grandjoy-exterior.jpg",
+      "frameSeconds": 500
+    },
+    {
+      "file": "img/05-mall-interior.jpg",
+      "frameSeconds": 1060
+    },
+    {
+      "file": "img/06-mall-atrium.jpg",
+      "frameSeconds": 1200
+    },
+    {
+      "file": "img/07-nantou-lane.jpg",
+      "frameSeconds": 1740
+    }
+  ]
+}

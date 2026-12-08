@@ -1,63 +1,185 @@
 {
   "slug": "2026-12-08-深圳-宝安-深圳大悦城",
-  "checkedAt": "2026-12-08T08:02:46+08:00",
-  "series": "gd-family",
-  "subject": "深圳宝安·大悦城商圈亲子半日路线",
+  "checkedAt": "2026-12-08T12:48:00+08:00",
+  "checkedBy": "深圳大悦城控股官网、深圳市政府新闻办公室政务发布信息、原始 YouTube 页面；所有行程时段均标为编辑建议。",
   "tickets": [
     {
-      "name": "商场公共区域入场",
+      "name": "购物中心公共区域",
       "price": null,
-      "unit": "元",
-      "note": "所查项目页未列统一入场票价；不写“免费”或推定收费。",
+      "note": "项目官网未列统一入场票价；本稿不承诺当前临展、游乐设施或店铺活动免费，单项消费另核。",
       "source": "https://www.grandjoy.com/detail/350.html"
     }
   ],
   "heightRules": [],
-  "ageRules": [],
+  "ageRules": [
+    {
+      "from": null,
+      "to": null,
+      "rule": "项目官网未列公共购物区域的统一儿童年龄或身高门槛；场内游乐与体验项目分别适用各自规则，须在现场或官方售票页核对。",
+      "source": "https://www.grandjoy.com/detail/350.html"
+    }
+  ],
   "hours": [
     {
       "place": "深圳大悦城",
       "open": "10:00",
-      "close": "22:00",
-      "date": "周日至周四；政务号开业信息公布的常规时段，出行日需复核",
-      "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
-    },
-    {
-      "place": "深圳大悦城",
-      "open": "10:00",
-      "close": "22:30",
-      "date": "周五、周六及法定节假日；政务号开业信息公布的常规时段，出行日需复核",
+      "close": "22:00（周日至周四）；22:30（周五、周六及法定节假日）",
+      "note": "深圳市政府新闻办公室 2025-07-11 开业信息公布的商场时段；临时活动、店铺和节假日安排可能不同，出发前核对当日公告。",
       "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
     }
   ],
-  "booking": "所查大悦城项目页未说明普通商场动线的预约要求。店铺、亲子游乐项目与临时展览各自的预订规则需按官方店铺/活动公告核实。",
+  "booking": "官方项目页与开业信息未列公共购物区域统一预约入口；临展、娱乐项目和个别店铺可能另有预约或售票规则，逐项核实。",
+  "transport": {
+    "preferred": "深圳地铁5号线或12号线至灵芝站，F口直达商场。",
+    "address": "深圳市宝安区新安街道创业二路与前进一路交汇处。",
+    "source": [
+      "https://m.thepaper.cn/newsDetail_forward_31158860",
+      "https://www.grandjoy.com/detail/350.html"
+    ]
+  },
   "parking": {
-    "spaces": "近2500个",
-    "note": "大悦城控股项目页公布的车位数量，不代表实时空位；停车收费标准未在该页列出。",
+    "capacity": "官方项目页列近2500个停车位。",
+    "rate": null,
+    "note": "本次未核到当前停车收费、免费时长或余位；驾车前查商场停车页面/现场牌。",
     "source": "https://www.grandjoy.com/detail/350.html"
   },
-  "unknown": [
-    "商场公共区域是否有统一入场收费；游乐项目、影院、活动及各店票价。",
-    "当前停车收费、实时空位、儿童游乐项目身高/年龄规则。",
-    "开业公告发布的常规营业时段是否有后续调整，写稿/出行当天需复核。"
+  "floorAnchors": [
+    {
+      "name": "B1「25青年时区」与大悦食集",
+      "note": "大悦城控股开业介绍列出的楼层与业态；当前店铺名单和营业状态以现场导览为准。",
+      "source": "https://www.grandjoy.com/adetxiangqailed/6008.html"
+    },
+    {
+      "name": "L4星厨花园",
+      "note": "深圳发布开业信息列为L4；当前餐厅、开放范围和活动状态以现场公告为准。",
+      "source": "https://m.thepaper.cn/newsDetail_forward_31158860"
+    }
   ],
-  "conflicts": [],
-  "sources": [
-    "https://www.grandjoy.com/detail/350.html",
-    "https://m.thepaper.cn/newsDetail_forward_31158860",
-    "https://www.youtube.com/watch?v=kj8QqI_fqE8"
+  "route": [
+    {
+      "time": "10:00–10:20",
+      "place": "灵芝站F口到商场",
+      "status": "编辑建议",
+      "note": "按商场公布开门时段安排；先看当日楼层导览和儿童项目规则。"
+    },
+    {
+      "time": "10:20–11:30",
+      "place": "先选一层或一组店铺慢逛",
+      "status": "编辑建议",
+      "note": "不预设游乐项目开放或免费；按孩子体力缩短。"
+    },
+    {
+      "time": "11:30–12:30",
+      "place": "B1餐饮区用餐",
+      "status": "编辑建议",
+      "note": "餐厅、价格与排队情况以当日门店菜单和现场为准。"
+    },
+    {
+      "time": "12:30–14:00",
+      "place": "按导览选店铺或走到L4星厨花园一带",
+      "status": "编辑建议",
+      "note": "L4空间的当前开放范围、餐饮消费和活动情况需现场确认。"
+    },
+    {
+      "time": "14:00–15:00",
+      "place": "休息、补水并结束半日行程",
+      "status": "编辑建议",
+      "note": "不要把所有店铺和付费体验排满；回程交通与停车收费出发前核。"
+    }
   ],
-  "videoMeta": {
-    "id": "kj8QqI_fqE8",
+  "videoMetadata": {
     "title": "大悅城｜靈芝站｜星廚花園｜大悅食集｜食玩買齊全｜7層全面睇｜深圳商場",
     "channel": "熙遊記",
     "durationSeconds": 1458,
     "uploadDate": "20260918",
-    "viewCount": 58697,
+    "viewCount": 58700,
+    "pageDisplay": "约5.8万次观看",
     "source": "https://www.youtube.com/watch?v=kj8QqI_fqE8"
   },
-  "notes": [
-    "“近2500个车位”是项目页公开的总量介绍，非实时车位或停车费。",
-    "开业公告发布时间为2025-07-11；出行日营业时间需看商场最新官方公告。"
-  ]
+  "imageAudit": [
+    {
+      "file": "01-dessert-storefront.jpg",
+      "sourceTime": "01:55",
+      "note": "甜品店招牌，无人物。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "02-pastry-display.jpg",
+      "sourceTime": "06:25",
+      "note": "柜台甜点陈列，无人物与手部。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "03-market-counter.jpg",
+      "sourceTime": "09:25",
+      "note": "水产展示柜局部，裁去人员所在一侧。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "04-toy-store.jpg",
+      "sourceTime": "12:25",
+      "note": "X11店铺入口与陈列，无人物。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "05-kids-storefront.jpg",
+      "sourceTime": "19:55",
+      "note": "泰兰尼斯门店与商品陈列，无人物。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "06-dining-storefront.jpg",
+      "sourceTime": "21:25",
+      "note": "餐饮门店外观，无人物。顶部标识与底部字幕已裁除，逐张复看。"
+    },
+    {
+      "file": "07-food-storefront.jpg",
+      "sourceTime": "22:55",
+      "note": "餐饮门店招牌局部，无人物。顶部标识与底部字幕已裁除，逐张复看。"
+    }
+  ],
+  "unknown": [
+    "当前停车收费、免费时长与余位",
+    "当前临展、游乐设施和体验项目的票价、年龄/身高门槛及预约规则",
+    "购物中心公共区域的婴儿车通行细节、母婴室位置和当日活动安排",
+    "场内餐厅当天营业、菜单价格和排队时间"
+  ],
+  "conflicts": [],
+  "sources": [
+    "https://www.grandjoy.com/detail/350.html",
+    "https://www.grandjoy.com/adetxiangqailed/6008.html",
+    "https://m.thepaper.cn/newsDetail_forward_31158860",
+    "https://www.youtube.com/watch?v=kj8QqI_fqE8"
+  ],
+  "riskNote": "原素材是商场走访，不是亲子实测。正文只引用官方项目页与政务发布可核事实，并将行程标为编辑建议；不写视频中的店铺价、商场当前活动、儿童体验规则或停车费用。",
+  "images": [
+    {
+      "file": "img/01-dessert-storefront.jpg",
+      "frameSeconds": 115
+    },
+    {
+      "file": "img/02-pastry-display.jpg",
+      "frameSeconds": 385
+    },
+    {
+      "file": "img/03-market-counter.jpg",
+      "frameSeconds": 565
+    },
+    {
+      "file": "img/04-toy-store.jpg",
+      "frameSeconds": 745
+    },
+    {
+      "file": "img/05-kids-storefront.jpg",
+      "frameSeconds": 1195
+    },
+    {
+      "file": "img/06-dining-storefront.jpg",
+      "frameSeconds": 1285
+    },
+    {
+      "file": "img/07-food-storefront.jpg",
+      "frameSeconds": 1375
+    }
+  ],
+  "buildingStructure": {
+    "aboveGroundFloors": 6,
+    "undergroundFloors": 4,
+    "source": "https://www.grandjoy.com/detail/350.html"
+  }
 }
