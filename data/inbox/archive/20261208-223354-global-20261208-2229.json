@@ -1,0 +1,708 @@
+[
+  {
+    "title": "Suno计划推出AI歌曲“人类创作”徽章与可分享制作说明",
+    "summary": "Suno CEO于12月7日在公司博客称，未来数周将推出可选的human-authored徽章，并提供只读、可分享的Liner Notes说明歌曲中的人类创作投入；公司将以“可验证的人类创意”作为申请徽章的条件。该标准尚未公布，也未说明流媒体平台是否会采纳。",
+    "type": "news",
+    "subtype": "科技/生成式音乐",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "publishedAt": "2026-12-07T12:00:00-08:00",
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch当日报道与Suno CEO官网博客，确认计划存在。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "功能预计未来数周推出；人类创意的验证门槛及DSP是否接受尚未公布。"
+    },
+    "citations": [
+      {
+        "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+        "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+        "publisher": "Suno",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "Suno尝试把创作者参与度转成平台可读取的披露信号；当前只是公司方案，不能当作独立的创作或版权鉴定。",
+      "community": "TechCrunch提到音乐平台对全AI音乐的变现政策正在分化；本次文章互动数据不可见。",
+      "sentiment": "争议",
+      "source": "TechCrunch报道与Suno CEO官方公告交叉确认，执行规则仍未定。"
+    },
+    "tags": [
+      "AI音乐",
+      "内容标注",
+      "创作者经济",
+      "生成式AI"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Suno计划为AI歌曲加“人类创作”徽章，创作参与度要怎么标？",
+        "angle": "从Suno的可选徽章与制作说明切入，讨论生成式音乐平台如何披露人工参与，并明确这还不是行业统一标准。",
+        "outline": [
+          "Suno宣布推出Liner Notes和可选徽章",
+          "公司提出“可验证的人类创意”，但尚未公开具体门槛",
+          "流媒体平台对全AI音乐的分发和变现政策正在分化",
+          "国内平台若采用类似标签，需要定义核验、隐私和申诉方式"
+        ],
+        "audience": "音乐创作者、音乐平台从业者、AI内容工具用户",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "这是公司计划，不等于版权认定或第三方审核；阈值尚未公布。",
+        "basis": "Suno 2026-12-07官方博客称将推出可选人类创作徽章与只读Liner Notes。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Suno计划给部分AI歌曲加“人类创作”徽章，具体标准还没公布",
+        "angle": "用事实解释标签如何工作、由谁决定，以及平台是否承认。",
+        "outline": [
+          "徽章由创作者选择申请",
+          "Suno称需达到可验证的人类创意门槛",
+          "Liner Notes可向平台或合作方分享",
+          "目前仍待DSP与行业规则回应"
+        ],
+        "audience": "音乐爱好者、短视频与音频创作者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不把公司自设标签写成行业认证，也不下版权结论。",
+        "basis": "Suno官方博客及TechCrunch 2026-12-07报道。"
+      }
+    ]
+  },
+  {
+    "title": "Hacker News热议Allstate长时间系统停摆系主动关停",
+    "summary": "Hacker News条目链接至TechCrunch对Allstate内部视频的报道：CEO称公司在11月23日开始的停摆中有意迅速关闭系统，并表示业务韧性方案发挥作用。报道指出，关停触发因素及是否遭遇网络攻击均未获说明，部分代理服务在12月7日仍有异常。",
+    "type": "discussion",
+    "subtype": "商业/业务连续性",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50803268",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": 297,
+        "comments": 164,
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "查看Hacker News原帖并核对TechCrunch对内部视频的报道。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "CEO确认主动关停，但未说明具体触发原因或是否涉及攻击；Hacker News显示相对发布时间，无法确定精确时刻。"
+    },
+    "citations": [
+      {
+        "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-07",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "事件集中呈现安全隔离、业务可用性与客户服务之间的取舍；触发原因未知，报道不支持推断发生了网络攻击。",
+      "community": "HN讨论了主动关停与业务中断的权衡，也出现对其他机构停机的类比猜测；这些评论未被独立核实。",
+      "sentiment": "争议",
+      "source": "HN页面提供讨论信号；事实依据为TechCrunch核验的内部视频及对公司的采访。"
+    },
+    "tags": [
+      "业务连续性",
+      "企业IT",
+      "系统停摆",
+      "安全治理"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "LinkedIn作者提出企业应以业务结果而非AI使用率衡量投入",
+    "summary": "LinkedIn作者Vala Rohani在12月8日文章中提出，企业评估AI投入应记录基线、当前结果及财务价值，而不只看登录量和提示次数。文章以一家虚构保险公司为例，设想90天复盘以及无法证明价值则停止付费的管理方案；这不是企业实测案例。",
+    "type": "idea",
+    "subtype": "商业/AI治理与评估",
+    "region": "海外",
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "查看LinkedIn公开文章、作者署名与发布日期。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "CarinaCo保险公司案例由作者明确标为虚构；90天指标框架是观点建议，不是测量研究结果。"
+    },
+    "citations": [
+      {
+        "title": "AI usage is not impact! How to measure the business impact of AI",
+        "url": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+        "publisher": "LinkedIn / Vala Rohani",
+        "date": "2026-12-08",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "适合转成企业AI投入评估方法的讨论，但应把作者建议与真实业务数据分开。",
+      "community": "公开文章互动数据不可见，未归纳评论区观点。",
+      "sentiment": "中性",
+      "source": "LinkedIn作者文章；案例明确为虚构。"
+    },
+    "tags": [
+      "AI投入",
+      "业务指标",
+      "企业管理",
+      "AI治理"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI使用率很高，不等于企业赚到了：投入回报该怎么量？",
+        "angle": "借LinkedIn作者提出的“基线—当前结果—财务价值”框架，讨论企业如何区分工具活跃度与业务收益。",
+        "outline": [
+          "登录量和提示次数只能说明工具被使用",
+          "建立项目上线前的基线",
+          "把效率、质量或收入变化映射到财务口径",
+          "对无法说明价值的项目设置复盘与退出条件"
+        ],
+        "audience": "企业管理者、数字化负责人、AI产品与运营团队",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "案例为作者虚构示例，框架属于观点建议，不应写成已验证的普遍结论。",
+        "basis": "LinkedIn作者2026-12-08文章提出记录起点、当前结果和财务价值，并说明CarinaCo为虚构公司。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "员工都在用AI，企业到底省了多少？这位作者建议看三组数字",
+        "angle": "用简明指标解释为什么使用率不能替代业务结果，并提醒读者该方案来自观点文章。",
+        "outline": [
+          "使用率与业务成效回答不同问题",
+          "先记录上线前基线",
+          "比较当前结果及其财务价值",
+          "设定复盘周期并说明虚构案例边界"
+        ],
+        "audience": "企业AI使用者、管理人员与职场读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "不可把作者设想的90天案例写成真实公司实践。",
+        "basis": "LinkedIn 2026-12-08公开文章；文内注明保险公司案例为虚构。"
+      }
+    ]
+  },
+  {
+    "title": "Reddit将年龄预测扩展至全球，青少年保护与误判引发讨论",
+    "summary": "r/technology用户分享The Verge关于Reddit全球年龄预测的报道。Reddit官方说明，将根据账号信息及必要时的发帖、评论和订阅等活动推测年龄段，并对其认为13至17岁的账户限制成人内容、聊天和公开资料；公司称被误判的成年人可用隐私保护方式验证年龄。",
+    "type": "discussion",
+    "subtype": "社会/平台隐私与未成年人保护",
+    "region": "海外",
+    "platform": "Reddit",
+    "url": "https://www.reddit.com/r/technology/comments/1yf8v46/reddit_is_now_using_age_prediction_globally/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对Reddit Inc官方公告、Help说明、The Verge报道及Reddit公开讨论帖。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "官方称模型用于推测年龄范围，但未提供独立准确率数据；用户评论是自选样本，不能据此估计全站误判率。"
+    },
+    "citations": [
+      {
+        "title": "Expanding Safeguards for Teens on Reddit",
+        "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+        "publisher": "Reddit Inc.",
+        "date": "2026-12-07",
+        "relation": "官方"
+      },
+      {
+        "title": "Reddit is now using age prediction globally",
+        "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+        "publisher": "The Verge",
+        "date": "2026-12-07",
+        "relation": "二手"
+      },
+      {
+        "title": "How is Reddit using my age information?",
+        "url": "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information",
+        "publisher": "Reddit Help",
+        "date": "2026-12-08",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "未成年人保护与年龄推断的误判、隐私成本都值得关注；现有材料无法判断模型准确率或真实误判比例。",
+      "community": "公开讨论中有用户自述被估为更年轻并担忧后续验证；匿名归纳，不代表全体用户体验。",
+      "sentiment": "争议",
+      "source": "官方政策说明提供规则；The Verge报道与Reddit讨论帖补充 rollout 与用户反馈。"
+    },
+    "tags": [
+      "Reddit",
+      "年龄预测",
+      "隐私",
+      "未成年人保护",
+      "平台治理"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Reddit把年龄预测扩展到全球：青少年保护与误判成本怎么平衡？",
+        "angle": "对照平台官方说明与用户公开反馈，拆解年龄预测会影响哪些功能，以及成人如何处理误判。",
+        "outline": [
+          "Reddit将哪些内容与功能设为青少年保护范围",
+          "模型使用哪些账号信号来估算年龄段",
+          "官方提供的年龄验证路径及隐私表述",
+          "为什么不能从少量评论推断模型误判率"
+        ],
+        "audience": "社交平台用户、产品经理、隐私与未成年人保护从业者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "官方未公布独立准确率；评论样本非随机，避免夸大误判普遍性。",
+        "basis": "Reddit Inc. 2026-12-07公告说明保护范围与年龄推断方式，Reddit公开帖呈现个别用户反馈。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Reddit扩大年龄预测防护：被误判的成年人可以怎样验证？",
+        "angle": "聚焦功能变化和官方验证方式，同时说明年龄模型准确率尚无独立数据。",
+        "outline": [
+          "全球预测年龄段并套用青少年保护",
+          "聊天、公开资料及成人内容的限制",
+          "Reddit给出的验证方式",
+          "用户自述反馈不能代表总体准确率"
+        ],
+        "audience": "海外社交平台用户、家长与数字产品观察者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不同地区可能有额外要求；不把少量社区发言写成全站结论。",
+        "basis": "Reddit官方安全公告与Help页，辅以公开用户讨论。"
+      }
+    ]
+  },
+  {
+    "title": "Product Hunt当日榜首Agnost AI推出Agent自动评测工具Evals",
+    "summary": "Agnost AI于12月8日在Product Hunt推出Evals。页面介绍称，工具可从生产环境的对话轨迹生成评测样例、LLM判题和Python检查，并以人工复核校准，再用于比较提示词、模型或agent流程。Product Hunt页面显示当日排名第一、175点；功能效果为厂商自述。",
+    "type": "resource",
+    "subtype": "产品工具/AI Agent评测",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/agnost-ai",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": 175,
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "查看Product Hunt公开产品页及Agnost官网功能介绍。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "排名与点数为页面可见信号；评测质量与自动生成效果尚无独立验证。"
+    },
+    "citations": [
+      {
+        "title": "Evals by Agnost AI",
+        "url": "https://www.producthunt.com/products/agnost-ai",
+        "publisher": "Product Hunt",
+        "date": "2026-12-08",
+        "relation": "一手"
+      },
+      {
+        "title": "Agnost AI",
+        "url": "https://agnost.ai/",
+        "publisher": "Agnost AI",
+        "date": "2026-12-08",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "把生产轨迹转成持续评测的方向可用于agent回归检查；团队仍需验证误报、数据留存和上线前人工复核成本。",
+      "community": "Product Hunt页面显示175点、当日排名第一；未见独立产品评价样本。",
+      "sentiment": "中性",
+      "source": "产品描述来自厂商与Product Hunt发布页，非第三方性能评测。"
+    },
+    "tags": [
+      "AI Agent",
+      "评测",
+      "开发者工具",
+      "Product Hunt"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "GitHub Trending：Chrome DevTools MCP登上当日热门榜",
+    "summary": "GitHub Trending每日榜12月8日将ChromeDevTools/chrome-devtools-mcp列入当日热门项目，榜页显示新增400颗star。项目仓库将其描述为供编程代理使用的Chrome DevTools MCP服务；榜单热度反映开发者关注，不等于产品质量或安全评估。",
+    "type": "resource",
+    "subtype": "开源工具/浏览器调试",
+    "region": "海外",
+    "platform": "GitHub Trending",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见",
+        "starsToday": 400
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "直接读取GitHub Trending每日榜与ChromeDevTools项目仓库。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "榜页显示当日新增400颗star；排名和新增量会变化，只反映关注度，不代表工具效果或安全性。"
+    },
+    "citations": [
+      {
+        "title": "Trending repositories on GitHub today",
+        "url": "https://github.com/trending?since=daily",
+        "publisher": "GitHub",
+        "date": "2026-12-08",
+        "relation": "官方"
+      },
+      {
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "publisher": "GitHub",
+        "date": "2026-12-08",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "浏览器调试能力进入agent工作流，是开发工具方向的热度信号；部署前仍需审查权限范围与操作边界。",
+      "community": "GitHub每日榜显示新增star数量；未采样用户评论或真实部署体验。",
+      "sentiment": "中性",
+      "source": "GitHub官方每日榜与项目README；热度不等于产品背书。"
+    },
+    "tags": [
+      "GitHub Trending",
+      "Chrome DevTools",
+      "MCP",
+      "编程代理",
+      "开源"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Cohere发布Transcribe 2与Nano开放权重语音识别模型",
+    "summary": "Cohere于12月7日发布Transcribe 2与Transcribe 2 Nano，两者均为Apache 2.0开放权重、支持14种语言（含普通话）、自动识别语言并提供逐词时间戳；参数量分别为2B和450M。公司称Nano约为原版四分之一大小，并称新版在其测试集上准确率提升。",
+    "type": "news",
+    "subtype": "科技/语音识别模型",
+    "region": "海外",
+    "platform": "Cohere",
+    "url": "https://docs.cohere.com/changelog/transcribe-2",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Cohere发布说明、官方模型文档及Hugging Face模型页。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "参数量、语言、接口和许可来自官方资料；WER及速度表现为公司公布的测试结果，未经本轮独立复测。"
+    },
+    "citations": [
+      {
+        "title": "Cohere Transcribe 2 speech recognition models",
+        "url": "https://docs.cohere.com/docs/transcribe",
+        "publisher": "Cohere",
+        "date": "2026-12-07",
+        "relation": "官方"
+      },
+      {
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "publisher": "Hugging Face / CohereLabs",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "普通话支持、逐词时间戳和开放权重对会议、字幕与语音产品有实用价值；需区分开放权重与已集成的端侧应用。",
+      "community": "发布后有开发者在公开社区讨论语言切换、低资源语种表现和本地部署；样本尚少。",
+      "sentiment": "中性",
+      "source": "Cohere官方发布说明与模型文档；性能指标为厂商自测。"
+    },
+    "tags": [
+      "语音识别",
+      "开放权重",
+      "普通话",
+      "转录",
+      "AI模型"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Cohere开源新转写模型：450M Nano支持普通话，端侧落地还要看实测",
+        "angle": "从模型尺寸、语言覆盖和逐词时间戳出发，说明开放权重语音识别能做什么、仍缺什么。",
+        "outline": [
+          "Transcribe 2与Nano的参数规模和Apache 2.0许可",
+          "14种语言、自动识别与逐词时间戳",
+          "多人说话人分离和自定义词表仍不支持",
+          "对比公司自测与独立实测，避免把模型能力等同于成熟应用"
+        ],
+        "audience": "语音产品、字幕与会议工具团队、AI开发者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "性能数字为Cohere自测；Nano开放权重不等于已有手机端集成。",
+        "basis": "Cohere 2026-12-07发布页及官方模型文档列出参数、许可、语言和能力限制。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Cohere推出450M语音识别Nano，支持普通话和逐词时间戳",
+        "angle": "用具体规格介绍模型更新，并提醒准确率数据来自厂商测试。",
+        "outline": [
+          "两款模型分别为2B和450M参数",
+          "支持14种语言、自动识别和逐词时间戳",
+          "开放权重采用Apache 2.0许可",
+          "尚不支持说话人区分与语音翻译"
+        ],
+        "audience": "AI工具用户、开发者与内容制作团队",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不要把厂商榜单结果写成独立结论；开放权重不代表开箱可用的端侧产品。",
+        "basis": "Cohere官方发布说明与Transcribe模型文档。"
+      }
+    ]
+  },
+  {
+    "title": "NASA通过YouTube公开Roman太空望远镜首批图像",
+    "summary": "NASA于12月7日通过官方直播公布Roman太空望远镜的七幅首批图像。画面包括由28个视野拼接、约含3亿颗恒星的银河系中心，以及用于测试日冕仪遮挡恒星光的Beta Carinae观测；NASA称这些图像展示了快速大视场巡天与新仪器技术。",
+    "type": "news",
+    "subtype": "科技/天文观测",
+    "region": "海外",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": 431,
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对NASA官方YouTube直播与NASA新闻稿。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "这是首批图像和仪器演示；不应误写为望远镜全部科研任务已经完成。"
+    },
+    "citations": [
+      {
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "publisher": "NASA",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "大视场与高分辨率并行是公众易理解的看点；可用图像与观测任务解释巡天能力，不把仪器测试夸大成新发现。",
+      "community": "NASA官方直播页面可见431次观看；未采样科学社群评论。",
+      "sentiment": "正面",
+      "source": "NASA官方发布和官方YouTube直播。"
+    },
+    "tags": [
+      "NASA",
+      "Roman望远镜",
+      "天文",
+      "深空图像",
+      "科学传播"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "WPP将2026全球广告收入增幅预测上调至11%",
+    "summary": "WPP Media于12月7日发布年度预测，预计2026年全球广告收入（不含美国政治广告）增长11%至约1.3万亿美元，高于年中预测的8.9%；其2027年基准预测为增长8.5%。报告还称零售媒体2025年已超过全球电视广告，并预计2027年将超过电视与音频支出总和。",
+    "type": "news",
+    "subtype": "商业/广告市场",
+    "region": "海外",
+    "platform": "WPP Media",
+    "url": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "查看WPP Media公开年度预测页面及其发布日期。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "数字是WPP Media的市场预测而非最终实绩；收入范围不含美国政治广告，零售媒体后续比较为预测。"
+    },
+    "citations": [
+      {
+        "title": "This Year Next Year End of Year Forecast, 2026",
+        "url": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+        "publisher": "WPP Media",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "可用于解释品牌预算渠道变化；预测应作为行业机构观点呈现，不应写成已实现收入或投资信号。",
+      "community": "报告互动数据不可见，未归纳外部评论。",
+      "sentiment": "中性",
+      "source": "WPP Media自有年度研究与预测。"
+    },
+    "tags": [
+      "广告市场",
+      "零售媒体",
+      "生成式搜索",
+      "商业预测"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "WPP上调全球广告增速预期：零售媒体和生成式搜索正在改写预算",
+        "angle": "从WPP年度预测中观察广告预算迁移，并区分已发生的渠道变化与对未来的预测。",
+        "outline": [
+          "WPP将2026年全球广告收入增幅预测上调至11%",
+          "报告称零售媒体已超过电视广告规模",
+          "WPP预计零售媒体2027年将超过电视与音频之和",
+          "生成式搜索改变从关键词到对话的投放逻辑，仍缺成熟预算方法"
+        ],
+        "audience": "品牌营销、广告代理、零售与电商从业者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "这是WPP预测而非最终统计；口径排除了美国政治广告，需保留限定。",
+        "basis": "WPP Media 2026-12-07年度预测页面列出2026、2027增幅及零售媒体判断。"
+      },
+      {
+        "target": "今日头条",
+        "headline": "WPP把2026全球广告收入增幅预期上调到11%，零售媒体成看点",
+        "angle": "用清晰数字解释预测变化，并指出广告渠道结构的下一步观察点。",
+        "outline": [
+          "年中预测为8.9%，年末上调至11%",
+          "2026年收入预测约1.3万亿美元",
+          "零售媒体与电视、音频的规模比较",
+          "生成式搜索仍处快速扩张阶段，预测不等于实际结果"
+        ],
+        "audience": "广告营销从业者、品牌主与电商经营者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "必须注明为WPP预测且排除美国政治广告收入。",
+        "basis": "WPP Media官方年度预测，发布日期为2026-12-07。"
+      }
+    ]
+  },
+  {
+    "title": "Kindle测试Author Notes，让作者在电子书段落旁添加幕后说明",
+    "summary": "Amazon于12月7日介绍Kindle Author Notes功能，目前在美国Kindle iOS应用内测试。作者可把创作背景、人物补充或个人说明附在电子书的具体段落旁，读者无需离开阅读页即可查看；功能仅适用于作者已添加说明的部分购买或借阅书目，Android版本计划明年推出。",
+    "type": "news",
+    "subtype": "产品/阅读体验",
+    "region": "海外",
+    "platform": "Amazon News",
+    "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T22:29:55+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "查看Amazon官方产品介绍与功能可用范围。",
+      "verifiedAt": "2026-12-08T22:29:55+08:00",
+      "notes": "目前是美国Kindle iOS beta且仅覆盖已添加说明的书目；Android预计明年扩展。"
+    },
+    "citations": [
+      {
+        "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+        "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+        "publisher": "Amazon",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "把作者注释放回阅读上下文，提供出版内容增值的一种产品设计样本；目前覆盖范围有限。",
+      "community": "官方发布页未显示读者互动数据，未归纳外部反馈。",
+      "sentiment": "中性",
+      "source": "Amazon官方产品说明。"
+    },
+    "tags": [
+      "Kindle",
+      "电子书",
+      "阅读体验",
+      "作者注释",
+      "产品设计"
+    ],
+    "needs": [],
+    "leads": []
+  }
+]

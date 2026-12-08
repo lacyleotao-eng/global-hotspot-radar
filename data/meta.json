@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T21:22:11+08:00",
-  "total": 422,
+  "updatedAt": "2026-12-08T22:33:54+08:00",
+  "total": 432,
   "byType": {
-    "discussion": 69,
-    "idea": 36,
-    "news": 155,
+    "news": 160,
+    "discussion": 71,
+    "idea": 37,
+    "resource": 81,
     "hotspot": 59,
-    "demand": 24,
-    "resource": 79
+    "demand": 24
   },
   "sources": [
     "12306 / 自贡网",
@@ -15,10 +15,12 @@
     "21世纪经济报道",
     "36氪",
     "AI Paper Digest",
+    "Amazon News",
     "Ars Technica",
     "Axios",
     "BBC",
     "B站",
+    "Cohere",
     "CrowdStrike 官方公告",
     "DEV Community",
     "DEV Community（引 Reddit 社区规则）",
@@ -39,6 +41,7 @@
     "InfoHawk",
     "Kimi官方产品页",
     "Ladybird 官方博客",
+    "LinkedIn",
     "LinkedIn（经 Daily 8 报道）",
     "LinkedIn（经 Discoverable 整理）",
     "Lobste.rs",
@@ -60,6 +63,7 @@
     "Thunderbird Blog",
     "Tom's Hardware",
     "V2EX",
+    "WPP Media",
     "WireGuard 邮件列表",
     "X",
     "X / Twitter",
@@ -150,10 +154,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 393,
+  "leadsTotal": 403,
   "byTarget": {
-    "公众号": 206,
-    "今日头条": 187
+    "公众号": 211,
+    "今日头条": 192
   },
   "lastBatch": 10
 }
