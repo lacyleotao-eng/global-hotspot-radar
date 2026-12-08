@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "data/gd-family-plan.json"
 FIELDS = ("id", "url", "title", "channel", "duration", "views", "region", "place",
           "publishedAt", "ageDays", "form", "angle", "subs", "photoRisk", "score", "note", "queueWhy")
+FIELDS += ("freshnessTier", "fallbackReason")
 
 
 def main():

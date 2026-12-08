@@ -16,6 +16,7 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from gd_video_meta import youtube_published_date
 
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "data/gd-family-plan.json"
@@ -62,19 +63,63 @@ def claim_expired(it):
     return now() - at > STALE
 
 
+def published_day(it):
+    raw = it.get("publishedAt") or ""
+    for fmt in ("%Y%m%d", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(raw, fmt).date()
+        except (TypeError, ValueError):
+            pass
+    return None
+
+
 def pick(plan, slot=None, peek=False):
     cands = [i for i in plan["items"] if i["status"] in ("待拆", "在写")]
     cands.sort(key=lambda x: x.get("queue") or 999)
+    changed = False
+    eligible = []
     for it in cands:
+        published = published_day(it)
+        if published is None:
+            published = youtube_published_date(it.get("id"), it.get("url"))
+            if published:
+                it["publishedAt"] = published.strftime("%Y%m%d")
+                it["dateReview"] = f"原视频页核实：{published.isoformat()}"
+                changed = True
+        age_days = (now().date() - published).days if published else None
+        if age_days is None or age_days < 0 or age_days > 365:
+            if not peek and age_days is not None:
+                it["status"] = "观察"
+                it.pop("claim", None)
+                it["dateReview"] = f"超过365天：{age_days}天" if age_days > 365 else "原视频发布日期晚于当前日期"
+                changed = True
+            elif not peek:
+                # Keep transient lookup failures retryable; unknown is never
+                # eligible, but it should not be permanently removed from the queue.
+                it["dateReview"] = "原视频页本次无法核实发布日期；下轮重试"
+                changed = True
+            continue
+        it["ageDays"] = age_days
+        changed = True
         if it["status"] == "在写" and not claim_expired(it):
             continue
-        if peek:
-            return it
-        it["status"] = "在写"
-        it["claim"] = {"at": now().isoformat(timespec="seconds"), "slot": slot, "slug": slugify(it)}
+        eligible.append(it)
+
+    # Queue numbers already encode the date/heat ranking from the scan. Keep
+    # released candidates at the tail instead of letting a fresh upload jump
+    # ahead of the queue on every retry.
+    eligible.sort(key=lambda x: (x.get("queue") or 999, x.get("ageDays", 9999), -(x.get("views") or 0), -(x.get("score") or 0)))
+    if changed:
         save(plan)
+    if not eligible:
+        return None
+    it = eligible[0]
+    if peek:
         return it
-    return None
+    it["status"] = "在写"
+    it["claim"] = {"at": now().isoformat(timespec="seconds"), "slot": slot, "slug": slugify(it)}
+    save(plan)
+    return it
 
 
 def main():
@@ -107,8 +152,10 @@ def main():
             raise SystemExit(f"没这条: {a.release}")
         hit["status"] = "待拆"
         hit.pop("claim", None)
+        tail = max((i.get("queue") or 0 for i in plan["items"]), default=0) + 1
+        hit["queue"] = tail
         save(plan)
-        print(json.dumps({"ok": True, "released": a.release}, ensure_ascii=False))
+        print(json.dumps({"ok": True, "released": a.release, "queue": tail}, ensure_ascii=False))
         return
 
     if a.observe:
@@ -125,7 +172,9 @@ def main():
 
     it = pick(plan, a.slot, a.peek)
     if not it:
-        print(json.dumps({"ok": False, "reason": "队列空了，先跑素材补给"}, ensure_ascii=False))
+        pending = sum(1 for row in plan["items"] if row.get("status") in ("待拆", "在写"))
+        reason = "队列空了，先跑素材补给" if pending == 0 else f"无已核实日期且365天内的候选；仍有{pending}条待核，请运行素材补给"
+        print(json.dumps({"ok": False, "reason": reason}, ensure_ascii=False))
         raise SystemExit(0)
     out = {k: it.get(k) for k in ("id", "url", "title", "channel", "duration", "views", "publishedAt", "ageDays", "region", "place", "form", "angle", "note", "subs", "photoRisk", "queue")}
     out["slug"] = (it.get("claim") or {}).get("slug") or slugify(it)

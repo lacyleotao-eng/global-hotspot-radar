@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""广东亲子候选初筛：区域命中 + 时长 + 热度 + 标题形态，输出短名单。"""
+"""广东亲子候选初筛：区域命中 + 时长 + 标题形态，按新近程度与播放量排序。"""
 import json
 import re
-from datetime import date, datetime
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from gd_video_meta import youtube_published_date
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "gd-family-candidates.json"
@@ -17,7 +19,8 @@ REGION = [
 ]
 
 MAX_AGE_DAYS = 365
-MIN_VIEWS = 10000
+MAX_ENRICH = 160
+TZ = timezone(timedelta(hours=8))
 
 
 def upload_day(value):
@@ -34,7 +37,8 @@ GOOD = ["攻略", "懒人包", "路线", "行程", "费用", "花费", "门票",
 BAD = ["vlog", "日常", "记录", "开箱", "unboxing", "reaction", "挑战", "第一次",
        "沉浸式", "跟我", "我的一天", "实况", "直播", "花絮", "翻唱", "鬼畜"]
 
-rows = json.load(open(SRC))["rows"]
+candidate_doc = json.loads(SRC.read_text(encoding="utf-8"))
+rows = candidate_doc["rows"]
 seen, uniq = set(), []
 for x in rows:
     if x["id"] in seen:
@@ -42,17 +46,12 @@ for x in rows:
     seen.add(x["id"])
     uniq.append(x)
 
-out = []
+prequalified = []
 for x in uniq:
     t = x["title"]
     dur = x.get("duration") or 0
-    views = x.get("views") or 0
-    published = upload_day(x.get("publishedAt"))
-    if published is None:
-        continue
-    age_days = (date.today() - published).days
-    if age_days < 0 or age_days > MAX_AGE_DAYS or views < MIN_VIEWS:
-        continue
+    raw_views = x.get("views")
+    views = raw_views or 0
     if not (360 <= dur <= 2400):
         continue
     if not any(r in t for r in REGION):
@@ -70,14 +69,53 @@ for x in uniq:
         score += 2
     elif views >= 10000:
         score += 1
-    elif views < 3000:
-        score -= 2
-    out.append({**x, "publishedAt": published.strftime("%Y%m%d"), "ageDays": age_days, "score": score})
+    prequalified.append({**x, "score": score})
 
-out.sort(key=lambda x: (x["publishedAt"], x["score"], x["views"] or 0), reverse=True)
-json.dump({"generatedAt": date.today().isoformat(), "n": len(out), "rows": out},
+# yt-dlp's flat YouTube search results do not include upload_date. Enrich a
+# broad, topic-ranked batch from public watch-page metadata before enforcing
+# the 365-day rule. This is metadata-only; it never requests video streams.
+unknown = [x for x in prequalified if not upload_day(x.get("publishedAt"))]
+unknown.sort(key=lambda x: (-x["score"], -(x.get("views") or 0)))
+to_enrich = unknown[:MAX_ENRICH]
+with ThreadPoolExecutor(max_workers=8) as pool:
+    dates = list(pool.map(lambda x: youtube_published_date(x.get("id"), x.get("url")), to_enrich))
+resolved = 0
+today = datetime.now(TZ).date()
+for x, published in zip(to_enrich, dates):
+    if published:
+        x["publishedAt"] = published.strftime("%Y%m%d")
+        x["ageDays"] = (today - published).days
+        resolved += 1
+
+# Persist dates back into the scan result so downstream queue creation does
+# not lose the verification performed here.
+date_by_id = {x["id"]: x["publishedAt"] for x in prequalified if x.get("publishedAt")}
+for row in rows:
+    if row.get("id") in date_by_id:
+        row["publishedAt"] = date_by_id[row["id"]]
+        published = upload_day(row["publishedAt"])
+        row["ageDays"] = (today - published).days if published else None
+SRC.write_text(json.dumps(candidate_doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+out = []
+for x in prequalified:
+    published = upload_day(x.get("publishedAt"))
+    age_days = (today - published).days if published else None
+    # Unknown, future-dated, and over-365-day uploads never enter the pool.
+    # Views have no minimum and only affect ranking after recency.
+    if age_days is None or age_days < 0 or age_days > MAX_AGE_DAYS:
+        continue
+    out.append({**x,
+                "publishedAt": published.strftime("%Y%m%d"),
+                "ageDays": age_days,
+                "freshnessTier": "qualified",
+                "fallbackReason": ""})
+
+out.sort(key=lambda x: (x["ageDays"], -(x["views"] or 0), -x["score"]))
+json.dump({"generatedAt": datetime.now(TZ).date().isoformat(), "n": len(out), "rows": out},
           open(OUT, "w"), ensure_ascii=False, indent=1)
-print(f"{len(out)} 条入围 → {OUT.name}")
+print(f"原视频页发布日期已补核 {resolved}/{len(to_enrich)} 条；{len(out)} 条合格候选 → {OUT.name}，按新近程度优先、播放量排序")
 for x in out[:50]:
     m = (x["duration"] or 0) // 60
-    print(f'{x["score"]:>3} | {x["publishedAt"]}（{x["ageDays"]}天）| {m:>2}分 | {x["views"]:>7} | {x["q"]:<6} | {x["title"][:62]} | {x["channel"][:14]} | {x["id"]}')
+    age = f'{x["ageDays"]}天' if x.get("ageDays") is not None else "日期未知"
+    print(f'{age:>5} | {x["score"]:>3} | {x["publishedAt"] or "未知"} | {m:>2}分 | {x["views"]:>7} | {x["q"]:<6} | {x["title"][:62]} | {x["channel"][:14]} | {x["id"]}')

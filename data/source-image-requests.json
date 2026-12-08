@@ -1,79 +1,84 @@
 {
-  "builtAt": "2026-12-07T04:49:17+08:00",
+  "builtAt": "2026-12-08T04:52:44+08:00",
   "jobs": [
     {
-      "slug": "youtube-ai-ai",
+      "slug": "ai-ai-app",
       "urls": [
-        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        "https://www.anything.com/docs/closure",
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
       ]
     },
     {
-      "slug": "ai-agi",
-      "urls": [
-        "https://andonlabs.com/evals/mmm-bench"
-      ]
-    },
-    {
-      "slug": "crypto-math-weakness",
-      "urls": [
-        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
-      ]
-    },
-    {
-      "slug": "etsy",
-      "urls": [
-        "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-        "https://www.etsy.com/legal/terms-of-use"
-      ]
-    },
-    {
-      "slug": "openai-exotic-four-sphere",
-      "urls": [
-        "https://news.ycombinator.com/item?id=50769342"
-      ]
-    },
-    {
-      "slug": "dot-code-bound-633",
-      "urls": [
-        "https://echo.ls/dots-cwc/",
-        "https://news.ycombinator.com/item?id=50768834",
-        "https://tldr.tech/story/385be96d-b4a4-405c-b19f-6db5fdeb7e41"
-      ]
-    },
-    {
-      "slug": "u-21",
-      "urls": [
-        "https://www.thecfa.cn/qttz/20261206/38555.html"
-      ]
-    },
-    {
-      "slug": "6-4",
-      "urls": [
-        "https://www.news.cn/sports/20261206/ed5dede35cba4be4bc57dee3fedfa9fc/c.html",
-        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-06/"
-      ]
-    },
-    {
-      "slug": "6000-ai",
+      "slug": "scotland-data-center-protest",
       "urls": [
         "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
       ]
     },
     {
-      "slug": "11",
+      "slug": "tokenhub",
       "urls": [
-        "https://voice.hupu.com/bbs/642994840"
+        "https://cloud.tencent.com/announce/detail/2608",
+        "https://xiuxiu.huxiu.com/hxgpt_agent/noon_daily/2026-12-07.html",
+        "https://www.tmtpost.com/nictation/8231152.html"
       ]
     },
     {
-      "slug": "toothpaste-standard-2028",
+      "slug": "10-5127",
       "urls": [
-        "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=6062662756643459154&channelId=1119",
-        "https://news.qq.com/rain/a/20261205A04N6F00",
-        "https://finance.sina.cn/2026-12-05/detail-inkazrux4870640.d.html"
+        "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
+        "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html"
+      ]
+    },
+    {
+      "slug": "e6-c36d79",
+      "urls": [
+        "https://www.sohu.com/a/1111057709_260616"
+      ]
+    },
+    {
+      "slug": "pangram-ai-detector",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+      ]
+    },
+    {
+      "slug": "6-10",
+      "urls": [
+        "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
+        "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+        "https://www.cbsa.org.cn/MobileAdaptations/NewListDetails.aspx?id=F1891F322DA8AF16"
+      ]
+    },
+    {
+      "slug": "zhala-hydro-turbine",
+      "urls": [
+        "https://finance.people.com.cn/n1/2026/1206/c1004-40846554.html"
+      ]
+    },
+    {
+      "slug": "ifa-ceo",
+      "urls": [
+        "https://eu.36kr.com/zh/p/4102042111640840"
+      ]
+    },
+    {
+      "slug": "kimi-code-remote-ssh",
+      "urls": [
+        "https://www.kimi.com/academy/kimi-code-remote-ssh"
+      ]
+    },
+    {
+      "slug": "74",
+      "urls": [
+        "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
+      ]
+    },
+    {
+      "slug": "8-1",
+      "urls": [
+        "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
+        "https://sports.cctv.cn/2026/12/06/ARTIg23rLrqHCkgHy5BBh4Db261206.shtml",
+        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-07/"
       ]
     }
   ]

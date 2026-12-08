@@ -12,7 +12,8 @@
 
 注意：
   - 需要 /tmp/yt_cookies.txt（scripts/yt_export_cookies.js 生成），否则 YouTube 会要求登录验证。
-  - 搜索结果会展开视频元信息，以取得发布日期和播放量；日期或播放量未知的条目不入选。
+  - 搜索结果会展开视频元信息；发布日期未知的条目不入选。
+  - 最近 365 天、播放量至少 1 万是首选条件；候选不足时按新旧与热度排序补位，并标出回退项。
   - 已经出过稿的 videoId 会自动排除（读 data/yt-digest/index.json），避免重复拆解。
 """
 import argparse
@@ -22,13 +23,14 @@ import re
 import subprocess
 import sys
 import zlib
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "data" / "yt-digest" / "inbox"
 INDEX = ROOT / "data" / "yt-digest" / "index.json"
 COOKIES = "/tmp/yt_cookies.txt"
+SEARCH_TIMEOUT_SECONDS = 180
 
 # 每天要发的篇数（站点、选题、质检都读这个口径）
 DAILY_TARGET = 4   # 2026-12-03：普通攻略 10 → 4 篇（省下的产能给广东亲子线）
@@ -101,8 +103,9 @@ def run_search(query, n, cookie_args):
         f"ytsearch{n}:{query}",
     ]
     try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=SEARCH_TIMEOUT_SECONDS)
     except subprocess.TimeoutExpired:
+        print(f"  [warn] 搜索超时（{SEARCH_TIMEOUT_SECONDS} 秒）：{query}")
         return []
     if out.returncode != 0:
         print(f"  [warn] 搜索失败：{query}｜{out.stderr.strip().splitlines()[-1][:120] if out.stderr.strip() else ''}")
@@ -182,12 +185,14 @@ def main():
     ap.add_argument("--types", default="", help="逗号分隔的类型 key，默认按日期轮换 10 类")
     ap.add_argument("--n-types", type=int, default=DAILY_TARGET, help="轮换多少个类型（=每天篇数）")
     ap.add_argument("--per", type=int, default=4, help="每个类型保留几条候选")
+    ap.add_argument("--search-results", type=int, default=30,
+                    help="每个轮换关键词展开的 YouTube 搜索结果数（默认 30，减少前排旧稿/已用稿耗尽候选）")
     ap.add_argument("--plan", action="store_true", help="产出选题计划 inbox/<日期>-plan.json")
-    ap.add_argument("--append-plan", action="store_true", help="补类型时保留当天已有且仍符合条件的计划条目")
+    ap.add_argument("--append-plan", action="store_true", help="补类型时保留当天已有且未作废的计划条目")
     ap.add_argument("--no-probe", dest="probe", action="store_false", help="跳过字幕探测（快，但会把没字幕的片子排进计划）")
     ap.set_defaults(probe=True)
-    ap.add_argument("--min-views", type=int, default=10000)
-    ap.add_argument("--max-days", type=int, default=365, help="只要最近 N 天发布的（0 = 不限；发布日期未知的条目始终跳过）")
+    ap.add_argument("--min-views", type=int, default=10000, help="优先播放量门槛；首选候选不足时允许标注回退项")
+    ap.add_argument("--max-days", type=int, default=365, help="优先最近 N 天；首选候选不足时允许标注回退项（0 = 不限；日期未知始终跳过）")
     ap.add_argument("--min-dur", type=int, default=360)
     ap.add_argument("--max-dur", type=int, default=2400)
     args = ap.parse_args()
@@ -208,9 +213,6 @@ def main():
         print("[warn] 没有 cookie 文件，YouTube 很可能要求登录验证")
 
     today = date.today()
-    cutoff = None
-    if args.max_days > 0:
-        cutoff = today - timedelta(days=args.max_days)
 
     used = used_video_ids()
     if used:
@@ -226,25 +228,41 @@ def main():
         # 用 crc32 而不是内置 hash：内置 hash 每个进程都变，同一天跑两次会选到不同搜索词
         q = random.Random(int(date.today().strftime("%Y%m%d")) + zlib.crc32(t.encode()) % 999).choice(qs)
         print(f"[search] {t} ← {q}")
-        entries = run_search(q, 15, cookie_args)
+        entries = run_search(q, args.search_results, cookie_args)
+        counters = {"重复/已出稿": 0, "日期未知": 0, "未来日期": 0,
+                    "时长不符": 0, "无字幕": 0, "候选": 0}
         rows = []
         for e in entries:
             vid = e.get("id")
-            if not vid or vid in seen:
+            if not vid:
+                continue
+            if vid in seen:
+                counters["重复/已出稿"] += 1
                 continue
             dur = e.get("duration") or 0
             if dur and not (args.min_dur <= dur <= args.max_dur):
+                counters["时长不符"] += 1
                 continue
             published = upload_day(e)
             if published is None:
-                print(f"    [skip] 无法确认发布日期：{(e.get('title') or '')[:36]}")
+                counters["日期未知"] += 1
                 continue
             age_days = (today - published).days
-            if age_days < 0 or (cutoff and published < cutoff):
+            if age_days < 0:
+                counters["未来日期"] += 1
                 continue
-            views = e.get("view_count") or 0
-            if views < args.min_views:
-                continue
+            raw_views = e.get("view_count")
+            views = int(raw_views or 0)
+            in_date_window = not args.max_days or age_days <= args.max_days
+            meets_view_floor = raw_views is not None and views >= args.min_views
+            preferred = in_date_window and meets_view_floor
+            fallback_reasons = []
+            if not in_date_window:
+                fallback_reasons.append(f"超过{args.max_days}天")
+            if raw_views is None:
+                fallback_reasons.append("播放量未核实")
+            elif not meets_view_floor:
+                fallback_reasons.append(f"播放量不足{args.min_views}")
             rows.append({
                 "videoId": vid,
                 "url": f"https://www.youtube.com/watch?v={vid}",
@@ -252,14 +270,18 @@ def main():
                 "channel": e.get("channel") or e.get("uploader") or "",
                 "duration": dur,
                 "views": views,
+                "viewsKnown": raw_views is not None,
                 "publishedAt": published.strftime("%Y%m%d"),
                 "ageDays": age_days,
+                "freshnessTier": "preferred" if preferred else "fallback",
+                "fallbackReason": "；".join(fallback_reasons),
                 "categoryKey": t,
             })
         for r in rows:
             r["score"] = title_score(r["title"])
-        # 一年内按上传日期从新到旧；同一天优先攻略型标题和更高播放量。
-        rows.sort(key=lambda x: (x["publishedAt"], x["score"], x["views"]), reverse=True)
+        # 首选近一年且播放量达标的内容；供给不足时再按新近程度、标题形态和播放量补位。
+        rows.sort(key=lambda x: (x["freshnessTier"] == "preferred", x["publishedAt"],
+                                 x["score"], x["views"]), reverse=True)
 
         kept = 0
         probed = 0
@@ -271,12 +293,20 @@ def main():
                 has = probe_subs(r["url"], cookie_args)
                 if has is False:
                     print(f"    [skip] 无字幕：{r['title'][:36]}")
+                    counters["无字幕"] += 1
                     seen.add(r["videoId"])
                     continue
                 r["hasSubs"] = has
             seen.add(r["videoId"])
             picks.append(r)
             kept += 1
+            counters["候选"] += 1
+
+        if entries:
+            summary = "，".join(f"{name} {count}" for name, count in counters.items())
+            print(f"  [scan] {t} 搜索结果 {len(entries)} 条；{summary}")
+        else:
+            print(f"  [scan] {t} 无搜索结果（详情见上方超时/错误提示）")
 
     INBOX.mkdir(parents=True, exist_ok=True)
     today = date.today()
@@ -290,7 +320,8 @@ def main():
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
     print(f"[ok] {len(picks)} 条候选 → {path.relative_to(ROOT)}")
     for p in picks:
-        print(f"  · [{p['categoryKey']}] {p['publishedAt']}（{p['ageDays']} 天前）｜{p['views']:>7} 播放｜{p['duration']//60:>2} 分｜分 {p.get('score', 0):>2}｜{p['title'][:52]}")
+        tier = "优先" if p.get("freshnessTier") == "preferred" else f"回退:{p.get('fallbackReason') or '未达优先条件'}"
+        print(f"  · [{tier}][{p['categoryKey']}] {p['publishedAt']}（{p['ageDays']} 天前）｜{p['views']:>7} 播放｜{p['duration']//60:>2} 分｜分 {p.get('score', 0):>2}｜{p['title'][:52]}")
     if not picks:
         sys.exit(1)
 
@@ -324,9 +355,20 @@ def write_plan(today, picks, types, append_existing=False, max_days=365, min_vie
                 published = upload_day({"upload_date": it.get("publishedAt")})
                 age_days = (today - published).days if published else -1
                 if (append_existing and it.get("status") != "abandoned" and published
-                        and age_days >= 0 and (not max_days or age_days <= max_days)
-                        and (it.get("views") or 0) >= min_views):
-                    existing_items.append({**it, "ageDays": age_days})
+                        and age_days >= 0):
+                    in_date_window = not max_days or age_days <= max_days
+                    raw_views = it.get("views")
+                    meets_view_floor = raw_views is not None and (raw_views or 0) >= min_views
+                    reasons = []
+                    if not in_date_window:
+                        reasons.append(f"超过{max_days}天")
+                    if raw_views is None:
+                        reasons.append("播放量未核实")
+                    elif not meets_view_floor:
+                        reasons.append(f"播放量不足{min_views}")
+                    existing_items.append({**it, "ageDays": age_days,
+                                           "freshnessTier": "preferred" if not reasons else "fallback",
+                                           "fallbackReason": "；".join(reasons)})
         except Exception:
             pass
 
@@ -390,6 +432,9 @@ def write_plan(today, picks, types, append_existing=False, max_days=365, min_vie
     }
     path.write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")
     print(f"[plan] {len(items)} 条（目标 {DAILY_TARGET} + 备胎 {len(items) - DAILY_TARGET}）→ {path.relative_to(ROOT)}")
+    preferred_n = sum(1 for it in items if it.get("freshnessTier") == "preferred")
+    if preferred_n < len(items):
+        print(f"[plan] 优先条件 {preferred_n} 条；回退候选 {len(items) - preferred_n} 条，原因见 freshnessTier/fallbackReason")
     for it in items:
         tag = "备胎" if it["buffer"] else "正选"
         print(f"  · [{tag}][{it['categoryKey']}] {it['title'][:52]}")

@@ -1,11 +1,14 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T10:39:47",
+ "generatedAt": "2026-12-07T12:36:29",
  "types": [
   "work",
   "invest",
   "law",
-  "create"
+  "create",
+  "parenting",
+  "fashion",
+  "outdoor"
  ],
  "candidates": []
 }

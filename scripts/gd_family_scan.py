@@ -57,33 +57,47 @@ QUERIES = [
     ("广东温泉", "广东 温泉 亲子 酒店"),
     ("广东两天一夜", "广东 亲子游 两天一夜"),
     ("广东周边游", "广东 周边游 攻略 亲子"),
-    ("广东亲子", "广东 亲子"),
     ("广东美食景点", "广东 美食 景点 亲子 攻略"),
     ("广东滑雪", "广东 室内 滑雪 冰雪 乐园"),
     ("广东免费公园", "广东 免费 公园 遛娃"),
     ("广东门票", "广东 景点 门票 亲子 划算"),
+    ("广东亲子", "广东 亲子 攻略"),
+    ("广东亲子游", "广东 亲子游 攻略"),
+    ("广东亲子旅游", "广东 亲子 旅游 带娃"),
+    ("广东周末亲子", "广东 周末 亲子 好去处"),
+    ("广东亲子一日游", "广东 亲子 一日游 路线"),
+    ("广东亲子美食", "广东 亲子 美食 游玩"),
+    ("广东亲子景点", "广东 亲子 景点 推荐"),
+    ("广东亲子广场", "广东 亲子 广场 商场"),
+    ("广东亲子公园", "广东 亲子 公园 遛娃"),
+    ("广东亲子酒店", "广东 亲子 酒店 住宿"),
+    ("广东室内亲子", "广东 室内 亲子 场馆 玩乐"),
+    ("广东亲子免费", "广东 免费 亲子 景点 公园"),
+    ("广东亲子海边", "广东 亲子 海边 沙滩"),
+    ("广东亲子乐园", "广东 亲子 游乐园 乐园"),
+    ("广东亲子动物园", "广东 亲子 动物园 农场"),
+    ("广东亲子博物馆", "广东 亲子 博物馆 科技馆"),
+    ("广东亲子农场", "广东 亲子 农场 采摘"),
+    ("广东亲子水上", "广东 亲子 水上乐园 戏水"),
+    ("广东亲子户外", "广东 亲子 户外 徒步 露营"),
+    ("广东亲子文化", "广东 亲子 历史文化 景点"),
     # 粤北粤东粤西
     ("清远肇庆", "清远 肇庆 亲子 游玩"),
     ("韶关河源", "韶关 河源 亲子 自驾"),
     ("阳江湛江", "阳江 湛江 亲子 海边"),
 ]
 
-# 每天固定检索「广东 亲子」，其余词表按日序轮换；22 词/天约两天覆盖全表。
+# 按原有词表和日序轮换搜索，不固定单一关键词。
 def pick_window(items, k):
     if k <= 0 or k >= len(items):
         return items
-    pinned = [item for item in items if item[0] == "广东亲子"]
-    rotating = [item for item in items if item[0] != "广东亲子"]
-    slots = max(0, k - len(pinned))
-    if not rotating or slots == 0:
-        return pinned[:k]
-    start = (datetime.date.today().toordinal() * slots) % len(rotating)
-    return pinned + [rotating[(start + i) % len(rotating)] for i in range(slots)]
+    start = (datetime.date.today().toordinal() * k) % len(items)
+    return [items[(start + i) % len(items)] for i in range(k)]
 
 
 def search(q, n, tries=3):
     cmd = [
-        "yt-dlp", "--cookies", COOKIES, "-J",
+        "yt-dlp", "--cookies", COOKIES, "--flat-playlist", "-J",
         "--no-warnings", f"ytsearch{n}:{q}",
     ]
     last = ""
@@ -129,7 +143,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=14)
     ap.add_argument("--only", default="")
-    ap.add_argument("--per-run", type=int, default=24, help="每天跑几个词，默认 24（轮换覆盖 40 个）")
+    ap.add_argument("--per-run", type=int, default=24, help="每天跑几个词，默认 24，按日序轮换全部关键词")
     a = ap.parse_args()
     only = set(x for x in a.only.split(",") if x)
     queries = QUERIES if only else pick_window(QUERIES, a.per_run)
