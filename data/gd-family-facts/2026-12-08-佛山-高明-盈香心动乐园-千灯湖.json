@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-08-佛山-高明-盈香心动乐园-千灯湖",
+  "place": "佛山高明 · 盈香心动乐园；南海 · 千灯湖公园",
+  "checkedAt": "2026-12-08T19:54:00+08:00",
+  "video": {
+    "id": "-70FKVq3Sng",
+    "publishedAt": "2026-04-16",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=-70FKVq3Sng"
+  },
+  "hours": {
+    "park": "每日8:30–17:30；官网票务页写入园时段08:30–17:00",
+    "rides": "机动游戏、玻璃桥9:00–17:15",
+    "restaurant": "生态餐厅10:00–20:00",
+    "source": "https://www.yxsty.com/BusinessInformation/index.aspx",
+    "ticketEntrySource": "https://www.yxsty.com/TicketsOrder/info.aspx"
+  },
+  "tickets": {
+    "officialPage": "https://www.yxsty.com/TicketsOrder/info.aspx",
+    "eligible": "页面列示产品适用人群为成人及1.5米以上儿童；具体产品适用条件以所选产品订单页为准。",
+    "included": "页面所列组合产品含粉红飞车1次或树上漂流1次（二选一）、玻璃桥1次、夏季水上乐园、所列机动游戏及部分开放项目；部分项目需另付费。",
+    "price": "官方文本页未显示当前选定日期的具体金额；以盈香官方购票渠道下单页为准，本文不写固定票价。",
+    "purchase": "官方页说明可凭短信数字验证码取票或扫描订单二维码入园；售票处取票时间08:30–17:00。",
+    "reentry": "门票仅限一次入园，离园后再次进入需重新购票。"
+  },
+  "ageRules": {
+    "rides": "园方要求按各设施现场规则参与；身高、体重或身体情况不符合具体项目要求者谢绝游玩。没有在官网可访问页面核实到粉红飞车1.4米陪同规则，故不采用该数字。",
+    "source": "https://www.yxsty.com/TicketsOrder/info.aspx"
+  },
+  "address": {
+    "street": "佛山市高明区荷城街道西安冼村",
+    "source": "https://www.yxsty.com/market/index.aspx"
+  },
+  "transport": {
+    "recommendation": "以导航定位“高明盈香心动乐园”自驾；官方交通指引另列公共交通换乘路线，出发前核对实时班次。本文不写未核实的路程或车程。",
+    "source": "https://www.yxsty.com/TrafficGuidelines/index.aspx"
+  },
+  "parking": {
+    "status": "本次可访问的园方页面未核实当前停车收费与余位，不写金额或保证有位。",
+    "source": "https://www.yxsty.com/TrafficGuidelines/index.aspx"
+  },
+  "qianDengLake": {
+    "place": "南海千灯湖作为离园后的可选散步点；本次未核实当日活动、停车和开放细节，不承诺灯光秀或固定转场时长。",
+    "source": "https://www.youtube.com/watch?v=-70FKVq3Sng"
+  },
+  "recommendedSchedule": [
+    {
+      "time": "08:30–09:00",
+      "plan": "到园取票、入园；官方园区时段8:30开始，购票信息写入园截至17:00。",
+      "kind": "官方开放信息"
+    },
+    {
+      "time": "09:00–11:30",
+      "plan": "先排机动游戏、玻璃桥等想玩的项目；两类设施官网列示时段9:00–17:15。",
+      "kind": "官方开放信息＋编辑安排"
+    },
+    {
+      "time": "11:30–13:00",
+      "plan": "午餐并休息；生态餐厅官网列示营业10:00–20:00，其他餐饮以现场为准。",
+      "kind": "官方开放信息＋编辑安排"
+    },
+    {
+      "time": "13:00–15:30",
+      "plan": "选花园、牧场或开放项目慢逛；具体项目是否开放及适用条件以当日现场公告为准。",
+      "kind": "编辑安排＋现场核验提醒"
+    },
+    {
+      "time": "15:30–17:00",
+      "plan": "回到还没玩的项目或提前出园；入园时间不晚于17:00，机动游戏和玻璃桥至17:15，园区17:30闭园。",
+      "kind": "官方开放信息＋编辑安排"
+    },
+    {
+      "time": "离园后",
+      "plan": "只有孩子体力、返程与实时导航都允许时，再安排晚餐和千灯湖散步；两地跨区转场时间、餐厅营业与千灯湖活动信息当天核验。",
+      "kind": "路线建议；不承诺固定车程或灯光秀"
+    }
+  ],
+  "unknown": [
+    "所选日期及票种对应的当前门票价格",
+    "粉红飞车等单个设施的具体身高、体重及成人陪同标准",
+    "园内各项目当日轮流开放情况",
+    "停车收费、预约和实时车位",
+    "高明至千灯湖的当日车程与晚餐门店营业情况",
+    "千灯湖灯光活动当日安排"
+  ],
+  "conflicts": [],
+  "sources": [
+    "https://www.yxsty.com/BusinessInformation/index.aspx",
+    "https://www.yxsty.com/TicketsOrder/info.aspx",
+    "https://www.yxsty.com/TrafficGuidelines/index.aspx",
+    "https://www.yxsty.com/market/index.aspx",
+    "https://www.youtube.com/watch?v=-70FKVq3Sng"
+  ],
+  "imageCaptures": [
+    {
+      "file": "img/02-pink-coaster-track.jpg",
+      "seconds": 285,
+      "timestamp": "00:04:45",
+      "caption": "粉红色车道与护栏的弯道",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至1300×820；裁除右上水印、底部字幕和乘坐者边缘"
+    },
+    {
+      "file": "img/01-deer-ride.jpg",
+      "seconds": 120,
+      "timestamp": "00:02:00",
+      "caption": "园内白色小鹿造型游乐设施与绿植背景",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至860×820；裁除人物、右上水印及底部字幕"
+    },
+    {
+      "file": "img/03-happy-ranch-sign.jpg",
+      "seconds": 445,
+      "timestamp": "00:07:25",
+      "caption": "开心牧场入口标识与林荫背景",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至1200×520；裁掉画面下方游客和右上水印"
+    },
+    {
+      "file": "img/04-capybara.jpg",
+      "seconds": 485,
+      "timestamp": "00:08:05",
+      "caption": "围栏内的水豚与饲草",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至1150×1020；避开左侧游客身体、右上水印及底部边缘"
+    },
+    {
+      "file": "img/05-flower-garden.jpg",
+      "seconds": 525,
+      "timestamp": "00:08:45",
+      "caption": "园内花园种植的绣球花",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至820×820；避开人物、右上水印与底部字幕"
+    },
+    {
+      "file": "img/06-lunch.jpg",
+      "seconds": 715,
+      "timestamp": "00:11:55",
+      "caption": "午餐桌上的炒饭",
+      "reviewed": true,
+      "crop": "从1920×1080原帧裁至1360×1020；裁除左右空边和右上水印"
+    }
+  ]
+}
