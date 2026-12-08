@@ -1,0 +1,157 @@
+{
+  "slug": "2026-12-08-肇庆-端州-七星岩-星湖景区",
+  "checkedAt": "2026-12-08T17:25:00+08:00",
+  "tickets": [
+    {
+      "name": "七星岩日间成人门票",
+      "price": 70,
+      "source": "https://t.xhglj.com.cn/index.shtml"
+    },
+    {
+      "name": "七星岩日间优惠票",
+      "price": 35,
+      "note": "符合条件者凭有效证件购票、检票",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "name": "七星岩夜间入园",
+      "price": 0,
+      "note": "夜间免票开放期暂定至2026-12-31；入园按当日入口登记指引办理",
+      "source": "https://www.sina.cn/news/detail/5332455108379234.html"
+    }
+  ],
+  "heightRules": [
+    {
+      "rule": "身高1.2米（含）以下儿童免票",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "rule": "身高1.2米（含）至1.5米（含）儿童优惠票35元",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "ageRules": [
+    {
+      "rule": "6周岁（含）以下儿童免票；6周岁（不含）至18周岁（含）未成年人优惠票35元",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "hours": [
+    {
+      "period": "临时夜间免票开放",
+      "hours": "19:00–22:00",
+      "validThrough": "2026-12-31",
+      "gates": ["东门", "南门", "西门"],
+      "closedGates": ["北门", "星湖国家湿地公园入口"],
+      "note": "22:00后停止进园；入口登记方式以当天现场提示为准",
+      "source": "https://www.sina.cn/news/detail/5332455108379234.html"
+    }
+  ],
+  "booking": "最新夜游信息为免费入园并作简单登记；按入口当日指引办理，不假定日间门票可重复进园或覆盖夜场。",
+  "transport": {
+    "navigation": "七星岩景区；夜游按当日开放提示选择东门、南门或西门",
+    "source": "https://www.sina.cn/news/detail/5332455108379234.html",
+    "parking": "当前停车场收费、夜场入口附近余位未核实，以现场标识和实时导航为准。"
+  },
+  "extras": [
+    {
+      "name": "七星岩观光车",
+      "price": "单程15元/人次；全景游30元/人次",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    },
+    {
+      "name": "蝴蝶谷游船",
+      "price": "35元/人；身高1.2米至1.5米儿童17.5元",
+      "source": "https://t.xhglj.com.cn/pwzn/index.shtml"
+    }
+  ],
+  "editorialSchedule": [
+    {
+      "time": "18:30–19:00",
+      "activity": "到东门、南门或西门之一，查看当日开放区与登记提示",
+      "basis": "编辑建议；夜间开放入口以最新公告为准，不是固定交通耗时",
+      "source": "https://www.sina.cn/news/detail/5332455108379234.html"
+    },
+    {
+      "time": "19:00–19:15",
+      "activity": "按入口指引完成登记后入园",
+      "basis": "编辑建议；给登记和入园留出缓冲",
+      "source": "https://www.sina.cn/news/detail/5332455108379234.html"
+    },
+    {
+      "time": "19:15–20:00",
+      "activity": "沿当晚开放、照明清楚的湖岸或园路慢走一段",
+      "basis": "编辑建议；路线长度随孩子状态和现场开放范围调整"
+    },
+    {
+      "time": "20:00–20:20",
+      "activity": "在开放区域的安全位置休息、补水",
+      "basis": "编辑建议；不假定现场设施配置"
+    },
+    {
+      "time": "20:20–21:10",
+      "activity": "选一段近路继续观景，或开始原路折返",
+      "basis": "编辑建议；不把登山、洞内游览或游船列为必做"
+    },
+    {
+      "time": "21:10–21:40",
+      "activity": "回到所选开放入口附近，预留离园时间",
+      "basis": "编辑建议；给22:00结束时段留出缓冲"
+    }
+  ],
+  "imageFrames": [
+    {
+      "file": "img/01-lake-and-trees.jpg",
+      "time": "00:05:40",
+      "subject": "树荫、湖面与远处山体",
+      "crop": "保留约左32%至89%、上12%至下86%；移除右上水印和字幕区"
+    },
+    {
+      "file": "img/02-rocks-and-lake.jpg",
+      "time": "00:08:20",
+      "subject": "湖面与岩峰远景",
+      "crop": "保留约左15%至85%、上12%至下69%；避开船上游客并移除水印"
+    },
+    {
+      "file": "img/03-cave-waterway.jpg",
+      "time": "00:09:40",
+      "subject": "溶洞内水面与灯光",
+      "crop": "保留约左3%至90%、上12%至下86%；移除右上水印和字幕区"
+    },
+    {
+      "file": "img/04-shaded-road.jpg",
+      "time": "00:12:20",
+      "subject": "林荫园路与岩壁",
+      "crop": "保留约左3%至89%、上12%至下86%；人物仅远景，移除右上水印"
+    },
+    {
+      "file": "img/05-lakeside-boardwalk.jpg",
+      "time": "00:13:40",
+      "subject": "湖面栈道与远处游客",
+      "crop": "保留约左3%至90%、上12%至下86%；人物为远景背影，移除右上水印"
+    },
+    {
+      "file": "img/06-lake-sculpture.jpg",
+      "time": "00:15:00",
+      "subject": "湖中雕塑与岸边树影",
+      "crop": "保留约左3%至90%、上12%至下86%；移除右上水印和字幕区"
+    }
+  ],
+  "unknown": [
+    "夜间开放期结束后的安排，以及出行日是否临时调整开放时间或入口",
+    "夜场当前准确登记渠道与是否需要预先预约",
+    "夜间各条园路、山道与溶洞的具体开放边界",
+    "当前停车收费、余位与入口附近停车点",
+    "婴儿车连续通行、卫生间与母婴设施位置",
+    "蝴蝶谷游船与溶洞项目夜间是否营业及儿童乘坐规则"
+  ],
+  "sources": [
+    "https://t.xhglj.com.cn/index.shtml",
+    "https://t.xhglj.com.cn/pwzn/index.shtml",
+    "https://www.sina.cn/news/detail/5332455108379234.html"
+  ],
+  "conflicts": [
+    "公开网页对七星岩日间开放时段有不同更新时间；正文只排当前可核的临时夜间窗口，日间路线不做时间承诺。",
+    "夜间免票安排是有截止日期的临时政策，2026-12-31之后须重新核对。"
+  ]
+}

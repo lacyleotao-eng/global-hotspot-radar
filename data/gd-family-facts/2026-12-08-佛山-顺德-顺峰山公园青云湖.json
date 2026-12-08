@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-08-佛山-顺德-顺峰山公园青云湖",
+  "checkedAt": "2026-12-08T16:43:18+08:00",
+  "tickets": [
+    {
+      "name": "顺峰山公园入园",
+      "price": 0,
+      "note": "免费开放；园内个别活动或服务另计时，以现场公示为准",
+      "source": "https://app.shundeplus.com/index.php/m/a/180898.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [],
+  "booking": "公园入园免费；是否有临时预约或限流，以出发当天园方公告为准。",
+  "transport": {
+    "address": "佛山市顺德区大良街道南国东路与驹荣南路交汇处",
+    "source": "https://app.shundeplus.com/index.php/m/a/180898.html",
+    "parking": "可导航至顺峰山公园，具体停车入口、余位和收费标牌以当天现场为准。"
+  },
+  "parking": [
+    {
+      "vehicle": "小车",
+      "freeMinutes": 120,
+      "afterFree": "2元/半小时，不足半小时按半小时计收",
+      "night": "20:00至次日08:00，最高限价5元/次·辆",
+      "cap24h": 20,
+      "effectiveDate": "2026-05-06",
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    },
+    {
+      "vehicle": "大车",
+      "freeMinutes": 60,
+      "afterFree": "10元/小时，不足1小时按1小时计收",
+      "cap24h": 80,
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    },
+    {
+      "vehicle": "房车",
+      "freeMinutes": 60,
+      "afterFree": "8元/小时，不足1小时按1小时计收",
+      "cap24h": 40,
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    }
+  ],
+  "editorialSchedule": [
+    {
+      "time": "09:00–09:15",
+      "activity": "入园、确认开放提示与停车计时",
+      "basis": "编辑建议；为小车120分钟免费停车窗口预留离场时间，不是园方游览承诺",
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    },
+    {
+      "time": "09:15–10:20",
+      "activity": "只走青云湖一段湖岸步道，按孩子状态折返",
+      "basis": "编辑建议；不代表实测步行时间",
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    },
+    {
+      "time": "10:20–10:40",
+      "activity": "在廊亭或开阔处休息",
+      "basis": "编辑建议；停留时长按孩子状态调整",
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    },
+    {
+      "time": "10:40–11:00",
+      "activity": "回停车点并留出离场余量",
+      "basis": "编辑建议；把停车停留控制在120分钟内",
+      "source": "https://app.shundeplus.com/phone/index/article/id/233450.html"
+    }
+  ],
+  "imageFrames": [
+    {
+      "file": "img/01-qingyun-lotus.jpg",
+      "time": "00:01:40",
+      "subject": "荷叶与湖面",
+      "crop": "顶部175px以下、底部约915px以上，去除频道角标和字幕条；成品1100x423"
+    },
+    {
+      "file": "img/02-path-signage.jpg",
+      "time": "00:08:40",
+      "subject": "林荫步道与导向牌",
+      "crop": "同上"
+    },
+    {
+      "file": "img/03-lake-and-bridge.jpg",
+      "time": "00:02:40",
+      "subject": "湖面、石栏与步道",
+      "crop": "同上"
+    },
+    {
+      "file": "img/04-park-plaza.jpg",
+      "time": "00:03:40",
+      "subject": "园内铺装停留空间",
+      "crop": "同上"
+    },
+    {
+      "file": "img/05-open-lawn.jpg",
+      "time": "00:09:40",
+      "subject": "草坪与园内楼阁远景",
+      "crop": "同上"
+    },
+    {
+      "file": "img/06-lakeside-pavilion.jpg",
+      "time": "00:13:40",
+      "subject": "廊亭与树荫",
+      "crop": "同上"
+    },
+    {
+      "file": "img/07-lake-waterfront.jpg",
+      "time": "00:14:40",
+      "subject": "湖面与远处小船",
+      "crop": "同上"
+    }
+  ],
+  "unknown": [
+    "当前准确开园时刻（公开渠道历史信息不一致，出发当天核对）",
+    "实时停车余位和推荐停车入口",
+    "婴儿车是否可连续通行",
+    "卫生间、母婴设施和园内饮水点",
+    "湖面船类项目是否运营、收费与年龄要求",
+    "临时预约、限流或局部封闭安排"
+  ],
+  "sources": [
+    "https://app.shundeplus.com/index.php/m/a/180898.html",
+    "https://app.shundeplus.com/phone/index/article/id/233450.html",
+    "https://app.shundeplus.com/phone/index/article/id/230399.html"
+  ],
+  "conflicts": [
+    "公开渠道显示的日常开园时刻存在差异，本文不采用固定开园时间；出发当天以园方公告为准。"
+  ]
+}
