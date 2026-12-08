@@ -1,0 +1,22 @@
+{
+  "slug": "ifa-ceo",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/ifa-ceo/raw-1.jpeg",
+      "bytes": 32613,
+      "w": 600,
+      "h": 400,
+      "url": "https://img.36krcdn.com/hsossms/20261207/v2_3971538954c445ccb4c23d66979abb27@6221844_oswg114235oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+      "page": "https://eu.36kr.com/zh/p/4102042111640840",
+      "alt": "",
+      "md5": "89541cdf776915ccfc5b5c8f29060697",
+      "status": "drop",
+      "reason": "像素不足 600x400",
+      "crop": "",
+      "approved": false
+    }
+  ]
+}

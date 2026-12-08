@@ -1,0 +1,779 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T04:48:33+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "ai-ai-app",
+   "sourceItemId": "d14550014170dfcd",
+   "sourceTitle": "AI应用搭建平台Anything宣布关停，要求用户迁移项目",
+   "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-06T13:42:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "关停日期和迁移步骤以官方页面为准；媒体关于估值及迁移目标的表述未作独立验证。",
+   "summary": "TechCrunch报道AI应用搭建平台Anything停止其AI app builder服务；官方关停说明称新注册已关闭，编辑器于12月11日停用、托管服务于2027年1月4日结束，未迁移内容将在2027年3月4日删除，并提供导出/迁移指引。TechCrunch称用户可转向Replit；具体项目迁移和恢复情况应以Anything官方页面为准。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Anything Closure Notice",
+     "url": "https://www.anything.com/docs/closure",
+     "publisher": "Anything",
+     "date": "2026-12-07",
+     "relation": "官方"
+    },
+    {
+     "title": "Vibe-coding startup Anything shuts down its AI app builder",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-06",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "AI搭建工具关停倒计时：用AI做的App，如何准备迁移？",
+   "angle": "从服务关停切入，拆解用户如何降低工具停服带来的项目和数据风险。",
+   "outline": [
+    "Anything公布编辑器、托管和数据删除时间表",
+    "区分代码、数据库、素材和密钥等迁移对象",
+    "对照官方导出与迁移路径梳理检查项",
+    "给个人开发者和小团队列一份备份顺序"
+   ],
+   "audience": "使用无代码、低代码和AI开发工具的创作者及小团队",
+   "risk": "关停日期与迁移路径以官方公告为准；不要声称所有项目都能无损迁移。",
+   "basis": "Anything官方关停说明列出2026年12月11日、2027年1月4日和3月4日的节点，并提供迁移指引。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-ai-ai-app.json",
+   "auditScore": 85.8
+  },
+  {
+   "slug": "scotland-data-center-protest",
+   "sourceItemId": "bf12b2ac3412f77d",
+   "sourceTitle": "苏格兰反数据中心抗议升温，AI基建用电与社区收益引发争论",
+   "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+   "sourcePlatform": "The Guardian",
+   "publishedAt": "2026-12-06T01:00:00-05:00",
+   "region": "海外",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "文章为专栏作者的报道与评论结合；用电量是满负荷项目估算，不是已发生的实际消耗。抗议规模及项目数量未在本次另行独立核验。",
+   "summary": "Guardian专栏于12月6日记录，苏格兰爱丁堡一次反数据中心游行约6000人参加，针对当地23个已规划或提议项目；Fife一个约40个足球场规模的拟建站点也引发村民反对。报道引述项目方估算，满负荷运行的该站点年用电量相当于160万户家庭。抗议者关注用电、用水与社区影响，项目仍处规划阶段。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+     "publisher": "The Guardian",
+     "date": "2026-12-06",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "AI数据中心建到家门口：算力需求与社区成本如何分账",
+   "angle": "从苏格兰居民抗议切入，解释数据中心的资源消耗、就业承诺和地方收益如何发生冲突。",
+   "outline": [
+    "Fife拟建项目规模及报道中的满负荷能耗估算",
+    "居民为什么担忧用水、用电和土地变化",
+    "项目方提出的就业与生态承诺",
+    "把项目估算、现场观点和已建成事实分开"
+   ],
+   "audience": "关注AI产业、城市发展和能源议题的读者",
+   "risk": "报道结合评论与现场采访；项目能耗为满负荷估算，不得写成现实已耗电量或英国统一民意。",
+   "basis": "The Guardian 2026-12-06专栏报道，项目参数归因于文中项目方说明。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-scotland-data-center-protest.json",
+   "auditScore": 85.7
+  },
+  {
+   "slug": "tokenhub",
+   "sourceItemId": "1b8206c31485496e",
+   "sourceTitle": "腾讯云 TokenHub 调整后付费文本生成模型用量计费周期",
+   "sourceUrl": "https://cloud.tencent.com/announce/detail/2608",
+   "sourcePlatform": "腾讯云公告",
+   "publishedAt": "2026-12-07",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "账户分批生效时间可能不同；费用不变为公告说明，实际账单需结合模型用量与账户记录。",
+   "summary": "腾讯云公告称，TokenHub后付费文本生成模型用量结算将自12月10日起逐步调整，预计12月31日前完成：计费由按小时汇总改为按分钟汇总。公告称列表价、计费公式和费用不变，变化主要是扣费更频繁、账单粒度更细；具体账户生效时间以控制台通知为准。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "TokenHub后付费模型计费调整公告",
+     "url": "https://cloud.tencent.com/announce/detail/2608",
+     "publisher": "腾讯云",
+     "date": "2026-12-07",
+     "relation": "官方"
+    },
+    {
+     "title": "2026年12月7日午间信息汇总",
+     "url": "https://xiuxiu.huxiu.com/hxgpt_agent/noon_daily/2026-12-07.html",
+     "publisher": "虎嗅（AI生成信息汇总）",
+     "date": "2026-12-07",
+     "relation": "二手"
+    },
+    {
+     "title": "TokenHub计费周期调整快讯",
+     "url": "https://www.tmtpost.com/nictation/8231152.html",
+     "publisher": "钛媒体",
+     "date": "2026-12-07",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "腾讯云 TokenHub 计费周期调整：小时汇总改为按分钟",
+   "angle": "按公告时间表解释适用范围、扣费频次变化和账单核对方式。",
+   "outline": [
+    "说明调整适用的后付费文本生成模型",
+    "列出12月10日起、预计12月31日前完成的安排",
+    "说明公告称列表价和公式不变、扣费频次提高",
+    "提醒查看控制台生效通知及账户账单"
+   ],
+   "audience": "使用腾讯云 TokenHub 后付费文本生成模型的开发者与企业用户",
+   "risk": "实际支出取决于用量；复核模型范围，避免概括为统一涨价。",
+   "basis": "腾讯云2026年12月7日TokenHub官方公告。",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-08-tokenhub.json",
+   "auditScore": 85.3
+  },
+  {
+   "slug": "e4-2ec8dd",
+   "sourceItemId": "2ec8dd2112f078b3",
+   "sourceTitle": "GitHub Trending项目Strata主打消费级设备本地运行AI模型",
+   "sourceUrl": "https://github.com/Niko1221/Strata",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "功能与硬件兼容性来自仓库自述；未实际测试不同操作系统、显卡和模型包。",
+   "summary": "GitHub Trending项目Strata称可在Windows、Linux和macOS上以一键方式运行本地AI模型，支持Intel、AMD、Nvidia及Apple硬件；仓库显示MIT许可和约55.2k stars。不同模型包对显存和内存有各自门槛，项目兼容性、运行效果与性能数字尚未独立测试，stars按仓库页面抓取时可见值记录。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "stars": "55.2k"
+    }
+   },
+   "citations": [
+    {
+     "title": "Niko1221/Strata repository",
+     "url": "https://github.com/Niko1221/Strata",
+     "publisher": "GitHub",
+     "date": "2026-12-07",
+     "relation": "一手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "本地跑大模型再降门槛？先看清消费级设备的硬件边界",
+   "angle": "从Strata的跨平台定位出发，拆解本地推理工具的便利性与硬件限制。",
+   "outline": [
+    "Strata仓库列出的操作系统和硬件平台",
+    "不同模型包对显存与内存的要求",
+    "本地部署在隐私、成本和维护上的权衡",
+    "如何先用小模型和实际任务验证兼容性"
+   ],
+   "audience": "AI开发者、开源用户和关注本地推理的普通电脑用户",
+   "risk": "支持范围和功能均为仓库自述；不能把兼容平台表述成所有设备均可流畅运行。",
+   "basis": "GitHub仓库说明Strata面向Windows、Linux、macOS及多类硬件，并列出不同模型包要求。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-e4-2ec8dd.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "10-5127",
+   "sourceItemId": "1205bcaf9ab06dfa",
+   "sourceTitle": "国家能源局：截至10月底全国海上风电累计并网装机容量5127万千瓦",
+   "sourceUrl": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
+   "sourcePlatform": "新华社微信公众号（中证网转载页）",
+   "publishedAt": "2026-12-07T09:27:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "中证网转载页标注新华社微信公众号来源，未定位原公众号链接；统计时点为10月底，国家能源局网页发布日期为12月6日。",
+   "summary": "中证网12月7日转载标注为新华社微信公众号的能源信息称，国家能源局数据显示，截至2026年10月底，全国海上风电累计并网装机容量为5127万千瓦。国家能源局于12月6日发布相关信息。该数字是累计装机口径，不能直接等同于当月新增装机或实际发电量。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "能源信息转载页",
+     "url": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
+     "publisher": "中证网（转载新华社微信公众号）",
+     "date": "2026-12-07",
+     "relation": "转载"
+    },
+    {
+     "title": "国家能源局相关信息",
+     "url": "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html",
+     "publisher": "国家能源局",
+     "date": "2026-12-06",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "截至10月底中国海上风电累计并网装机达5127万千瓦",
+   "angle": "用官方统计值解释海上风电规模，并明确统计口径与时点。",
+   "outline": [
+    "交代国家能源局数据及发布时间",
+    "解释累计并网装机容量口径",
+    "说明该数字不等于单月新增或发电量",
+    "补充行业趋势需查阅的官方指标"
+   ],
+   "audience": "能源行业读者及关注新能源的公众",
+   "risk": "转载页未提供原公众号链接；不外推发电量、增长率或投资回报。",
+   "basis": "国家能源局12月6日公开信息及中证网转载页。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-10-5127.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "e6-c36d79",
+   "sourceItemId": "c36d798890c1e81b",
+   "sourceTitle": "上海马拉松成绩公布，何杰列中国男子选手首位",
+   "sourceUrl": "https://www.sohu.com/a/1111057709_260616",
+   "sourcePlatform": "搜狐（转载澎湃新闻）",
+   "publishedAt": "2026-12-06T14:30:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "本条采用媒体报道中的比赛成绩；报道提及的奥运资格说法未作为已确认事实使用，需查赛事及田协官方资格标准。",
+   "summary": "搜狐转载澎湃新闻报道，上海马拉松于12月6日举行，何杰以2小时08分51秒完赛，在中国男子选手中排名第一、总排名第五；女子中国选手中，次仁措以2小时26分13秒排第一，何巫呷以2小时28分53秒排第二。成绩为报道所列赛事结果。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "上海马拉松赛后成绩报道",
+     "url": "https://www.sohu.com/a/1111057709_260616",
+     "publisher": "搜狐转载澎湃新闻",
+     "date": "2026-12-06",
+     "relation": "转载"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "上海马拉松赛后成绩：何杰列中国男子选手首位",
+   "angle": "按男女组中国选手成绩梳理赛事结果，不延伸未经核实的资格判断。",
+   "outline": [
+    "列出何杰完赛时间与报道排名",
+    "列出女子中国选手前两名成绩",
+    "说明成绩信息来源为赛后报道",
+    "如提及奥运资格，先核对官方资格标准"
+   ],
+   "audience": "路跑爱好者及体育资讯读者",
+   "risk": "成绩来自媒体转载报道；奥运资格路线需官方确认，避免将达标或报道说法直接等同于获得参赛资格。",
+   "basis": "搜狐转载澎湃新闻列出的上海马拉松赛后成绩与名次。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-08-e6-c36d79.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "pangram-ai-detector",
+   "sourceItemId": "0501e5088a666921",
+   "sourceTitle": "Pangram CEO称AI文本检测器并非万无一失，混合文本尤其难判",
+   "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-06T08:32:00-08:00",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "原始X公开帖本次无法直读；相关表述为媒体转述，不代表其他检测器或检测场景。",
+   "summary": "TechCrunch援引Pangram CEO Max Spero在X上的说明称，AI文本检测器并非万无一失，尤其人类与AI混写时更难判断；报道指出该公司产品可能发生误判。原始X帖本次无法直读，因此仅确认媒体报道存在，不将其扩展为所有检测器的性能结论。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Pangram CEO says we should not pretend its AI detector is infallible",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-06",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "AI检测工具并非万无一失，混合文本更难判断",
+   "angle": "简明说明AI文本检测可能误判，提醒读者谨慎解释检测结果。",
+   "outline": [
+    "Pangram CEO公开谈检测器局限",
+    "混合文本为什么增加判断难度",
+    "检测分数不等于作者身份证明",
+    "哪些场景需要人工复核"
+   ],
+   "audience": "教育、媒体和内容审核从业者及普通AI用户",
+   "risk": "明确注明为媒体转述的公司CEO观点，避免写成行业统一结论。",
+   "basis": "TechCrunch关于Pangram CEO表态的报道。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-pangram-ai-detector.json",
+   "auditScore": 94.5
+  },
+  {
+   "slug": "6-10",
+   "sourceItemId": "f7a3d879298d7e90",
+   "sourceTitle": "吴宜泽获英锦赛亚军，决赛6比10负于特鲁姆普",
+   "sourceUrl": "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
+   "sourcePlatform": "中国新闻网",
+   "publishedAt": "2026-12-07",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "决赛比分由媒体赛后报道确认；世界排名动态更新，未取得采集时点官方排名页面，发稿前需复核。",
+   "summary": "中国新闻社12月7日报道，吴宜泽在斯诺克英锦赛决赛以6比10不敌贾德·特鲁姆普，获得亚军。报道还称吴宜泽借本次赛事成绩升至世界第一；该排名按滚动奖金榜口径计算，具体更新时点应以世界斯诺克巡回赛最新排名为准，不能理解为固定排名。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "吴宜泽英锦赛决赛报道",
+     "url": "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
+     "publisher": "中国新闻网",
+     "date": "2026-12-07",
+     "relation": "二手"
+    },
+    {
+     "title": "吴宜泽英锦赛表现及排名报道",
+     "url": "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+     "publisher": "北京日报",
+     "date": "2026-12-07",
+     "relation": "二手"
+    },
+    {
+     "title": "中国台球协会赛前赛事信息",
+     "url": "https://www.cbsa.org.cn/MobileAdaptations/NewListDetails.aspx?id=F1891F322DA8AF16",
+     "publisher": "中国台球协会",
+     "date": "2026-12-06",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "吴宜泽英锦赛获亚军，决赛6比10不敌特鲁姆普",
+   "angle": "准确交代决赛结果，再解释报道中的排名变化口径。",
+   "outline": [
+    "列出决赛比分与亚军结果",
+    "介绍对手及赛事背景",
+    "说明世界第一为滚动奖金榜排名",
+    "发稿前核对世界斯诺克巡回赛最新榜单"
+   ],
+   "audience": "体育及斯诺克观众",
+   "risk": "排名需用官方榜单复核并注明口径和时点，避免写成长期固定头衔。",
+   "basis": "中国新闻网和北京日报12月7日赛后报道。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-08-6-10.json",
+   "auditScore": 94.6
+  },
+  {
+   "slug": "zhala-hydro-turbine",
+   "sourceItemId": "e650ff09543108c2",
+   "sourceTitle": "西藏扎拉水电站500兆瓦水轮机转轮完成安装",
+   "sourceUrl": "https://finance.people.com.cn/n1/2026/1206/c1004-40846554.html",
+   "sourcePlatform": "人民网（新华社稿）",
+   "publishedAt": "2026-12-06T16:15:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "年发电量约39.46亿千瓦时为报道中的项目预计值；本次未核到独立运行数据。",
+   "summary": "人民网刊发的新华社报道于12月6日称，西藏大唐扎拉水电站一台500兆瓦冲击式水轮机转轮完成安装，首台机组进入后续调试准备阶段。报道预计项目全面投产后年发电量约39.46亿千瓦时；这是项目预计值，并非当前已实现的发电量。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "扎拉水电站水轮机转轮安装报道",
+     "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846554.html",
+     "publisher": "人民网/新华社",
+     "date": "2026-12-06",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "扎拉水电站500兆瓦水轮机转轮完成安装，首台机组进入调试准备",
+   "angle": "说明大型水电机组从设备安装到调试、投产的工程节点，并交代预测数据口径。",
+   "outline": [
+    "说明转轮安装完成这一节点",
+    "介绍报道所述机组容量和电站位置",
+    "区分安装完成、调试与正式投产",
+    "注明项目年发电量为预测值"
+   ],
+   "audience": "关注能源工程和基础设施建设的读者",
+   "risk": "预计年发电量并非实测数据；具体投产节点和工程参数以项目方后续公告为准。",
+   "basis": "人民网刊发的新华社12月6日报道确认转轮完成安装，并将年发电量表述为投产后的预计值。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-08-zhala-hydro-turbine.json",
+   "auditScore": 94.6
+  },
+  {
+   "slug": "ifa-ceo",
+   "sourceItemId": "395061028ed6acd3",
+   "sourceTitle": "IFA CEO谈欧洲消费者购买科技产品更看重可见收益",
+   "sourceUrl": "https://eu.36kr.com/zh/p/4102042111640840",
+   "sourcePlatform": "36氪",
+   "publishedAt": "2026-12-07T18:53:00+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "消费者偏好属于受访者判断，未见代表性调查数据；IFA Frontier 2027安排需以主办方信息为准。",
+   "summary": "36氪12月7日18时53分刊发对IFA CEO莱夫·林德纳的采访。受访者谈及欧洲消费者对科技产品的考量，认为节能、可持续性、生态整合和可感知的使用收益更重要，并介绍IFA Frontier 2027平台计划。这些是受访者观点与活动安排，不是代表性消费者调查结果。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "IFA CEO谈欧洲消费科技市场",
+     "url": "https://eu.36kr.com/zh/p/4102042111640840",
+     "publisher": "36氪",
+     "date": "2026-12-07",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "IFA CEO：欧洲消费者买科技产品更关注实际收益",
+   "angle": "从采访中提及的节能、生态整合和可持续性切入并标注观点来源。",
+   "outline": [
+    "交代受访者身份与采访背景",
+    "归纳其提出的产品价值考量",
+    "介绍IFA Frontier 2027平台安排",
+    "说明采访观点不等同消费者调查结论"
+   ],
+   "audience": "关注消费电子与出海市场的读者",
+   "risk": "市场判断仅为受访者观点，不代表普遍偏好；活动计划以主办方信息为准。",
+   "basis": "36氪12月7日对IFA CEO莱夫·林德纳的采访。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-08-ifa-ceo.json",
+   "auditScore": 94.6
+  },
+  {
+   "slug": "v2ex-2027-ai",
+   "sourceItemId": "cb2f6a9464668a1b",
+   "sourceTitle": "V2EX 用户讨论 2027 年 AI slop 内容是否会增加",
+   "sourceUrl": "https://www.v2ex.com/t/1262788",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-07T17:31:44+08:00",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "页面互动数会变化，仅代表采集时页面值；关于2027年的内容是讨论，不是已证实趋势。",
+   "summary": "V2EX于12月7日17时31分发布一则讨论，提出2027年是否会出现更多低质量AI生成内容。页面显示2215次浏览、29条回复；回复围绕内容供给、质量控制和平台饱和等个人看法展开。帖子没有提供行业统计或可验证预测依据，互动数字为采集时页面值。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": 2215,
+     "likes": "不可见",
+     "comments": 29,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "V2EX关于2027年AI slop的讨论",
+     "url": "https://www.v2ex.com/t/1262788",
+     "publisher": "V2EX",
+     "date": "2026-12-07",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "V2EX讨论2027年AI生成内容质量与供给问题",
+   "angle": "以社区帖子为切口，整理观点维度并说明缺少行业证据。",
+   "outline": [
+    "说明帖子提出的讨论问题",
+    "归纳回复涉及的内容供给与质量控制",
+    "介绍平台饱和和治理方面的担忧",
+    "区分社区判断与可验证的行业数据"
+   ],
+   "audience": "关注AI工具、内容平台与创作者的读者",
+   "risk": "样本仅为单个帖子及回复，不代表行业共识；不复制用户身份信息。",
+   "basis": "V2EX 12月7日公开讨论帖，采集时显示2215浏览、29回复。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-08-v2ex-2027-ai.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "kimi-code-remote-ssh",
+   "sourceItemId": "7f8080531ebaa6e4",
+   "sourceTitle": "Kimi Code 桌面版新增 Remote SSH 远程开发能力",
+   "sourceUrl": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+   "sourcePlatform": "Kimi官方产品页",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "页面标注12月7日更新但无精确时间；兼容系统、网络要求和账户权限需按最新文档确认。",
+   "summary": "Kimi Code官方产品页于12月7日更新Remote SSH说明：桌面端可以连接远程开发机器并管理项目会话、文件和差异；代码执行与Agent工作仍在开发者配置的远程机器上进行。页面介绍连接和使用方式，但适配范围、权限配置及版本具体限制仍应以产品文档为准。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Kimi Code Remote SSH",
+     "url": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+     "publisher": "Kimi",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Kimi Code 支持 Remote SSH，代码仍在远程机器执行",
+   "angle": "解释远程连接后桌面端与远程机器分别承担的工作。",
+   "outline": [
+    "说明桌面端新增Remote SSH连接能力",
+    "列出会话、文件和差异管理功能",
+    "说明代码及Agent仍在远程开发机执行",
+    "提醒核对兼容、权限和网络配置"
+   ],
+   "audience": "开发者及远程协作团队",
+   "risk": "以官方产品页为准；兼容范围和安全配置须复核。",
+   "basis": "Kimi官方Remote SSH说明页，页面更新于12月7日。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-08-kimi-code-remote-ssh.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "74",
+   "sourceItemId": "cb204dad3ecec0f3",
+   "sourceTitle": "渝西高铁华蓥山隧道贯通，川渝段74座隧道全部贯通",
+   "sourceUrl": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+   "sourcePlatform": "四川在线",
+   "publishedAt": "2026-12-06T14:19:20+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "隧道贯通及工程参数来自媒体转述铁路建设方信息；全线开通时间未在该报道中确认。",
+   "summary": "四川在线12月6日援引西南铁路消息报道，渝西高铁华蓥山隧道当天贯通，至此川渝段74座隧道全部贯通。华蓥山隧道全长12.15公里，最大埋深577米。该消息记录的是隧道建设节点，不代表全线已建成或开通运营。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "渝西高铁华蓥山隧道贯通报道",
+     "url": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+     "publisher": "四川在线（来源：西南铁路）",
+     "date": "2026-12-06",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "渝西高铁华蓥山隧道贯通，川渝段74座隧道全部贯通",
+   "angle": "用一个工程节点交代渝西高铁川渝段建设进展，并明确隧道贯通不等于全线通车。",
+   "outline": [
+    "华蓥山隧道贯通及全长12.15公里",
+    "川渝段74座隧道全部贯通",
+    "最大埋深577米",
+    "说明全线建成和开通时间尚未由本报道确认"
+   ],
+   "audience": "关注川渝交通建设进展的读者",
+   "risk": "数据来自四川在线转述西南铁路消息；不得把隧道贯通写成全线建成或开通运营。",
+   "basis": "四川在线12月6日报道援引西南铁路消息。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-08-74.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "8-1",
+   "sourceItemId": "1d3635b9d331fae8",
+   "sourceTitle": "成都混团世界杯决赛中国队8比1战胜日本队，连续第四次夺冠",
+   "sourceUrl": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
+   "sourcePlatform": "新华社（含今日头条、抖音、知乎榜单快照）",
+   "publishedAt": "2026-12-07T10:51:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "已核实",
+   "verificationNote": "榜单快照、未取得原链接；排名和互动量无法从原始发布页核对，比赛结果由新华社、央视网确认。",
+   "summary": "新华社体育报道，2026年12月6日成都混合团体世界杯决赛，中国队以8比1击败日本队，取得赛事四连冠；新华社页面于12月7日刊发赛后战报，央视网亦报道决赛结果。今日头条、抖音、知乎相关榜单页出现同主题，属榜单快照、未取得原链接。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "成都混团世界杯决赛赛后报道",
+     "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
+     "publisher": "新华社",
+     "date": "2026-12-07",
+     "relation": "一手"
+    },
+    {
+     "title": "中国队夺得成都混团世界杯冠军",
+     "url": "https://sports.cctv.cn/2026/12/06/ARTIg23rLrqHCkgHy5BBh4Db261206.shtml",
+     "publisher": "央视网",
+     "date": "2026-12-06",
+     "relation": "二手"
+    },
+    {
+     "title": "今日头条2026年12月7日热榜快照",
+     "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-07/",
+     "publisher": "今日头条榜单聚合",
+     "date": "2026-12-07",
+     "relation": "榜单快照"
+    },
+    {
+     "title": "抖音2026年12月7日热榜快照",
+     "url": "https://zyzwz.cn/d/resou.php?day=2026-12-07&platform=%E6%8A%96%E9%9F%B3&type=search",
+     "publisher": "抖音榜单聚合",
+     "date": "2026-12-07",
+     "relation": "榜单快照"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "成都混团世界杯决赛中国队8比1胜日本，连续四次夺冠",
+   "angle": "用决赛比分和连冠结果概括赛果，不延伸到榜单热度或未核实的比赛评价。",
+   "outline": [
+    "交代决赛于12月6日在成都举行",
+    "中国队8比1战胜日本队",
+    "这是中国队连续第四次夺冠",
+    "赛果依据新华社和央视网报道"
+   ],
+   "audience": "关注乒乓球赛事的读者",
+   "risk": "比分和连冠来自新华社、央视网赛后报道；未取得原始热榜链接，不引用榜单排名或热度。",
+   "basis": "新华社与央视网对2026年成都混合团体世界杯决赛的报道。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-08-8-1.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-12-08T08:54:15+08:00"
+}

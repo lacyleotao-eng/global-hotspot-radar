@@ -51,7 +51,7 @@ FORM_SHORT = {
     "tt-article": "文章", "tt-micro": "微头条",
 }
 
-TARGETS = {"公众号": 3, "今日头条": 6}
+TARGETS = {"公众号": 6, "今日头条": 8}
 # 每个去向设置各形态上限；总数满即停，配额未满时可由其他形态补齐
 QUOTA = {
     "公众号": [("gzh-article", 3), ("gzh-poster", 3)],

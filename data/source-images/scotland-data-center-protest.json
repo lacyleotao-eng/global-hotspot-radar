@@ -1,0 +1,100 @@
+{
+  "slug": "scotland-data-center-protest",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/scotland-data-center-protest/raw-1.jpeg",
+      "bytes": 46474,
+      "w": 1240,
+      "h": 992,
+      "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "Graphic illustration showing green land being encroached by dark blue blocks of datacentres",
+      "md5": "6adbe2234a142a156b5561b33149b614",
+      "status": "approved",
+      "reason": "数据中心建设示意图与报道中的社区现场人物图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/scotland-data-center-protest/raw-2.jpeg",
+      "bytes": 40155,
+      "w": 1240,
+      "h": 698,
+      "url": "https://i.guim.co.uk/img/media/7d840104dbbc4f1c5831ffa11b881134c8c67e78/1_0_1918_1080/1918.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "Behind the lines in Britain's new AI datacentres battle – video",
+      "md5": "5f86767157a9539ab5b307c3069b69c9",
+      "status": "approved",
+      "reason": "数据中心建设示意图与报道中的社区现场人物图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/scotland-data-center-protest/raw-3.webp",
+      "bytes": 85410,
+      "w": 1200,
+      "h": 630,
+      "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5a63ef3fbb3cb93b9a8b52a042c3a34f",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "",
+      "md5": "815db81e57a5e25cc622d6c59cfc91e3",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/scotland-data-center-protest/raw-4.webp",
+      "bytes": 85410,
+      "w": 1200,
+      "h": 630,
+      "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=2aa1726b88bead9d2fc82c03051f48e0",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "",
+      "md5": "815db81e57a5e25cc622d6c59cfc91e3",
+      "status": "drop",
+      "reason": "与前面重复",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/scotland-data-center-protest/raw-1.jpeg",
+      "bytes": 46474,
+      "w": 1240,
+      "h": 992,
+      "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "Graphic illustration showing green land being encroached by dark blue blocks of datacentres",
+      "md5": "6adbe2234a142a156b5561b33149b614",
+      "status": "approved",
+      "reason": "数据中心建设示意图与报道中的社区现场人物图",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/scotland-data-center-protest/raw-2.jpeg",
+      "bytes": 40155,
+      "w": 1240,
+      "h": 698,
+      "url": "https://i.guim.co.uk/img/media/7d840104dbbc4f1c5831ffa11b881134c8c67e78/1_0_1918_1080/1918.jpg?width=620&dpr=2&s=none&crop=none",
+      "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "alt": "Behind the lines in Britain's new AI datacentres battle – video",
+      "md5": "5f86767157a9539ab5b307c3069b69c9",
+      "status": "approved",
+      "reason": "数据中心建设示意图与报道中的社区现场人物图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

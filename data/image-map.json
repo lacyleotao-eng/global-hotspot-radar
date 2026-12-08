@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:20:00.000Z",
+  "updatedAt": "2026-12-08T00:56:51.108Z",
   "items": {
     "9": [
       {
@@ -3775,6 +3775,220 @@
         "src": "assets/images/u-21-db-2.jpeg",
         "prompt": "足球训练纪实摄影：球场边近景，一名教练与几名年轻球员在无标识的战术磁板前讨论站位，背景是正在训练的绿茵场与锥桶，球员穿素色无队徽训练服，不出现可读战术内容、具体赛事或真实球队，傍晚自然光。画面中没有任何文字、字母、数字、标记、logo、水印，16:9 横构图。",
         "bytes": 3500422
+      }
+    ],
+    "tokenhub": [
+      {
+        "src": "assets/images/tokenhub-db-1.jpeg",
+        "prompt": "科技编辑插画：云端模型API计费从小时汇总切换为分钟颗粒度，画面以服务器机柜、细密时间刻度和清晰账单抽象表达使用量结算，不出现具体品牌或可读数字。画面中没有任何文字与 logo。",
+        "bytes": 3131490
+      },
+      {
+        "src": "assets/images/tokenhub-db-2.jpeg",
+        "prompt": "科技编辑插画：服务器机柜持续处理云端模型API请求，画面以小时刻度逐渐变成细密分钟刻度，表达计费周期变化。构图简洁、横版。画面中没有任何文字与 logo。",
+        "bytes": 2914641
+      },
+      {
+        "src": "assets/images/tokenhub-db-3.jpeg",
+        "prompt": "科技编辑插画：云端模型API用量通过服务器光纤汇集到简洁的抽象账单面板，细小时间刻度象征分钟级结算，避免出现真实金额和可读符号。画面中没有任何文字与 logo。",
+        "bytes": 3701534
+      },
+      {
+        "src": "assets/images/tokenhub-db-4.jpeg",
+        "prompt": "科技编辑插画：云端模型API使用日志以连续光点流过抽象的分钟刻度，服务器机柜位于背景，强调账单记录更细而不表现涨价。画面中没有任何文字与 logo。",
+        "bytes": 3776632
+      },
+      {
+        "src": "assets/images/tokenhub-db-5.jpeg",
+        "prompt": "科技编辑插画：服务器机柜前方悬浮一条由小时大格转为分钟细格的发光时间线，视觉表达后付费模型用量结算周期调整。画面中没有任何文字与 logo。",
+        "bytes": 2272839
+      }
+    ],
+    "zhala-hydro-turbine": [
+      {
+        "src": "assets/images/zhala-hydro-turbine-db-1.jpeg",
+        "prompt": "纪实风格工程摄影：大型水电站厂房内部，一台巨型金属水轮机转轮正在吊装定位，起重设备和工程人员作比例参照，现场整洁可信。画面中没有任何文字与 logo。",
+        "bytes": 2914641
+      },
+      {
+        "src": "assets/images/zhala-hydro-turbine-db-2.jpeg",
+        "prompt": "纪实风格工程摄影：大型水电站厂房内部，一台巨型金属水轮机转轮正在吊装定位，起重设备和工程人员作比例参照，现场整洁可信。画面中没有任何文字与 logo。",
+        "bytes": 2284088
+      },
+      {
+        "src": "assets/images/zhala-hydro-turbine-db-3.jpeg",
+        "prompt": "纪实风格工程摄影：大型水电站厂房内部，一台巨型金属水轮机转轮正在吊装定位，起重设备和工程人员作比例参照，现场整洁可信。画面中没有任何文字与 logo。",
+        "bytes": 3221051
+      }
+    ],
+    "e4-2ec8dd": [
+      {
+        "src": "assets/images/e4-2ec8dd-db-1.jpeg",
+        "prompt": "科技编辑插画：一台普通消费级电脑独自在本地运行开源AI模型，屏幕抽象展示模型节点，不联网不显示任何品牌界面。画面中没有任何文字与 logo。",
+        "bytes": 2045109
+      },
+      {
+        "src": "assets/images/e4-2ec8dd-db-2.jpeg",
+        "prompt": "科技编辑插画：笔记本和台式机在同一工作桌上进行本地AI推理，显卡散热结构清晰，设备间以柔和光线连接。画面中没有任何文字与 logo。",
+        "bytes": 2065558
+      },
+      {
+        "src": "assets/images/e4-2ec8dd-db-3.jpeg",
+        "prompt": "科技编辑插画：消费级电脑机箱内的显卡运行本地AI模型，桌面屏幕呈现抽象节点和波形，表现家庭设备的本地推理能力。画面中没有任何文字与 logo。",
+        "bytes": 3559968
+      },
+      {
+        "src": "assets/images/e4-2ec8dd-db-4.jpeg",
+        "prompt": "科技编辑插画：开发者在笔记本旁连接普通桌面主机，模型计算以设备内部流光表现，屏幕内容抽象不可读。画面中没有任何文字与 logo。",
+        "bytes": 2648036
+      },
+      {
+        "src": "assets/images/e4-2ec8dd-db-5.jpeg",
+        "prompt": "科技编辑插画：安静的家庭工作桌上，普通电脑独立运行AI程序，网络断开图标用无字抽象符号表示，写实科技风。画面中没有任何文字与 logo。",
+        "bytes": 2438757
+      },
+      {
+        "src": "assets/images/e4-2ec8dd-db-6.jpeg",
+        "prompt": "科技编辑插画：不同尺寸的家用电脑、笔记本与显卡构成一组本地AI设备场景，突出硬件差异和模型运行。画面中没有任何文字与 logo。",
+        "bytes": 2422071
+      }
+    ],
+    "v2ex-2027-ai": [
+      {
+        "src": "assets/images/v2ex-2027-ai-db-1.jpeg",
+        "prompt": "科技主题编辑插画：手机信息流充满重复相似的AI生成网页卡片，读者停下来筛选内容，屏幕所有细节模糊不可读。画面中没有任何文字与 logo。",
+        "bytes": 2144788
+      }
+    ],
+    "ai-ai-app": [
+      {
+        "src": "assets/images/ai-ai-app-db-1.jpeg",
+        "prompt": "科技编辑插画：应用搭建平台即将停止服务，开发者把代码、数据库和素材从云端界面打包迁移到外接存储与新电脑。画面中没有任何可读文字与 logo。",
+        "bytes": 2650710
+      },
+      {
+        "src": "assets/images/ai-ai-app-db-2.jpeg",
+        "prompt": "科技编辑插画：小团队在桌面上整理应用代码、数据库和域名钥匙，旁边旧云服务逐渐熄灯，表现项目迁移准备。画面中没有任何文字与 logo。",
+        "bytes": 2892700
+      },
+      {
+        "src": "assets/images/ai-ai-app-db-3.jpeg",
+        "prompt": "科技编辑插画：网页应用从旧云端主机迁往新的开发环境，数据和文件经由安全通道移动，场景清晰克制。画面中没有任何文字与 logo。",
+        "bytes": 2591643
+      }
+    ],
+    "scotland-data-center-protest": [
+      {
+        "src": "assets/images/scotland-data-center-protest-db-1.jpeg",
+        "prompt": "编辑插画：苏格兰绿色乡村边缘出现大型数据中心建筑，远处有少量居民站在道路旁观察，突出基建与社区空间的张力。画面中没有任何文字与 logo。",
+        "bytes": 2818716
+      },
+      {
+        "src": "assets/images/scotland-data-center-protest-db-2.jpeg",
+        "prompt": "纪实风格概念摄影：阴天的苏格兰乡间村庄、公路与现代大型数据中心并置，几位居民远远交谈，不表现真实新闻现场。画面中没有任何文字与 logo。",
+        "bytes": 3134462
+      },
+      {
+        "src": "assets/images/scotland-data-center-protest-db-3.jpeg",
+        "prompt": "编辑插画：数据中心冷却设备与乡村绿地、输电设施并列，少量当地居民在前景讨论社区环境影响。画面中没有任何文字与 logo。",
+        "bytes": 5452665
+      }
+    ],
+    "10-5127": [
+      {
+        "src": "assets/images/10-5127-db-1.jpeg",
+        "prompt": "纪实风格摄影：海上风电施工船在晨光下靠近一排近海风机，远处海平线清晰，表现海上风电基础设施建设。画面中没有任何文字与 logo。",
+        "bytes": 3848764
+      },
+      {
+        "src": "assets/images/10-5127-db-2.jpeg",
+        "prompt": "纪实风格摄影：一排近海风力发电机在平静海面上延伸，清晨薄雾与施工船形成层次，突出海上风电装机规模。画面中没有任何文字与 logo。",
+        "bytes": 2518967
+      },
+      {
+        "src": "assets/images/10-5127-db-3.jpeg",
+        "prompt": "纪实风格摄影：海上风电安装船在蓝色海面旁作业，远处多台风机叶轮转动，广角横版构图。画面中没有任何文字与 logo。",
+        "bytes": 4256975
+      },
+      {
+        "src": "assets/images/10-5127-db-4.jpeg",
+        "prompt": "编辑插画：辽阔海面上的风力发电机群与大型安装船构成能源基础设施场景，天空明亮克制。画面中没有任何文字与 logo。",
+        "bytes": 3046635
+      },
+      {
+        "src": "assets/images/10-5127-db-5.jpeg",
+        "prompt": "纪实风格摄影：从高处俯瞰海上风电场，风机阵列和维护船在海面上清晰可见，强调基础设施建设。画面中没有任何文字与 logo。",
+        "bytes": 3691411
+      }
+    ],
+    "e6-c36d79": [
+      {
+        "src": "assets/images/e6-c36d79-db-1.jpeg",
+        "prompt": "纪实风格运动摄影：城市马拉松选手沿上海风格的现代滨江道路奔跑，清晨观众在路边加油，非具体赛事现场。画面中没有任何文字与 logo。",
+        "bytes": 3863434
+      },
+      {
+        "src": "assets/images/e6-c36d79-db-2.jpeg",
+        "prompt": "纪实风格运动摄影：男子长跑选手冲过城市马拉松终点拱门下方，身后跑者形成纵深，拱门不含文字与品牌。画面中没有任何文字与 logo。",
+        "bytes": 3838580
+      },
+      {
+        "src": "assets/images/e6-c36d79-db-3.jpeg",
+        "prompt": "纪实风格运动摄影：马拉松颁奖台上的三名男子选手举起奖牌，体育馆灯光明亮，不出现可识别赛事标识。画面中没有任何文字与 logo。",
+        "bytes": 3864814
+      },
+      {
+        "src": "assets/images/e6-c36d79-db-4.jpeg",
+        "prompt": "纪实风格运动摄影：长跑选手在清晨城市街道最后冲刺，路面反光、观众虚化，表现赛事成绩公布后的竞技氛围。画面中没有任何文字与 logo。",
+        "bytes": 3758971
+      }
+    ],
+    "pangram-ai-detector": [
+      {
+        "src": "assets/images/pangram-ai-detector-db-1.jpeg",
+        "prompt": "科技编辑插画：一篇文章的文字片段在分析界面中被分成不同来源的柔和色块，表现人工与AI混合文本难以判定，界面完全抽象不可读。画面中没有任何文字与 logo。",
+        "bytes": 3413218
+      },
+      {
+        "src": "assets/images/pangram-ai-detector-db-2.jpeg",
+        "prompt": "科技编辑插画：研究者面对电脑分析一段长文，屏幕上只有抽象文本线条和概率色带，体现AI文本检测存在不确定性。画面中没有任何文字与 logo。",
+        "bytes": 2134959
+      }
+    ],
+    "6-10": [
+      {
+        "src": "assets/images/6-10-db-1.jpeg",
+        "prompt": "纪实风格体育摄影：职业斯诺克球员俯身瞄准球台，绿色台面与彩球清晰，观众席暗色虚化，非具体比赛现场。画面中没有任何文字与 logo。",
+        "bytes": 2409626
+      },
+      {
+        "src": "assets/images/6-10-db-2.jpeg",
+        "prompt": "纪实风格体育摄影：斯诺克比赛中球员手持球杆准备击球，台球桌俯视角度，比赛灯光聚焦桌面。画面中没有任何文字与 logo。",
+        "bytes": 2593148
+      }
+    ],
+    "ifa-ceo": [
+      {
+        "src": "assets/images/ifa-ceo-db-1.jpeg",
+        "prompt": "科技编辑插画：消费者在现代电子产品商店比较几款设备的实用功能，桌上有手机、耳机和笔记本，突出购买决定取决于可感知价值，不出现具体品牌。画面中没有任何文字与 logo。",
+        "bytes": 4235486
+      },
+      {
+        "src": "assets/images/ifa-ceo-db-2.jpeg",
+        "prompt": "科技编辑插画：一位顾客在电子产品体验台亲手试用手机与耳机，明亮简洁的科技零售空间，表达产品功能收益比概念宣传更直观。画面中没有任何文字与 logo。",
+        "bytes": 2915770
+      },
+      {
+        "src": "assets/images/ifa-ceo-db-3.jpeg",
+        "prompt": "科技编辑插画：消费者在家中使用新购电子设备完成真实日常任务，设备带来清晰可感的便利，现代自然光场景。画面中没有任何文字与 logo。",
+        "bytes": 3938586
+      }
+    ],
+    "8-1": [
+      {
+        "src": "assets/images/8-1-db-1.jpeg",
+        "prompt": "纪实风格运动摄影：国际混合团体乒乓球赛中，身穿红色与蓝色运动服的两支队伍隔网对打，明亮体育馆、球员动作自然，非具体赛事现场。画面中没有任何文字与 logo。",
+        "bytes": 3468432
       }
     ]
   }

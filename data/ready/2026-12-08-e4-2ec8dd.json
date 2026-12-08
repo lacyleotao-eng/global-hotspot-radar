@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "date": "2026-12-08",
+  "slug": "e4-2ec8dd",
+  "sourceItemId": "2ec8dd2112f078b3",
+  "sourceTitle": "GitHub Trending项目Strata主打消费级设备本地运行AI模型",
+  "sourceUrl": "https://github.com/Niko1221/Strata",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "部分核实",
+  "verificationNote": "功能与硬件兼容性来自仓库自述；未实际测试不同操作系统、显卡和模型包。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Niko1221/Strata repository",
+      "url": "https://github.com/Niko1221/Strata",
+      "publisher": "GitHub",
+      "date": "2026-12-07",
+      "relation": "一手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "开源工具",
+      "title": "本地AI工具55.2k星：先看清兼容边界",
+      "digest": "Strata仓库称可在多种桌面系统和硬件运行本地模型，页面显示约55.2k stars。具体兼容与性能尚未实测，先核对设备清单和模型要求。",
+      "images": [
+        {
+          "src": "assets/images/e4-2ec8dd-db-1.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：一台普通消费级电脑独自在本地运行开源AI模型（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-2ec8dd-db-2.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：笔记本和台式机在同一工作桌上进行本地AI推理（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-2ec8dd-db-3.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：消费级电脑机箱内的显卡运行本地AI模型（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-2ec8dd-db-4.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：开发者在笔记本旁连接普通桌面主机（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-2ec8dd-db-5.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：安静的家庭工作桌上（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/e4-2ec8dd-db-6.jpeg",
+          "caption": "AI 生成示意图：科技编辑插画：不同尺寸的家用电脑、笔记本与显卡构成一组本地AI设备场（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，GitHub仓库页面显示Strata约有55.2k颗star；这是页面抓取时可见值，热度会变化。项目把自己定位为在个人电脑运行本地模型的工具，但硬件支持仍要逐项核对。"
+        },
+        {
+          "type": "para",
+          "text": "仓库说明列出Windows、Linux和macOS版本，既有桌面安装包，也能通过终端启动；项目称不需要账户。安装程序会按显卡下载推理引擎，模型是否适合自己的设备，要看具体硬件和模型说明。"
+        },
+        {
+          "type": "para",
+          "text": "硬件列表包括NVIDIA RTX 20至50系列、部分AMD Radeon型号、Apple Silicon M1及更新芯片，也列出Linux上的Intel Arc等配置。RX 6800和6900的支持被标为实验性，不能把“列在清单里”读成所有机器都同样成熟。"
+        },
+        {
+          "type": "para",
+          "text": "不同模型包对显存和内存有各自要求。当前可见页面没有给出每种组合的统一运行效果数据；我们也没有实测不同操作系统、显卡和模型，因此速度、稳定性及兼容结果不可见。"
+        },
+        {
+          "type": "para",
+          "text": "如果想尝试，先核对自己的操作系统、芯片和内存是否落在项目说明范围，再选适配模型做实际任务验证。Strata强调本地运行和跨硬件支持，但这不等于任意消费级电脑都能流畅运行任意大模型。"
+        },
+        {
+          "type": "para",
+          "text": "页面还列出Claude Code、Codex CLI和OpenCode等工具，可通过兼容接口连接。具体接入方式要按项目指南设置；仓库自述不代表每种组合都已实测通过。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成6 张"
+    }
+  ]
+}

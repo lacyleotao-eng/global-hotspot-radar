@@ -1,0 +1,55 @@
+{
+  "slug": "kimi-code-remote-ssh",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:10+08:00",
+  "candidates": [
+    {
+      "index": 2,
+      "file": "assets/source/kimi-code-remote-ssh/raw-2.jpeg",
+      "bytes": 87232,
+      "w": 1600,
+      "h": 883,
+      "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/aeb288f546c1352b855cbe71f7818208.webp",
+      "page": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+      "alt": "",
+      "md5": "9a97d3c5164da78fd104d8656014bcd0",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 8,
+      "file": "assets/source/kimi-code-remote-ssh/raw-8.jpeg",
+      "bytes": 158500,
+      "w": 1600,
+      "h": 743,
+      "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/083cc1400a28e6c9658743cd9c9de69f.webp",
+      "page": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+      "alt": "这张图由左右两部分组成，直观演示了在本地Kimi Code桌面端完成远程配置的两个核心操作步骤。左侧部分展示登录Kimi的操作，可直接在桌面端登录Kimi账号，无需登录远程机器即可在远程开发机上完成Kimi Code CLI的安装。右侧部分",
+      "md5": "11cb2ea2e99637cdbb651746299a4cd4",
+      "status": "approved",
+      "reason": "Kimi官方Remote SSH操作截图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 8,
+      "file": "assets/source/kimi-code-remote-ssh/raw-8.jpeg",
+      "bytes": 158500,
+      "w": 1600,
+      "h": 743,
+      "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/083cc1400a28e6c9658743cd9c9de69f.webp",
+      "page": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+      "alt": "这张图由左右两部分组成，直观演示了在本地Kimi Code桌面端完成远程配置的两个核心操作步骤。左侧部分展示登录Kimi的操作，可直接在桌面端登录Kimi账号，无需登录远程机器即可在远程开发机上完成Kimi Code CLI的安装。右侧部分",
+      "md5": "11cb2ea2e99637cdbb651746299a4cd4",
+      "status": "approved",
+      "reason": "Kimi官方Remote SSH操作截图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

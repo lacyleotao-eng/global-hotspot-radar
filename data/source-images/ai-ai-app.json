@@ -1,0 +1,70 @@
+{
+  "slug": "ai-ai-app",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-ai-app/raw-1.png",
+      "bytes": 162919,
+      "w": 1200,
+      "h": 630,
+      "url": "https://create.mintlify.site/docs/_mintlify/api/og/v2?division=Get+Started&title=Anything+is+closing&description=What%27s+changing%2C+when%2C+and+how+to+move+your+apps&theme=123007de86e377c0c9e6fb40&signature=695f2b97661f20a2a32ef1a65f5c214d7dc26e0f92acaca4709be51f94365104",
+      "page": "https://www.anything.com/docs/closure",
+      "alt": "",
+      "md5": "456986b24b0ac69ca497a4fe3cb8bb13",
+      "status": "approved",
+      "reason": "官方关停说明封面与报道配图，均与Anything关停事件直接相关",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-ai-app/raw-2.webp",
+      "bytes": 645352,
+      "w": 1200,
+      "h": 866,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "page": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "alt": "",
+      "md5": "b57b9933babe7bd4aa944203eb435999",
+      "status": "approved",
+      "reason": "官方关停说明封面与报道配图，均与Anything关停事件直接相关",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-ai-app/raw-1.png",
+      "bytes": 162919,
+      "w": 1200,
+      "h": 630,
+      "url": "https://create.mintlify.site/docs/_mintlify/api/og/v2?division=Get+Started&title=Anything+is+closing&description=What%27s+changing%2C+when%2C+and+how+to+move+your+apps&theme=123007de86e377c0c9e6fb40&signature=695f2b97661f20a2a32ef1a65f5c214d7dc26e0f92acaca4709be51f94365104",
+      "page": "https://www.anything.com/docs/closure",
+      "alt": "",
+      "md5": "456986b24b0ac69ca497a4fe3cb8bb13",
+      "status": "approved",
+      "reason": "官方关停说明封面与报道配图，均与Anything关停事件直接相关",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-ai-app/raw-2.webp",
+      "bytes": 645352,
+      "w": 1200,
+      "h": 866,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "page": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "alt": "",
+      "md5": "b57b9933babe7bd4aa944203eb435999",
+      "status": "approved",
+      "reason": "官方关停说明封面与报道配图，均与Anything关停事件直接相关",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "e6-c36d79",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e6-c36d79/raw-1.webp",
+      "bytes": 71864,
+      "w": 1024,
+      "h": 683,
+      "url": "https://q9.itc.cn/q_70/images03/20261206/d4c2a28e5398404a954c769121f88e21.jpeg",
+      "page": "https://www.sohu.com/a/1111057709_260616",
+      "alt": "文章配图-2",
+      "md5": "10c01f80f4a05d6b50bf307508cb4528",
+      "status": "approved",
+      "reason": "上海马拉松原文终点/颁奖相关照片",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e6-c36d79/raw-2.webp",
+      "bytes": 72206,
+      "w": 1024,
+      "h": 683,
+      "url": "https://q3.itc.cn/q_70/images03/20261206/dab6d0ca3c3b471da3d220a476bc8bf9.jpeg",
+      "page": "https://www.sohu.com/a/1111057709_260616",
+      "alt": "",
+      "md5": "2127b547e383440a3be5e20725e80feb",
+      "status": "approved",
+      "reason": "上海马拉松原文终点/颁奖相关照片",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e6-c36d79/raw-1.webp",
+      "bytes": 71864,
+      "w": 1024,
+      "h": 683,
+      "url": "https://q9.itc.cn/q_70/images03/20261206/d4c2a28e5398404a954c769121f88e21.jpeg",
+      "page": "https://www.sohu.com/a/1111057709_260616",
+      "alt": "文章配图-2",
+      "md5": "10c01f80f4a05d6b50bf307508cb4528",
+      "status": "approved",
+      "reason": "上海马拉松原文终点/颁奖相关照片",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/e6-c36d79/raw-2.webp",
+      "bytes": 72206,
+      "w": 1024,
+      "h": 683,
+      "url": "https://q3.itc.cn/q_70/images03/20261206/dab6d0ca3c3b471da3d220a476bc8bf9.jpeg",
+      "page": "https://www.sohu.com/a/1111057709_260616",
+      "alt": "",
+      "md5": "2127b547e383440a3be5e20725e80feb",
+      "status": "approved",
+      "reason": "上海马拉松原文终点/颁奖相关照片",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

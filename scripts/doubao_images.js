@@ -35,13 +35,20 @@ async function grabGenUrls(page) {
     const map = new Map();
     const push = (v) => {
       if (!v || !v.includes("rc_gen_image")) return;
+      // Doubao sometimes exposes the byteimg path without its host. Resolve
+      // that form against the image CDN so Node fetch() can download it.
+      const url = /^https?:\/\//i.test(v)
+        ? v
+        : v.startsWith("//")
+          ? "https:" + v
+          : "https://p5-flow-imagex-sign.byteimg.com/" + v.replace(/^\/+/, "");
       // 只要原图，不要头像/图标类
-      if (/\/rc\/icon\//.test(v)) return;
-      const m = v.match(/rc_gen_image\/([0-9a-f]{16,})/);
+      if (/\/rc\/icon\//.test(url)) return;
+      const m = url.match(/rc_gen_image\/([0-9a-f]{16,})/);
       if (!m) return;
       const key = m[1];
       // 同一 hash 优先保留分辨率更高的模板（cgen 前缀）或首个
-      if (!map.has(key) || /cgen/.test(v)) map.set(key, v);
+      if (!map.has(key) || /cgen/.test(url)) map.set(key, url);
     };
     document.querySelectorAll("*").forEach((e) => {
       for (const a of Array.from(e.attributes || [])) push(a.value);

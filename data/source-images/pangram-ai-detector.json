@@ -1,0 +1,40 @@
+{
+  "slug": "pangram-ai-detector",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/pangram-ai-detector/raw-1.webp",
+      "bytes": 784528,
+      "w": 1200,
+      "h": 675,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "page": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "alt": "",
+      "md5": "a826cfbe41d67a5dfae561f800510a83",
+      "status": "approved",
+      "reason": "TechCrunch报道中的Pangram CEO配图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/pangram-ai-detector/raw-1.webp",
+      "bytes": 784528,
+      "w": 1200,
+      "h": 675,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "page": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "alt": "",
+      "md5": "a826cfbe41d67a5dfae561f800510a83",
+      "status": "approved",
+      "reason": "TechCrunch报道中的Pangram CEO配图",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "6-10",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/6-10/raw-1.jpeg",
+      "bytes": 179767,
+      "w": 1600,
+      "h": 1066,
+      "url": "https://static.bjd.com.cn/dams-res/editing/image/202612/07/zxwr5hzt8fegpr3hzg2pxkej.jpg",
+      "page": "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+      "alt": "",
+      "md5": "098fb24bf9a3fa79b269652176921415",
+      "status": "approved",
+      "reason": "英锦赛决赛原文比赛照片",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/6-10/raw-2.jpeg",
+      "bytes": 441514,
+      "w": 739,
+      "h": 554,
+      "url": "https://static.bjd.com.cn/dams-res/editing/image/202612/07/ygtofv3jycbjulzm1q1tcdk9.jpg",
+      "page": "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+      "alt": "",
+      "md5": "740bbaf1817797cbe51e4a26449c4b86",
+      "status": "drop",
+      "reason": "像素不足 739x554",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/6-10/raw-1.jpeg",
+      "bytes": 179767,
+      "w": 1600,
+      "h": 1066,
+      "url": "https://static.bjd.com.cn/dams-res/editing/image/202612/07/zxwr5hzt8fegpr3hzg2pxkej.jpg",
+      "page": "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
+      "alt": "",
+      "md5": "098fb24bf9a3fa79b269652176921415",
+      "status": "approved",
+      "reason": "英锦赛决赛原文比赛照片",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

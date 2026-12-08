@@ -1,0 +1,85 @@
+{
+  "slug": "74",
+  "date": "2026-12-08",
+  "builtAt": "2026-12-08T08:13:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/74/raw-1.jpeg",
+      "bytes": 318833,
+      "w": 911,
+      "h": 1440,
+      "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517333579.jpg",
+      "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+      "alt": "",
+      "md5": "0f98adcb7ba93fa9b0a027735544ea86",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/74/raw-2.jpeg",
+      "bytes": 358211,
+      "w": 1080,
+      "h": 720,
+      "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517578669.jpg",
+      "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+      "alt": "",
+      "md5": "51f00af531642a028c84c668e2a8e661",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/74/raw-3.jpeg",
+      "bytes": 350166,
+      "w": 1080,
+      "h": 608,
+      "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143516852256.jpg",
+      "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+      "alt": "",
+      "md5": "0e805eb4be33cd8cd94a79cb028bb7cb",
+      "status": "approved",
+      "reason": "华蓥山隧道建设现场原文照片",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 4,
+      "file": "assets/source/74/raw-4.jpeg",
+      "bytes": 367015,
+      "w": 1080,
+      "h": 606,
+      "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517049595.jpg",
+      "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+      "alt": "",
+      "md5": "cce3d95e0c0816d67fb76f2e0fd845ba",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 3,
+      "file": "assets/source/74/raw-3.jpeg",
+      "bytes": 350166,
+      "w": 1080,
+      "h": 608,
+      "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143516852256.jpg",
+      "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html",
+      "alt": "",
+      "md5": "0e805eb4be33cd8cd94a79cb028bb7cb",
+      "status": "approved",
+      "reason": "华蓥山隧道建设现场原文照片",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-08T08:15:57+08:00"
+}

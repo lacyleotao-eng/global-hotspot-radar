@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "date": "2026-12-08",
+  "slug": "kimi-code-remote-ssh",
+  "sourceItemId": "7f8080531ebaa6e4",
+  "sourceTitle": "Kimi Code 桌面版新增 Remote SSH 远程开发能力",
+  "sourceUrl": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+  "sourcePlatform": "Kimi官方产品页",
+  "verification": "部分核实",
+  "verificationNote": "页面标注12月7日更新但无精确时间；兼容系统、网络要求和账户权限需按最新文档确认。",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Kimi Code Remote SSH",
+      "url": "https://www.kimi.com/academy/kimi-code-remote-ssh",
+      "publisher": "Kimi",
+      "date": "2026-12-07",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "远程开发",
+      "title": "Kimi Code远程开发有4步，代码却仍在服务器",
+      "digest": "Kimi Code桌面端支持Remote SSH，远程项目的会话、文件和差异可在本地界面管理，但代码与Agent任务仍在远程机器执行。配置和兼容条件还要按官方文档核对。",
+      "images": [
+        {
+          "src": "assets/source/kimi-code-remote-ssh/raw-8.jpeg",
+          "caption": "这张图由左右两部分组成，直观演示了在本地Kimi Code桌面端完成远程配置的两个核心操作步骤。左侧部分展示登录Kimi的操作，可直接在桌面端登录Kimi账号，无需登录远程机器即可在远程开发机上完成Kimi Code CLI的安装。右侧部分",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "今天，Kimi Code官方教程把Remote SSH配置拆成4步：连接远程主机后，桌面端可管理项目、会话、文件和代码差异；代码执行与Agent任务仍在那台远程开发机上。"
+        },
+        {
+          "type": "para",
+          "text": "这项更新面向本机性能有限、项目和数据已在服务器，或要切换多台开发机的场景。官方页称，用户可像操作本地项目一样工作：桌面端负责下达任务和查看结果，远程机器负责文件读写与执行。"
+        },
+        {
+          "type": "para",
+          "text": "配置前提也写得具体：远程机先安装Kimi Code CLI，再通过SSH主机连接；远程Agent还需配置模型。如果本机已有SSH主机，桌面端可识别~/.ssh/config，也支持导入既有自定义模型配置。 项目列表还可集中查看、切换不同主机上的项目和会话，设置页展示主机连接状态。"
+        },
+        {
+          "type": "para",
+          "text": "“像本地一样操作”说的是熟悉的管理界面，不代表任务回到本机。官方介绍提到断线后可以自动或手动重连；要让已启动任务继续，远程开发机和相关进程仍需运行。"
+        },
+        {
+          "type": "para",
+          "text": "这让远程开发少一些来回搬文件的步骤，也把配置、网络和权限管理带到台前。页面没有列出所有系统版本、网络限制与账户权限细节，实际能否连接仍要按最新产品说明核对。你更在意远程协作的便利，还是主机和密钥管理？"
+        },
+        {
+          "type": "para",
+          "text": "上手顺序也影响排查成本：先在远程机安装CLI，再添加SSH主机；随后给远程Agent配置模型，最后选择远程项目目录。若连接失败，应分别检查主机配置、远程进程和模型设置，不能把桌面端能看到项目误认为代码已在本机执行。"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}
