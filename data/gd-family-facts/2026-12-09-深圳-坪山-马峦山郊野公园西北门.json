@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-09-深圳-坪山-马峦山郊野公园西北门",
+ "place": "深圳坪山 · 马峦山郊野公园西北门",
+ "checkedAt": "2026-12-09T10:05:00+08:00",
+ "video": {
+  "id": "k1lP07YJ6GM",
+  "publishedAt": "2026-05-18",
+  "verifiedOnOriginalPage": true,
+  "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+ },
+ "hours": [
+  {
+   "days": "每日（以公园页面当日公告为准）",
+   "open": "06:00",
+   "close": "18:00",
+   "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
+  }
+ ],
+ "tickets": [
+  {
+   "name": "入园票价",
+   "price": "unknown",
+   "note": "未在当前公园管理页面确认是否收费，不沿用视频标题“免费入场”的说法。",
+   "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [
+  {
+   "rule": "官方介绍有平缓绿道供家庭漫游；具体年龄适配及西北门瀑布支线难度未知。",
+   "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html"
+  }
+ ],
+ "greenway": {
+  "distance": "9.4公里",
+  "note": "坪山区政府介绍为家庭漫游者可选择平缓步道；该信息不代表视频西北门瀑布支线全程平缓。",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html"
+ },
+ "booking": {
+  "method": "未见预约要求；出发前查看公园当日公告和天气。",
+  "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
+ },
+ "recommendedSchedule": [
+  {
+   "time": "早间入园至午前",
+   "plan": "沿可折返的平缓路线步行，按儿童体力在瀑布支线前决定是否折返；留足返程时间，务必在公园闭园前离场。",
+   "kind": "建议安排；具体步道难度需现场判断"
+  }
+ ],
+ "unknown": [
+  "视频西北门瀑布支线的实时路况和往返耗时",
+  "入园是否收费及停车安排",
+  "儿童年龄适配和沿溪路段安全条件"
+ ],
+ "sources": [
+  "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html",
+  "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html",
+  "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+ ],
+ "imageScreening": "故事板有瀑布、山径和公园客观空镜；只选可确认位置的环境图，不据视频标题采信免费及步道难度。"
+}

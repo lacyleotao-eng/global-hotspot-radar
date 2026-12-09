@@ -1,0 +1,52 @@
+{
+ "slug": "2026-12-09-深圳-盐田-小梅沙海洋世界-住店两日路线",
+ "place": "深圳盐田 · 小梅沙海洋世界＋酒店两日路线",
+ "checkedAt": "2026-12-09T10:05:00+08:00",
+ "video": {
+  "id": "v8Ut2E0hCps",
+  "publishedAt": "2026-07-19",
+  "verifiedOnOriginalPage": true,
+  "source": "https://www.youtube.com/watch?v=v8Ut2E0hCps"
+ },
+ "hours": [
+  {
+   "season": "2026年五一假期（非当前冬季时段）",
+   "open": "09:30",
+   "close": "19:00",
+   "note": "仅适用于页面所述五一营业安排，不用于当前行程时刻。",
+   "source": "https://www.sdg.com.cn/col56/1745"
+  }
+ ],
+ "tickets": [
+  {
+   "name": "当前票种与票价",
+   "price": "unknown",
+   "note": "运营方公告指向“小梅沙官方”小程序购票；当日可售票、票价和名额需在官方渠道复核。",
+   "source": "https://www.sdg.com.cn/col56/1745"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [],
+ "booking": {
+  "method": "通过“小梅沙官方”小程序购票；当前可售票种、票价和日期以当日页面为准。",
+  "source": "https://www.sdg.com.cn/col56/1745"
+ },
+ "recommendedSchedule": [
+  {
+   "time": "第一天入园前",
+   "plan": "先查官方小程序当日营业时段与票种，再按闭园时间倒排场馆游览和前往酒店的缓冲；冬季具体时刻未核。",
+   "kind": "条件式安排"
+  }
+ ],
+ "unknown": [
+  "当前冬季营业时间",
+  "成人/儿童现行票价",
+  "儿童身高、年龄与陪同规则",
+  "酒店名称、房价及旅行团套餐内容"
+ ],
+ "sources": [
+  "https://www.sdg.com.cn/col56/1745",
+  "https://www.youtube.com/watch?v=v8Ut2E0hCps"
+ ],
+ "imageScreening": "20帧故事板包含海洋生物、场馆、酒店和餐台空镜；避开人物/合影，并裁除左上频道水印及文字叠层。"
+}

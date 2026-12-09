@@ -1,0 +1,49 @@
+{
+ "slug": "2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店",
+ "place": "深圳龙岗 · PARTYDAY运动超乐场（万达店）",
+ "checkedAt": "2026-12-09T10:05:00+08:00",
+ "video": {
+  "id": "ce0KAwxnRz8",
+  "publishedAt": "2026-08-18",
+  "verifiedOnOriginalPage": true,
+  "source": "https://www.youtube.com/watch?v=ce0KAwxnRz8"
+ },
+ "venue": {
+  "officialNote": "运营方门店页确认龙岗万达店及场内项目类别；运营方另设门票入口。门票页需要JavaScript，当前可读内容不足以核实实时条款。",
+  "source": "https://www.partydaysport.com/tc/shenzhen-longgang.html"
+ },
+ "hours": [],
+ "tickets": [
+  {
+   "name": "4小时票（第三方售票页所列）",
+   "note": "作为场次安排线索；需在运营方官方购票页复核当前票种及规则，当前价格未知。",
+   "source": "https://www.kkday.com/zh-cn/product/601425"
+  }
+ ],
+ "heightRules": [],
+ "ageRules": [],
+ "booking": {
+  "official": "运营方官网“门票”入口：https://www.partydaysport.com/buyTickets/（当前页面需JavaScript，条款不可读）",
+  "verified": "未能从可读的运营方页面核实当前价格、年龄/身高限制、营业时段及是否预约。"
+ },
+ "recommendedSchedule": [
+  {
+   "time": "官方开放后，按所选4小时票时段",
+   "plan": "先到前台确认当前开放的项目和身高/年龄限制，再玩优先项目；结束后在商场用餐休息。",
+   "kind": "建议安排；营业时段及项目规则以运营方购票页为准"
+  }
+ ],
+ "unknown": [
+  "运营方现行门票价格与票种",
+  "当前营业时段和节假日安排",
+  "卡丁车、滑冰、VR等项目的年龄/身高/体重限制",
+  "项目开放状态及预约要求"
+ ],
+ "sources": [
+  "https://www.partydaysport.com/tc/shenzhen-longgang.html",
+  "https://www.partydaysport.com/buyTickets/",
+  "https://www.kkday.com/zh-cn/product/601425",
+  "https://www.youtube.com/watch?v=ce0KAwxnRz8"
+ ],
+ "imageScreening": "15帧故事板以场馆/项目为主，可筛出至少6个客观镜头；抽帧时避开主持人、字幕、频道水印和宣传文字。"
+}
