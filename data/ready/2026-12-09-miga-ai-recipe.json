@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "date": "2026-12-09",
+  "slug": "miga-ai-recipe",
+  "sourceItemId": "b4697ad0e3db6a84",
+  "sourceTitle": "Product Hunt推出Miga，可将短视频转成AI菜谱",
+  "sourceUrl": "https://www.producthunt.com/products/miga",
+  "sourcePlatform": "Product Hunt",
+  "verification": "部分核实",
+  "verificationNote": "菜谱生成、用量准确性和语言支持为产品方自述，尚无独立评测；未测试外部视频兼容性。",
+  "imageNote": "",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Miga on Product Hunt",
+      "url": "https://www.producthunt.com/products/miga",
+      "publisher": "Product Hunt / Miga",
+      "date": "2026-12-07",
+      "relation": "一手"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "AI生活",
+      "title": "81 points后，Miga短视频菜谱真的能照做吗？",
+      "digest": "Product Hunt当前页面显示Miga有81 points；产品方称它可提取食材、用量和步骤，缺少用量时会估算并标注为近似值。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Product Hunt的Miga页面显示81 points；产品方介绍称，短视频可被整理成食材、用量和步骤。"
+        },
+        {
+          "type": "para",
+          "text": "页面还列出周计划、购物清单、逐步烹饪和份量调整，标注支持14种语言，并提供iPhone试用。以上均为产品方介绍，目前没有独立评测。"
+        },
+        {
+          "type": "para",
+          "text": "原视频的信息不总是写全：产品方说明，视频没给出用量时，Miga会估算并把菜谱标注为近似值。这是产品方的功能描述，估算准确性仍需使用者核对。"
+        },
+        {
+          "type": "para",
+          "text": "所以转成菜单不等于原视频逐步复刻；下厨前可对照食材、用量和步骤，留意系统标为近似的部分。产品页面未提供独立准确率，外部视频兼容性也未实测，相关数据不可见。对没有明确用量的菜谱，近似标记是提醒而不是保证；最好回到原视频确认做法和份量。"
+        },
+        {
+          "type": "para",
+          "text": "第一次试用可逐项核对食材、用量、步骤和购物清单，再决定是否长期用。视频来自TikTok、Reels或YouTube，使用素材还要遵守平台及创作者要求。你愿意先按AI清单做一顿，还是回看原视频？"
+        }
+      ],
+      "imageNote": "0 张配图："
+    }
+  ]
+}

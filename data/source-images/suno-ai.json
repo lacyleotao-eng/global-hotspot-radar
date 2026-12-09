@@ -1,0 +1,40 @@
+{
+  "slug": "suno-ai",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/suno-ai/raw-1.jpeg",
+      "bytes": 41905,
+      "w": 1200,
+      "h": 630,
+      "url": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+      "page": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "alt": "",
+      "md5": "aa5d2e03649ecfb5c996db428bde87b1",
+      "status": "approved",
+      "reason": "公司博客音乐制作场景配图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/suno-ai/raw-1.jpeg",
+      "bytes": 41905,
+      "w": 1200,
+      "h": 630,
+      "url": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+      "page": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "alt": "",
+      "md5": "aa5d2e03649ecfb5c996db428bde87b1",
+      "status": "approved",
+      "reason": "公司博客音乐制作场景配图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-09T09:21:53+08:00"
+}

@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "date": "2026-12-09",
+  "slug": "cohere-450m-nano",
+  "sourceItemId": "54fc2c7a16d39122",
+  "sourceTitle": "Cohere发布Transcribe 2与Nano开放权重语音识别模型",
+  "sourceUrl": "https://docs.cohere.com/changelog/transcribe-2",
+  "sourcePlatform": "Cohere",
+  "verification": "部分核实",
+  "verificationNote": "参数量、语言、接口和许可来自官方资料；WER及速度表现为公司公布的测试结果，未经本轮独立复测。",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Cohere Transcribe 2 speech recognition models",
+      "url": "https://docs.cohere.com/docs/transcribe",
+      "publisher": "Cohere",
+      "date": "2026-12-07",
+      "relation": "官方"
+    },
+    {
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publisher": "Hugging Face / CohereLabs",
+      "date": "2026-12-07",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "模型上新",
+      "title": "Cohere开放2款转写模型权重，450M Nano却要看实测",
+      "digest": "Transcribe 2与450M Nano均采用Apache 2.0开放权重，支持14种语言、自动识别与逐词时间戳。多人说话人分离、自定义词表和翻译仍不支持，效果数字来自公司测试。",
+      "images": [
+        {
+          "src": "assets/source/cohere-450m-nano/raw-2.jpeg",
+          "caption": "Benchmark summary",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/cohere-450m-nano/raw-3.jpeg",
+          "caption": "Pairwise human preference evaluations",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/cohere-450m-nano/raw-4.jpeg",
+          "caption": "Open ASR Leaderboard accuracy vs. speed Pareto frontier",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/cohere-450m-nano/raw-6.png",
+          "caption": "Auto vs. explicit language WER difference by utterance duration",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Cohere发布Transcribe 2与Nano，参数量分别为2B和450M，提供开放权重并采用Apache 2.0许可。"
+        },
+        {
+          "type": "para",
+          "text": "官方文档列出两款模型均支持14种语言，包括普通话；可自动识别语言，也能提供逐词时间戳。模型接收音频并输出文字，Nano是尺寸更小的版本。这里的“面向边缘设备”是产品定位，不代表它已经集成到某款手机或录音应用。"
+        },
+        {
+          "type": "para",
+          "text": "接口细节方面，官方文档称两个型号使用同一端点、请求格式和功能项；识别语言可设为自动，逐词时间戳也可按需返回。它们的差别主要体现在模型规模和产品定位，开发者仍需按接口说明完成调用与部署。"
+        },
+        {
+          "type": "para",
+          "text": "能力边界同样写在文档里：它们不能区分多人说话，也不支持自定义词表或关键词提示；模型会转写原语言，不负责翻译。每次请求文件上限为25MB，长录音需要压缩或分段处理。"
+        },
+        {
+          "type": "para",
+          "text": "支持普通话只表示语言列表包含普通话，不等于所有方言、口音、嘈杂环境都已经达到某个准确率。具体场景表现要用自己的音频评测；当前没有本轮独立测试，也没有手机端耗电或离线运行数据。"
+        },
+        {
+          "type": "para",
+          "text": "Cohere还公布了错误率和速度等测试数据，但这些数字来自公司自己的评测，本轮没有独立复测。具体中文场景表现、不同设备上的延迟和资源占用仍不可见。开放权重给开发者提供了部署选择，实际能否端侧运行，还要看硬件和集成条件。"
+        }
+      ],
+      "imageNote": "4 张配图：原文图4 张"
+    }
+  ]
+}

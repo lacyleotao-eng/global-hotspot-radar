@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "date": "2026-12-09",
+  "slug": "roman-telescope-first-images",
+  "sourceItemId": "5d4332a43a3e632a",
+  "sourceTitle": "NASA通过YouTube公开Roman太空望远镜首批图像",
+  "sourceUrl": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+  "sourcePlatform": "YouTube",
+  "verification": "已核实",
+  "verificationNote": "这是首批图像和仪器演示；不应误写为望远镜全部科研任务已经完成。",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "publisher": "NASA",
+      "date": "2026-12-07",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "天文观察",
+      "title": "NASA公开Roman望远镜7幅首图，3亿颗恒星却只是开场",
+      "digest": "NASA公布Roman太空望远镜首批7幅图像，其中银河系中心拼接图由28个视野组成、约含3亿颗恒星；Beta Carinae画面展示日冕仪测试，科研任务仍将继续。",
+      "images": [
+        {
+          "src": "assets/source/roman-telescope-first-images/raw-1.jpeg",
+          "caption": "原文刊发的现场画面（图源：YouTube）",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，NASA公开Roman太空望远镜首批7幅图像。银河系中心的一幅拼接图由28个视野组合，约含3亿颗恒星；NASA称这批画面展示快速大视场观测能力，也包含新仪器的测试。"
+        },
+        {
+          "type": "para",
+          "text": "7幅首图覆盖了不同目标：有银河系中心、猎户座星云、大麦哲伦星云核心、船底座星云复合体和星系团等，也有日冕仪观测附近恒星Beta Carinae的画面。它们是首批公开成果，不是望远镜已经完成全部科研任务的证明。"
+        },
+        {
+          "type": "para",
+          "text": "银河系中心图像把28个视野拼在一起，NASA介绍它将成为未来银河核球时域巡天的一部分。望远镜之后会重复观测该区域，追踪恒星亮度变化；这项安排是未来巡天计划，不能写成这批首图已经发现了行星或黑洞。"
+        },
+        {
+          "type": "para",
+          "text": "另一幅Beta Carinae演示展示日冕仪遮挡恒星光。NASA称团队选择这颗南半球肉眼可见的恒星，是因为它较亮、有助于加快遮挡测试，而且目前没有已知行星增加首轮测试的复杂度。演示是在验证一种未来用于直接成像行星和尘埃盘的技术。"
+        },
+        {
+          "type": "para",
+          "text": "NASA把这7幅图像称作展示快速巡天与新技术的首批成果。它们说明Roman已经可以产出大视野、高分辨率的观测画面，也展示仪器测试进展；具体科学任务仍将在后续观测中展开，首批图像不等于整个任务完成。"
+        }
+      ],
+      "imageNote": "1 张配图：原文图1 张"
+    }
+  ]
+}

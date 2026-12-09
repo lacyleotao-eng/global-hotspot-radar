@@ -1,0 +1,70 @@
+{
+  "slug": "reddit",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:34+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/reddit/raw-1.jpeg",
+      "bytes": 61615,
+      "w": 1600,
+      "h": 900,
+      "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png",
+      "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+      "alt": "How is Reddit verifying my age_ - desktop",
+      "md5": "937bcaee857f2db620a6c73542076cdd",
+      "status": "approved",
+      "reason": "Reddit官方桌面与iOS年龄确认界面截图；无明显水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/reddit/raw-2.jpeg",
+      "bytes": 61761,
+      "w": 1600,
+      "h": 900,
+      "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png",
+      "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+      "alt": "How is Reddit verifying my age_  - iOS",
+      "md5": "9b2d7bc6f6d34b5deb9f21105a7cef9e",
+      "status": "approved",
+      "reason": "Reddit官方桌面与iOS年龄确认界面截图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/reddit/raw-1.jpeg",
+      "bytes": 61615,
+      "w": 1600,
+      "h": 900,
+      "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png",
+      "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+      "alt": "How is Reddit verifying my age_ - desktop",
+      "md5": "937bcaee857f2db620a6c73542076cdd",
+      "status": "approved",
+      "reason": "Reddit官方桌面与iOS年龄确认界面截图；无明显水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/reddit/raw-2.jpeg",
+      "bytes": 61761,
+      "w": 1600,
+      "h": 900,
+      "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png",
+      "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+      "alt": "How is Reddit verifying my age_  - iOS",
+      "md5": "9b2d7bc6f6d34b5deb9f21105a7cef9e",
+      "status": "approved",
+      "reason": "Reddit官方桌面与iOS年龄确认界面截图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-09T09:21:41+08:00"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "e5-5301c4",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/e5-5301c4/raw-1.png",
+      "bytes": 431556,
+      "w": 930,
+      "h": 514,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261208/2026-12-08/8f91373c950246b1a6eb3c879391174d/20261208071306582.png",
+      "page": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
+      "alt": "",
+      "md5": "50feb44b933329da06f3f6607f9c5ed8",
+      "status": "approved",
+      "reason": "原报道商品宣传截图，含电商价格；仅作为报道示例，不代表安全检测结论",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/e5-5301c4/raw-1.png",
+      "bytes": 431556,
+      "w": 930,
+      "h": 514,
+      "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261208/2026-12-08/8f91373c950246b1a6eb3c879391174d/20261208071306582.png",
+      "page": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
+      "alt": "",
+      "md5": "50feb44b933329da06f3f6607f9c5ed8",
+      "status": "approved",
+      "reason": "原报道商品宣传截图，含电商价格；仅作为报道示例，不代表安全检测结论",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-09T09:21:53+08:00"
+}

@@ -1,0 +1,784 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T09:06:18+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "reddit",
+   "sourceItemId": "7d297c2f0ed3c9d8",
+   "sourceTitle": "Reddit将年龄预测扩展至全球，青少年保护与误判引发讨论",
+   "sourceUrl": "https://www.reddit.com/r/technology/comments/1yf8v46/reddit_is_now_using_age_prediction_globally/",
+   "sourcePlatform": "Reddit",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "已核实",
+   "verificationNote": "官方称模型用于推测年龄范围，但未提供独立准确率数据；用户评论是自选样本，不能据此估计全站误判率。",
+   "summary": "r/technology用户分享The Verge关于Reddit全球年龄预测的报道。Reddit官方说明，将根据账号信息及必要时的发帖、评论和订阅等活动推测年龄段，并对其认为13至17岁的账户限制成人内容、聊天和公开资料；公司称被误判的成年人可用隐私保护方式验证年龄。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Expanding Safeguards for Teens on Reddit",
+     "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+     "publisher": "Reddit Inc.",
+     "date": "2026-12-07",
+     "relation": "官方"
+    },
+    {
+     "title": "Reddit is now using age prediction globally",
+     "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+     "publisher": "The Verge",
+     "date": "2026-12-07",
+     "relation": "二手"
+    },
+    {
+     "title": "How is Reddit using my age information?",
+     "url": "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information",
+     "publisher": "Reddit Help",
+     "date": "2026-12-08",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "Reddit把年龄预测扩展到全球：青少年保护与误判成本怎么平衡？",
+   "angle": "对照平台官方说明与用户公开反馈，拆解年龄预测会影响哪些功能，以及成人如何处理误判。",
+   "outline": [
+    "Reddit将哪些内容与功能设为青少年保护范围",
+    "模型使用哪些账号信号来估算年龄段",
+    "官方提供的年龄验证路径及隐私表述",
+    "为什么不能从少量评论推断模型误判率"
+   ],
+   "audience": "社交平台用户、产品经理、隐私与未成年人保护从业者",
+   "risk": "官方未公布独立准确率；评论样本非随机，避免夸大误判普遍性。",
+   "basis": "Reddit Inc. 2026-12-07公告说明保护范围与年龄推断方式，Reddit公开帖呈现个别用户反馈。",
+   "hasLead": true,
+   "score": 76,
+   "readyFile": "2026-12-09-reddit.json",
+   "auditScore": 77.1
+  },
+  {
+   "slug": "20-13-12",
+   "sourceItemId": "f99555fca516a5bb",
+   "sourceTitle": "北京大范围降雪，多项观测创12月纪录",
+   "sourceUrl": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
+   "sourcePlatform": "北京市政府网",
+   "publishedAt": "2026-12-08T10:34:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "降雪与站点纪录依据政府通报；社交平台数据为第三方榜单快照，榜单快照、未取得原链接，榜单值不是原帖互动数。未找到可核验的微信公众号原文。",
+   "summary": "北京市政府门户12月8日通报，北京20个国家级气象观测站中有13个日降水量突破当地12月历史纪录；城区降雪量约7至10厘米。今日头条、微博和抖音相关数据来自第三方公开榜单快照，榜单快照、未取得原链接，不能代替原帖互动数据。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "rankings": "第三方榜单值：今日头条“北京雪人自由”#1、热度3777.3万；抖音“堆雪人大赛开始了”#13、热度913万；微博有相关话题快照。"
+    }
+   },
+   "citations": [
+    {
+     "title": "北京市气象信息与降雪情况",
+     "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
+     "publisher": "北京市政府网",
+     "date": "2026-12-08",
+     "relation": "官方"
+    },
+    {
+     "title": "今日头条热榜存档（12月8日）",
+     "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/",
+     "publisher": "OKData",
+     "date": "2026-12-08",
+     "relation": "二手"
+    },
+    {
+     "title": "微博热榜存档（12月8日）",
+     "url": "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/",
+     "publisher": "OKData",
+     "date": "2026-12-08",
+     "relation": "二手"
+    },
+    {
+     "title": "抖音趋势榜（12月8日）",
+     "url": "https://xtikapi.com/zh/trends/douyin",
+     "publisher": "Xtikapi",
+     "date": "2026-12-08",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "北京20个国家级气象站中13个日降水量破12月纪录",
+   "angle": "以官方观测数据解释本轮降雪的量级，再说明社交平台热度信息的来源边界。",
+   "outline": [
+    "交代北京市政府发布的观测数据和城区降雪量",
+    "解释纪录所比较的时间范围",
+    "补充出行及天气信息应查官方渠道",
+    "注明热榜是第三方快照且未取得原帖"
+   ],
+   "audience": "北京居民及关注天气变化的读者",
+   "risk": "需复核原通报中的纪录口径和降雪量范围；榜单快照不是原帖，不能使用未授权用户图片。",
+   "basis": "北京市政府12月8日通报中的13/20观测站纪录和城区降雪量。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-09-20-13-12.json",
+   "auditScore": 64.9
+  },
+  {
+   "slug": "suno-ai",
+   "sourceItemId": "a9081ab46242d17d",
+   "sourceTitle": "Suno计划推出AI歌曲“人类创作”徽章与可分享制作说明",
+   "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-07T12:00:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "功能预计未来数周推出；人类创意的验证门槛及DSP是否接受尚未公布。",
+   "summary": "Suno CEO于12月7日在公司博客称，未来数周将推出可选的human-authored徽章，并提供只读、可分享的Liner Notes说明歌曲中的人类创作投入；公司将以“可验证的人类创意”作为申请徽章的条件。该标准尚未公布，也未说明流媒体平台是否会采纳。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+     "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+     "publisher": "Suno",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "Suno计划为AI歌曲加“人类创作”徽章，创作参与度要怎么标？",
+   "angle": "从Suno的可选徽章与制作说明切入，讨论生成式音乐平台如何披露人工参与，并明确这还不是行业统一标准。",
+   "outline": [
+    "Suno宣布推出Liner Notes和可选徽章",
+    "公司提出“可验证的人类创意”，但尚未公开具体门槛",
+    "流媒体平台对全AI音乐的分发和变现政策正在分化",
+    "国内平台若采用类似标签，需要定义核验、隐私和申诉方式"
+   ],
+   "audience": "音乐创作者、音乐平台从业者、AI内容工具用户",
+   "risk": "这是公司计划，不等于版权认定或第三方审核；阈值尚未公布。",
+   "basis": "Suno 2026-12-07官方博客称将推出可选人类创作徽章与只读Liner Notes。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-09-suno-ai.json",
+   "auditScore": 70.8
+  },
+  {
+   "slug": "cohere-450m-nano",
+   "sourceItemId": "54fc2c7a16d39122",
+   "sourceTitle": "Cohere发布Transcribe 2与Nano开放权重语音识别模型",
+   "sourceUrl": "https://docs.cohere.com/changelog/transcribe-2",
+   "sourcePlatform": "Cohere",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "参数量、语言、接口和许可来自官方资料；WER及速度表现为公司公布的测试结果，未经本轮独立复测。",
+   "summary": "Cohere于12月7日发布Transcribe 2与Transcribe 2 Nano，两者均为Apache 2.0开放权重、支持14种语言（含普通话）、自动识别语言并提供逐词时间戳；参数量分别为2B和450M。公司称Nano约为原版四分之一大小，并称新版在其测试集上准确率提升。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Cohere Transcribe 2 speech recognition models",
+     "url": "https://docs.cohere.com/docs/transcribe",
+     "publisher": "Cohere",
+     "date": "2026-12-07",
+     "relation": "官方"
+    },
+    {
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "publisher": "Hugging Face / CohereLabs",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "Cohere开源新转写模型：450M Nano支持普通话，端侧落地还要看实测",
+   "angle": "从模型尺寸、语言覆盖和逐词时间戳出发，说明开放权重语音识别能做什么、仍缺什么。",
+   "outline": [
+    "Transcribe 2与Nano的参数规模和Apache 2.0许可",
+    "14种语言、自动识别与逐词时间戳",
+    "多人说话人分离和自定义词表仍不支持",
+    "对比公司自测与独立实测，避免把模型能力等同于成熟应用"
+   ],
+   "audience": "语音产品、字幕与会议工具团队、AI开发者",
+   "risk": "性能数字为Cohere自测；Nano开放权重不等于已有手机端集成。",
+   "basis": "Cohere 2026-12-07发布页及官方模型文档列出参数、许可、语言和能力限制。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-09-cohere-450m-nano.json",
+   "auditScore": 85.9
+  },
+  {
+   "slug": "e5-5301c4",
+   "sourceItemId": "5301c4b5db6da6de",
+   "sourceTitle": "充电宝防爆袋并非防爆产品",
+   "sourceUrl": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
+   "sourcePlatform": "北京日报客户端（央广中国之声供稿）",
+   "publishedAt": "2026-12-08T10:45:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "专家说法和标准情况按报道转述；没有对特定品牌或商品进行独立检测，不构成产品安全结论。",
+   "summary": "北京日报客户端刊载央广中国之声报道，关注充电宝收纳袋被称为“防爆袋”的宣传。报道采访的专家指出，耐热材料并不等于能阻止充电宝爆燃，缝线、拉链等结构也可能影响防护效果；报道同时提到目前缺少针对这类产品的国家强制标准。具体商品性能未作独立测试。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "充电宝“防爆袋”能防爆吗？专家提醒关注材料和做工",
+     "url": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
+     "publisher": "北京日报客户端／央广中国之声",
+     "date": "2026-12-08",
+     "relation": "转载"
+    },
+    {
+     "title": "充电宝防爆袋相关报道",
+     "url": "https://www.ithome.com/1/038/357.htm",
+     "publisher": "IT之家",
+     "date": "2026-12-08",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "充电宝收纳袋被称为“防爆袋”，专家提醒耐热不等于防爆",
+   "angle": "解释材料耐热、产品结构和安全承诺之间的差别，并提醒读者关注宣传依据。",
+   "outline": [
+    "介绍报道关注的商品宣传",
+    "转述专家关于材料与缝制结构的提醒",
+    "说明报道提及的标准现状",
+    "提示消费者不要将收纳袋视作防爆保证"
+   ],
+   "audience": "充电宝用户及关注消费安全的读者",
+   "risk": "需核实标准信息的原始依据；不得替代商品检测或作绝对安全判断，避免未经授权使用商品图片。",
+   "basis": "央广中国之声报道中的专家提醒与标准说明。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-09-e5-5301c4.json",
+   "auditScore": 64.0
+  },
+  {
+   "slug": "roman-telescope-first-images",
+   "sourceItemId": "5d4332a43a3e632a",
+   "sourceTitle": "NASA通过YouTube公开Roman太空望远镜首批图像",
+   "sourceUrl": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+   "sourcePlatform": "YouTube",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "这是首批图像和仪器演示；不应误写为望远镜全部科研任务已经完成。",
+   "summary": "NASA于12月7日通过官方直播公布Roman太空望远镜的七幅首批图像。画面包括由28个视野拼接、约含3亿颗恒星的银河系中心，以及用于测试日冕仪遮挡恒星光的Beta Carinae观测；NASA称这些图像展示了快速大视场巡天与新仪器技术。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": 431,
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+     "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "publisher": "NASA",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "NASA公布Roman太空望远镜首批图像，银河系中心拼接约3亿颗恒星",
+   "angle": "用NASA公布的七幅首批图像说明Roman早期成像与仪器演示，并区分首批图像和任务完成。",
+   "outline": [
+    "NASA于12月7日公布七幅首批图像",
+    "银河系中心图由28个视野拼接，约含3亿颗恒星",
+    "Beta Carinae观测用于展示日冕仪遮挡恒星光的测试",
+    "说明这属于早期图像与仪器演示，不代表科研任务已完成"
+   ],
+   "audience": "关注天文与航天的读者",
+   "risk": "图像数量和观测说明按NASA原稿；不得写成望远镜已完成全部科研任务，配图遵守NASA原图说明。",
+   "basis": "NASA官方新闻稿及官方直播公布的信息。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-09-roman-telescope-first-images.json",
+   "auditScore": 69.0
+  },
+  {
+   "slug": "e7-c25dc6",
+   "sourceItemId": "c25dc63f217608bd",
+   "sourceTitle": "国家超算互联网海南国际节点启动",
+   "sourceUrl": "https://finance.people.com.cn/n1/2026/1208/c1004-40847294.html",
+   "sourcePlatform": "人民网",
+   "publishedAt": "2026-12-08T06:17:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "启动消息来自媒体报道；节点实际可服务范围、算力规模及国际业务情况未由独立来源核实。",
+   "summary": "人民网12月8日报道，国家超算互联网海南国际节点启动运行，定位包括科研计算服务、算力运营和产业生态建设，报道还提到由南海之光相关中心承载算力服务。报道说明节点启动这一事件及其规划方向；具体服务规模、可用能力和运行表现仍需以运营方公开资料进一步核验。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "国家超算互联网海南国际节点启动",
+     "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847294.html",
+     "publisher": "人民网",
+     "date": "2026-12-08",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "国家超算互联网海南国际节点启动，定位科研与产业服务",
+   "angle": "梳理节点启动信息、公开定位和后续需要观察的服务指标。",
+   "outline": [
+    "交代节点启动的时间和地点",
+    "概括报道提到的科研计算、算力运营和生态建设定位",
+    "说明南海之光相关中心的承载角色",
+    "列出仍待运营方披露的服务规模与可用性信息"
+   ],
+   "audience": "科技产业读者及关注算力基础设施的公众",
+   "risk": "启动与定位依据媒体报道；不得推断国际服务能力、算力规模或商业效果。",
+   "basis": "人民网12月8日报道的节点启动及功能定位。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-09-e7-c25dc6.json",
+   "auditScore": 93.9
+  },
+  {
+   "slug": "happywan",
+   "sourceItemId": "67fc70b5ab162c7f",
+   "sourceTitle": "阿里云发布HappyWan AI视频模型",
+   "sourceUrl": "https://www.ithome.com/1/038/316.htm",
+   "sourcePlatform": "IT之家",
+   "publishedAt": "2026-12-08T07:08:16+08:00",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "型号及参数以官方文档列示为准；未实测效果、价格、地区可用性和商用授权条款。",
+   "summary": "IT之家12月8日报道阿里云推出HappyWan视频生成模型，阿里云模型文档列出该模型及相关能力说明，包括生成视频时长和分辨率等参数。报道与官方文档可用于确认产品信息和公开参数；实际生成质量、成本、服务可用性及与其他模型的差异尚未经过独立测评。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "阿里云推出HappyWan视频生成模型",
+     "url": "https://www.ithome.com/1/038/316.htm",
+     "publisher": "IT之家",
+     "date": "2026-12-08",
+     "relation": "二手"
+    },
+    {
+     "title": "阿里云模型新增与发布列表",
+     "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3",
+     "publisher": "阿里云百炼文档",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "阿里云模型文档新增HappyWan视频生成模型",
+   "angle": "用产品信息和官方公开参数说明模型定位，提醒读者参数不等于实测效果。",
+   "outline": [
+    "说明媒体报道的发布消息",
+    "列出官方文档公开的时长和分辨率参数",
+    "介绍文档中的调用与可用信息",
+    "提示价格、效果和授权仍需实际确认"
+   ],
+   "audience": "关注AI视频工具的创作者与开发者",
+   "risk": "参数和产品状态需以官方文档为准；不宣称效果优于其他模型，需核验商用授权及计费。",
+   "basis": "IT之家报道及阿里云模型文档公开信息。",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-09-happywan.json",
+   "auditScore": 86.8
+  },
+  {
+   "slug": "allstate-system-outage",
+   "sourceItemId": "2bc87f2e56f8d095",
+   "sourceTitle": "Hacker News热议Allstate长时间系统停摆系主动关停",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50803268",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "CEO确认主动关停，但未说明具体触发原因或是否涉及攻击；Hacker News显示相对发布时间，无法确定精确时刻。",
+   "summary": "Hacker News条目链接至TechCrunch对Allstate内部视频的报道：CEO称公司在11月23日开始的停摆中有意迅速关闭系统，并表示业务韧性方案发挥作用。报道指出，关停触发因素及是否遭遇网络攻击均未获说明，部分代理服务在12月7日仍有异常。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": 297,
+     "comments": 164,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+     "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-07",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "Allstate CEO称系统停摆是主动关停，原因与是否遭攻击仍未说明",
+   "angle": "依据TechCrunch对CEO内部视频的报道梳理已知停摆信息，并把触发原因和网络攻击可能性留作未知。",
+   "outline": [
+    "交代报道所述停摆从11月23日开始",
+    "说明CEO称公司有意迅速关闭系统并依靠业务韧性方案",
+    "报道未说明关停触发因素，也未确认网络攻击",
+    "提到部分代理服务在12月7日仍有异常，避免扩写为全公司状态"
+   ],
+   "audience": "关注网络安全、保险业和企业IT运行的读者",
+   "risk": "信息来自TechCrunch对内部视频的报道；没有证据确认网络攻击，不推断原因或损失规模。",
+   "basis": "TechCrunch对Allstate CEO内部视频的报道及Hacker News链接页。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-09-allstate-system-outage.json",
+   "auditScore": 86.8
+  },
+  {
+   "slug": "ai-business-metrics",
+   "sourceItemId": "4993e65a30036fac",
+   "sourceTitle": "LinkedIn作者提出企业应以业务结果而非AI使用率衡量投入",
+   "sourceUrl": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+   "sourcePlatform": "LinkedIn",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "CarinaCo保险公司案例由作者明确标为虚构；90天指标框架是观点建议，不是测量研究结果。",
+   "summary": "LinkedIn作者Vala Rohani在12月8日文章中提出，企业评估AI投入应记录基线、当前结果及财务价值，而不只看登录量和提示次数。文章以一家虚构保险公司为例，设想90天复盘以及无法证明价值则停止付费的管理方案；这不是企业实测案例。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI usage is not impact! How to measure the business impact of AI",
+     "url": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+     "publisher": "LinkedIn / Vala Rohani",
+     "date": "2026-12-08",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "员工都在用AI，企业到底省了多少？这位作者建议看三组数字",
+   "angle": "用简明指标解释为什么使用率不能替代业务结果，并提醒读者该方案来自观点文章。",
+   "outline": [
+    "使用率与业务成效回答不同问题",
+    "先记录上线前基线",
+    "比较当前结果及其财务价值",
+    "设定复盘周期并说明虚构案例边界"
+   ],
+   "audience": "企业AI使用者、管理人员与职场读者",
+   "risk": "不可把作者设想的90天案例写成真实公司实践。",
+   "basis": "LinkedIn 2026-12-08公开文章；文内注明保险公司案例为虚构。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-09-ai-business-metrics.json",
+   "auditScore": 86.8
+  },
+  {
+   "slug": "e11-c6fc73",
+   "sourceItemId": "c6fc73474ebfd7f3",
+   "sourceTitle": "温州父亲用注射器为女儿制作玩具抓娃娃机",
+   "sourceUrl": "https://www.66wz.com/wendu/system/2026/12/08/105885982.shtml",
+   "sourcePlatform": "温州网（荔枝新闻视频转述）",
+   "publishedAt": "2026-12-08T11:26:19+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "属于媒体视频转述，未取得当事人原帖；具体材料、过程与家庭信息不作独立推断，不下载或转载视频画面。",
+   "summary": "温州网12月8日刊发一段由荔枝新闻提供的视频报道，内容是一位父亲用注射器等材料为女儿制作玩具抓娃娃机。现有页面呈现的是媒体转述与视频内容，尚未找到当事人原始公开帖或更多制作细节；可作为亲子手作创意线索，避免展示无关个人信息。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "父亲用注射器为女儿制作抓娃娃机",
+     "url": "https://www.66wz.com/wendu/system/2026/12/08/105885982.shtml",
+     "publisher": "温州网／荔枝新闻",
+     "date": "2026-12-08",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "温州一位父亲用注射器材料为女儿做玩具抓娃娃机",
+   "angle": "围绕媒体视频中的手作创意介绍亲子互动，避免夸大成普遍现象。",
+   "outline": [
+    "说明报道来源与视频呈现的内容",
+    "概括玩具抓娃娃机的创意做法",
+    "讨论亲子共同动手的体验角度",
+    "提醒材料安全与儿童使用需由成人看护"
+   ],
+   "audience": "亲子家庭及手工创意读者",
+   "risk": "未取得当事人原始帖，细节按媒体转述；不复用视频或个人肖像，涉及器具时需加入成人看护提醒。",
+   "basis": "温州网刊载的荔枝新闻视频报道。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-09-e11-c6fc73.json",
+   "auditScore": 67.3
+  },
+  {
+   "slug": "v2ex-chat-knowledge-base",
+   "sourceItemId": "ea077da9b5c5630d",
+   "sourceTitle": "V2EX用户求推荐AI聊天记录整理与知识库工具",
+   "sourceUrl": "https://s.v2ex.com/t/1262794",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-08T09:54:31+08:00",
+   "region": "国内",
+   "type": "demand",
+   "verification": "部分核实",
+   "verificationNote": "工具使用体验和数据量均为发帖者自述，未独立核实；讨论涉及聊天记录，比较工具应关注隐私、存储和数据处理条款。",
+   "summary": "V2EX用户发帖询问是否有工具可用AI整理聊天记录并形成知识库，帖子描述了现有尝试未达到预期的情况，并征求产品建议。相关效果是发帖者自述，尚无独立评测；聊天记录可能包含个人或商业敏感信息，比较工具时不应上传未脱敏原始数据。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "页面可见：1358",
+     "likes": "不可见",
+     "comments": "页面可见：8条回复",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI整理聊天记录，生成知识库，哪个好？",
+     "url": "https://s.v2ex.com/t/1262794",
+     "publisher": "V2EX",
+     "date": "2026-12-08",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "有人想用AI整理聊天记录做知识库，选工具要看哪些方面",
+   "angle": "从公开求助中的实际需求整理工具评估维度，不替任何产品背书。",
+   "outline": [
+    "概括发帖者提出的知识管理需求",
+    "列出导入格式、检索效果和维护成本等评估项",
+    "提醒核查数据存储与删除政策",
+    "建议先用脱敏样本测试再决定"
+   ],
+   "audience": "需要整理工作资料和聊天记录的个人及小团队",
+   "risk": "帖主体验未经核实；聊天记录可能包含隐私或商业秘密，不能鼓励上传未脱敏原始数据，也不作产品安全保证。",
+   "basis": "V2EX公开求助帖及其提出的工具需求。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-09-v2ex-ai-knowledge.json",
+   "auditScore": 64.0
+  },
+  {
+   "slug": "huangyanping-nature10",
+   "sourceItemId": "222ecb8c15eb35f4",
+   "sourceTitle": "中国科学院科学家黄燕萍入选《自然》年度十大人物",
+   "sourceUrl": "https://www.cas.cn/cm/202612/t20261208_5125859.shtml",
+   "sourcePlatform": "中国科学院（转载央视新闻）",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "入选消息可由Nature与中科院官网转载央视新闻交叉核对；Nature报道对X(2370)胶子态解释仍有不同观点。原高能所页面当前返回404，采用可访问的中科院官网转载链接。",
+   "summary": "中国科学院高能物理研究所物理学家黄燕萍入选《自然》2026年度十人榜。Nature专题将这一人物报道与她及团队寻找胶球的长期研究相连：线索始于2009年，团队分析了近百亿个J/ψ介子衰变事例。X(2370)的具体解释仍有不同意见；本次新闻是年度人物榜单发布，不是12月的新实验发现。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "〖央视新闻〗中国物理学家黄燕萍入选《自然》年度十大科学人物",
+     "url": "https://www.cas.cn/cm/202612/t20261208_5125859.shtml",
+     "publisher": "中国科学院（转载央视新闻）",
+     "date": "2026-12-08",
+     "relation": "官方"
+    },
+    {
+     "title": "This physicist found incredibly rare “glueball” particles after a two-decade hunt",
+     "url": "https://www.nature.com/articles/d41586-026-03732-6",
+     "publisher": "Nature",
+     "date": "2026-12-07",
+     "relation": "一手"
+    },
+    {
+     "title": "《自然》公布2026年度十大科学人物：中国物理学家黄燕萍入选",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34646957",
+     "publisher": "澎湃新闻",
+     "date": "2026-12-08",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "黄燕萍入选《自然》十人榜，17年追球背后却有国际团队",
+   "angle": "用一句话交代入选消息，并说明关联研究成果早在8月公布，避免误写成当天的新发现。",
+   "outline": [
+    "中科院高能物理研究所发布入选消息",
+    "报道将其与胶子球研究联系起来",
+    "区分人物入选与此前公布的研究进展"
+   ],
+   "audience": "关注基础科学与科研人物的读者",
+   "risk": "胶子球研究细节以研究论文及团队原始材料为准；不扩大解释科研结论或成果影响。",
+   "basis": "Nature专题与中科院官网转载报道：黄燕萍及BESIII团队长期研究胶球；年度人物入选与更早开始的实验研究需区分。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-09-huangyanping-nature10.json",
+   "auditScore": 70.0
+  },
+  {
+   "slug": "v2ex-ai-coding-workplace",
+   "sourceItemId": "7226585192d48453",
+   "sourceTitle": "V2EX用户讨论AI工具降低代码产出门槛后的职场感受",
+   "sourceUrl": "https://fast.v2ex.com/t/1263011",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-08T14:48:00+08:00",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "发帖者的职场观察与代码质量判断属于个人表达；页面数字会变化，不能据此推断行业普遍情况。",
+   "summary": "V2EX一则12月8日的讨论帖谈到，发帖者观察到同事借助AI后也能产出看似完整的代码，并表达了由此产生的无力感。页面后续有不同回复，但帖主的个人观察不能代表行业整体；讨论集中在AI工具、代码质量和职场评价方式等话题。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "页面可见：8382",
+     "likes": "不可见",
+     "comments": "页面可见：129条回复",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+     "url": "https://fast.v2ex.com/t/1263011",
+     "publisher": "V2EX",
+     "date": "2026-12-08",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "AI让更多人写出完整代码，V2EX用户讨论职场评价标准变化",
+   "angle": "简要呈现一则职场讨论中的个人感受，强调个例不能代表行业，也不等于代码质量判断。",
+   "outline": [
+    "概括发帖者观察到的AI辅助代码产出变化",
+    "注明这是个人职场感受，不是行业调查",
+    "点出讨论涉及代码质量和评价标准"
+   ],
+   "audience": "关注AI编程和职场变化的读者",
+   "risk": "帖子观点仅代表个人；不推断行业普遍情况，不复述可识别同事信息。",
+   "basis": "V2EX公开讨论帖及其回复。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-09-v2ex-ai-workplace.json",
+   "auditScore": 67.4
+  }
+ ],
+ "syncedAt": "2026-12-09T10:25:05+08:00"
+}

@@ -57,6 +57,14 @@
       "urls": [],
       "ok": false,
       "error": "fatal: page label not found: p1. Managed Pages in task space 58: none. task.page(label) only refers to an existing Page; create one with await task.newPage()"
+    },
+    {
+      "name": "huangyanping-nature10",
+      "prompt": "科学概念场景图，呈现大型粒子物理探测器的圆筒形同心结构与克制的蓝白光迹，暗色实验空间、金属探测组件，写实但明确为概念场景，不仿制任何具体实验装置，不出现人物或肖像。画面中没有任何文字、字母、数字、标记、logo、水印，16:9 横构图。",
+      "outs": [],
+      "urls": [],
+      "ok": false,
+      "error": "180 秒内没抓到新生成图"
     }
   ]
 }

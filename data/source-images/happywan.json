@@ -1,0 +1,25 @@
+{
+  "slug": "happywan",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/happywan/raw-1.png",
+      "bytes": 459453,
+      "w": 1022,
+      "h": 600,
+      "url": "https://img.ithome.com/newsuploadfiles/2026/12/ed2b9776-f494-42c3-a7a3-db889126e82d.png",
+      "page": "https://www.ithome.com/1/038/316.htm",
+      "alt": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
+      "md5": "89071340f674046b777cf484ba80de18",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "note": "有原图候选但本轮未复核、未批准；08:10段请复核或使用生成图",
+  "approvedAt": "2026-12-09T09:23:16+08:00"
+}

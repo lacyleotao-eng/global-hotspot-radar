@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T09:17:00+08:00",
+ "rows": [
+  {
+   "slug": "reddit",
+   "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+   "ok": false,
+   "note": "crawl4ai could not start: Playwright Chromium missing"
+  },
+  {
+   "slug": "suno-ai",
+   "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "ok": false,
+   "note": "crawl4ai could not start: Playwright Chromium missing"
+  },
+  {
+   "slug": "e7-c25dc6",
+   "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847294.html",
+   "ok": false,
+   "note": "crawl4ai could not start: Playwright Chromium missing"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "allstate-system-outage",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/allstate-system-outage/raw-1.webp",
+      "bytes": 26506,
+      "w": 640,
+      "h": 427,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+      "page": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "alt": "",
+      "md5": "bdce0ce22238ac6ddc03edb96e163f50",
+      "status": "drop",
+      "reason": "像素不足 640x427",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "note": "原文图不可用；08:10段使用豆包补图",
+  "approvedAt": "2026-12-09T09:23:16+08:00"
+}

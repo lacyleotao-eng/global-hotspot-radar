@@ -1,0 +1,55 @@
+{
+  "slug": "ai-business-metrics",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-business-metrics/raw-1.png",
+      "bytes": 208570,
+      "w": 1488,
+      "h": 837,
+      "url": "https://media.licdn.com/dms/image/v2/D5612AQFLH9YS-6ysJg/article-inline_image-shrink_1000_1488/B56aJTAd8pKIAI-/0/1796688961761?e=1798675200&v=beta&t=sYGT0qyBKt5gRUyufS4jYhrYqzaAPMXaQCmgyYeq1gU",
+      "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+      "alt": "Five cards, financial, operational, customer, strategic, and model and data (marked as the guardrail), each with four ex",
+      "md5": "0b1dce077918298e94196f6559bc67cc",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-business-metrics/raw-2.png",
+      "bytes": 176664,
+      "w": 1488,
+      "h": 837,
+      "url": "https://media.licdn.com/dms/image/v2/D5612AQENy1weNdJx1A/article-inline_image-shrink_1000_1488/B56aJTAjqUIwAI-/0/1796688985154?e=1798675200&v=beta&t=_qtAk1nreXVPfqEiUqF0xXTfIfuLS_cm5iPmwRf_yGE",
+      "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+      "alt": "Pick the workflow, set the baseline, measure the result, put it in dollars, work out ROI and payback, decide; with the R",
+      "md5": "8f596e38ca1e556b8c38527482600464",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/ai-business-metrics/raw-3.png",
+      "bytes": 358690,
+      "w": 1280,
+      "h": 720,
+      "url": "https://media.licdn.com/dms/image/v2/D5612AQFArAzXQM1Nhw/article-cover_image-shrink_720_1280/B56aJTAMOtKsAU-/0/1796688889546?e=1798675200&v=beta&t=N68TSYfQC_9aUAAItcQiFFX1kk66iVVOUfM26NFPd4o",
+      "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/",
+      "alt": "",
+      "md5": "d4be5cefb8c7f464b03d811c5afea280",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "note": "有原图候选但本轮未复核、未批准；08:10段请复核或使用生成图",
+  "approvedAt": "2026-12-09T09:23:16+08:00"
+}

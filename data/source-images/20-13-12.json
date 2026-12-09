@@ -1,0 +1,40 @@
+{
+  "slug": "20-13-12",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:34+08:00",
+  "candidates": [
+    {
+      "index": 2,
+      "file": "assets/source/20-13-12/raw-2.png",
+      "bytes": 252728,
+      "w": 1200,
+      "h": 630,
+      "url": "https://okdata.online/og/zh.png",
+      "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/",
+      "alt": "",
+      "md5": "b036d87e365fd774f4f7adbcdc4e0e5d",
+      "status": "drop",
+      "reason": "人工淘汰：热榜站点海报与降雪新闻无关；原文图不可用",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/20-13-12/raw-3.png",
+      "bytes": 252728,
+      "w": 1200,
+      "h": 630,
+      "url": "https://okdata.online/og/zh.png",
+      "page": "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/",
+      "alt": "",
+      "md5": "b036d87e365fd774f4f7adbcdc4e0e5d",
+      "status": "drop",
+      "reason": "与前面重复",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-09T09:23:16+08:00",
+  "note": "原文图不可用；08:10段使用豆包补图"
+}

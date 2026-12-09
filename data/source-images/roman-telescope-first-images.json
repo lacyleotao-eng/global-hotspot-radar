@@ -1,0 +1,40 @@
+{
+  "slug": "roman-telescope-first-images",
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09T09:21:35+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/roman-telescope-first-images/raw-1.jpeg",
+      "bytes": 342545,
+      "w": 1600,
+      "h": 900,
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+      "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "alt": "",
+      "md5": "69d1aceb312e31aec5faddc2696a9ce6",
+      "status": "approved",
+      "reason": "NASA官方首批图像拼图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/roman-telescope-first-images/raw-1.jpeg",
+      "bytes": 342545,
+      "w": 1600,
+      "h": 900,
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+      "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "alt": "",
+      "md5": "69d1aceb312e31aec5faddc2696a9ce6",
+      "status": "approved",
+      "reason": "NASA官方首批图像拼图；无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-09T09:21:54+08:00"
+}
