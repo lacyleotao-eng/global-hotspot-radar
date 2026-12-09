@@ -55,7 +55,29 @@
    "owner": "耿同学讲故事",
    "desc": "",
    "url": "https://www.bilibili.com/video/BV1xSZ7Y1Es7",
-   "reason": "标题:如何"
+   "reason": "标题:如何",
+   "status": "abandoned",
+   "notes": "完整 MP4 取流并本地 ASR 596 段；videoshot 175 帧与全片 30 秒间隔实抽均以主播/访谈对象为主，仅少数街景、田野、会场镜头，客观无人物镜头不到 8 张"
+  },
+  {
+   "bvid": "BV1WAZsYcERD",
+   "aid": 114258142563868,
+   "cid": 29172303045,
+   "title": "【25年4月国补显示器推荐】国补还在继续！专业仪器实测，小白必看，万字爆肝，百台数据，涵盖所有规格 性价比/电竞/游戏 高刷 办公设计",
+   "tname": "数码",
+   "pool": "科技",
+   "score": 58,
+   "duration": 2167,
+   "view": 752667,
+   "danmaku": 337,
+   "pubdate": "2025-04-01",
+   "owner": "好屏如潮",
+   "desc": "品牌TAG： 华硕ROG 三星 LG 索尼INZONE 外星人 戴尔 明基/卓威 微星 华硕TUF AOC 飞利浦 小米 联想拯救者 创维 HKC/科睿/蚂蚁电竞 KTC SANC 联合创新/泰坦军团 雷神/机械师 联想来酷 雷鸟 海信 优",
+   "url": "https://www.bilibili.com/video/BV1WAZsYcERD",
+   "reason": "标题:实测",
+   "status": "done",
+   "notes": "本地 ASR 1031 段；8 张安全区客观帧；按 2025-04 历史测评方法成稿，未把旧型号与价格当作当前建议。",
+   "slug": "2026-12-09-bili-display-buying-guide"
   }
  ],
  "candidates": 656

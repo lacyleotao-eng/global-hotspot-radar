@@ -1,0 +1,28 @@
+{
+ "id": "BV1WAZsYcERD",
+ "bvid": "BV1WAZsYcERD",
+ "aid": 114258142563868,
+ "cid": 29172303045,
+ "source": "bilibili",
+ "title": "【25年4月国补显示器推荐】国补还在继续！专业仪器实测，小白必看，万字爆肝，百台数据，涵盖所有规格 性价比/电竞/游戏 高刷 办公设计",
+ "channel": "好屏如潮",
+ "duration": 2167,
+ "viewCount": 752667,
+ "uploadDate": "20250401",
+ "webpage": "https://www.bilibili.com/video/BV1WAZsYcERD",
+ "category": "数码测评 / 选购",
+ "categoryKey": "gadget",
+ "guideTitle": "显示器怎么选：6步先定尺寸，再核画面和接口",
+ "dek": "按桌面空间、显卡与用途逐项收窄选择，再核面板、实测和接口。素材是 2025 年 4 月的选购测评，型号与价格不代表当前在售或当前价。",
+ "steps": 10,
+ "images": 8,
+ "cover": "img/01-two-model-build-compare.jpg",
+ "digestAt": "2026-12-09",
+ "stats": {
+  "view": 752667,
+  "like": 9229,
+  "favorite": 4362,
+  "danmaku": 337
+ },
+ "transcriptSource": "local-asr:faster-whisper-small"
+}
