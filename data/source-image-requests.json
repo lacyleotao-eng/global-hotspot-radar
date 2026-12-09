@@ -1,84 +1,87 @@
 {
-  "builtAt": "2026-12-08T04:52:44+08:00",
+  "builtAt": "2026-12-09T09:09:19+08:00",
   "jobs": [
     {
-      "slug": "ai-ai-app",
+      "slug": "reddit",
       "urls": [
-        "https://www.anything.com/docs/closure",
-        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+        "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+        "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information"
       ]
     },
     {
-      "slug": "scotland-data-center-protest",
+      "slug": "20-13-12",
       "urls": [
-        "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
+        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/",
+        "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/"
       ]
     },
     {
-      "slug": "tokenhub",
+      "slug": "suno-ai",
       "urls": [
-        "https://cloud.tencent.com/announce/detail/2608",
-        "https://xiuxiu.huxiu.com/hxgpt_agent/noon_daily/2026-12-07.html",
-        "https://www.tmtpost.com/nictation/8231152.html"
+        "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+        "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
       ]
     },
     {
-      "slug": "10-5127",
+      "slug": "cohere-450m-nano",
       "urls": [
-        "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html",
-        "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html"
+        "https://docs.cohere.com/docs/transcribe",
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "https://docs.cohere.com/changelog/transcribe-2"
       ]
     },
     {
-      "slug": "e6-c36d79",
+      "slug": "e5-5301c4",
       "urls": [
-        "https://www.sohu.com/a/1111057709_260616"
+        "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
+        "https://www.ithome.com/1/038/357.htm"
       ]
     },
     {
-      "slug": "pangram-ai-detector",
+      "slug": "roman-telescope-first-images",
       "urls": [
-        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
       ]
     },
     {
-      "slug": "6-10",
+      "slug": "e7-c25dc6",
       "urls": [
-        "https://www.chinanews.com/ty/2026/12-07/10744178.shtml",
-        "https://news.bjd.com.cn/2026/12/07/12057463.shtml",
-        "https://www.cbsa.org.cn/MobileAdaptations/NewListDetails.aspx?id=F1891F322DA8AF16"
+        "https://finance.people.com.cn/n1/2026/1208/c1004-40847294.html"
       ]
     },
     {
-      "slug": "zhala-hydro-turbine",
+      "slug": "happywan",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1206/c1004-40846554.html"
+        "https://www.ithome.com/1/038/316.htm",
+        "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3"
       ]
     },
     {
-      "slug": "ifa-ceo",
+      "slug": "allstate-system-outage",
       "urls": [
-        "https://eu.36kr.com/zh/p/4102042111640840"
+        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "https://news.ycombinator.com/item?id=50803268"
       ]
     },
     {
-      "slug": "kimi-code-remote-ssh",
+      "slug": "ai-business-metrics",
       "urls": [
-        "https://www.kimi.com/academy/kimi-code-remote-ssh"
+        "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
       ]
     },
     {
-      "slug": "74",
+      "slug": "e11-c6fc73",
       "urls": [
-        "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
+        "https://www.66wz.com/wendu/system/2026/12/08/105885982.shtml"
       ]
     },
     {
-      "slug": "8-1",
+      "slug": "huangyanping-nature10",
       "urls": [
-        "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html",
-        "https://sports.cctv.cn/2026/12/06/ARTIg23rLrqHCkgHy5BBh4Db261206.shtml",
-        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-07/"
+        "https://www.thepaper.cn/newsDetail_forward_34646957",
+        "https://www.ihep.cas.cn/xwdt2022/rd/202612/t20261208_8322636.html"
       ]
     }
   ]

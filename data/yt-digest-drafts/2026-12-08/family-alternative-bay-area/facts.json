@@ -1,0 +1,163 @@
+{
+  "slug": "2026-12-08-深圳-宝安-湾区之眼书城",
+  "place": "广东·深圳·宝安湾区之眼书城",
+  "checkedAt": "2026-12-08T20:30:00+08:00",
+  "video": {
+    "id": "tYQQAg_Blow",
+    "publishedAt": "2026-03-11",
+    "verifiedOnOriginalPage": true,
+    "ageDaysAtCheck": 272,
+    "viewCount": 5602,
+    "source": "https://www.youtube.com/watch?v=tYQQAg_Blow",
+    "use": "只用环境画面；不采用口播作为票务、年龄或营业时间事实"
+  },
+  "hours": {
+    "days": "未在本次访问的现行官方页面核到固定每日营业日历",
+    "open": "深圳市政府2025-09-28开业报道记载开业日9月26日上午10时正式营业；不能据此承诺当前每日10:00开放",
+    "close": "未核",
+    "lastEntry": "未核",
+    "closed": "未核",
+    "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12414847.html"
+  },
+  "booking": {
+    "method": "本次访问的政府公开资料未列当前全场入场预约规则；出发前查询湾区之眼官方账号/场馆当日公告",
+    "release": "未核",
+    "slots": "未核",
+    "credential": "未核",
+    "limit": "未核",
+    "source": "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html"
+  },
+  "exhibitions": {
+    "childrenSpace": "欢乐META位于南区负一层，官方介绍为专为青少年儿童打造的多元成长空间，融合绘本阅读与社交实践；具体当日开放和项目安排未核",
+    "north1": "北区一层人文万象主题阅读空间",
+    "north2": "北区二层艺术花园主题阅读空间",
+    "paid": "未找到当前统一票价、预约或所有项目包含范围；逐项查当日活动/展览页面，不写免费承诺",
+    "source": "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html"
+  },
+  "ageRules": {
+    "specificAgeRule": "官方介绍标注青少年儿童空间，但未列具体年龄分段、年龄免票或项目身高线；以当日项目公告/现场为准",
+    "source": "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html"
+  },
+  "address": {
+    "street": "深圳市宝安区宝华路1号",
+    "source": "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html"
+  },
+  "transport": {
+    "metro": "官方资料称直通地铁5号线宝华站；具体出口和到场路线按当天地图导航",
+    "source": "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html"
+  },
+  "parking": {
+    "status": "当前停车场位置、收费、预约和余位未核，不给具体承诺",
+    "source": "未找到可用的现行官方停车规则"
+  },
+  "recommendedSchedule": [
+    {
+      "time": "出发前",
+      "plan": "通过场馆官方账号核实当日开闭馆、票价、预约、临展与欢乐META活动年龄要求",
+      "kind": "必要核对"
+    },
+    {
+      "time": "10:00 起（需复核）",
+      "plan": "按官方开业报道的营业起点作路线草案；当日公告不同时整体后移",
+      "kind": "旧开业报道参考，不是实时承诺"
+    },
+    {
+      "time": "到场后约1小时",
+      "plan": "先去南区负一层欢乐META，按现场年龄与活动规则选择",
+      "kind": "编辑建议；时间非场馆规定"
+    },
+    {
+      "time": "随后45分钟",
+      "plan": "去北区一层人文万象阅读空间，按孩子兴趣选书并休息",
+      "kind": "编辑建议"
+    },
+    {
+      "time": "午间",
+      "plan": "留出饮水、如厕和用餐时间；餐饮、母婴设施及二次入场规则需现场问询",
+      "kind": "编辑建议，服务设施未核"
+    },
+    {
+      "time": "午后约45分钟",
+      "plan": "若开放且符合兴趣，再选北区二层艺术花园或当日展览/体验",
+      "kind": "编辑建议；活动另查当日公告"
+    }
+  ],
+  "unknown": [
+    "当前每日开放时段、闭馆日和最后入场时间",
+    "当前统一入场票价及预约规则",
+    "欢乐META的年龄分段、项目收费/预约和当日开放时间",
+    "各临展/互动体验是否单独购票",
+    "推车、母婴室、饮食、馆内休息规则",
+    "停车场地址、费用、预约和实时余位",
+    "地铁站到场馆的当前推荐出口"
+  ],
+  "conflicts": [
+    {
+      "issue": "营业时段",
+      "detail": "政府开业日报道记录2025-09-26上午10时正式营业；未找到当前每日营业日历，正文仅将其作为参考并要求出发前复核。"
+    }
+  ],
+  "sources": [
+    "https://wtl.sz.gov.cn/whfw/whxw/content/post_12417362.html",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12414847.html",
+    "https://www.youtube.com/watch?v=tYQQAg_Blow"
+  ],
+  "imageCaptures": [
+    {
+      "file": "img/01-entry-corridor.jpg",
+      "seconds": 92,
+      "timestamp": "00:01:32",
+      "caption": "书城入口连廊与室内文化空间",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/02-culture-space.jpg",
+      "seconds": 65,
+      "timestamp": "00:01:05",
+      "caption": "室内展陈空间的墙面主视觉与展台",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/03-reading-area.jpg",
+      "seconds": 220,
+      "timestamp": "00:03:40",
+      "caption": "书架与阅读区",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/04-garden-walk.jpg",
+      "seconds": 280,
+      "timestamp": "00:04:40",
+      "caption": "书城外侧绿地步道",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/05-reading-rules.jpg",
+      "seconds": 340,
+      "timestamp": "00:05:40",
+      "caption": "阅读桌等候使用规则提示牌",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/06-atrium.jpg",
+      "seconds": 405,
+      "timestamp": "00:06:45",
+      "caption": "书城内部中庭与阅读空间",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    },
+    {
+      "file": "img/07-display-zone.jpg",
+      "seconds": 430,
+      "timestamp": "00:07:10",
+      "caption": "室内展示屏与周边互动区域",
+      "reviewed": true,
+      "crop": "1920x1080原片帧，裁至1200x675，移除右上频道标记与底部字幕带"
+    }
+  ]
+}

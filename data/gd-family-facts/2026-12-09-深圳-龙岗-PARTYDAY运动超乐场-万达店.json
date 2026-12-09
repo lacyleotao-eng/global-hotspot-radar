@@ -1,49 +1,102 @@
 {
- "slug": "2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店",
- "place": "深圳龙岗 · PARTYDAY运动超乐场（万达店）",
- "checkedAt": "2026-12-09T10:05:00+08:00",
- "video": {
-  "id": "ce0KAwxnRz8",
-  "publishedAt": "2026-08-18",
-  "verifiedOnOriginalPage": true,
-  "source": "https://www.youtube.com/watch?v=ce0KAwxnRz8"
- },
- "venue": {
-  "officialNote": "运营方门店页确认龙岗万达店及场内项目类别；运营方另设门票入口。门票页需要JavaScript，当前可读内容不足以核实实时条款。",
-  "source": "https://www.partydaysport.com/tc/shenzhen-longgang.html"
- },
- "hours": [],
- "tickets": [
-  {
-   "name": "4小时票（第三方售票页所列）",
-   "note": "作为场次安排线索；需在运营方官方购票页复核当前票种及规则，当前价格未知。",
-   "source": "https://www.kkday.com/zh-cn/product/601425"
-  }
- ],
- "heightRules": [],
- "ageRules": [],
- "booking": {
-  "official": "运营方官网“门票”入口：https://www.partydaysport.com/buyTickets/（当前页面需JavaScript，条款不可读）",
-  "verified": "未能从可读的运营方页面核实当前价格、年龄/身高限制、营业时段及是否预约。"
- },
- "recommendedSchedule": [
-  {
-   "time": "官方开放后，按所选4小时票时段",
-   "plan": "先到前台确认当前开放的项目和身高/年龄限制，再玩优先项目；结束后在商场用餐休息。",
-   "kind": "建议安排；营业时段及项目规则以运营方购票页为准"
-  }
- ],
- "unknown": [
-  "运营方现行门票价格与票种",
-  "当前营业时段和节假日安排",
-  "卡丁车、滑冰、VR等项目的年龄/身高/体重限制",
-  "项目开放状态及预约要求"
- ],
- "sources": [
-  "https://www.partydaysport.com/tc/shenzhen-longgang.html",
-  "https://www.partydaysport.com/buyTickets/",
-  "https://www.kkday.com/zh-cn/product/601425",
-  "https://www.youtube.com/watch?v=ce0KAwxnRz8"
- ],
- "imageScreening": "15帧故事板以场馆/项目为主，可筛出至少6个客观镜头；抽帧时避开主持人、字幕、频道水印和宣传文字。"
+  "slug": "2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店",
+  "place": "深圳龙岗万达 · PARTYDAY运动超乐场",
+  "checkedAt": "2026-12-09T10:26:00+08:00",
+  "video": {
+    "id": "ce0KAwxnRz8",
+    "publishedAt": "2026-08-18",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=ce0KAwxnRz8"
+  },
+  "venue": {
+    "officialNote": "运营方中文门店页确认龙岗万达6F北区、约10000㎡、60多种项目；页面介绍机械臂VR与互动派对秀。另列场内自费餐吧、免费储物柜和独立卫生间。",
+    "floor": "龙岗万达L6（6F北区）",
+    "areaSqm": 10000,
+    "projectCount": "60多种",
+    "amenities": [
+      "Gulu’s eat主题餐吧（餐饮自费）",
+      "免费储物柜",
+      "独立卫生间"
+    ],
+    "source": "https://www.partydaysport.com/cn/shenzhen-longgang.html",
+    "projectSource": "https://www.partydaysport.com/cn/project.html"
+  },
+  "hours": [
+    {
+      "open": "10:00",
+      "close": "22:00",
+      "note": "门店列表与门票规则当前均列10:00–22:00；出发当天再核票务页。",
+      "source": "https://mpapi.partyday.vip/app-api/erp-server/store/list"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "单人2小时票",
+      "price": 158,
+      "currency": "CNY",
+      "note": "12周岁及以上可单独购票；不满12岁须由购票成人陪同。餐饮不含。限时票每人需交70元押金，非超时全额退。",
+      "source": "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=120"
+    },
+    {
+      "name": "单人4小时票",
+      "price": 228,
+      "currency": "CNY",
+      "note": "12周岁及以上可单独购票；不满12岁须由购票成人陪同。餐饮不含。限时票每人需交70元押金，非超时全额退。",
+      "source": "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=240"
+    },
+    {
+      "name": "亲子4小时票（1大1小）",
+      "price": 328,
+      "currency": "CNY",
+      "note": "一名18周岁及以上成人 + 一名12周岁及以下儿童；需陪同入场。餐饮不含。限时票每人需交70元押金，非超时全额退。",
+      "source": "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=240"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "rule": "亲子4小时票：1名18周岁及以上成人与1名12周岁及以下儿童。",
+      "source": "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=240"
+    },
+    {
+      "rule": "单人票：12周岁及以上适用；不满12周岁儿童须由成人购票陪同。12周岁处与亲子票年龄范围有重叠，带12岁儿童按亲子票规则并在结算页复核。",
+      "source": "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=120"
+    }
+  ],
+  "booking": {
+    "official": "官网门票页进入后需选择门店、日期、入场时段与票种；页面提示仅可选择7天内的门票。预订时须提供游玩人真实身份信息用于保险。",
+    "url": "https://www.partydaysport.com/buyTickets/",
+    "verified": "读官方购票前端及其公开票务接口；选择日期、时间和票种为购票流程约束。项目身高线未见当前官方清单。"
+  },
+  "recommendedSchedule": [
+    {
+      "time": "09:40",
+      "plan": "到龙岗万达，按运营方门店页的位置前往6F北区；场馆10:00开门。",
+      "kind": "建议安排"
+    },
+    {
+      "time": "10:00–14:00",
+      "plan": "以官方亲子4小时票为例：先玩孩子最想玩的开放项目，中段在场内自费餐吧休息，再留时间给第二个项目。",
+      "kind": "编辑建议；4小时和开放时段以门票页为准"
+    }
+  ],
+  "unknown": [
+    "卡丁车、冰场、VR、球类等具体项目当前逐项年龄、身高、体重限制及开放状态",
+    "停车收费、车位和地铁站至商场的步行距离",
+    "现场餐饮的当前菜单与价格；画面中旧菜单金额不采信",
+    "具体项目是否需要另付费；购票时按票面和现场规则确认"
+  ],
+  "sources": [
+    "https://www.partydaysport.com/cn/shenzhen-longgang.html",
+    "https://www.partydaysport.com/cn/project.html",
+    "https://www.partydaysport.com/buyTickets/",
+    "https://mpapi.partyday.vip/app-api/erp-server/store/list",
+    "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=120",
+    "https://mpapi.partyday.vip/app-api/crm-server/store-ticket/available-list?storeId=14&ticketDurationMinutes=240",
+    "https://www.youtube.com/watch?v=ce0KAwxnRz8"
+  ],
+  "imageScreening": "从16张1920×1080帧中保留5张：裁掉顶部频道标识和底部烧制字幕，逐张复核；含明显手部近景或儿童正脸的画面均弃用。菜单画面只说明有菜单，不采信其中金额。",
+  "conflicts": [
+    "12周岁边界重叠：亲子票适用于12周岁及以下儿童，单人票适用于12周岁及以上人士；带12岁儿童时在结算页复核。"
+  ]
 }

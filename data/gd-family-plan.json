@@ -11,9 +11,9 @@
  },
  "counts": {
   "total": 90,
-  "待拆": 7,
-  "观察": 34,
-  "已拆": 49
+  "已拆": 51,
+  "待拆": 5,
+  "观察": 34
  },
  "items": [
   {
@@ -36,8 +36,9 @@
    "queueWhy": "新开美术馆题材具备清晰室内参观顺序，视频有多组无人物展品与建筑镜头。深圳政府确认场馆开放，政务发布信息列展览时段周二至周日10:00–18:00；票价、预约规则仍须逐展官方核，不沿用视频标题。[深圳政府开馆信息](https://www.sz.gov.cn/cn/xxgk/zfxxgj/tpxw/content/post_12810278.html)、[开放时段信息](https://www.thepaper.cn/newsDetail_forward_33271390)。",
    "freshnessTier": "qualified",
    "fallbackReason": "2026-12-08顺延：今日已完成的前三轮深圳亲子地点已达3个，同城上限不允许加入第4个；保留到后续日期。",
-   "status": "待拆",
-   "queue": 5
+   "status": "已拆",
+   "slug": "2026-12-09-深圳-光明-深圳国际美术馆",
+   "factFile": "data/gd-family-facts/2026-12-09-深圳-光明-深圳国际美术馆.json"
   },
   {
    "id": "yonQuLaJPzU",
@@ -1773,10 +1774,10 @@
    "queueWhy": "单点室内运动乐园，补足非公园题材。运营方门店页列出项目与官方门票入口；当前票价、营业时段和项目身高线没有可读的官方条款。第三方售票页列有亲子票年龄与陪同条款，作为核验线索，不直接当作运营方口径。 [运营方门店页](https://www.partydaysport.com/tc/shenzhen-longgang.html)、[官方门票入口](https://www.partydaysport.com/buyTickets/)、[售票平台条款](https://www.kkday.com/zh-cn/product/601425)。",
    "freshnessTier": "qualified",
    "fallbackReason": "官方购票页当前需JavaScript，现行票价、营业时段和项目年龄/身高规则标未知；出稿前须通过运营方售票入口复核。",
-   "status": "待拆",
-   "queue": 1,
+   "status": "已拆",
    "dateReview": "原视频页核实：2026-08-18；发布日在365天内",
-   "factFile": "data/gd-family-facts/2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店.json"
+   "factFile": "data/gd-family-facts/2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店.json",
+   "slug": "2026-12-09-深圳-龙岗-PARTYDAY运动超乐场-万达店"
   },
   {
    "id": "v8Ut2E0hCps",
@@ -1799,7 +1800,7 @@
    "freshnessTier": "qualified",
    "fallbackReason": "官方来源只找到五一季节时段，当前冬季营业时间、票价与儿童身高/陪同规则未知；行程中的旅行团价格不采信。",
    "status": "待拆",
-   "queue": 2,
+   "queue": 12,
    "dateReview": "原视频页核实：2026-07-19；发布日在365天内",
    "factFile": "data/gd-family-facts/2026-12-09-深圳-盐田-小梅沙海洋世界-住店两日路线.json"
   },
@@ -1824,7 +1825,7 @@
    "freshnessTier": "qualified",
    "fallbackReason": "西北门瀑布路线难度、当日路况、儿童适配与门票未核；仅将官方可确认的开放时间及家庭缓行绿道用于选题约束。",
    "status": "待拆",
-   "queue": 3,
+   "queue": 13,
    "dateReview": "原视频页核实：2026-05-18；发布日在365天内",
    "factFile": "data/gd-family-facts/2026-12-09-深圳-坪山-马峦山郊野公园西北门.json"
   },
@@ -1849,7 +1850,7 @@
    "freshnessTier": "qualified",
    "fallbackReason": "公园入园收费口径、儿童游乐设施费用/身高规则尚未找到现行官方公示；仅采用已核实的开放与免费运动设施信息。",
    "status": "待拆",
-   "queue": 4,
+   "queue": 14,
    "dateReview": "原视频页核实：2026-01-13；发布日在365天内"
   }
  ],

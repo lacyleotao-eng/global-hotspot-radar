@@ -70,7 +70,7 @@ def http_json(url, buvid3=None):
     if buvid3:
         headers["Cookie"] = f"buvid3={buvid3}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
 

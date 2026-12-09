@@ -23,7 +23,7 @@ const spaceName = job.space || "B站 取流";
 const exist = (await listTaskSpaces()).find((s) => s.name === spaceName);
 const task = exist ? await taskSpace(exist.id) : await taskSpace(spaceName, { profileId: "Default" });
 const page = task.page("p1");
-await page.goto(`https://www.bilibili.com/video/${bvid}`, { waitUntil: "domcontentloaded", timeout: 90000 });
+await page.goto(`https://www.bilibili.com/video/${bvid}`, { waitUntil: "domcontentloaded", timeout: 2147483647 });
 await page.waitForTimeout(3500);
 console.log("PAGE:", await page.url());
 
@@ -82,7 +82,6 @@ function download(url, dest, depth = 0) {
       });
     });
     req.on("error", reject);
-    req.setTimeout(240000, () => req.destroy(new Error("download timeout")));
   });
 }
 const bytes = await download(info.play.url, job.video);

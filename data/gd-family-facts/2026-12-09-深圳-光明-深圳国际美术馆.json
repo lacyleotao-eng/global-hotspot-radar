@@ -1,0 +1,138 @@
+{
+  "slug": "2026-12-09-深圳-光明-深圳国际美术馆",
+  "place": "深圳光明 · 深圳国际美术馆",
+  "checkedAt": "2026-12-09T10:59:23+08:00",
+  "video": {
+    "id": "VgPf2om0caI",
+    "publishedAt": "2026-06-02",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=VgPf2om0caI"
+  },
+  "hours": [
+    {
+      "days": "周二至周日（公众开放日）；周一闭馆，国家法定节假日除外",
+      "open": "10:00",
+      "lastAdmission": "17:00",
+      "close": "18:00",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=guide"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "全展通票",
+      "regular": "¥120",
+      "discount": "¥96",
+      "parentChild": "¥184",
+      "family": "¥286",
+      "familyComposition": "2大1小",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+    },
+    {
+      "name": "基础展（2—6楼公共区域展览）",
+      "regular": "¥20",
+      "discount": "¥16",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+    },
+    {
+      "name": "新链：艺术的未来 + 基础展",
+      "regular": "¥60",
+      "discount": "¥48",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+    },
+    {
+      "name": "特展（新展）：构成的秩序——二十世纪俄罗斯抽象艺术",
+      "regular": "¥60",
+      "discount": "¥48",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket",
+      "note": "官方价格表该行未注明是否包含基础展。"
+    },
+    {
+      "name": "徐冰：字在乐园 + 基础展",
+      "regular": "¥40",
+      "discount": "¥32",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+    }
+  ],
+  "discountPolicy": {
+    "rule": "全日制本科及以下学历学生（不含成人教育）凭有效学生证件、教师凭教师证享八折。",
+    "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+  },
+  "ageRules": [
+    {
+      "rule": "未满12岁的儿童在任何时间均须由亲属或监护人陪同。",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=guide"
+    },
+    {
+      "rule": "亲子票与家庭票可选；公开票价图未标明亲子票儿童年龄线，购票时按小程序商品说明确认。",
+      "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+    }
+  ],
+  "booking": {
+    "method": "全馆实行预约观展制度；按所约时段到馆，携带预约时使用的有效证件原件核验与安检。未预约观众可能被拒绝入场。馆方页面提供微信小程序购票入口。",
+    "validity": "指定日期当日有效，一票一次入场。",
+    "source": "https://www.simoa.com.cn/visit#/visit?tab=ticket"
+  },
+  "transport": {
+    "address": "广东省深圳市光明区光辉大道16号深圳国际美术馆",
+    "subway": "地铁6号线光明站D出口，右转沿光辉大道直行约800米至2号门。",
+    "driving": "导航至深圳国际美术馆，按馆方指引由2号门转入地下停车场；停车收费和车位情况未核。",
+    "source": "https://www.simoa.com.cn/visit#/visit?tab=guide"
+  },
+  "exhibitionsCurrent": [
+    {
+      "name": "新火之序：首届中国·深圳合成生物与艺术展",
+      "from": "2026-11-15",
+      "to": "2027-05-15"
+    },
+    {
+      "name": "构成的秩序：二十世纪俄罗斯抽象艺术",
+      "from": "2026-10-01",
+      "to": "2027-01-10"
+    },
+    {
+      "name": "首届深圳艺术与科技双年展“闪烁的1/∞”",
+      "from": "2026-05-30",
+      "to": "2027-04-30"
+    },
+    {
+      "name": "徐冰：字在乐园",
+      "from": "2026-05-01",
+      "to": "2027-04-30"
+    },
+    {
+      "name": "新链：艺术的未来",
+      "from": "2026-05-30",
+      "to": "2027-04-30"
+    }
+  ],
+  "exhibitionSource": "https://www.simoa.com.cn/app-api/cms/modules/exhibition/public/page?pageNo=1&pageSize=20",
+  "recommendedSchedule": [
+    {
+      "time": "预约时段开始前",
+      "plan": "预留地铁步行、入口核验和安检时间；先确认亲子票细则与当天展览开闭情况。",
+      "kind": "建议"
+    },
+    {
+      "time": "10:00—12:00",
+      "plan": "按所购票种选择常设/基础展与当期特展，带孩子分段看展并穿插休息。",
+      "kind": "建议；具体先后按馆内当日导览调整"
+    },
+    {
+      "time": "12:00后",
+      "plan": "若计划继续看展，先核实预约票有效时段与当日可入场安排；闭馆前17:00停止入馆。",
+      "kind": "建议"
+    }
+  ],
+  "unknown": [
+    "亲子票儿童年龄线需以购票小程序商品说明为准",
+    "地下停车场收费与实时车位",
+    "展览、活动与场馆动线可能调整，出发前查官方当日公告"
+  ],
+  "sources": [
+    "https://www.simoa.com.cn/visit#/visit?tab=ticket",
+    "https://www.simoa.com.cn/visit#/visit?tab=guide",
+    "https://www.simoa.com.cn/app-api/cms/modules/exhibition/public/page?pageNo=1&pageSize=20",
+    "https://www.youtube.com/watch?v=VgPf2om0caI"
+  ],
+  "imageScreening": "从16张1920×1080候选帧中筛出4张可用空镜，画面对应当前仍在展期内的空间或作品；剔除主持人、手指、清晰人脸、已结束展品、馆外推荐与咖啡店镜头。"
+}

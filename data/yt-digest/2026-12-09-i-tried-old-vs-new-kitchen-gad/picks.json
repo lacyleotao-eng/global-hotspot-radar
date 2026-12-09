@@ -1,0 +1,74 @@
+[
+ {
+  "src": "t0027.png",
+  "out": "01-popcorn-pumper.jpg"
+ },
+ {
+  "src": "t0187.png",
+  "out": "02-apple-peelers.jpg"
+ },
+ {
+  "src": "t0270.png",
+  "out": "03-flour-sifter.jpg",
+  "crop": [
+   0.31,
+   0.1,
+   0.7,
+   0.86
+  ]
+ },
+ {
+  "src": "t0620.png",
+  "out": "04-hot-dog-maker.jpg"
+ },
+ {
+  "src": "t0864.png",
+  "out": "05-press-tool.jpg",
+  "crop": [
+   0.33,
+   0.08,
+   0.7,
+   0.82
+  ]
+ },
+ {
+  "src": "t1108.png",
+  "out": "06-jar-opener.jpg",
+  "crop": [
+   0.31,
+   0.36,
+   0.68,
+   0.7
+  ]
+ },
+ {
+  "src": "t1220.png",
+  "out": "07-blender-comparison.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.82
+  ]
+ },
+ {
+  "src": "t1226.png",
+  "out": "08-hand-blender.jpg",
+  "crop": [
+   0.3,
+   0.1,
+   0.83,
+   0.78
+  ]
+ },
+ {
+  "src": "t1460.png",
+  "out": "09-cheese-grater.jpg",
+  "crop": [
+   0.05,
+   0.1,
+   0.7,
+   0.8
+  ]
+ }
+]

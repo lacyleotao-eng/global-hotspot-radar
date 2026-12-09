@@ -1,0 +1,102 @@
+[
+ {
+  "src": "t0008.png",
+  "out": "01-intro-pan.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0081.png",
+  "out": "02-cut-eggplant.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0128.png",
+  "out": "03-sliced-chili.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0151.png",
+  "out": "04-sauce-mix.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0194.png",
+  "out": "05-eggplant-cloth.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0219.png",
+  "out": "06-eggplant-bowl.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0244.png",
+  "out": "07-pan-start.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0270.png",
+  "out": "08-high-heat-fry.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0297.png",
+  "out": "09-aromatics-in-pan.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ },
+ {
+  "src": "t0360.png",
+  "out": "10-finished-pan.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ }
+]

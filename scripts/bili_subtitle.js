@@ -23,7 +23,7 @@ try {
 
 const task = await taskSpace("B站 字幕抓取");
 const page = task.page("p1");
-await page.goto(`https://www.bilibili.com/video/${job.bvs[0]}`, { waitUntil: "domcontentloaded", timeout: 90000 });
+await page.goto(`https://www.bilibili.com/video/${job.bvs[0]}`, { waitUntil: "domcontentloaded", timeout: 2147483647 });
 await page.waitForTimeout(3500);
 
 const results = [];
@@ -31,7 +31,7 @@ for (const bv of job.bvs) {
   const rec = { bvid: bv, attempts: 0, verdict: "unknown" };
   try {
     if (!(await page.url()).includes(bv)) {
-      await page.goto(`https://www.bilibili.com/video/${bv}`, { waitUntil: "domcontentloaded", timeout: 90000 });
+      await page.goto(`https://www.bilibili.com/video/${bv}`, { waitUntil: "domcontentloaded", timeout: 2147483647 });
       await page.waitForTimeout(3000);
     }
     const meta = await page.evaluate(async ({ bv }) => {

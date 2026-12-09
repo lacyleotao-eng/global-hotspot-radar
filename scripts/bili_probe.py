@@ -28,7 +28,7 @@ HEAD = {"User-Agent": UA, "Referer": "https://www.bilibili.com/",
 
 def http_json(url):
     req = urllib.request.Request(url, headers=HEAD)
-    with urllib.request.urlopen(req, timeout=25) as r:
+    with urllib.request.urlopen(req) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
 
@@ -46,7 +46,7 @@ def view(bvid, b3):
     if b3:
         h["Cookie"] = f"buvid3={b3}"
     req = urllib.request.Request(url, headers=h)
-    with urllib.request.urlopen(req, timeout=25) as r:
+    with urllib.request.urlopen(req) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))["data"]
 
 
@@ -67,7 +67,7 @@ def main():
         h["Cookie"] = f"buvid3={b3}"
     url = f"https://api.bilibili.com/x/player/videoshot?bvid={args.bvid}&cid={cid}&index=1"
     req = urllib.request.Request(url, headers=h)
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req) as r:
         j = json.loads(r.read().decode("utf-8", "ignore"))
     if j.get("code") != 0:
         print(f"  [fail] code={j.get('code')} {j.get('message')}", file=sys.stderr)
@@ -82,7 +82,7 @@ def main():
             u = "https:" + u
         p = os.path.join(out, f"p{i}.jpg")
         req = urllib.request.Request(u, headers=HEAD)
-        with urllib.request.urlopen(req, timeout=60) as r, open(p, "wb") as f:
+        with urllib.request.urlopen(req) as r, open(p, "wb") as f:
             f.write(r.read())
         span = ""
         if idx:

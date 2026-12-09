@@ -1,0 +1,117 @@
+{
+  "slug": "2026-12-08-肇庆-端州-宋城骑楼街-宋城墙-披云楼",
+  "checkedAt": "2026-12-08T20:38:00+08:00",
+  "video": {
+    "id": "T7j3YHzny9w",
+    "title": "【高鐵遊肇慶EP3】宋城騎樓街 + 千年宋城牆 + 披雲樓 + 麗譙樓｜附完整行程圖",
+    "channel": "草根貓 Grassroots Cat",
+    "durationSeconds": 620,
+    "views": 36825,
+    "publishedAt": "2026-07-16",
+    "url": "https://www.youtube.com/watch?v=T7j3YHzny9w",
+    "usage": "仅用作现场画面；不采用口播的票价、交通或儿童规则。"
+  },
+  "tickets": [
+    {
+      "name": "府城遗址公园光影秀",
+      "price": 0,
+      "note": "2026-09-26政务发布称免费开放、无需预约；并说明2026-10-08起光影秀、市集及部分演艺长期运营。此项不代表披云楼楼内票价。",
+      "source": "https://www.thepaper.cn/newsDetail_forward_34149916"
+    },
+    {
+      "name": "披云楼楼内",
+      "price": null,
+      "note": "未找到可核实的官方票价；出发前致电票务咨询确认。",
+      "source": "https://you.ctrip.com/sight/zhaoqing269/9492.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "location": "府城遗址公园光影秀",
+      "date": "2026-10-08起常态化演出",
+      "schedule": {
+        "周一至周四": ["21:00"],
+        "周五至周日": ["19:00", "20:00", "21:00"]
+      },
+      "note": "以2026-09-26政务发布所附演艺时间表为据；天气、活动调整须以出发当天现场公告为准。",
+      "source": "https://www.thepaper.cn/newsDetail_forward_34149916"
+    },
+    {
+      "location": "披云楼",
+      "days": "周二至周日；周一不开放",
+      "open": "09:00",
+      "breakStart": "11:30",
+      "breakEnd": "13:00",
+      "close": "16:30",
+      "note": "携程当前页面列示的开放时段，非景区官网；出发前电话确认。",
+      "source": "https://you.ctrip.com/sight/zhaoqing269/9492.html"
+    },
+    {
+      "location": "肇庆古城墙（宋城一路）",
+      "open": "09:00",
+      "close": "21:30",
+      "note": "携程当前页面列示时段；出发前核实当天入口开放情况。",
+      "source": "https://you.ctrip.com/sight/zhaoqing269/9489.html"
+    },
+    {
+      "location": "丽谯楼",
+      "open": "09:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "close": "16:00",
+      "note": "携程景点页列示时段，楼内入馆状态出发前电话确认。",
+      "source": "https://you.ctrip.com/sight/zhaoqing269/9472.html"
+    }
+  ],
+  "booking": "府城遗址公园光影秀：政务发布称免费、无需预约。披云楼楼内的预约/入馆要求未核实。",
+  "transport": {
+    "piyunLouAddress": "肇庆市端州区登高路1号",
+    "liQiaoLouAddress": "广东省肇庆市端州区城中路175号",
+    "cityWallAddress": "肇庆市端州区正西路6号（携程景点页地址）",
+    "piyunLouConsultationPhone": "0758-2834074",
+    "liQiaoLouConsultationPhone": "0758-2833437",
+    "source": "https://you.ctrip.com/sight/zhaoqing269/9492.html",
+    "parking": "未找到官方停车信息；本稿按城区步行路线安排，不给停车场或收费数字。"
+  },
+  "itinerary": {
+    "type": "编辑建议时段，不是景区运营排期",
+    "rows": [
+      {"time": "13:00–14:00", "plan": "披云楼楼内（周二至周日；按当前携程开放时段，先电话确认）"},
+      {"time": "14:00–15:00", "plan": "沿宋城墙走一段，按孩子体力缩短路线；不安排连续爬楼"},
+      {"time": "15:00–16:00", "plan": "丽谯楼楼内（当前携程页面列示至16:00；先电话确认）"},
+      {"time": "16:00–18:30", "plan": "转宋城骑楼街，找晚饭并休息；店铺营业时间各自不同"},
+      {"time": "演出前30分钟", "plan": "到府城遗址公园，确认当晚演出与现场观看位置"},
+      {"time": "21:00（周一至周四）/19:00、20:00或21:00（周五至周日）", "plan": "选择一场光影秀；不要把推荐时段当作现场保证场次"}
+    ]
+  },
+  "unknown": [
+    "披云楼楼内票价和预约要求",
+    "景区官方确认的推车通行、无障碍与儿童安全限制",
+    "宋城骑楼街各店营业时段",
+    "停车场位置和收费",
+    "演出当日是否因天气或活动临时调整",
+    "骑楼街各点位之间的无障碍和推车路线"
+  ],
+  "sources": [
+    "https://www.thepaper.cn/newsDetail_forward_34149916",
+    "https://you.ctrip.com/sight/zhaoqing269/9492.html",
+    "https://you.ctrip.com/sight/zhaoqing269/9489.html",
+    "https://you.ctrip.com/sight/zhaoqing269/9472.html",
+    "https://static.nfnews.com/content/202609/24/c12853852.html"
+  ],
+  "imageCaptures": [
+    {"file": "img/01-songcheng-brick-house.jpg", "seconds": 215, "caption": "青砖楼体与街区门面"},
+    {"file": "img/02-qilou-facade.jpg", "seconds": 335, "caption": "老街骑楼式立面"},
+    {"file": "img/03-old-city-house.jpg", "seconds": 375, "caption": "老城区楼屋外观"},
+    {"file": "img/04-song-wall.jpg", "seconds": 415, "caption": "宋城墙步行段"},
+    {"file": "img/05-wall-arch.jpg", "seconds": 495, "caption": "砖券门洞（节庆陈设会变化）"},
+    {"file": "img/06-old-street-alley.jpg", "seconds": 535, "caption": "骑楼街巷铺面"}
+  ],
+  "sourceNotes": [
+    "政务发布与南方+文章用于核实光影秀免费、无需预约和10月8日起的常态化演出信息。",
+    "楼内开放时段、咨询电话与地址只从携程当前景点页提取；文中会明确提示电话复核，不补写未核实票价。",
+    "原视频仅用于现场画面，非亲子实测；不采用口播中的票价、交通或儿童规则。"
+  ]
+}

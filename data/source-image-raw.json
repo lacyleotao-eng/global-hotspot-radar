@@ -1,437 +1,226 @@
 {
-  "updatedAt": "2026-12-07T20:56:50.791Z",
+  "updatedAt": "2026-12-09T01:15:53.678Z",
   "items": {
-    "74": [
+    "reddit": [
       {
-        "file": "assets/source/74/raw-1.jpeg",
-        "bytes": 318833,
-        "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517333579.jpg",
-        "w": 911,
-        "h": 1440,
-        "alt": "",
+        "file": "assets/source/reddit/raw-1.jpeg",
+        "bytes": 1107290,
+        "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png",
+        "w": 1470,
+        "h": 826,
+        "alt": "How is Reddit verifying my age_ - desktop",
         "from": "img",
-        "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
+        "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
       },
       {
-        "file": "assets/source/74/raw-2.jpeg",
-        "bytes": 358211,
-        "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517578669.jpg",
-        "w": 1080,
-        "h": 720,
-        "alt": "",
+        "file": "assets/source/reddit/raw-2.jpeg",
+        "bytes": 515771,
+        "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png",
+        "w": 1470,
+        "h": 826,
+        "alt": "How is Reddit verifying my age_  - iOS",
         "from": "img",
-        "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
-      },
-      {
-        "file": "assets/source/74/raw-3.jpeg",
-        "bytes": 350166,
-        "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143516852256.jpg",
-        "w": 1080,
-        "h": 608,
-        "alt": "",
-        "from": "img",
-        "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
-      },
-      {
-        "file": "assets/source/74/raw-4.jpeg",
-        "bytes": 367015,
-        "url": "https://imgcdn.scol.com.cn/media/2026/12/06/143517049595.jpg",
-        "w": 1080,
-        "h": 606,
-        "alt": "",
-        "from": "img",
-        "page": "https://sichuan.scol.com.cn/ggxw/202612/83369387.html"
+        "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
       }
     ],
-    "ai-ai-app": [
+    "20-13-12": [
       {
-        "file": "assets/source/ai-ai-app/raw-1.png",
-        "bytes": 162919,
-        "url": "https://create.mintlify.site/docs/_mintlify/api/og/v2?division=Get+Started&title=Anything+is+closing&description=What%27s+changing%2C+when%2C+and+how+to+move+your+apps&theme=123007de86e377c0c9e6fb40&signature=695f2b97661f20a2a32ef1a65f5c214d7dc26e0f92acaca4709be51f94365104",
+        "file": "assets/source/20-13-12/raw-1.jpeg",
+        "bytes": 36765,
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
         "w": 0,
         "h": 0,
         "alt": "",
-        "from": "meta",
-        "page": "https://www.anything.com/docs/closure"
+        "from": "img",
+        "page": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html"
       },
       {
-        "file": "assets/source/ai-ai-app/raw-2.webp",
-        "bytes": 645352,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-      }
-    ],
-    "scotland-data-center-protest": [
-      {
-        "file": "assets/source/scotland-data-center-protest/raw-1.jpeg",
-        "bytes": 46474,
-        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-        "w": 1240,
-        "h": 992,
-        "alt": "Graphic illustration showing green land being encroached by dark blue blocks of datacentres",
-        "from": "img",
-        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-      },
-      {
-        "file": "assets/source/scotland-data-center-protest/raw-2.jpeg",
-        "bytes": 40155,
-        "url": "https://i.guim.co.uk/img/media/7d840104dbbc4f1c5831ffa11b881134c8c67e78/1_0_1918_1080/1918.jpg?width=620&dpr=2&s=none&crop=none",
-        "w": 1240,
-        "h": 698,
-        "alt": "Behind the lines in Britain's new AI datacentres battle – video",
-        "from": "img",
-        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-      },
-      {
-        "file": "assets/source/scotland-data-center-protest/raw-3.webp",
-        "bytes": 85410,
-        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5a63ef3fbb3cb93b9a8b52a042c3a34f",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-      },
-      {
-        "file": "assets/source/scotland-data-center-protest/raw-4.webp",
-        "bytes": 85410,
-        "url": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=2aa1726b88bead9d2fc82c03051f48e0",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-      }
-    ],
-    "tokenhub": [],
-    "10-5127": [
-      {
-        "file": "assets/source/10-5127/raw-1.jpeg",
-        "bytes": 149511,
-        "url": "https://www.cs.com.cn/cswww/20261207/ec9fcc1ccb1f49818d04b3b5c50d9569.jpg",
-        "w": 1000,
-        "h": 1578,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-2.jpeg",
-        "bytes": 145942,
-        "url": "https://www.cs.com.cn/cswww/20261207/90f4ded53a5f428aa1328a2a786fc553.jpg",
-        "w": 849,
-        "h": 1400,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-3.jpeg",
-        "bytes": 103686,
-        "url": "https://www.cs.com.cn/cswww/20261207/296d914390544992a5724383d6674687.jpg",
-        "w": 1000,
-        "h": 667,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-4.jpeg",
-        "bytes": 113271,
-        "url": "https://www.cs.com.cn/cswww/20261207/ce85d73f686f4cdea7fe50c5175a7353.jpg",
-        "w": 1000,
-        "h": 667,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-5.jpeg",
-        "bytes": 68898,
-        "url": "https://www.cs.com.cn/cswww/20261207/2f418a511738402ab53c75872b065242.jpg",
-        "w": 1000,
-        "h": 667,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-6.jpeg",
-        "bytes": 67204,
-        "url": "https://www.cs.com.cn/cswww/20261207/328ee0d6018a40f4aaf599ac932c4f9f.jpg",
-        "w": 1000,
-        "h": 666,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-7.jpeg",
-        "bytes": 62118,
-        "url": "https://www.cs.com.cn/cswww/20261207/7d784382cc454097b5552055d2c0ab84.jpg",
-        "w": 1000,
-        "h": 600,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      },
-      {
-        "file": "assets/source/10-5127/raw-8.jpeg",
-        "bytes": 60543,
-        "url": "https://www.cs.com.cn/cswww/20261207/a93b5db9526a4264ac59539d60675273.jpg",
-        "w": 1000,
-        "h": 563,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.cs.com.cn/xwzx/01/2026/12/07/detail_2026120710057021.html"
-      }
-    ],
-    "e6-c36d79": [
-      {
-        "file": "assets/source/e6-c36d79/raw-1.webp",
-        "bytes": 71864,
-        "url": "https://q9.itc.cn/q_70/images03/20261206/d4c2a28e5398404a954c769121f88e21.jpeg",
-        "w": 1024,
-        "h": 683,
-        "alt": "文章配图-2",
-        "from": "img",
-        "page": "https://www.sohu.com/a/1111057709_260616"
-      },
-      {
-        "file": "assets/source/e6-c36d79/raw-2.webp",
-        "bytes": 72206,
-        "url": "https://q3.itc.cn/q_70/images03/20261206/dab6d0ca3c3b471da3d220a476bc8bf9.jpeg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.sohu.com/a/1111057709_260616"
-      }
-    ],
-    "pangram-ai-detector": [
-      {
-        "file": "assets/source/pangram-ai-detector/raw-1.webp",
-        "bytes": 784528,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-      }
-    ],
-    "6-10": [
-      {
-        "file": "assets/source/6-10/raw-1.jpeg",
-        "bytes": 99440,
-        "url": "https://static.bjd.com.cn/dams-res/editing/image/202612/07/zxwr5hzt8fegpr3hzg2pxkej.jpg",
-        "w": 2000,
-        "h": 1333,
-        "alt": "",
-        "from": "img",
-        "page": "https://news.bjd.com.cn/2026/12/07/12057463.shtml"
-      },
-      {
-        "file": "assets/source/6-10/raw-2.jpeg",
-        "bytes": 441514,
-        "url": "https://static.bjd.com.cn/dams-res/editing/image/202612/07/ygtofv3jycbjulzm1q1tcdk9.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://news.bjd.com.cn/2026/12/07/12057463.shtml"
-      }
-    ],
-    "zhala-hydro-turbine": [],
-    "ifa-ceo": [
-      {
-        "file": "assets/source/ifa-ceo/raw-1.jpeg",
-        "bytes": 32613,
-        "url": "https://img.36krcdn.com/hsossms/20261207/v2_3971538954c445ccb4c23d66979abb27@6221844_oswg114235oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://eu.36kr.com/zh/p/4102042111640840"
-      }
-    ],
-    "kimi-code-remote-ssh": [
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-1.webp",
-        "bytes": 91596,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/c720ed36ec486642bf116fde125cdc9b.webp",
-        "w": 3840,
-        "h": 2268,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-2.webp",
-        "bytes": 87232,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/aeb288f546c1352b855cbe71f7818208.webp",
-        "w": 3840,
-        "h": 2120,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-3.webp",
-        "bytes": 124802,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/326a927952259992ed1690ddb71e41e2.webp",
-        "w": 3840,
-        "h": 2096,
-        "alt": "这张图演示了Kimi Code桌面端进入SSH设置页面的两条操作路径，所有关键操作点都配有箭头指引突出操作位置。第一条路径是从新建项目进入：先点击界面上的「添加项目」，在弹出的下拉选项中选择「管理SSH主机」，即可跳转至SSH设置页，在该页",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-4.webp",
-        "bytes": 137918,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/9fc66d126276172c5c3bd4b10485e6bd.webp",
-        "w": 3840,
-        "h": 1920,
-        "alt": "这张图展示了Kimi Code的Remote SSH功能的前后对比，左侧是之前的远程开发操作方式，需用终端管理会话、编辑文件、执行构建任务，分别对应操作命令tmux new -s dev、vim src/app.ts、npm run bui",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-5.webp",
-        "bytes": 98302,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/7b24a9c4085269ff263fa80f095fb709.webp",
-        "w": 3840,
-        "h": 1920,
-        "alt": "这张图展示了使用Kimi Code前后的远程项目操作差异。左侧标注为“之前”的区域，说明以往需要先通过scp、rsync工具将服务器上的项目代码、运行日志、数据文件同步至本地副本，才能开展工作，流程繁琐。右侧标注为“现在”的区域，呈现了Ki",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-6.webp",
-        "bytes": 147938,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/671ad874709bc2eccaea125babf3f457.webp",
-        "w": 3840,
-        "h": 1920,
-        "alt": "这张图片直观对比了使用Kimi Code桌面端前后的远程开发管理体验，左侧呈现了使用前的状态：用户需要分别在开发机A、B、C的不同远程窗口间来回切换处理各类开发任务；右侧则展示了使用Kimi Code后的效果：主机、项目和会话实现集中管理，",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-7.webp",
-        "bytes": 149556,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/8798bea9e8f0462938b80c2671484902.webp",
-        "w": 3840,
-        "h": 1784,
-        "alt": "这张图展示了Kimi Code桌面端配置Remote SSH的两类远程主机添加方式，均属于“在远程开发机上安装Kimi Code CLI”环节的操作指引内容。左侧是“从~/.ssh/config添加”的操作界面，系统可自动识别远程主机，复用",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      },
-      {
-        "file": "assets/source/kimi-code-remote-ssh/raw-8.webp",
-        "bytes": 158500,
-        "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/083cc1400a28e6c9658743cd9c9de69f.webp",
-        "w": 3840,
-        "h": 1784,
-        "alt": "这张图由左右两部分组成，直观演示了在本地Kimi Code桌面端完成远程配置的两个核心操作步骤。左侧部分展示登录Kimi的操作，可直接在桌面端登录Kimi账号，无需登录远程机器即可在远程开发机上完成Kimi Code CLI的安装。右侧部分",
-        "from": "img",
-        "page": "https://www.kimi.com/academy/kimi-code-remote-ssh"
-      }
-    ],
-    "8-1": [
-      {
-        "file": "assets/source/8-1/raw-1.jpeg",
-        "bytes": 724342,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_20261207d93f6965f8ad4e4c8fd5e70a0383c6b2.jpg",
-        "w": 768,
-        "h": 1024,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-2.jpeg",
-        "bytes": 687789,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_2026120718fa2a5041e5499db5c0d514b3b15353.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-3.jpeg",
-        "bytes": 664656,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_202612079d1e52f8e1714573a9266357e37bb902.jpg",
-        "w": 768,
-        "h": 1024,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-4.jpeg",
-        "bytes": 1020096,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_20261207082a665d53634626af62e15bfc469fad.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-5.jpeg",
-        "bytes": 935127,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_202612076732f64ca68f4d30a291339de384ff3a.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-6.jpeg",
-        "bytes": 857461,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_202612077ac3a385ec1f428bb4a17d04c3198341.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-7.jpeg",
-        "bytes": 839025,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_2026120754351f3ae6434ebd810b4f9b4976fc0d.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-8.jpeg",
-        "bytes": 841441,
-        "url": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/20261207e62e942cbb764bbcac0cfb1accd26e39_202612079906a5dcf5cb4e7e997b2e21648add5f.jpg",
-        "w": 1024,
-        "h": 768,
-        "alt": "",
-        "from": "img",
-        "page": "https://www3.xinhuanet.com/sports/20261207/e62e942cbb764bbcac0cfb1accd26e39/c.html"
-      },
-      {
-        "file": "assets/source/8-1/raw-9.png",
+        "file": "assets/source/20-13-12/raw-2.png",
         "bytes": 252728,
         "url": "https://okdata.online/og/zh.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-07/"
+        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/"
+      },
+      {
+        "file": "assets/source/20-13-12/raw-3.png",
+        "bytes": 252728,
+        "url": "https://okdata.online/og/zh.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/"
       }
-    ]
+    ],
+    "suno-ai": [
+      {
+        "file": "assets/source/suno-ai/raw-1.jpeg",
+        "bytes": 41905,
+        "url": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+      }
+    ],
+    "cohere-450m-nano": [
+      {
+        "file": "assets/source/cohere-450m-nano/raw-1.jpeg",
+        "bytes": 76799,
+        "url": "https://files.buildwithfern.com/cohere.docs.buildwithfern.com/8ba30b46486ea7bfab24f3e8856d7411d1b745b26e9026abff3ee62af52ce268/assets/images/edb3e49-cohere_meta_image.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://docs.cohere.com/docs/transcribe"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-2.jpeg",
+        "bytes": 643642,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/summary.png",
+        "w": 4445,
+        "h": 2116,
+        "alt": "Benchmark summary",
+        "from": "img",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-3.jpeg",
+        "bytes": 380600,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/human_eval.png",
+        "w": 3655,
+        "h": 1825,
+        "alt": "Pairwise human preference evaluations",
+        "from": "img",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-4.jpeg",
+        "bytes": 291404,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/pareto.png",
+        "w": 2665,
+        "h": 1623,
+        "alt": "Open ASR Leaderboard accuracy vs. speed Pareto frontier",
+        "from": "img",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-5.jpeg",
+        "bytes": 269809,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/vllm_rtfx.png",
+        "w": 2603,
+        "h": 1552,
+        "alt": "vLLM online serving throughput",
+        "from": "img",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-6.png",
+        "bytes": 99807,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/lid_length.png",
+        "w": 1430,
+        "h": 583,
+        "alt": "Auto vs. explicit language WER difference by utterance duration",
+        "from": "img",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "file": "assets/source/cohere-450m-nano/raw-7.png",
+        "bytes": 363215,
+        "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      }
+    ],
+    "e5-5301c4": [
+      {
+        "file": "assets/source/e5-5301c4/raw-1.png",
+        "bytes": 431556,
+        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261208/2026-12-08/8f91373c950246b1a6eb3c879391174d/20261208071306582.png",
+        "w": 930,
+        "h": 514,
+        "alt": "",
+        "from": "img",
+        "page": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html"
+      }
+    ],
+    "roman-telescope-first-images": [
+      {
+        "file": "assets/source/roman-telescope-first-images/raw-1.jpeg",
+        "bytes": 1564144,
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      }
+    ],
+    "e7-c25dc6": [],
+    "happywan": [
+      {
+        "file": "assets/source/happywan/raw-1.png",
+        "bytes": 459453,
+        "url": "https://img.ithome.com/newsuploadfiles/2026/12/ed2b9776-f494-42c3-a7a3-db889126e82d.png",
+        "w": 1022,
+        "h": 600,
+        "alt": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
+        "from": "img",
+        "page": "https://www.ithome.com/1/038/316.htm"
+      }
+    ],
+    "allstate-system-outage": [
+      {
+        "file": "assets/source/allstate-system-outage/raw-1.webp",
+        "bytes": 26506,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+      }
+    ],
+    "ai-business-metrics": [
+      {
+        "file": "assets/source/ai-business-metrics/raw-1.png",
+        "bytes": 208570,
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQFLH9YS-6ysJg/article-inline_image-shrink_1000_1488/B56aJTAd8pKIAI-/0/1796688961761?e=1798675200&v=beta&t=sYGT0qyBKt5gRUyufS4jYhrYqzaAPMXaQCmgyYeq1gU",
+        "w": 1488,
+        "h": 837,
+        "alt": "Five cards, financial, operational, customer, strategic, and model and data (marked as the guardrail), each with four ex",
+        "from": "img",
+        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
+      },
+      {
+        "file": "assets/source/ai-business-metrics/raw-2.png",
+        "bytes": 176664,
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQENy1weNdJx1A/article-inline_image-shrink_1000_1488/B56aJTAjqUIwAI-/0/1796688985154?e=1798675200&v=beta&t=_qtAk1nreXVPfqEiUqF0xXTfIfuLS_cm5iPmwRf_yGE",
+        "w": 1488,
+        "h": 837,
+        "alt": "Pick the workflow, set the baseline, measure the result, put it in dollars, work out ROI and payback, decide; with the R",
+        "from": "img",
+        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
+      },
+      {
+        "file": "assets/source/ai-business-metrics/raw-3.png",
+        "bytes": 358690,
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQFArAzXQM1Nhw/article-cover_image-shrink_720_1280/B56aJTAMOtKsAU-/0/1796688889546?e=1798675200&v=beta&t=N68TSYfQC_9aUAAItcQiFFX1kk66iVVOUfM26NFPd4o",
+        "w": 1280,
+        "h": 720,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
+      }
+    ],
+    "e11-c6fc73": [],
+    "huangyanping-nature10": []
   }
 }
