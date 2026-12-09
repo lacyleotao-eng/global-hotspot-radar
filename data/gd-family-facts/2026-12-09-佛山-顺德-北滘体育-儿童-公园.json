@@ -1,0 +1,161 @@
+{
+  "slug": "2026-12-09-佛山-顺德-北滘体育-儿童-公园",
+  "place": "佛山顺德 · 北滘体育（儿童）公园",
+  "checkedAt": "2026-12-09T13:23+08:00",
+  "video": {
+    "id": "ZPxuencdO6o",
+    "publishedAt": "2026-01-13",
+    "verifiedOnOriginalPage": true,
+    "uploadDate": "2026-01-13T05:01:34-08:00",
+    "durationSeconds": 910,
+    "viewCount": 226,
+    "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+  },
+  "hours": [
+    {
+      "days": "户外公共区域全天开放（媒体出行指南）",
+      "open": "全天",
+      "close": "全天",
+      "note": "大型活动或临时管控以现场公告为准；室内运动中心有各自运营安排。",
+      "source": "https://static.nfnews.com/content/202510/31/c11867324.html"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "户外公园及儿童乐园",
+      "price": "免费开放",
+      "note": "南方+出行指南列为免费；2026年佛山新闻传媒中心报道将公益性儿童公园与经营性体育场馆分开。免费范围不含室内运动中心、商业业态或园内临时活动。",
+      "sources": [
+        "https://static.nfnews.com/content/202510/31/c11867324.html",
+        "https://www.fsonline.com.cn/FS_PLUS/1003615.html"
+      ]
+    },
+    {
+      "name": "户外足球场、跑道",
+      "price": "免费开放",
+      "note": "出行指南明确列为免费；场地预约或活动占用情况需看现场公告。",
+      "source": "https://static.nfnews.com/content/202510/31/c11867324.html"
+    },
+    {
+      "name": "室内运动中心及商业业态",
+      "price": "按场馆/商家公示",
+      "note": "有收费运营区，当前各项目票价未核实；本文不写价格。",
+      "source": "https://www.fsonline.com.cn/FS_PLUS/1003615.html"
+    }
+  ],
+  "ageRules": [
+    {
+      "rule": "未找到儿童乐园统一年龄线、身高限制或推车通行要求；不同设备的适用条件及看护要求请以现场标识为准。",
+      "source": "https://app.shundeplus.com/phone/index/article/id/219363.html"
+    }
+  ],
+  "areas": [
+    {
+      "name": "家电主题儿童乐园",
+      "details": [
+        "漩涡聚场",
+        "饭力俱乐部",
+        "泡泡划水场",
+        "魔力多巴胺",
+        "空调奇趣屋"
+      ],
+      "note": "项目于2025-06-01对外开放；个别设施开放及活动安排以现场为准。",
+      "source": "https://app.shundeplus.com/phone/index/article/id/219363.html"
+    }
+  ],
+  "booking": {
+    "rule": "公开出行指南未列全园预约要求；不能据此推定临时活动或室内场馆免预约。",
+    "method": "出行当天查看公园现场公告及各运营场馆的预约/入场要求。",
+    "sources": [
+      "https://static.nfnews.com/content/202510/31/c11867324.html",
+      "https://online-beta.foshanplus.com/FS_PLUS/1022431.html"
+    ]
+  },
+  "transport": {
+    "address": "佛山市顺德区北滘镇林上路与益丰路交汇处。",
+    "publicTransit": "佛山地铁3号线高村站B口步行约890米；佛山新闻传媒中心攻略同时提示可从广州7号线美的大道站C口步行前往，路程约10分钟，出发时按实时地图核对。",
+    "parking": "园区配有地上停车场；停车收费标准、当前余位和临时预约要求未核实。",
+    "sources": [
+      "https://static.nfnews.com/content/202510/31/c11867324.html",
+      "https://app.shundeplus.com/phone/index/article/id/219363.html",
+      "https://online-beta.foshanplus.com/FS_PLUS/1022431.html"
+    ]
+  },
+  "recommendedSchedule": [
+    {
+      "time": "09:30",
+      "plan": "到园后先看当日公告、儿童设施开放状态和卫生间/休息点位置。",
+      "kind": "编辑建议时刻，非官方运营时刻"
+    },
+    {
+      "time": "09:45",
+      "plan": "挑一处孩子感兴趣的户外主题设施先玩；不确定适用规则时先问现场工作人员。",
+      "kind": "编辑建议安排"
+    },
+    {
+      "time": "10:30",
+      "plan": "到草地或步道休息、补水，按孩子状态决定是否继续。",
+      "kind": "编辑建议安排"
+    },
+    {
+      "time": "10:50",
+      "plan": "再选一处设施，或走一段户外步道；足球场、跑道如遇活动占用，以现场安排为准。",
+      "kind": "编辑建议安排"
+    },
+    {
+      "time": "11:45",
+      "plan": "整理物品，步行至停车场或地铁站，结束上午行程。",
+      "kind": "编辑建议返程时间"
+    }
+  ],
+  "unknown": [
+    "儿童设施是否有临时关闭或活动预约要求",
+    "各游乐设备的年龄/身高线和推车通行条件",
+    "停车场收费、余位和是否临时预约",
+    "室内运动中心各项目票价及预约方式",
+    "不同节假日的实际客流与等候时间"
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=ZPxuencdO6o",
+    "https://static.nfnews.com/content/202510/31/c11867324.html",
+    "https://app.shundeplus.com/phone/index/article/id/219363.html",
+    "https://www.fsonline.com.cn/FS_PLUS/1003615.html",
+    "https://online-beta.foshanplus.com/FS_PLUS/1022431.html"
+  ],
+  "conflicts": [
+    "公开视频标题包含餐饮踩雷观点；本篇仅拆公园，不写餐馆评价。户外儿童乐园的公益免费区域与室内经营场馆须分开描述。"
+  ],
+  "imageScreening": "先对全片抽取16个分散候选，再对公园片段补抽16个候选，原始画质均1920×1080。最终保留6张，逐张从右侧裁除约250px频道水印区域和底部45px字幕条，再按设施主体裁切；逐张复核成品，剔除可辨识儿童正脸、手部特写、主持人和无关餐饮画面。",
+  "frameSelections": [
+    {
+      "file": "01-yellow-appliance-play.jpg",
+      "time": "00:01:15",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    },
+    {
+      "file": "02-pink-play-structure.jpg",
+      "time": "00:01:35",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    },
+    {
+      "file": "03-red-ring-walkway.jpg",
+      "time": "00:02:35",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    },
+    {
+      "file": "04-park-ring-overview.jpg",
+      "time": "00:01:26",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    },
+    {
+      "file": "05-ring-walkway-side.jpg",
+      "time": "00:03:15",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    },
+    {
+      "file": "06-lawn-swing.jpg",
+      "time": "00:05:35",
+      "source": "https://www.youtube.com/watch?v=ZPxuencdO6o"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "slug": "2026-12-09-深圳-坪山-马峦山郊野公园西北门",
- "place": "深圳坪山 · 马峦山郊野公园西北门",
- "checkedAt": "2026-12-09T10:05:00+08:00",
+ "place": "深圳坪山 · 马峦山郊野公园（碧岭入口，原西北门）",
+ "checkedAt": "2026-12-09T12:52:00+08:00",
  "video": {
   "id": "k1lP07YJ6GM",
   "publishedAt": "2026-05-18",
@@ -10,7 +10,7 @@
  },
  "hours": [
   {
-   "days": "每日（以公园页面当日公告为准）",
+   "days": "每日；恶劣天气可能临时闭园，出发前以园方公告为准",
    "open": "06:00",
    "close": "18:00",
    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
@@ -18,44 +18,129 @@
  ],
  "tickets": [
   {
-   "name": "入园票价",
+   "name": "入园门票",
    "price": "unknown",
-   "note": "未在当前公园管理页面确认是否收费，不沿用视频标题“免费入场”的说法。",
+   "note": "现有官方公园资料未列门票金额或明确说明免费；不沿用视频标题中的“免费入场”。出行前向园方确认。",
    "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
   }
  ],
  "heightRules": [],
  "ageRules": [
   {
-   "rule": "官方介绍有平缓绿道供家庭漫游；具体年龄适配及西北门瀑布支线难度未知。",
+   "rule": "坪山区近期介绍园内9.4公里绿道可按不同节奏选择平缓步道供家庭漫游；具体年龄适配、推车条件及碧岭瀑布支线难度未见官方说明。",
    "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html"
   }
  ],
  "greenway": {
   "distance": "9.4公里",
-  "note": "坪山区政府介绍为家庭漫游者可选择平缓步道；该信息不代表视频西北门瀑布支线全程平缓。",
+  "note": "官方介绍该绿道适合不同节奏，家庭漫游者可选择平缓步道；不能据此认定全线或瀑布支线都平缓。",
   "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html"
  },
+ "waterfallRoute": {
+  "distance": "约3公里",
+  "note": "官方介绍碧岭瀑布群沿约3公里步道溯溪而上；未核实这是否为往返距离、实际路况或适合儿童的路线。",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html"
+ },
+ "entrances": [
+  {
+   "oldName": "碧岭（西北门）入口",
+   "currentName": "碧岭入口",
+   "note": "官方公告确认只是规范名称调整，位置和通行功能不变。",
+   "source": "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_13027742.html"
+  }
+ ],
  "booking": {
-  "method": "未见预约要求；出发前查看公园当日公告和天气。",
-  "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html"
+  "rule": "工作日及普通周末一般免预约；重大节假日或客流管控期按当日公告预约。管理中心可根据接待能力动态调整预约、开放时间和停车。碧岭登山径遇降雨封闭，恶劣天气可临时闭园。",
+  "method": "需要预约时，在“i深圳”APP首页选择坪山区，于“生活在”版块进入“马峦山预约”；按当期公告操作。",
+  "source": "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_12995650.html",
+  "additionalSources": [
+   "https://www.szpsq.gov.cn/zwgk/gzdt/content/post_12943485.html",
+   "https://www.szpsq.gov.cn/gzcy/hygq/content/post_11416988.html",
+   "https://www.szpsq.gov.cn/zwgk/zfgb/2023/d3q/content/post_12506206.html"
+  ]
+ },
+ "transport": {
+  "publicTransit": "园方2026年入园指引列出：E22、963、M294、M295到“碧岭社区”站转M480到“马峦山公园”站；或乘366、833到“马峦山郊野公园”站。出行前按实时地图确认线路。",
+  "parking": "园区实行入园车辆管控，普通社会车辆不能驶入园区；需停在入口周边停车场。停车费用、非节假日余位和是否临时预约以当日公告为准。",
+  "source": "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_12995650.html",
+  "ruleSource": "https://www.szpsq.gov.cn/zwgk/zfgb/2023/d3q/content/post_12506206.html"
  },
  "recommendedSchedule": [
   {
-   "time": "早间入园至午前",
-   "plan": "沿可折返的平缓路线步行，按儿童体力在瀑布支线前决定是否折返；留足返程时间，务必在公园闭园前离场。",
-   "kind": "建议安排；具体步道难度需现场判断"
+   "time": "08:30",
+   "plan": "抵达碧岭入口，先核当日开放和预约提示；步行进入后只选标识清楚、开放的平缓步道。",
+   "kind": "建议到达时间"
+  },
+  {
+   "time": "09:00",
+   "plan": "开始短程往返；带儿童不把全长9.4公里绿道或约3公里溯溪支线设成必走目标。",
+   "kind": "建议安排，非官方通行耗时"
+  },
+  {
+   "time": "10:15",
+   "plan": "根据儿童体力在瀑布支线前决定折返；遇湿滑、降雨或封路标识立即停止前进。",
+   "kind": "建议折返点，非官方通行耗时"
+  },
+  {
+   "time": "11:30",
+   "plan": "回到入口附近，预留步行和接驳时间；不晚于18:00闭园时间离园。",
+   "kind": "建议返程时间"
   }
  ],
  "unknown": [
-  "视频西北门瀑布支线的实时路况和往返耗时",
-  "入园是否收费及停车安排",
-  "儿童年龄适配和沿溪路段安全条件"
+  "入园是否收费及具体金额；不采信视频标题中的免费说法",
+  "当前停车收费、余位和临时预约安排",
+  "碧岭瀑布支线具体路线、往返耗时、坡度和实时路况",
+  "儿童年龄适配、推车条件及沿溪安全情况"
  ],
  "sources": [
   "https://cgj.sz.gov.cn/xsmh/gysz/twf/jytb/content/post_10840032.html",
   "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_13080947.html",
-  "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_13027742.html",
+  "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_12995650.html",
+  "https://www.szpsq.gov.cn/zwgk/gzdt/content/post_12943485.html",
+  "https://www.youtube.com/watch?v=k1lP07YJ6GM",
+  "https://www.szpsq.gov.cn/gzcy/hygq/content/post_11416988.html",
+  "https://www.szpsq.gov.cn/zwgk/zfgb/2023/d3q/content/post_12506206.html"
  ],
- "imageScreening": "故事板有瀑布、山径和公园客观空镜；只选可确认位置的环境图，不据视频标题采信免费及步道难度。"
+ "conflicts": [
+  "视频标题写“免费入场”，但现有官方公园页面未列票价，也未明确无门票；正文不称免费。"
+ ],
+ "imageScreening": "16个候选时间点均为1920×1080；最终保留6张，逐张裁掉底部字幕条和右上频道标识后复核，无博主、手、儿童正脸或播放器界面。",
+ "contact": {
+  "parkManagementPhone": "0755-89785020",
+  "source": "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_12995650.html"
+ },
+ "frameSelections": [
+  {
+   "file": "01-biling-entrance.jpg",
+   "time": "00:50",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  },
+  {
+   "file": "02-rock-steps.jpg",
+   "time": "01:42",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  },
+  {
+   "file": "03-stream-pool.jpg",
+   "time": "02:34",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  },
+  {
+   "file": "04-wooded-trail.jpg",
+   "time": "04:18",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  },
+  {
+   "file": "05-creek-trail.jpg",
+   "time": "04:44",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  },
+  {
+   "file": "06-biling-waterfall.jpg",
+   "time": "05:10",
+   "source": "https://www.youtube.com/watch?v=k1lP07YJ6GM"
+  }
+ ]
 }
