@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T21:16:53+08:00",
-  "total": 442,
+  "updatedAt": "2026-12-09T22:30:48+08:00",
+  "total": 452,
   "byType": {
+    "news": 169,
+    "resource": 84,
+    "discussion": 75,
     "idea": 38,
-    "news": 163,
     "hotspot": 61,
-    "discussion": 73,
-    "demand": 25,
-    "resource": 82
+    "demand": 25
   },
   "sources": [
     "12306 / 自贡网",
@@ -48,6 +48,7 @@
     "Malspark",
     "NGA",
     "NSA 官方",
+    "Nothing Community",
     "OSCHINA",
     "OpenEuroLLM（官方博客）",
     "PC Gamer",
@@ -55,6 +56,7 @@
     "Product Hunt（经 Productlist 整理）",
     "Reddit",
     "Reddit + X（经 Ideas Radar 整理）",
+    "Reuters（Euronext转载）",
     "Sierra 官方博客",
     "TechCrunch",
     "The Decoder",
@@ -158,10 +160,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 413,
+  "leadsTotal": 423,
   "byTarget": {
-    "公众号": 216,
-    "今日头条": 197
+    "公众号": 221,
+    "今日头条": 202
   },
   "lastBatch": 10
 }

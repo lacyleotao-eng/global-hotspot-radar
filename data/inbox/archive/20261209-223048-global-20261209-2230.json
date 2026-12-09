@@ -1,0 +1,734 @@
+[
+  {
+    "title": "Reddit用户对Google Nano Banana 3的初期评价出现分歧",
+    "summary": "Google于12月8日宣布推出Nano Banana 3，并将其用于图片生成与编辑；次日，r/GoogleFlow出现一则公开试用讨论，部分参与者认为新版本在写实感、风格控制或指令执行上不如前代，也有人指出体验取决于用途并认可新功能。该串仍处早期、小样本阶段，无法代表整体用户评价。",
+    "type": "discussion",
+    "subtype": "科技/AI产品体验",
+    "region": "海外",
+    "platform": "Reddit",
+    "url": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "以Google官方公告核对模型上线和功能，以公开Reddit串核对讨论内容；帖子显示约18分钟前发布，精确时间与互动计数未显示。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "讨论是少量用户的主观体验，未控制模型版本、提示词和任务；不得据此断言模型整体退步。"
+    },
+    "citations": [
+      {
+        "title": "Nano Banana 3 is horrid...",
+        "url": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+        "publisher": "Reddit r/GoogleFlow",
+        "date": "2026-12-09",
+        "relation": "一手"
+      },
+      {
+        "title": "Create and edit images in Search with Nano Banana 3",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "publisher": "Google",
+        "date": "2026-12-08",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "上线初期的社区反馈可帮助找到测试维度，但当前样本小且分歧明显，应把功能公告与质量判断分开。",
+      "community": "评论围绕写实感、风格和指令跟随展开，也有用户认为效果取决于使用场景。",
+      "sentiment": "争议",
+      "source": "Reddit用户体验陈述；功能和发布日期由Google官方公告核对。"
+    },
+    "tags": [
+      "Google",
+      "Nano Banana 3",
+      "AI图片编辑",
+      "用户反馈"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Nano Banana 3上线：AI修图开始拼“局部可控”",
+        "angle": "从整图生成转向可控编辑，观察新模型怎样进入设计与内容生产流程。",
+        "outline": [
+          "Google公布的局部对象编辑、透明背景和多轮修改能力",
+          "Search、Gemini等产品中的入口与适用人群",
+          "Reddit早期反馈对真实感和指令执行的分歧",
+          "用同一组提示词对比并说明体验样本有限"
+        ],
+        "audience": "平面设计师、内容创作者与AI工具用户",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "社区体验为小样本，不能概括整体模型质量。",
+        "basis": "Google官方公告与r/GoogleFlow公开讨论"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Google Nano Banana 3上线，图片编辑增加局部修改能力",
+        "angle": "以功能变化和首日反馈为主线，说明普通用户能如何尝试。",
+        "outline": [
+          "模型发布及主要入口",
+          "单独修改图片对象和生成透明背景",
+          "社交平台用户的初期体验反馈",
+          "功能开放地区和账号条件"
+        ],
+        "audience": "AI绘图与手机影像用户",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "勿将个别评价写成普遍结论；功能逐步开放。",
+        "basis": "Google产品公告；Reddit公开讨论帖"
+      }
+    ]
+  },
+  {
+    "title": "Nothing发布Ear (note)录音耳机与Essential记录服务",
+    "summary": "Nothing在官方社区公布Ear (note)及Essential服务：耳机盒可录制现场谈话，配套应用生成可搜索转写、摘要和待办，并可连接日历及其他AI工具。公司称美国售价199美元、英国售价179英镑，购买邀请自12月15日起开放。厂商还称录音时盒体会亮灯、通话开始前会语音提醒。",
+    "type": "news",
+    "subtype": "消费电子/AI硬件",
+    "region": "海外",
+    "platform": "Nothing Community",
+    "url": "https://nothing.community/d/65479/1",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Nothing官方社区产品说明并与TechRadar报道交叉比对；价格、规格和隐私流程为厂商公布，尚未独立实测。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "录音设备的实用性与接受度取决于场景；通话录音提示不能替代各地适用规则或当事人同意。"
+    },
+    "citations": [
+      {
+        "title": "Introducing the all new Ear (note)",
+        "url": "https://nothing.community/d/65479/1",
+        "publisher": "Nothing Community",
+        "date": "2026-12-08",
+        "relation": "官方"
+      },
+      {
+        "title": "Nothing unveils Nothing Ear (note)",
+        "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+        "publisher": "TechRadar",
+        "date": "2026-12-08",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "录音、转写与待办形成一条硬件到软件的工作流，产品能否胜过手机和独立录音笔仍需体验验证。",
+      "community": "Nothing社区用户讨论价格、地区供货、录音提示及Essential应用是否会单独开放。",
+      "sentiment": "中性",
+      "source": "官方发布为主；规格和可用性来自厂商自述，媒体作交叉转述。"
+    },
+    "tags": [
+      "Nothing",
+      "Ear note",
+      "AI录音",
+      "耳机",
+      "会议效率"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "耳机开始兼任会议记录器：Nothing把AI笔记装进耳机盒",
+        "angle": "从工作流而非单纯音质切入，观察录音硬件如何把现场信息接到后续任务。",
+        "outline": [
+          "Ear (note)与Essential的产品组合",
+          "录音、转写、摘要、待办和日历简报流程",
+          "录音指示灯与通话语音提醒等隐私设计",
+          "价格、上市节奏与会议场景适配"
+        ],
+        "audience": "经常开会的职场人、销售与内容团队",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "录音同意规则因地区而异；产品功能和效果来自厂商介绍。",
+        "basis": "Nothing Community官方产品公告；TechRadar报道"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Nothing发布AI录音耳机 Ear (note)，美国售价199美元",
+        "angle": "按产品功能、价格和购买时间做清晰说明，补充录音提醒机制。",
+        "outline": [
+          "耳机盒内置录音麦克风",
+          "Essential提供转写、摘要和任务整理",
+          "美国与英国定价及购买时间",
+          "通话录音前的语音提醒与指示灯"
+        ],
+        "audience": "数码消费者与远程办公人群",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "目前公布的销售地区有限；录音规则需按所在地核对。",
+        "basis": "Nothing官方发布页"
+      }
+    ]
+  },
+  {
+    "title": "AI初创Concept融资1800万美元，推出岗位型代理Operator",
+    "summary": "TechCrunch报道，Concept于12月8日结束隐身并公布1800万美元种子轮融资，由Andreessen Horowitz领投。公司同时推出Operator代理，定位为承担持续岗位工作的AI工具，需像新员工一样配置职责、目标和权限；报道提到其已在包括Mecka在内的早期创业公司部署。融资与部署情况尚未见独立业绩数据。",
+    "type": "news",
+    "subtype": "科技创业/融资",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "publishedAt": "2026-12-08T12:32:00-08:00",
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch原文及对CEO采访；融资金额、投资方和客户部署来自媒体报道与公司陈述。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "目前是早期部署和公司定位，不等于代理已可普遍替代雇员或具备稳定业务表现。"
+    },
+    "citations": [
+      {
+        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-08",
+        "relation": "二手/采访"
+      }
+    ],
+    "evaluation": {
+      "editor": "产品把企业代理竞争点放在岗位上下文、沟通与反馈记忆，成效仍待客户使用数据验证。",
+      "community": "报道呈现投资人对企业代理落地的押注，尚无评论区或用户量数据可用于判断口碑。",
+      "sentiment": "中性",
+      "source": "媒体采访与融资报道；产品能力来自公司及创始人介绍。"
+    },
+    "tags": [
+      "Concept",
+      "Operator",
+      "AI Agent",
+      "企业软件",
+      "融资"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Google企业Gemini代理将接入OpenAI与Anthropic模型",
+    "summary": "Axios于12月9日报道，Google正在全球推出面向企业的Gemini代理，可在云端执行多步骤任务，并连接Workspace、Microsoft 365、Salesforce和Slack等软件。报道说，OpenAI模型将于下周以预览方式加入，代理可在Google Gemini与Anthropic Claude等模型间按任务选择；Google还将预览可处理重复事务的个人mini代理。",
+    "type": "news",
+    "subtype": "企业AI/产品",
+    "region": "海外",
+    "platform": "Axios",
+    "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+    "publishedAt": "2026-12-09T14:00:57Z",
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Axios对Google Cloud负责人的独家采访及Google Cloud此前发布的Gemini agent背景；本文所述全球推出、模型接入和预览排期仍以Axios报道为依据。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "模型开放范围和企业版功能处于分阶段推出阶段，需区分全球推广、预览和未来数周上线的部分。"
+    },
+    "citations": [
+      {
+        "title": "Exclusive: Google's business AI agent can tap OpenAI, Anthropic models",
+        "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+        "publisher": "Axios",
+        "date": "2026-12-09",
+        "relation": "一手采访/独家报道"
+      },
+      {
+        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+        "publisher": "Google Cloud",
+        "date": "2026-10",
+        "relation": "官方/背景"
+      }
+    ],
+    "evaluation": {
+      "editor": "Google把企业代理定位为多步骤工作流入口，并以跨模型和跨软件兼容降低单一模型绑定；实际权限控制与准确性仍是落地关键。",
+      "community": "目前暂无公开用户规模或评论数据；报道重点是企业采购、模型路由和协作代理能力。",
+      "sentiment": "中性",
+      "source": "Axios独家采访报道；产品背景可由Google Cloud此前公告交叉确认。"
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "企业AI",
+      "多模型路由",
+      "AI Agent"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Google企业Agent开放多模型路由，企业AI开始比拼工作流",
+        "angle": "把焦点从单一模型能力转到跨模型调用、企业软件连接和管理边界。",
+        "outline": [
+          "Gemini企业Agent的多步骤云端任务形态",
+          "Workspace及Microsoft 365、Slack等软件连接",
+          "OpenAI模型预览与Gemini、Claude的组合",
+          "预算、权限和模型选择对企业落地的影响"
+        ],
+        "audience": "企业数字化负责人、IT和产品团队",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "关键信息来自Axios独家采访；部分功能仍处预览或分阶段开放。",
+        "basis": "Axios对Google Cloud负责人的采访；Google Cloud产品背景页"
+      },
+      {
+        "target": "今日头条",
+        "headline": "谷歌企业AI Agent将接入OpenAI和Anthropic模型",
+        "angle": "突出企业可在一个代理工作流中调用多家模型的最新变化。",
+        "outline": [
+          "服务面向企业推出",
+          "Agent可在云端继续处理多步骤任务",
+          "OpenAI模型预计先以预览方式加入",
+          "Google还推出个人和团队mini代理"
+        ],
+        "audience": "关注企业AI工具的管理者与开发者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "OpenAI模型发布时间及功能范围按报道写为预览计划。",
+        "basis": "Axios 2026年12月9日报道"
+      }
+    ]
+  },
+  {
+    "title": "Anthropic与Lightspeed支持企业AI部署初创公司Punctua",
+    "summary": "Axios报道，前Accenture副董事长Alex Holt创立的Punctua于12月9日启动，获得Lightspeed领投、Anthropic参与的融资，具体金额未披露。公司计划派驻工程团队，把Claude接入大型企业既有系统、数据和工作流，并开发部署工具与培训项目，帮助客户后续自行维护。报道把企业工程集成能力视为AI商业化的瓶颈之一。",
+    "type": "news",
+    "subtype": "商业/AI服务",
+    "region": "海外",
+    "platform": "Axios",
+    "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup",
+    "publishedAt": "2026-12-09T10:00:05Z",
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "依据Axios独家报道及公司向媒体提供的信息；融资金额和估值未披露，尚无独立经营数据。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "这是服务与工程交付模式的创业计划，长期价值取决于部署周期、客户留存和可复制性。"
+    },
+    "citations": [
+      {
+        "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
+        "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup",
+        "publisher": "Axios",
+        "date": "2026-12-09",
+        "relation": "一手采访/独家报道"
+      }
+    ],
+    "evaluation": {
+      "editor": "这类模式把模型能力转化为企业内部系统改造，可能形成AI厂商与传统咨询公司之间的新竞争。",
+      "community": "报道没有公开融资额、估值或客户名单，暂时不能判断商业规模。",
+      "sentiment": "中性",
+      "source": "媒体独家报道；业务计划由公司向Axios说明。"
+    },
+    "tags": [
+      "Anthropic",
+      "Punctua",
+      "AI落地",
+      "企业服务",
+      "创业融资"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "White Circle获6000万美元A轮，扩展AI代理实时监督业务",
+    "summary": "LinkedIn公开动态介绍，巴黎AI安全公司White Circle完成6000万美元A轮融资，估值为5亿美元；公司新闻稿称资金将用于GPU基础设施、研究与工程团队扩充，并把其实时监督模型用于检查AI输入、输出和代理操作。公司还称旗下开源训练框架Halo及12月1日至13日举办的后训练竞赛将继续扩展。估值及性能数据为公司或媒体披露。",
+    "type": "news",
+    "subtype": "商业/AI安全创业",
+    "region": "海外",
+    "platform": "LinkedIn",
+    "url": "https://uk.linkedin.com/company/boardeurope",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对LinkedIn公开动态及Business Wire转载的公司新闻稿；融资金额有公司新闻稿支撑，5亿美元估值见LinkedIn/媒体信息，属披露口径。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "公司对模型监督能力、客户效果与竞赛规模的介绍尚未经过独立效果审计；新闻稿不披露营收。"
+    },
+    "citations": [
+      {
+        "title": "BOARD public update: White Circle Series A",
+        "url": "https://uk.linkedin.com/company/boardeurope",
+        "publisher": "BOARD on LinkedIn",
+        "date": "2026-12-09",
+        "relation": "二手/公开动态"
+      },
+      {
+        "title": "White Circle Raises $60 Million to Build Real-Time Supervision for AI Agents",
+        "url": "https://www.businesswire.com/news/home/20261208520276/en/",
+        "publisher": "White Circle / Business Wire",
+        "date": "2026-12-08",
+        "relation": "官方新闻稿"
+      },
+      {
+        "title": "Paris safety lab White Circle raises $60M at $500M valuation",
+        "url": "https://dealroom.co/news/180150-paris-ai-safety-lab-white-circle-raises-60m-at-500m-led-by-dst-global-se/",
+        "publisher": "Dealroom",
+        "date": "2026-12-08",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "融资新闻反映企业开始为代理权限管理和实时监督付费，但公司规模与监督质量仍需后续客户和独立评测数据支持。",
+      "community": "LinkedIn公开动态转述融资和控制层定位；尚未看到可用于衡量市场口碑的广泛用户评论。",
+      "sentiment": "中性",
+      "source": "LinkedIn商业动态与公司新闻稿；技术和估值主张仍属公司/媒体披露。"
+    },
+    "tags": [
+      "White Circle",
+      "AI安全",
+      "AI Agent",
+      "融资",
+      "Halo"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "OpenRouter年度报告统计其平台3.13千万亿Token与2090亿次请求",
+    "summary": "OpenRouter发布《State of AI 2026》，统计其平台在2025年12月至2026年11月处理的3.13千万亿个Token与2090亿次请求，并讨论模型选择、代理使用、缓存、价格及开源权重模型变化。Hacker News讨论串在发布后约21小时达到521点、173条评论；评论也提醒OpenRouter用户样本并非整个AI市场，因此平台数据不能直接当作全球份额。",
+    "type": "discussion",
+    "subtype": "科技/AI行业数据",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50810899",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": 521,
+        "comments": 173,
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对OpenRouter原始年度报告与Hacker News公开讨论页；报告数据来自平台自身请求记录，外推市场总体时需谨慎。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "OpenRouter只覆盖自身平台流量；使用者、渠道、模型访问方式与企业采购情况会影响样本构成。"
+    },
+    "citations": [
+      {
+        "title": "State of AI, 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "publisher": "OpenRouter",
+        "date": "2026-12-08",
+        "relation": "官方/平台数据"
+      },
+      {
+        "title": "State of AI, 2026 | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50810899",
+        "publisher": "Hacker News",
+        "date": "2026-12-08",
+        "relation": "一手讨论"
+      }
+    ],
+    "evaluation": {
+      "editor": "年度数据可观察平台内Token量、请求量和价格变化，不应误读为整个行业使用总量或市场份额。",
+      "community": "HN评论聚焦样本代表性、企业经由云平台购买模型的习惯，以及Token增长与实际支出的关系。",
+      "sentiment": "争议",
+      "source": "OpenRouter平台报告；讨论热度来自Hacker News页面可见分数和评论数。"
+    },
+    "tags": [
+      "OpenRouter",
+      "AI使用数据",
+      "Token",
+      "开源模型",
+      "Hacker News"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Reuters：三星拟以145亿美元收购Modexus扩展数据中心冷却业务",
+    "summary": "Reuters报道，三星电子已同意以约145亿美元现金收购美国冷却系统公司Modexus，补强AI数据中心的冷却与暖通业务，并与其2025年收购的FläktGroup形成欧美业务布局。三星官方称交易预计于2027年年中完成，但仍需Modexus股东及监管审批；Reuters指出交易尚未交割，收购价格和AI基建增长预期仍受市场讨论。",
+    "type": "news",
+    "subtype": "商业/AI基础设施并购",
+    "region": "海外",
+    "platform": "Reuters（Euronext转载）",
+    "url": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "Reuters报道与三星全球新闻室公告交叉核对收购金额、现金方式和预计交割条件；转载页显示发布时间但未标时区。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "这是待股东和监管审批的协议，不代表交易已经完成；收购后协同和AI数据中心增长预期尚未验证。"
+    },
+    "citations": [
+      {
+        "title": "Samsung to buy Modexus in record $14.5 billion deal",
+        "url": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+        "publisher": "Reuters via Euronext",
+        "date": "2026-12-09",
+        "relation": "转载"
+      },
+      {
+        "title": "Samsung Electronics To Acquire Modexus Solutions",
+        "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+        "publisher": "Samsung Global Newsroom",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+        "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygcesd/samsung_to_acquire_modexus_solutions_in_145/",
+        "publisher": "Reddit r/wallstreetbets",
+        "date": "2026-12-09",
+        "relation": "社区讨论"
+      }
+    ],
+    "evaluation": {
+      "editor": "交易把AI基建投资从芯片和服务器延伸至冷却系统；大额收购是否带来回报仍待交割后验证。",
+      "community": "Reddit财经讨论关注溢价与交易估值，属于匿名用户观点，不代表市场共识。",
+      "sentiment": "争议",
+      "source": "Reuters报道与三星公告核对；社区评价取自Reddit公开讨论。"
+    },
+    "tags": [
+      "Samsung",
+      "Modexus",
+      "数据中心",
+      "散热",
+      "并购",
+      "AI基础设施"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "三星斥资145亿美元收购冷却设备商，AI基建扩展到散热环节",
+        "angle": "从芯片和算力转向机房冷却资产，解释数据中心产业链的资本布局。",
+        "outline": [
+          "三星与Modexus交易金额和现金收购方式",
+          "交易如何补充三星既有FläktGroup业务",
+          "数据中心冷却技术与客户市场的战略价值",
+          "股东及监管审批、预计交割时间与交易不确定性"
+        ],
+        "audience": "科技产业、商业与数据中心读者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "交易尚未完成，审批和交割条件仍在；不构成投资建议。",
+        "basis": "Reuters报道与Samsung Global Newsroom公告"
+      },
+      {
+        "target": "今日头条",
+        "headline": "三星将以145亿美元收购Modexus，布局AI数据中心散热",
+        "angle": "快速梳理交易金额、业务范围和预计交割条件。",
+        "outline": [
+          "三星已签署收购协议",
+          "Modexus提供数据中心冷却及HVAC技术",
+          "与三星既有欧洲冷却业务形成组合",
+          "交易仍需股东和监管批准，预计2027年年中交割"
+        ],
+        "audience": "科技商业与财经资讯读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "使用“拟收购/已达成协议”，不能写成交易已完成。",
+        "basis": "Reuters与三星官方公告"
+      }
+    ]
+  },
+  {
+    "title": "Quiver推出设备端AI新闻阅读器，可按主题筛选信息流",
+    "summary": "TechCrunch于12月8日报道，Quiver是一款面向iPhone和iPad的原生阅读器，可汇集RSS文章、YouTube/Vimeo视频、播客以及Bluesky和Mastodon内容。开发者称，小型AI模型在设备端识别文章主题，用于过滤和提醒，不负责生成摘要且不会把内容发送到云端。应用免费版最多支持12个Feed，更多功能通过订阅提供；Mac版本仍在计划中。",
+    "type": "resource",
+    "subtype": "产品工具/本地AI",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "publishedAt": "2026-12-08T10:04:00-08:00",
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch原文及其App Store链接；产品功能和设备端隐私处理由开发者向媒体描述，未独立审计。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "“本地AI”用于文章主题分类的说法来自开发者介绍；Feed连接器、同步服务和付费功能仍需分别评估。"
+    },
+    "citations": [
+      {
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-08",
+        "relation": "二手/采访"
+      }
+    ],
+    "evaluation": {
+      "editor": "它把本地模型用于信息筛选而非自动写摘要，体现AI产品从生成转向用户可控的信息组织。",
+      "community": "文章主要复述开发者设计取舍；尚无大量用户评论或性能基准。",
+      "sentiment": "中性",
+      "source": "TechCrunch采访报道；本地处理能力和隐私边界为开发者自述。"
+    },
+    "tags": [
+      "Quiver",
+      "RSS",
+      "设备端AI",
+      "新闻阅读器",
+      "信息管理"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "离线AI的一个新用法：帮你筛新闻，而不是替你写摘要",
+        "angle": "以本地小模型做内容分类，讨论AI怎样改善信息流控制并降低云端依赖。",
+        "outline": [
+          "Quiver把RSS、视频、播客和社交来源放进同一时间线",
+          "设备端模型依据文章内容做主题归类",
+          "开发者称模型不撰写摘要且不上传内容",
+          "免费版、订阅功能和本地推理承诺的核验边界"
+        ],
+        "audience": "RSS重度用户、媒体从业者与隐私关注者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "设备端处理说法来自开发者采访，尚无独立技术审计。",
+        "basis": "TechCrunch对Quiver开发者的采访与App Store链接"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Quiver推出本地AI新闻阅读器，可按主题筛选多种信息流",
+        "angle": "介绍它如何把RSS、播客和视频集中到一条时间线，再按主题过滤。",
+        "outline": [
+          "支持RSS、YouTube、Vimeo、播客及部分社交来源",
+          "小型AI模型在设备端进行主题分类",
+          "免费Feed数量和付费功能",
+          "Mac版本尚待推出，现阶段以苹果设备为主"
+        ],
+        "audience": "苹果设备用户与资讯整理人群",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "“本地处理”依据开发者向媒体的描述，勿扩大为全链路隐私保证。",
+        "basis": "TechCrunch 2026年12月8日报道"
+      }
+    ]
+  },
+  {
+    "title": "Switch AI第二次发布，主打把多家AI代理接入团队聊天",
+    "summary": "Product Hunt页面显示，Switch AI于12月9日发布第二轮产品更新，推出托管式Switch Cloud与Buddy配置流程，让团队把Claude Code、Codex等代理接入Slack、Teams、Discord或Telegram，在共享对话中协作；页面称还提供30多个房间模板、Trust安全控制和ROI跟踪，并保留自托管开源选项。这些功能和免费计划描述均来自产品方。",
+    "type": "resource",
+    "subtype": "产品工具/团队AI协作",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/switch-11",
+    "publishedAt": null,
+    "collectedAt": "2026-12-09T22:30:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Product Hunt产品页；页面标注Launching today并注明是第二次发布，具体功能、托管范围和开源选项为产品方自述。",
+      "verifiedAt": "2026-12-09T22:30:25+08:00",
+      "notes": "当前信息来自Product Hunt产品方页面，尚无独立安全评估或企业级可靠性数据。"
+    },
+    "citations": [
+      {
+        "title": "Switch AI: Manage your agentic workforce",
+        "url": "https://www.producthunt.com/products/switch-11",
+        "publisher": "Product Hunt / Switch AI",
+        "date": "2026-12-09",
+        "relation": "平台发布/产品方自述"
+      }
+    ],
+    "evaluation": {
+      "editor": "把不同供应商的代理带进团队已有聊天工具，可降低个人代理与多人协作之间的切换成本；信任边界与权限管理仍需实测。",
+      "community": "Product Hunt页面展示功能和产品方介绍，公开页面未显示足以代表广泛用户口碑的反馈样本。",
+      "sentiment": "中性",
+      "source": "Product Hunt产品发布页与产品方自述；没有独立安全或效果验证。"
+    },
+    "tags": [
+      "Switch AI",
+      "AI代理",
+      "Slack",
+      "Teams",
+      "团队协作",
+      "Product Hunt"
+    ],
+    "needs": [],
+    "leads": []
+  }
+]
