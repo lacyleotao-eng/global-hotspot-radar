@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-10-深圳-龙岗-雅诗阁凤仪山服务公寓",
+  "place": "深圳龙岗 · 雅诗阁凤仪山服务公寓",
+  "checkedAt": "2026-12-10T07:59:41+08:00",
+  "tickets": [],
+  "heightRules": [],
+  "ageRules": [
+    {
+      "from": 0,
+      "to": 17,
+      "rule": "儿童及青少年可免费共享客房内现有床型。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment"
+    },
+    {
+      "max": 2,
+      "rule": "2岁及以下儿童免费加一张婴儿床。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment"
+    },
+    {
+      "min": 2,
+      "rule": "2岁以上儿童和成人加床费用为人民币260元/每晚，已含6%增值税；仅部分套房可加床或婴儿床。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment"
+    }
+  ],
+  "rooms": [
+    {
+      "name": "城景双床房",
+      "maxOccupancy": 2,
+      "extraBed": "不可加床",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    },
+    {
+      "name": "两房豪华城景套房",
+      "maxOccupancy": 4,
+      "extraBed": "第5人需收取加床费",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    }
+  ],
+  "hours": [
+    {
+      "date": "酒店入住/退房",
+      "open": "14:00",
+      "close": "12:00",
+      "note": "14:00后办理入住，12:00前退房。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    },
+    {
+      "date": "无边泳池（11月至次年4月）",
+      "open": "11:00",
+      "close": "20:00",
+      "note": "季节性时段；5月至10月另有时段，详见官网。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+    },
+    {
+      "date": "无边泳池（5月至10月）",
+      "open": "08:00",
+      "close": "22:00",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+    },
+    {
+      "date": "儿童游乐室",
+      "open": "08:00",
+      "close": "22:00",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+    }
+  ],
+  "booking": "住宿可在雅诗阁官网按入住日期查询并预订；儿童游乐室/泳池预约与入场费用未在已查官方页面明确。",
+  "unknown": [
+    "按入住日期变化的基础房价：官网预订页未展示可核对的固定价，不能引用视频或第三方价格。",
+    "儿童游乐室是否另收费、是否需预约及婴儿推车规则：未找到官方说明。",
+    "泳池临时维护或天气关闭安排：以酒店当日通知为准。"
+  ],
+  "sources": [
+    "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen",
+    "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment",
+    "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+  ],
+  "conflicts": []
+}

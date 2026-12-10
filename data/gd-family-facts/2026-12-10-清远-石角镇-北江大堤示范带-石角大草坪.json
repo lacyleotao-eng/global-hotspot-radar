@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-10-清远-石角镇-北江大堤示范带-石角大草坪",
+  "place": "清远清城区石角镇 · 北江大堤示范带（视频标注石角大草坪）",
+  "checkedAt": "2026-12-10T07:59:41+08:00",
+  "tickets": [],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [],
+  "booking": "unknown",
+  "parking": [
+    {
+      "detail": "示范带2号、3号停车场免费开放；示范带沿线提供698个车位。",
+      "source": "https://www.qingcheng.gov.cn/qyqcsj/gkmlpt/content/2/2150/post_2150819.html"
+    }
+  ],
+  "restrooms": [
+    {
+      "detail": "示范带沿线建成5间卫生公厕。",
+      "source": "https://www.qingcheng.gov.cn/qyqcsj/gkmlpt/content/2/2150/post_2150819.html"
+    }
+  ],
+  "unknown": [
+    "北江大堤入口或河滩是否收费：未找到官方说明；不能把停车免费等同于入场免费。",
+    "视频所示草地能否搭帐篷、烧烤或露营：未找到该地点的官方规则。",
+    "河滩/水边活动限制、当前开放时段及临时封闭情况：未找到官方说明，出行前向属地确认。",
+    "儿童身高/年龄规则：公共河堤路线未见项目规则；不适用或未知，勿自行编写。"
+  ],
+  "sources": [
+    "https://www.qingcheng.gov.cn/qyqcsj/gkmlpt/content/2/2150/post_2150819.html"
+  ],
+  "conflicts": []
+}
