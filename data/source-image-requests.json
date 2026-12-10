@@ -1,87 +1,83 @@
 {
-  "builtAt": "2026-12-09T09:09:19+08:00",
+  "builtAt": "2026-12-10T04:45:35+08:00",
   "jobs": [
     {
-      "slug": "reddit",
+      "slug": "145-ai",
       "urls": [
-        "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
-        "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-        "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information"
+        "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+        "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
       ]
     },
     {
-      "slug": "20-13-12",
+      "slug": "google-agent-ai",
       "urls": [
-        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
-        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/",
-        "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/"
+        "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
       ]
     },
     {
-      "slug": "suno-ai",
+      "slug": "nothing-ai",
       "urls": [
-        "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
-        "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        "https://nothing.community/d/65479/1",
+        "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
       ]
     },
     {
-      "slug": "cohere-450m-nano",
+      "slug": "nano-banana-3-ai",
       "urls": [
-        "https://docs.cohere.com/docs/transcribe",
-        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-        "https://docs.cohere.com/changelog/transcribe-2"
+        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
       ]
     },
     {
-      "slug": "e5-5301c4",
+      "slug": "autoclip-ai",
       "urls": [
-        "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html",
-        "https://www.ithome.com/1/038/357.htm"
+        "https://www.maliradar.cn/trending/weekly"
       ]
     },
     {
-      "slug": "roman-telescope-first-images",
+      "slug": "kindle-author-notes",
       "urls": [
-        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
       ]
     },
     {
-      "slug": "e7-c25dc6",
+      "slug": "11-cpi-0-6-ppi-5-3",
       "urls": [
-        "https://finance.people.com.cn/n1/2026/1208/c1004-40847294.html"
+        "https://www.yicai.com/news/103474457.html",
+        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
       ]
     },
     {
-      "slug": "happywan",
+      "slug": "2027",
       "urls": [
-        "https://www.ithome.com/1/038/316.htm",
-        "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3"
+        "https://m.jiemian.com/article/15428019.html"
       ]
     },
     {
-      "slug": "allstate-system-outage",
+      "slug": "12-14",
       "urls": [
-        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "https://news.ycombinator.com/item?id=50803268"
+        "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2",
+        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/"
       ]
     },
     {
-      "slug": "ai-business-metrics",
+      "slug": "e11-ecf38b",
       "urls": [
-        "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
+        "https://www.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html",
+        "https://noobclaw.com/cn/hot-topics/2026-12-09/"
       ]
     },
     {
-      "slug": "e11-c6fc73",
+      "slug": "quiver-ai",
       "urls": [
-        "https://www.66wz.com/wendu/system/2026/12/08/105885982.shtml"
+        "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
       ]
     },
     {
-      "slug": "huangyanping-nature10",
+      "slug": "wpp-global-ad-growth-forecast",
       "urls": [
-        "https://www.thepaper.cn/newsDetail_forward_34646957",
-        "https://www.ihep.cas.cn/xwdt2022/rd/202612/t20261208_8322636.html"
+        "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
       ]
     }
   ]

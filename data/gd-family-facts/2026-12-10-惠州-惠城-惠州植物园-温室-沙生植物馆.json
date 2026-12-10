@@ -1,44 +1,104 @@
 {
   "slug": "2026-12-10-惠州-惠城-惠州植物园-温室-沙生植物馆",
-  "place": "惠州惠城区 · 惠州植物园（温室、沙生植物馆）",
-  "checkedAt": "2026-12-10T07:59:41+08:00",
-  "address": "惠州市惠城区环城西路2号",
+  "place": "惠州惠城区 · 惠州植物园（温室、科普馆、沙生植物馆）",
+  "checkedAt": "2026-12-10T09:27:00+08:00",
+  "video": {
+    "id": "IyT39qkm4iY",
+    "publishedAt": "2026-11-15",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=IyT39qkm4iY"
+  },
+  "address": {
+    "text": "惠州市惠城区环城西路2号",
+    "source": "https://static.nfnews.com/content/202503/24/c11112669.html?enterColumnId=5347"
+  },
   "tickets": [
     {
-      "name": "公共园区入园（历史官方公布）",
+      "name": "惠州植物园入园",
       "price": 0,
-      "note": "惠州发布官方账号于2023年文章称公共园区无需门票；未找到更新的官方票价通知，当前政策出发前复核。",
-      "source": "https://static.nfnews.com/content/202305/04/c7641742.html"
+      "note": "惠州市林业局公开的运营管理说明称园区采取封闭管理、免费入园模式；未找到室内馆是否需单独预约或购票的现行说明。",
+      "source": "https://hzly.huizhou.gov.cn/zwgk/jytaxxgk/content/post_5531523.html"
     }
   ],
-  "heightRules": [],
-  "ageRules": [],
   "hours": [
     {
-      "date": "公共园区（惠城文旅体官方账号文章）",
+      "name": "公共园区",
+      "days": "官方场馆信息未列闭园日；出发前仍需确认临时安排",
       "open": "08:00",
       "close": "18:30",
-      "note": "2025年3月官方账号发布的常规开放时间；当日临时闭园以现场通知为准。",
-      "source": "https://static.nfnews.com/content/202503/24/c11112669.html?enterColumnId=31359"
+      "source": "https://static.nfnews.com/content/202503/24/c11112669.html?enterColumnId=5347",
+      "note": "信息来源标注为惠城文旅体。"
     },
     {
-      "date": "温室科普馆/沙生植物馆（周二至周日及法定节假日；最新官方恢复开放通知）",
+      "name": "温室科普馆、沙生植物馆",
+      "days": "周二至周日及法定节假日",
       "open": "09:00",
       "close": "17:30",
-      "note": "植物园管理服务中心于2025年12月22日通知温室维护后恢复开放；未找到更新的官方时段通知。",
-      "source": "https://static.nfnews.com/content/202512/23/c12017750.html?enterColumnId=9164"
+      "source": "https://static.nfnews.com/content/202512/23/c12017750.html?enterColumnId=9164",
+      "note": "惠州植物园管理服务中心于2025-12-22发布维护完成、12-23恢复开放通知。2026-07受台风影响曾临时闭园；当日状态须电话确认。"
     }
   ],
-  "booking": "unknown",
+  "booking": {
+    "rule": "未找到当前预约要求。惠州市林业局2025年答复提及节假日逐步推行预约限流属于未来优化方向，不作为现行已实施规则。",
+    "source": "https://hzly.huizhou.gov.cn/zwgk/jytaxxgk/content/post_5531523.html",
+    "phone": "0752-2220759",
+    "phoneSource": "https://static.nfnews.com/content/202512/23/c12017750.html?enterColumnId=9164"
+  },
+  "parking": [
+    {
+      "detail": "园区现有停车场约200个车位；停车费、余位及室内馆入口距离未在已查官方页面明确。",
+      "source": "https://hzly.huizhou.gov.cn/zwgk/jytaxxgk/content/post_5531523.html"
+    }
+  ],
+  "ageRules": [],
+  "heightRules": [],
+  "stroller": "未找到官方婴儿车通行、租借或无障碍动线说明。",
+  "currentStatus": {
+    "note": "园方2026-07-27发布受台风影响继续闭园通知；7月31日地方媒体汇总称惠州植物园已发布恢复开放公告，且2026-11视频拍摄内容围绕园区。没有找到可直接访问的园方12月最新开放公告，出发前电话确认。",
+    "closureSource": "https://static.nfnews.com/content/202607/28/c12667416.html",
+    "reopeningRecap": "https://www.sohu.com/a/1057079292_161795"
+  },
+  "recommendedSchedule": [
+    {
+      "time": "08:30–09:00",
+      "plan": "到园区、停车并确认当日室内馆开放；公共园区官方时段为08:00–18:30。",
+      "kind": "建议节奏，不是园方规定"
+    },
+    {
+      "time": "09:00–10:30",
+      "plan": "先走温室与沙生植物馆；室内馆官方开放到17:30，建议把最想看的馆放在上午。",
+      "kind": "建议节奏，受官方开放时段约束"
+    },
+    {
+      "time": "10:30–11:30",
+      "plan": "按孩子状态在公共园区走一段后返程；只走当日开放的步道。",
+      "kind": "建议节奏，不是园方规定"
+    }
+  ],
   "unknown": [
-    "当前是否仍免门票：最近一次明确免票表述见2023年官方账号文章；未找到2026年官方票价通知。",
-    "是否需要预约、婴儿车通行/租借规则：未找到官方说明。",
-    "2025年12月恢复开放通知之后是否有新的临时维护安排：出发前查看惠州植物园/惠州发布公告。"
+    "2026-12-10当日各园区和室内馆是否全部开放；请先拨游客中心0752-2220759确认。",
+    "室内馆是否需单独预约、是否单独收费以及入馆证件要求。",
+    "停车收费与实时空位。",
+    "儿童身高/年龄限制、婴儿车与无障碍动线。",
+    "台风后临时围挡、施工与场地路线变化。"
   ],
   "sources": [
-    "https://static.nfnews.com/content/202305/04/c7641742.html",
-    "https://static.nfnews.com/content/202503/24/c11112669.html?enterColumnId=31359",
-    "https://static.nfnews.com/content/202512/23/c12017750.html?enterColumnId=9164"
+    "https://hzly.huizhou.gov.cn/zwgk/jytaxxgk/content/post_5531523.html",
+    "https://static.nfnews.com/content/202503/24/c11112669.html?enterColumnId=5347",
+    "https://static.nfnews.com/content/202512/23/c12017750.html?enterColumnId=9164",
+    "https://static.nfnews.com/content/202607/28/c12667416.html",
+    "https://www.sohu.com/a/1057079292_161795",
+    "https://www.youtube.com/watch?v=IyT39qkm4iY"
   ],
-  "conflicts": []
+  "conflicts": [
+    {
+      "topic": "2026年7月台风后的开园情况",
+      "detail": "7月27日园方发布临时闭园；7月31日媒体转引惠州植物园管理服务中心称已恢复开放。没有检索到可直接访问的12月园方实时开放公告。",
+      "resolution": "不把第三方摘要当作12月即时状态；出发前电话核验。",
+      "sources": [
+        "https://static.nfnews.com/content/202607/28/c12667416.html",
+        "https://www.sohu.com/a/1057079292_161795"
+      ]
+    }
+  ]
 }

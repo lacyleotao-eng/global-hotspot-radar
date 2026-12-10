@@ -1,0 +1,11 @@
+{
+ "slug": "chrome-devtools-mcp-trending",
+ "url": "https://github.com/trending?since=daily",
+ "ok": true,
+ "source": "ego",
+ "title": "Trending repositories on GitHub today",
+ "cjk": 70,
+ "words": 457,
+ "mdChars": 3598,
+ "fetchedAt": "2026-12-09T23:35:01.770Z"
+}

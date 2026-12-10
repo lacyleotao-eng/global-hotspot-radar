@@ -82,28 +82,32 @@ async function download(url, outPath) {
 try {
   const task = await getSpace();
   const page = (await task.pages())[0] || await task.adopt((await task.tabs())[0].page);
-  await page.goto("https://www.doubao.com/chat/", { waitUntil: "domcontentloaded", timeout: 45000 });
+  await page.goto("https://www.doubao.com/chat/create-image", { waitUntil: "domcontentloaded", timeout: 45000 });
   await page.waitForTimeout(12000); // 2026-12-05：冷启动更慢，9 秒仍会误判「无输入框 / 无模式按钮」
 
-  // 12-05：模式按钮和输入框出现时间不稳定，改成轮询等待，避免冷启动误判整批失败
+  // 专页用「图像 / 视频」标签选择任务；确认图像标签已选中后才提交提示词。
   let hasEditor = false;
-  let modeOn = false;
-  for (let attempt = 0; attempt < 12 && !modeOn; attempt++) {
+  let imageModeOn = false;
+  for (let attempt = 0; attempt < 12 && !(hasEditor && imageModeOn); attempt++) {
     hasEditor = await page.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
-    // 激活图像生成模式：2026-11-28 起豆包把按钮文案从「图像生成」改成「图片生成」，两者都兼容
-    modeOn = await page.evaluate(() => {
-      const hit = Array.from(document.querySelectorAll("div,span,button,a"))
-        .find((e) => ["图像生成", "图片生成"].includes(e.textContent.trim()) && e.offsetParent !== null);
-      if (!hit) return false;
-      hit.click();
-      return true;
-    });
-    if (!modeOn) await page.waitForTimeout(2500);
+    imageModeOn = await page.evaluate(() =>
+      Array.from(document.querySelectorAll('[role="tab"]')).some((tab) =>
+        tab.textContent.trim() === "图像" && tab.getAttribute("aria-selected") === "true")
+    );
+    if (!imageModeOn) {
+      const hasImageTab = await page.evaluate(() =>
+        Array.from(document.querySelectorAll('[role="tab"]')).some((tab) => tab.textContent.trim() === "图像")
+      );
+      if (hasImageTab) {
+        await page.click('loc=role:tab[name="图像"]');
+        imageModeOn = true;
+      }
+    }
+    if (!(hasEditor && imageModeOn)) await page.waitForTimeout(1500);
   }
-  if (!hasEditor) throw new Error("豆包页面无输入框，可能未登录或页面结构变化");
-  if (!modeOn) throw new Error("页面上找不到「图像生成」模式按钮");
-  await page.waitForTimeout(2500);
-  console.log("[mode] 图像生成已激活");
+  if (!hasEditor) throw new Error("豆包图像创作页无输入框，可能未登录或页面结构变化");
+  if (!imageModeOn) throw new Error("豆包图像创作页无法确认「图像」模式");
+  console.log("[mode] 图像创作专页已确认");
 
   for (const job of jobs) {
     const count = Math.max(1, Math.min(4, job.count || 1));

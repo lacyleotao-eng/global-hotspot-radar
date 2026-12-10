@@ -1,226 +1,367 @@
 {
-  "updatedAt": "2026-12-09T01:15:53.678Z",
+  "updatedAt": "2026-12-09T20:50:06.066Z",
   "items": {
-    "reddit": [
+    "2027": [],
+    "145-ai": [
       {
-        "file": "assets/source/reddit/raw-1.jpeg",
-        "bytes": 1107290,
-        "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20-%20desktop.png",
-        "w": 1470,
-        "h": 826,
-        "alt": "How is Reddit verifying my age_ - desktop",
-        "from": "img",
-        "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
-      },
-      {
-        "file": "assets/source/reddit/raw-2.jpeg",
-        "bytes": 515771,
-        "url": "https://redditinc.com/hs-fs/hubfs/How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png?width=27072&height=15228&name=How%20is%20Reddit%20verifying%20my%20age_%20%20-%20iOS.png",
-        "w": 1470,
-        "h": 826,
-        "alt": "How is Reddit verifying my age_  - iOS",
-        "from": "img",
-        "page": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
-      }
-    ],
-    "20-13-12": [
-      {
-        "file": "assets/source/20-13-12/raw-1.jpeg",
-        "bytes": 36765,
-        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html",
+        "file": "assets/source/145-ai/raw-1.jpeg",
+        "bytes": 157426,
+        "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
+        "from": "meta",
+        "page": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+      }
+    ],
+    "google-agent-ai": [
+      {
+        "file": "assets/source/google-agent-ai/raw-1.jpeg",
+        "bytes": 362381,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
+        "w": 1999,
+        "h": 1125,
+        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
         "from": "img",
-        "page": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261208_4975757.html"
+        "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
       },
       {
-        "file": "assets/source/20-13-12/raw-2.png",
+        "file": "assets/source/google-agent-ai/raw-2.jpeg",
+        "bytes": 46775,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image_3.max-2100x2100_0CYZWqn.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+      }
+    ],
+    "nothing-ai": [
+      {
+        "file": "assets/source/nothing-ai/raw-1.jpeg",
+        "bytes": 42005,
+        "url": "https://cdn.mos.cms.futurecdn.net/XSkN8TdFDNAcCm9ae2Avmi-1200-80.jpg",
+        "w": 970,
+        "h": 545,
+        "alt": "Nothing Ear (Note)",
+        "from": "img",
+        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+      },
+      {
+        "file": "assets/source/nothing-ai/raw-2.jpeg",
+        "bytes": 30501,
+        "url": "https://cdn.mos.cms.futurecdn.net/dJcbv3k9DNueafQBSVdBei-1200-80.jpg",
+        "w": 970,
+        "h": 545,
+        "alt": "Nothing Ear (Note)",
+        "from": "img",
+        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+      },
+      {
+        "file": "assets/source/nothing-ai/raw-3.jpeg",
+        "bytes": 35074,
+        "url": "https://cdn.mos.cms.futurecdn.net/VEbWS8uQNmLCzADcq5FXji-1200-80.jpg",
+        "w": 970,
+        "h": 545,
+        "alt": "Nothing Ear (Note)",
+        "from": "img",
+        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+      },
+      {
+        "file": "assets/source/nothing-ai/raw-4.jpeg",
+        "bytes": 63022,
+        "url": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+      },
+      {
+        "file": "assets/source/nothing-ai/raw-5.jpeg",
+        "bytes": 29288,
+        "url": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1200-80.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+      }
+    ],
+    "nano-banana-3-ai": [
+      {
+        "file": "assets/source/nano-banana-3-ai/raw-1.png",
+        "bytes": 1035475,
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      }
+    ],
+    "autoclip-ai": [
+      {
+        "file": "assets/source/autoclip-ai/raw-1.png",
+        "bytes": 75785,
+        "url": "https://www.maliradar.cn/og/site.png?v=brand-v1",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.maliradar.cn/trending/weekly"
+      }
+    ],
+    "kindle-author-notes": [
+      {
+        "file": "assets/source/kindle-author-notes/raw-1.jpeg",
+        "bytes": 223433,
+        "url": "https://assets.aboutamazon.com/dims4/default/df4403f/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fcf%2F9c%2Fa579e23b4083aab91adb7860e2c0%2Faa-032025-kindleaccessibility-standard-hero-v1-600kb-2000x1125-2.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "6 ways Kindle supports readers with disabilities",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-2.jpeg",
+        "bytes": 348719,
+        "url": "https://assets.aboutamazon.com/dims4/default/3307bec/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fbf%2F2c%2F597681d8494c9e7cb7fd96738268%2Fbotyannouncement-amazonnews-1.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "The best books of 2026, according to the Amazon Editors",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-3.jpeg",
+        "bytes": 257909,
+        "url": "https://assets.aboutamazon.com/dims4/default/c179aa7/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F10%2Fc5%2Ffb7283294a309e65c04606173143%2Foct2026-ki-books-hero-lm.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "9 page-turners to discover with Kindle+ right now",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-4.png",
+        "bytes": 1407367,
+        "url": "https://assets.aboutamazon.com/dims4/default/8696a8c/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F0e%2Fbe%2F31506f234aaa87a349fbc074208e%2Fprime-reading-hero-amazon-news.png",
+        "w": 1320,
+        "h": 743,
+        "alt": "How to read books for free with Prime: Amazon First Reads and Amazon Original Stories",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-5.jpeg",
+        "bytes": 144910,
+        "url": "https://assets.aboutamazon.com/dims4/default/57fe512/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F79%2F9d%2Ffb4aae8a454e862b6897fc9966a6%2Fabout-amazon-hero-inline004-aboutamazon-kindlescribe-avaniparakh-msb-1248780mod-copy-9504x5346.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "Amazon expands Kindle Translate, an AI-powered translation service, to six languages for authors to reach global readers",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-6.jpeg",
+        "bytes": 376888,
+        "url": "https://assets.aboutamazon.com/dims4/default/2bf7bc5/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F08%2Fa1%2F51dc829e431d9789f6876c6ed836%2Fbotysf-aboutamazon.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "The best books of 2026 so far, according to the Amazon Editors",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-7.jpeg",
+        "bytes": 149458,
+        "url": "https://assets.aboutamazon.com/dims4/default/1d9c797/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F7c%2F3a%2F509c534348c9a8f8a3a2c4537a87%2Fliterarygrants-hero-1.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "A guide to Amazon Literary Partnership grants—what to know and how to apply",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      },
+      {
+        "file": "assets/source/kindle-author-notes/raw-8.jpeg",
+        "bytes": 126517,
+        "url": "https://assets.aboutamazon.com/dims4/default/6f3ba49/2147483647/strip/true/crop/2000x1126+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F83%2Fdf%2Fb759860243f4b882acfcc384c794%2Fdigital-arabic-library-hero-2000x1125-2.jpg",
+        "w": 1320,
+        "h": 743,
+        "alt": "Amazon launches the Digital Arabic Library, connecting Arabic speakers with more than 38,000 titles",
+        "from": "img",
+        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+      }
+    ],
+    "11-cpi-0-6-ppi-5-3": [
+      {
+        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-1.jpeg",
+        "bytes": 346310,
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318300580265_ORIGIN.jpg",
+        "w": 2208,
+        "h": 1060,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+      },
+      {
+        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-2.jpeg",
+        "bytes": 351938,
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318300848809_ORIGIN.jpg",
+        "w": 2208,
+        "h": 1060,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+      },
+      {
+        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-3.jpeg",
+        "bytes": 349081,
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318301131690_ORIGIN.jpg",
+        "w": 2208,
+        "h": 1060,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+      },
+      {
+        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-4.jpeg",
+        "bytes": 339281,
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318301368883_ORIGIN.jpg",
+        "w": 2208,
+        "h": 1060,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+      }
+    ],
+    "12-14": [
+      {
+        "file": "assets/source/12-14/raw-1.png",
+        "bytes": 503901,
+        "url": "https://image.nmc.cn/product/2026/12/09/RDCP/medium/SEVP_AOC_RDCP_SLDAS3_ECREF_ACHN_L88_PI_20261209203000000.PNG?v=1796849006432",
+        "w": 825,
+        "h": 739,
+        "alt": "全国雷达拼图",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-2.jpeg",
+        "bytes": 281960,
+        "url": "https://image.nmc.cn/product/2026/12/09/STFC/medium/SEVP_NMC_STFC_SFER_ER24_ACHN_L88_P9_20261209130002400.JPG?v=1796810404713",
+        "w": 849,
+        "h": 718,
+        "alt": "24小时降水量预报",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-3.jpeg",
+        "bytes": 121732,
+        "url": "https://image.nmc.cn/product/2026/12/09/RFFC/medium/SEVP_NMC_RFFC_SNWFD_ETM_ACHN_L88_P9_20261209200002412.jpg?v=1796821303043",
+        "w": 849,
+        "h": 718,
+        "alt": "24小时最高气温预报",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-4.jpeg",
+        "bytes": 98079,
+        "url": "https://image.nmc.cn/product/2026/12/09/STFC/medium/SEVP_NMC_STFC_SFER_ER1_ACHN_L88_PB_20261209200000000.jpg?v=1796848442231",
+        "w": 849,
+        "h": 718,
+        "alt": "1小时降水量实况",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-5.png",
+        "bytes": 227397,
+        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_1.png?v=1796777129841",
+        "w": 831,
+        "h": 703,
+        "alt": "",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-6.png",
+        "bytes": 226576,
+        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_2.png?v=1796777130283",
+        "w": 831,
+        "h": 703,
+        "alt": "",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-7.png",
+        "bytes": 233310,
+        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_3.png?v=1796777130659",
+        "w": 831,
+        "h": 703,
+        "alt": "",
+        "from": "img",
+        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
+      },
+      {
+        "file": "assets/source/12-14/raw-8.png",
         "bytes": 252728,
         "url": "https://okdata.online/og/zh.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-08/"
-      },
+        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/"
+      }
+    ],
+    "e11-ecf38b": [],
+    "quiver-ai": [
       {
-        "file": "assets/source/20-13-12/raw-3.png",
-        "bytes": 252728,
-        "url": "https://okdata.online/og/zh.png",
+        "file": "assets/source/quiver-ai/raw-1.jpeg",
+        "bytes": 121468,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://okdata.online/zh/tools/hot-search/weibo/2026-12-08/"
+        "page": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
       }
     ],
-    "suno-ai": [
+    "wpp-global-ad-growth-forecast": [
       {
-        "file": "assets/source/suno-ai/raw-1.jpeg",
-        "bytes": 41905,
-        "url": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+        "file": "assets/source/wpp-global-ad-growth-forecast/raw-1.jpeg",
+        "bytes": 87066,
+        "url": "https://www.datocms-assets.com/153350/1796377760-wpp-media-tyny-26-web-header.webp?ar64=MTQxOjY1&auto=format&crop=focalpoint&fit=crop&fm=webp",
+        "w": 1408,
+        "h": 649,
+        "alt": "Hero image for full year report for global advertising forecast",
+        "from": "img",
+        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
+      },
+      {
+        "file": "assets/source/wpp-global-ad-growth-forecast/raw-2.jpeg",
+        "bytes": 107447,
+        "url": "https://www.datocms-assets.com/153350/1781172968-tyny-page-web-hero-2.png?ar64=MTox&auto=format&crop=focalpoint&dpr=2&fit=crop&fm=webp",
+        "w": 735,
+        "h": 735,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
+      },
+      {
+        "file": "assets/source/wpp-global-ad-growth-forecast/raw-3.jpeg",
+        "bytes": 164030,
+        "url": "https://www.datocms-assets.com/153350/1796409161-thought-leadership-interactive.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
       }
-    ],
-    "cohere-450m-nano": [
-      {
-        "file": "assets/source/cohere-450m-nano/raw-1.jpeg",
-        "bytes": 76799,
-        "url": "https://files.buildwithfern.com/cohere.docs.buildwithfern.com/8ba30b46486ea7bfab24f3e8856d7411d1b745b26e9026abff3ee62af52ce268/assets/images/edb3e49-cohere_meta_image.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://docs.cohere.com/docs/transcribe"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-2.jpeg",
-        "bytes": 643642,
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/summary.png",
-        "w": 4445,
-        "h": 2116,
-        "alt": "Benchmark summary",
-        "from": "img",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-3.jpeg",
-        "bytes": 380600,
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/human_eval.png",
-        "w": 3655,
-        "h": 1825,
-        "alt": "Pairwise human preference evaluations",
-        "from": "img",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-4.jpeg",
-        "bytes": 291404,
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/pareto.png",
-        "w": 2665,
-        "h": 1623,
-        "alt": "Open ASR Leaderboard accuracy vs. speed Pareto frontier",
-        "from": "img",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-5.jpeg",
-        "bytes": 269809,
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/vllm_rtfx.png",
-        "w": 2603,
-        "h": 1552,
-        "alt": "vLLM online serving throughput",
-        "from": "img",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-6.png",
-        "bytes": 99807,
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/resolve/main/assets/lid_length.png",
-        "w": 1430,
-        "h": 583,
-        "alt": "Auto vs. explicit language WER difference by utterance duration",
-        "from": "img",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      },
-      {
-        "file": "assets/source/cohere-450m-nano/raw-7.png",
-        "bytes": 363215,
-        "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      }
-    ],
-    "e5-5301c4": [
-      {
-        "file": "assets/source/e5-5301c4/raw-1.png",
-        "bytes": 431556,
-        "url": "https://cms-emer-res.cctvnews.cctv.com/cctv/video/20261208/2026-12-08/8f91373c950246b1a6eb3c879391174d/20261208071306582.png",
-        "w": 930,
-        "h": 514,
-        "alt": "",
-        "from": "img",
-        "page": "https://xinwen.bjd.com.cn/content/s6b176f5be4b0e42f8f03e054.html"
-      }
-    ],
-    "roman-telescope-first-images": [
-      {
-        "file": "assets/source/roman-telescope-first-images/raw-1.jpeg",
-        "bytes": 1564144,
-        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
-      }
-    ],
-    "e7-c25dc6": [],
-    "happywan": [
-      {
-        "file": "assets/source/happywan/raw-1.png",
-        "bytes": 459453,
-        "url": "https://img.ithome.com/newsuploadfiles/2026/12/ed2b9776-f494-42c3-a7a3-db889126e82d.png",
-        "w": 1022,
-        "h": 600,
-        "alt": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
-        "from": "img",
-        "page": "https://www.ithome.com/1/038/316.htm"
-      }
-    ],
-    "allstate-system-outage": [
-      {
-        "file": "assets/source/allstate-system-outage/raw-1.webp",
-        "bytes": 26506,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-        "w": 0,
-        "h": 0,
-        "alt": "",
-        "from": "meta",
-        "page": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
-      }
-    ],
-    "ai-business-metrics": [
-      {
-        "file": "assets/source/ai-business-metrics/raw-1.png",
-        "bytes": 208570,
-        "url": "https://media.licdn.com/dms/image/v2/D5612AQFLH9YS-6ysJg/article-inline_image-shrink_1000_1488/B56aJTAd8pKIAI-/0/1796688961761?e=1798675200&v=beta&t=sYGT0qyBKt5gRUyufS4jYhrYqzaAPMXaQCmgyYeq1gU",
-        "w": 1488,
-        "h": 837,
-        "alt": "Five cards, financial, operational, customer, strategic, and model and data (marked as the guardrail), each with four ex",
-        "from": "img",
-        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
-      },
-      {
-        "file": "assets/source/ai-business-metrics/raw-2.png",
-        "bytes": 176664,
-        "url": "https://media.licdn.com/dms/image/v2/D5612AQENy1weNdJx1A/article-inline_image-shrink_1000_1488/B56aJTAjqUIwAI-/0/1796688985154?e=1798675200&v=beta&t=_qtAk1nreXVPfqEiUqF0xXTfIfuLS_cm5iPmwRf_yGE",
-        "w": 1488,
-        "h": 837,
-        "alt": "Pick the workflow, set the baseline, measure the result, put it in dollars, work out ROI and payback, decide; with the R",
-        "from": "img",
-        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
-      },
-      {
-        "file": "assets/source/ai-business-metrics/raw-3.png",
-        "bytes": 358690,
-        "url": "https://media.licdn.com/dms/image/v2/D5612AQFArAzXQM1Nhw/article-cover_image-shrink_720_1280/B56aJTAMOtKsAU-/0/1796688889546?e=1798675200&v=beta&t=N68TSYfQC_9aUAAItcQiFFX1kk66iVVOUfM26NFPd4o",
-        "w": 1280,
-        "h": 720,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.linkedin.com/pulse/ai-usage-impact-vala-rohani-phd-4wg7c/"
-      }
-    ],
-    "e11-c6fc73": [],
-    "huangyanping-nature10": []
+    ]
   }
 }
