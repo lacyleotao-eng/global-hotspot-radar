@@ -1,0 +1,777 @@
+[
+  {
+    "title": "AI搜索初创Exa完成5亿美元D轮融资，估值达70亿美元",
+    "summary": "TechCrunch于12月9日报道，面向AI代理的搜索服务Exa宣布完成5亿美元D轮融资，由Menlo Ventures领投，估值70亿美元；今年5月该公司曾以22亿美元估值完成2.5亿美元C轮。Exa称其API可检索网页及其他数据源；融资与业务规模数字来自公司和投资方披露。",
+    "type": "news",
+    "subtype": "科技商业/AI搜索融资",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "publishedAt": "2026-12-09T11:11:00-08:00",
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch报道、Exa融资公告及领投方Menlo Ventures说明。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "融资金额和估值由公司及投资方披露；收入、客户数等运营指标为自述，未独立审计。"
+    },
+    "citations": [
+      {
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-09",
+        "relation": "二手/采访"
+      },
+      {
+        "title": "Announcing our Series D",
+        "url": "https://exa.ai/blog/announcing-series-d",
+        "publisher": "Exa",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Search Is Different in the AI Era: Our Investment in Exa",
+        "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+        "publisher": "Menlo Ventures",
+        "date": "2026-12-09",
+        "relation": "官方/投资方"
+      }
+    ],
+    "evaluation": {
+      "editor": "这笔融资体现投资人继续押注AI代理检索基础设施；估值与企业自述规模不能直接等同于市场份额或已实现收入。",
+      "community": "报道页未显示足以概括广泛用户评价的讨论。",
+      "sentiment": "中性",
+      "source": "TechCrunch采访，融资公告与投资方说明作交叉核对。"
+    },
+    "tags": [
+      "Exa",
+      "AI搜索",
+      "AI代理",
+      "融资",
+      "AI基础设施"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "AI代理也需要“搜索引擎”：Exa为何拿下5亿美元融资",
+        "angle": "从模型能力转向代理获取可信资料的基础设施，拆解AI搜索的商业位置。",
+        "outline": [
+          "Exa本轮5亿美元融资及估值变化",
+          "代理检索与传统网页搜索在使用场景上的差别",
+          "Exa把网页与其他数据源通过API提供给代理",
+          "融资方自述数据与市场验证之间仍有距离"
+        ],
+        "audience": "AI产品经理、开发者与科技行业读者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "融资估值和客户、收入指标须注明来源，不构成投资建议。",
+        "basis": "TechCrunch报道、Exa公告与Menlo Ventures投资说明"
+      },
+      {
+        "target": "今日头条",
+        "headline": "AI搜索公司Exa获5亿美元融资，估值升至70亿美元",
+        "angle": "用融资信息和产品定位快速说明AI代理搜索赛道。",
+        "outline": [
+          "融资金额、领投方和估值",
+          "公司此前一轮融资的时间与金额",
+          "Exa为AI代理提供哪些检索接口",
+          "运营数据是公司及投资方披露"
+        ],
+        "audience": "科技商业与AI工具关注者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不把融资估值写成公司已实现的市场价值或投资结论。",
+        "basis": "TechCrunch报道及Exa、Menlo Ventures公告"
+      }
+    ]
+  },
+  {
+    "title": "Google将Gemini工作代理与“Minis”推向全球企业",
+    "summary": "Google于12月9日宣布Gemini企业代理开始全球分阶段推出，并接入Workspace及多种企业工具；用户可提交目标，由代理执行跨应用多步任务。Google称专用Minis处于预览阶段，团队Mini拥有独立Workspace身份和邮箱，只能访问获授权的资料；各计划的开放节奏仍在分批推进。",
+    "type": "news",
+    "subtype": "科技/企业AI产品",
+    "region": "海外",
+    "platform": "LinkedIn",
+    "url": "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对LinkedIn公开帖子并与Google Workspace及Google Cloud官方公告交叉核对。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "LinkedIn显示相对发布时间但未给精确时间；Minis及企业代理按官方公告分阶段开放，具体账号和计划条件以Google说明为准。"
+    },
+    "citations": [
+      {
+        "title": "LinkedIn公开帖子：Gemini Agent与Minis功能概述",
+        "url": "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+        "publisher": "LinkedIn",
+        "date": "2026-12-10",
+        "relation": "一手/讨论"
+      },
+      {
+        "title": "New Gemini agent integrated in Google Workspace apps",
+        "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en",
+        "publisher": "Google Workspace Blog",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Scaling the Gemini agent for every business",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+        "publisher": "Google Cloud Blog",
+        "date": "2026-12-09",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "产品从对话窗口转向跨工具执行，最值得关注的是权限、审计和人类确认如何落地；企业适用范围仍受分批上线和管理员设置影响。",
+      "community": "LinkedIn帖子介绍新功能，未见足以代表广泛用户反馈的样本。",
+      "sentiment": "中性",
+      "source": "LinkedIn公开产品讨论，关键功能由Google官方产品公告核实。"
+    },
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI代理",
+      "Workspace",
+      "Minis",
+      "企业软件"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "从聊天助手到数字同事：Google把Gemini推进企业工作流",
+        "angle": "围绕代理从生成文本转为跨系统办事，分析权限和人工确认设计。",
+        "outline": [
+          "Gemini企业代理的分阶段上线范围",
+          "提交目标后跨Workspace及企业工具执行多步任务",
+          "团队Mini的独立身份与授权访问设计",
+          "预览期、管理员控制及实际效果仍待观察"
+        ],
+        "audience": "企业数字化负责人、产品经理与职场AI用户",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "功能仍分批开放，厂商描述不等于独立效果评测。",
+        "basis": "Google Workspace与Google Cloud官方公告；LinkedIn公开帖子"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Google推出Gemini Minis企业智能体，可协作处理多步任务",
+        "angle": "按功能、权限和开放节奏说明普通企业用户需要了解的变化。",
+        "outline": [
+          "Gemini代理开始全球分阶段推出",
+          "Minis可承担专门任务并与团队工具协作",
+          "团队Mini使用独立账号并受权限约束",
+          "预览状态和计划条件需以官方更新为准"
+        ],
+        "audience": "办公软件用户与企业AI关注者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不要写成所有用户已可用；账号、地区和管理员设置可能影响开放。",
+        "basis": "Google官方Workspace和Cloud公告"
+      }
+    ]
+  },
+  {
+    "title": "Claude新增Explore页，团队可发现并复用同事制作的Artifacts",
+    "summary": "Anthropic于12月9日发布Claude Explore测试版，用户可浏览和改编他人制作的Artifacts；Team与Enterprise组织可建立仅对本组织可见的共享页面，帮助同事复用已开放的工具。官方介绍也提供公开展示页。Claude官方视频页面显示69,921次观看和2,473个赞；功能仍在测试阶段。",
+    "type": "news",
+    "subtype": "科技/AI协作工具",
+    "region": "海外",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "69,921",
+        "likes": "2,473",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Claude官方YouTube发布视频及Anthropic产品说明，并参考TechCrunch报道。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "视频显示发布日期为12月9日，未显示精确时刻；观看和点赞数为本次页面采集时显示值。功能可用范围及样例来自Anthropic。"
+    },
+    "citations": [
+      {
+        "title": "Introducing Explore",
+        "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+        "publisher": "Claude / YouTube",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Find and build on artifacts your coworkers share",
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "publisher": "Anthropic",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-09",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "Explore把团队内部制作的小工具变成可发现、可复用的资源，能否避免低质量工具重复堆积，取决于权限、筛选和维护机制。",
+      "community": "官方视频展示了产品思路；暂无足够独立用户评价判断组织内实际采用情况。",
+      "sentiment": "中性",
+      "source": "Anthropic产品公告与官方演示视频，TechCrunch作交叉报道。"
+    },
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Artifacts",
+      "AI协作",
+      "团队工具",
+      "内容创作"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "同事做过的AI小工具，团队能直接接着用吗？Claude上线Explore",
+        "angle": "从个人生成物转成组织知识资产，观察内部工具的复用与治理。",
+        "outline": [
+          "Explore的公开页与组织内页面分别面向谁",
+          "Artifacts如何被发现、复制和改编",
+          "管理员精选及共享范围等治理方式",
+          "Beta阶段的地区、权限和安全边界"
+        ],
+        "audience": "企业AI负责人、知识管理团队与内容创作者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "功能仍在测试；共享Artifact前应检查其数据访问范围。",
+        "basis": "Anthropic Explore官方介绍与Claude官方演示视频"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Claude新增Explore，团队可搜索并复用同事制作的AI工具",
+        "angle": "用产品功能和适用范围解释Explore能解决的重复搭建问题。",
+        "outline": [
+          "Explore如何展示Artifacts",
+          "Team与Enterprise组织的内部共享页",
+          "公开展示页和改编方式",
+          "Beta状态与数据权限提醒"
+        ],
+        "audience": "Claude用户、企业办公人群与AI工具关注者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不要将Anthropic提供的案例当成独立采用效果证明。",
+        "basis": "Anthropic官方文章及Claude官方视频"
+      }
+    ]
+  },
+  {
+    "title": "Reddit讨论：AI工作流的瓶颈在模型能力，还是共享上下文？",
+    "summary": "r/artificial一则公开自帖提出，企业员工常需反复向AI解释内部报表口径和工作流程；发帖者询问共享工作区能否减少重复配置。页面显示帖子约13小时前发布，未显示互动总数。讨论是小样本个人观点，不能代表行业普遍体验。",
+    "type": "discussion",
+    "subtype": "科技/AI工作流观点",
+    "region": "海外",
+    "platform": "Reddit",
+    "url": "https://www.reddit.com/r/artificial/comments/1ygorib/is_the_lack_of_shared_context_becoming_a_bigger/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "直接检查r/artificial公开原帖及其显示的相对发布时间。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "页面显示约13小时前但不提供精确时间；互动数字在可访问页面中不可见，观点只代表单帖讨论。"
+    },
+    "citations": [
+      {
+        "title": "Is the lack of shared context becoming a bigger limitation than the capabilities of AI models themselves?",
+        "url": "https://www.reddit.com/r/artificial/comments/1ygorib/is_the_lack_of_shared_context_becoming_a_bigger/",
+        "publisher": "Reddit r/artificial",
+        "date": "2026-12-10",
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这则讨论把关注点从模型能力转向组织知识复用，适合作为观点线索，但样本量不足以形成行业结论。",
+      "community": "原帖聚焦共享上下文、流程复用与重复解释成本；未提取或复述个人评论。",
+      "sentiment": "中性",
+      "source": "Reddit公开自帖，属于个人经验与问题讨论。"
+    },
+    "tags": [
+      "Reddit",
+      "AI工作流",
+      "上下文管理",
+      "企业AI",
+      "观点讨论"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "丹麦非营利社交网络Theta两日注册量超过两年目标",
+    "summary": "丹麦合作社Os & Data运营的社交网络Theta开放测试两天后，据Ritzau报道已有8.6万名用户注册，超过运营方为2028年底设定的5万人目标；合作社经AFP发布的另一组数字称12月9日约9.8万人。两项均为报道转述的阶段性注册数，不等于活跃用户数。",
+    "type": "hotspot",
+    "subtype": "社会/社交平台",
+    "region": "海外",
+    "platform": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50836606",
+    "publishedAt": "2026-12-10T19:14:54+08:00",
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "370 points",
+        "comments": "175",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Hacker News原帖、Ritzau经DK Nyt发布的报道、MACCUS报道及Os & Data项目介绍。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "86,000和98,000为不同日期经媒体转述的注册量，尚无公开独立审计或留存数据；不能当作活跃用户数。"
+    },
+    "citations": [
+      {
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://news.ycombinator.com/item?id=50836606",
+        "publisher": "Hacker News",
+        "date": "2026-12-10",
+        "relation": "一手/讨论"
+      },
+      {
+        "title": "A Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://maccus.fr/en/theta-danish-social-network/",
+        "publisher": "MACCUS",
+        "date": "2026-12-10",
+        "relation": "二手/转载"
+      },
+      {
+        "title": "Dansk socialt medie overgår toårsambition på to dage",
+        "url": "https://www.dknyt.dk/ritzau/97b00f11-eed3-4dc5-bbf9-db0f6a080b95",
+        "publisher": "DK Nyt / Ritzau",
+        "date": "2026-12-08",
+        "relation": "二手/通讯社"
+      },
+      {
+        "title": "Startskud for Danmarks nye digitale forsamlingshus",
+        "url": "https://www.osogdata.dk/presse/theta",
+        "publisher": "Os & Data",
+        "date": "2026-12-07",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "短期注册量显示当地用户愿意尝试合作社运营的群组平台；长期价值要看留存、社区治理和迁移成本。",
+      "community": "Hacker News页面显示370分、175条评论，围绕新平台增长与替代Facebook的可行性展开。",
+      "sentiment": "争议",
+      "source": "用户量来自Ritzau等媒体对运营方数字的转述，平台设计来自合作社介绍。"
+    },
+    "tags": [
+      "Theta",
+      "丹麦",
+      "非营利社交网络",
+      "社区",
+      "平台迁移"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "非营利社交网络两天注册8.6万人：Theta的增长热度意味着什么",
+        "angle": "从群组和社区迁移需求切入，区分注册热度与长期留存。",
+        "outline": [
+          "Theta的运营主体和产品定位",
+          "8.6万与9.8万两组报道数字及时间差",
+          "运营方设定的2028年用户目标",
+          "留存、内容治理与迁移体验才是后续观察指标"
+        ],
+        "audience": "社交产品从业者、社区运营者与数字生活读者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "用户数字为媒体转述的注册量，不代表活跃用户或平台可持续性。",
+        "basis": "Ritzau/DK Nyt报道、MACCUS报道与Os & Data官方介绍"
+      },
+      {
+        "target": "今日头条",
+        "headline": "丹麦社交平台Theta两天注册8.6万人，超过2028年目标",
+        "angle": "快速梳理平台增长数字、运营模式和数据口径。",
+        "outline": [
+          "两天注册量及原定两年目标",
+          "合作社运营背景与群组功能",
+          "后续媒体报道出现的另一组人数",
+          "注册数和活跃数的区别"
+        ],
+        "audience": "互联网用户与社交平台观察者",
+        "timeliness": "本周",
+        "priority": "中",
+        "risk": "注明统计时间及媒体转述来源，不把注册数写成日活。",
+        "basis": "Ritzau/DK Nyt报道及MACCUS对运营方数字的转述"
+      }
+    ]
+  },
+  {
+    "title": "GitHub Trending上Hindsight代理记忆项目当日新增1,573颗星",
+    "summary": "GitHub Trending页面采集时列出Python项目hindsightai/hindsight，README将其定位为可学习的AI代理记忆系统；页面显示当日新增1,573颗星、累计68,896颗星。项目功能描述来自维护者，Trending热度反映GitHub当日关注，不代表独立性能评测。",
+    "type": "resource",
+    "subtype": "开源工具/代理记忆",
+    "region": "海外",
+    "platform": "GitHub Trending",
+    "url": "https://github.com/hindsightai/hindsight",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "1,573 stars today",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "检查GitHub Trending当日榜单及项目公开仓库说明。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "星数是采集时GitHub Trending页面显示的当日增量；产品能力由项目维护者描述，未独立测评。"
+    },
+    "citations": [
+      {
+        "title": "Trending repositories on GitHub today",
+        "url": "https://github.com/trending",
+        "publisher": "GitHub Trending",
+        "date": "2026-12-10",
+        "relation": "官方榜单"
+      },
+      {
+        "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+        "url": "https://github.com/hindsightai/hindsight",
+        "publisher": "GitHub / 项目维护者",
+        "date": null,
+        "relation": "一手"
+      }
+    ],
+    "evaluation": {
+      "editor": "代理记忆项目进入热门榜单，反映开发者对跨任务上下文留存的关注；星数只能说明关注度，不能替代记忆准确性和隐私评估。",
+      "community": "Trending榜单显示当日新增星数，未读取个人用户信息或评论。",
+      "sentiment": "中性",
+      "source": "GitHub官方Trending页面和项目仓库自述。"
+    },
+    "tags": [
+      "GitHub Trending",
+      "开源",
+      "AI代理",
+      "记忆",
+      "Python"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Product Hunt新品Ink主打减少AI腔并保留事实与原意",
+    "summary": "Product Hunt当日榜单将写作工具Ink列为第6名，采集时显示98分。产品页将其定位为帮助文本减少模板化AI表达、同时保留事实和原意；这仍是开发方介绍，目前没有独立质量测试或对照样本。",
+    "type": "resource",
+    "subtype": "产品工具/写作",
+    "region": "海外",
+    "platform": "Product Hunt",
+    "url": "https://www.producthunt.com/products/ink-9",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "上升",
+      "signals": {
+        "views": "不可见",
+        "likes": "98 points",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对Product Hunt产品页及当日排名。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "第6名和98分为采集时页面显示值；产品保留事实、改写风格等效果尚未独立验证。"
+    },
+    "citations": [
+      {
+        "title": "Ink: Remove AI slop from text while keeping facts and meaning",
+        "url": "https://www.producthunt.com/products/ink-9",
+        "publisher": "Product Hunt / 产品方",
+        "date": "2026-12-10",
+        "relation": "平台发布/产品方自述"
+      }
+    ],
+    "evaluation": {
+      "editor": "内容工具从生成转向编辑和风格控制，值得看它能否在改变措辞时稳定保留事实；榜单名次不能代表长期采用。",
+      "community": "Product Hunt展示今日排名和产品介绍，缺少长期评价样本。",
+      "sentiment": "中性",
+      "source": "Product Hunt发布页与产品方描述。"
+    },
+    "tags": [
+      "Product Hunt",
+      "写作工具",
+      "AI编辑",
+      "内容创作"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Broadcom第四财季营收354亿美元，AI半导体收入同比增长245%",
+    "summary": "Broadcom向SEC提交的财报显示，2026财年第四季营收354亿美元，同比增97%，其中AI半导体收入223亿美元，同比增245%。公司给出2027财年第一季营收约387亿美元的指引；收入和预测按公司财报口径，指引尚未实现。",
+    "type": "news",
+    "subtype": "财经/半导体业绩",
+    "region": "海外",
+    "platform": "SEC（Broadcom公告）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对Broadcom向美国SEC提交的第四财季业绩公告。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "业绩数据按公司披露口径；AI半导体收入和下一季指引为管理层披露及预测，不是独立行业统计。"
+    },
+    "citations": [
+      {
+        "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "publisher": "美国SEC / Broadcom",
+        "date": "2026-12-09",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "AI半导体收入在Broadcom财报中快速增长，能作为AI基础设施需求的企业案例；单家公司业绩不能直接外推全行业，也不构成投资建议。",
+      "community": "官方财报页面未提供社区讨论信号。",
+      "sentiment": "中性",
+      "source": "美国SEC存档的Broadcom财报公告。"
+    },
+    "tags": [
+      "Broadcom",
+      "AI芯片",
+      "半导体",
+      "财报",
+      "数据中心"
+    ],
+    "needs": [],
+    "leads": []
+  },
+  {
+    "title": "Spotify计划裁撤约400人，另有约250个岗位面临2027年调整",
+    "summary": "Spotify于12月9日在Newsroom公布组织调整，拟裁撤约400名员工、约占员工总数5%；部分国家另有咨询中的变动，可能影响2027年约250个岗位。公司称调整服务于战略重点和工作简化；官方公告没有将裁员直接归因于AI。",
+    "type": "news",
+    "subtype": "商业/职场变动",
+    "region": "海外",
+    "platform": "Spotify Newsroom",
+    "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "未知",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "已核实",
+      "method": "核对Spotify Newsroom公告与公司向SEC提交的6-K文件，并参考TechCrunch报道。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "公司确认约400人调整；额外约250个岗位仍受部分国家员工委员会协商影响，尚非已完成裁员。公告未称裁员由AI直接导致。"
+    },
+    "citations": [
+      {
+        "title": "An Update on December 2026 Organizational Changes",
+        "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+        "publisher": "Spotify Newsroom",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Spotify Technology S.A. Form 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm",
+        "publisher": "美国SEC / Spotify",
+        "date": "2026-12-09",
+        "relation": "官方"
+      },
+      {
+        "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+        "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-09",
+        "relation": "二手"
+      },
+      {
+        "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+        "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+        "publisher": "The Guardian",
+        "date": "2026-12-09",
+        "relation": "二手"
+      }
+    ],
+    "evaluation": {
+      "editor": "这轮调整涉及组织结构和就业变化，官方表述是聚焦战略与简化运营；不能仅凭行业AI背景将它归因于AI。",
+      "community": "媒体后续报道了员工及工会对岗位和办公地点变化的担忧；该反应来自报道采访，不代表所有员工意见。",
+      "sentiment": "争议",
+      "source": "Spotify公告和SEC文件确认人数及安排，媒体补充组织背景。"
+    },
+    "tags": [
+      "Spotify",
+      "裁员",
+      "音乐产业",
+      "企业重组",
+      "职场"
+    ],
+    "needs": [],
+    "leads": [
+      {
+        "target": "公众号",
+        "headline": "Spotify裁员约400人：公司称要简化组织，AI不是官方解释",
+        "angle": "从公司组织调整和音乐业务变化切入，区分官方说明与外界归因。",
+        "outline": [
+          "约400人及约5%的规模",
+          "另有约250个岗位受2027年协商安排影响",
+          "Spotify对本轮调整的官方解释",
+          "行业报道提到的AI背景与公司原文之间的区别"
+        ],
+        "audience": "互联网从业者、职场读者与音乐产业关注者",
+        "timeliness": "本周",
+        "priority": "高",
+        "risk": "不要把裁员直接写成AI替代岗位；部分变动尚在协商。",
+        "basis": "Spotify Newsroom公告、SEC 6-K及媒体报道"
+      },
+      {
+        "target": "今日头条",
+        "headline": "Spotify宣布裁员约400人，另有250个岗位可能在2027年调整",
+        "angle": "简明列出已确认人数、比例和仍待协商的岗位变化。",
+        "outline": [
+          "裁员约400人，占员工约5%",
+          "部分国家另有约250个岗位可能受影响",
+          "公司公布的组织调整理由",
+          "补充说明AI并非官方公布的直接裁员理由"
+        ],
+        "audience": "科技行业与职场资讯读者",
+        "timeliness": "当日",
+        "priority": "高",
+        "risk": "使用“计划/可能影响”，不要把协商中的岗位写成已裁撤。",
+        "basis": "Spotify官方公告及SEC文件"
+      }
+    ]
+  },
+  {
+    "title": "Hercules获4,100万美元A轮融资，瞄准企业级定制软件",
+    "summary": "TechCrunch于12月9日报道，AI软件初创Hercules完成4,100万美元A轮融资，由General Catalyst领投，a16z等参投；公司称产品面向CRM、ERP及供应链管理等业务系统，并提供部署、权限和维护基础设施。客户迁移及效率案例来自创始人和客户陈述，尚未独立审计。",
+    "type": "news",
+    "subtype": "科技商业/企业软件",
+    "region": "海外",
+    "platform": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "publishedAt": "2026-12-09T09:00:00-08:00",
+    "collectedAt": "2026-12-10T22:28:25+08:00",
+    "image": null,
+    "heat": {
+      "stage": "新出现",
+      "signals": {
+        "views": "不可见",
+        "likes": "不可见",
+        "comments": "不可见",
+        "shares": "不可见"
+      }
+    },
+    "verification": {
+      "status": "部分核实",
+      "method": "核对TechCrunch融资采访和Hercules创始人发布的融资公告。",
+      "verifiedAt": "2026-12-10T22:28:25+08:00",
+      "notes": "融资信息可由公司公告核对；客户迁移、营收和效率提升数据为公司或受访客户陈述，未独立审计。"
+    },
+    "citations": [
+      {
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "publisher": "TechCrunch",
+        "date": "2026-12-09",
+        "relation": "二手/采访"
+      },
+      {
+        "title": "Hercules raises $41M Series A",
+        "url": "https://hercules.app/blog/series-a",
+        "publisher": "Hercules",
+        "date": "2026-12-09",
+        "relation": "官方"
+      }
+    ],
+    "evaluation": {
+      "editor": "AI构建工具开始尝试承担CRM、ERP等业务系统的部署和维护工作；真正的门槛是安全、权限、可迁移性和长期运维，而非生成代码本身。",
+      "community": "报道以公司创始人和客户案例为主，暂无独立采用效果评估。",
+      "sentiment": "中性",
+      "source": "TechCrunch采访与Hercules创始人融资公告；业绩案例来自公司及客户陈述。"
+    },
+    "tags": [
+      "Hercules",
+      "AI编程",
+      "企业软件",
+      "CRM",
+      "ERP",
+      "融资"
+    ],
+    "needs": [],
+    "leads": []
+  }
+]
