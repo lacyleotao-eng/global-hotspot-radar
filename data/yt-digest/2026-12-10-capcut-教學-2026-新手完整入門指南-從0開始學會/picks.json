@@ -1,0 +1,82 @@
+[
+  {
+    "src": "t0501.png",
+    "out": "01-capcut-flower-broll.jpg",
+    "crop": [
+      0.2,
+      0.03,
+      1.0,
+      0.56
+    ]
+  },
+  {
+    "src": "t0042.png",
+    "out": "02-capcut-main-workspace.jpg",
+    "crop": [
+      0.0,
+      0.03,
+      1.0,
+      0.56
+    ]
+  },
+  {
+    "src": "t0150.png",
+    "out": "03-capcut-video-panel.jpg",
+    "crop": [
+      0.75,
+      0.05,
+      0.99,
+      0.3
+    ]
+  },
+  {
+    "src": "t0865.png",
+    "out": "04-capcut-seaside-broll.jpg",
+    "crop": [
+      0.416,
+      0.055,
+      0.95,
+      0.56
+    ]
+  },
+  {
+    "src": "t0679.png",
+    "out": "05-capcut-text-preview-flower.jpg",
+    "crop": [
+      0.437,
+      0.06,
+      0.96,
+      0.28
+    ]
+  },
+  {
+    "src": "t0930.png",
+    "out": "06-capcut-auto-subtitles-panel.jpg",
+    "crop": [
+      0.0,
+      0.11,
+      0.36,
+      0.42
+    ]
+  },
+  {
+    "src": "t1063.png",
+    "out": "07-capcut-color-controls.jpg",
+    "crop": [
+      0.72,
+      0.075,
+      0.99,
+      0.39
+    ]
+  },
+  {
+    "src": "t1209.png",
+    "out": "08-capcut-export-settings.jpg",
+    "crop": [
+      0.49,
+      0.14,
+      1.0,
+      0.7
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "BV1KXZbYVEWb",
+  "bvid": "BV1KXZbYVEWb",
+  "source": "bilibili",
+  "aid": 114261212795705,
+  "cid": 29178595919,
+  "title": "Intel Ultra 9 285HX评测：新一代游戏本处理器表现如何？",
+  "channel": "笔吧评测室",
+  "channelMid": 367877,
+  "duration": 1422,
+  "viewCount": 511723,
+  "uploadDate": "2025-04-01",
+  "webpage": "https://www.bilibili.com/video/BV1KXZbYVEWb",
+  "category": "数码测评 / 选购",
+  "categoryKey": "gadget",
+  "guideTitle": "285HX评测别只看跑分：先核这4组条件",
+  "dek": "这支 2025 年的单机评测，用固定功耗跑分、十款游戏和多种应用拆解 Ultra 9 285HX。先看测试功耗和设置，再判断数据能不能套到你要买的整机。",
+  "steps": 10,
+  "images": 8,
+  "cover": "img/01-test-platform.jpg",
+  "digestAt": "2026-12-10",
+  "stats": {
+    "view": 511723,
+    "like": 13260,
+    "favorite": 1859,
+    "coin": 1824,
+    "danmaku": 1340,
+    "reply": 2292,
+    "share": 913
+  },
+  "transcriptSource": "local-asr:faster-whisper-small",
+  "note": "型号以视频标题及画面标签校对；ASR 对部分型号/术语有误识别，未据此推断缺失参数。单机评测与2025年驱动、游戏版本相关，不代表所有 285HX 笔记本或当前购买排名。"
+}

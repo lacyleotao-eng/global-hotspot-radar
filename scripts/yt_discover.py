@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "data" / "yt-digest" / "inbox"
 INDEX = ROOT / "data" / "yt-digest" / "index.json"
+DIGEST = ROOT / "data" / "yt-digest"
 COOKIES = "/tmp/yt_cookies.txt"
 
 # 每天要发的篇数（站点、选题、质检都读这个口径）
@@ -187,9 +188,29 @@ def used_video_ids():
             plan = json.loads(plan_path.read_text("utf-8"))
             ids |= {it.get("videoId") for it in (plan.get("items") or [])
                     if it.get("status") == "abandoned" and it.get("videoId")}
+            ids |= {entry.get("videoId") for entry in (plan.get("screeningLog") or [])
+                    if isinstance(entry, dict) and entry.get("videoId")}
         except Exception:
             pass
     return ids
+
+
+def completed_plain_categories(today):
+    """Types already used by today's ordinary YouTube guides."""
+    categories = set()
+    for directory in DIGEST.glob(f"{ymd(today)}-*"):
+        if not directory.is_dir() or not (directory / "article.html").exists():
+            continue
+        try:
+            meta = json.loads((directory / "meta.json").read_text("utf-8"))
+        except Exception:
+            continue
+        if meta.get("source", "youtube") == "bilibili" or meta.get("series") == "gd-family":
+            continue
+        category = meta.get("categoryKey")
+        if category:
+            categories.add(category)
+    return categories
 
 
 def slugify(text, maxlen=42):
@@ -218,12 +239,20 @@ def main():
     ap.add_argument("--max-dur", type=int, default=2400)
     args = ap.parse_args()
 
+    today = date.today()
+    done_types = completed_plain_categories(today)
     n_types = max(1, min(args.n_types, len(QUERIES)))
     if args.types:
-        types = [t.strip() for t in args.types.split(",") if t.strip()]
+        requested_types = [t.strip() for t in args.types.split(",") if t.strip()]
+        types = [t for t in requested_types if t not in done_types]
+        skipped_types = [t for t in requested_types if t in done_types]
+        if skipped_types:
+            print(f"[dedup] 当日已完成类型，本次跳过：{', '.join(skipped_types)}")
     else:
-        keys = list(QUERIES.keys())
-        seed = int(date.today().strftime("%Y%m%d"))
+        keys = [t for t in QUERIES if t not in done_types]
+        if done_types:
+            print(f"[dedup] 当日已完成类型，本次跳过：{', '.join(sorted(done_types))}")
+        seed = int(today.strftime("%Y%m%d"))
         rnd = random.Random(seed)
         types = rnd.sample(keys, min(n_types, len(keys)))
 
@@ -232,8 +261,6 @@ def main():
         cookie_args = ["--cookies", COOKIES]
     else:
         print("[warn] 没有 cookie 文件，YouTube 很可能要求登录验证")
-
-    today = date.today()
 
     used = used_video_ids()
     if used:
@@ -390,15 +417,31 @@ def write_plan(today, picks, types, append_existing=False, max_days=365, min_vie
     - 已有计划时保留原 slug 与 status（不覆盖当天已写/已弃的进度）。
     """
     path = INBOX / f"{ymd(today)}-plan.json"
+    done_types = completed_plain_categories(today)
     old = {}
     existing_items = []
+    screening_log = []
     if path.exists():
         try:
-            for it in (json.loads(path.read_text("utf-8")).get("items") or []):
+            old_plan = json.loads(path.read_text("utf-8"))
+            screening_log = list(old_plan.get("screeningLog") or [])
+            logged_ids = {entry.get("videoId") for entry in screening_log
+                          if isinstance(entry, dict) and entry.get("videoId")}
+            for it in (old_plan.get("items") or []):
                 old[it.get("videoId")] = it
+                if it.get("status") == "abandoned" and it.get("videoId") not in logged_ids:
+                    screening_log.append({
+                        "videoId": it.get("videoId"),
+                        "slug": it.get("slug", ""),
+                        "title": it.get("title", ""),
+                        "categoryKey": it.get("categoryKey", ""),
+                        "reason": it.get("notes", "未写原因"),
+                    })
+                    logged_ids.add(it.get("videoId"))
                 published = upload_day({"upload_date": it.get("publishedAt")})
                 age_days = (today - published).days if published else -1
-                if (append_existing and it.get("status") != "abandoned" and published
+                if (append_existing and it.get("status") != "abandoned"
+                        and it.get("categoryKey") not in done_types and published
                         and age_days >= 0):
                     in_date_window = not max_days or age_days <= max_days
                     raw_views = it.get("views")
@@ -472,6 +515,7 @@ def write_plan(today, picks, types, append_existing=False, max_days=365, min_vie
         "target": DAILY_TARGET,
         "buffer": max(0, len(items) - DAILY_TARGET),
         "planned": len(items),
+        "screeningLog": screening_log,
         "items": items,
     }
     path.write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")

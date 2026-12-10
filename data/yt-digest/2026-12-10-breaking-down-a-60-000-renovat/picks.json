@@ -1,0 +1,38 @@
+[
+  {
+    "src": "t0028.png",
+    "out": "01-living-entrance.jpg"
+  },
+  {
+    "src": "t0045.png",
+    "out": "02-kitchen-cabinet-area.jpg"
+  },
+  {
+    "src": "t0072.png",
+    "out": "03-flooring-finished.jpg"
+  },
+  {
+    "src": "t0090.png",
+    "out": "04-bathroom-floor.jpg"
+  },
+  {
+    "src": "t0145.png",
+    "out": "05-bathroom-vanity.jpg"
+  },
+  {
+    "src": "t0153.png",
+    "out": "06-kitchen-plinth.jpg"
+  },
+  {
+    "src": "t0201.png",
+    "out": "07-entryway-carpentry.jpg"
+  },
+  {
+    "src": "t0338.png",
+    "out": "08-electrical-ceiling.jpg"
+  },
+  {
+    "src": "t0393.png",
+    "out": "09-bathroom-door.jpg"
+  }
+]

@@ -3,152 +3,1025 @@
  "target": 4,
  "buffer": 3,
  "planned": 7,
- "items": [
+ "screeningLog": [
   {
    "videoId": "8kvkECEoy4U",
-   "url": "https://www.youtube.com/watch?v=8kvkECEoy4U",
-   "title": "codex + capcut ，AI自动剪辑视频，安装到操作，新手教程",
-   "channel": "三少科技",
-   "duration": 450,
-   "views": 10600,
-   "viewsKnown": true,
-   "publishedAt": "20261118",
-   "ageDays": 22,
-   "freshnessTier": "preferred",
-   "fallbackReason": "",
-   "categoryKey": "create",
-   "score": 2,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
    "slug": "2026-12-10-codex-capcut-ai自动剪辑视频-安装到操作-新手",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 0
+   "title": "codex + capcut ，AI自动剪辑视频，安装到操作，新手教程",
+   "categoryKey": "create",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
    "videoId": "cCe5CFAxxSM",
-   "url": "https://www.youtube.com/watch?v=cCe5CFAxxSM",
-   "title": "I Renovated a House, Here's What it Cost (Full Breakdown UK)",
-   "channel": "Joe Hiscott",
-   "duration": 541,
-   "views": 51088,
-   "viewsKnown": true,
-   "publishedAt": "20261021",
-   "ageDays": 50,
-   "freshnessTier": "preferred",
-   "fallbackReason": "",
-   "categoryKey": "home",
-   "score": 2,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
    "slug": "2026-12-10-i-renovated-a-house-here-s-wha",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 0
+   "title": "I Renovated a House, Here's What it Cost (Full Breakdown UK)",
+   "categoryKey": "home",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
    "videoId": "6I4A37O_ZSg",
-   "url": "https://www.youtube.com/watch?v=6I4A37O_ZSg",
-   "title": "加拿大亲属约定全攻略：哪些不用请律师？手把手教你写 Gift Letter 避开万元遗产费！",
-   "channel": "岁月不老方",
-   "duration": 485,
-   "views": 6,
-   "viewsKnown": true,
-   "publishedAt": "20261101",
-   "ageDays": 39,
-   "freshnessTier": "fallback",
-   "fallbackReason": "播放量不足10000",
-   "categoryKey": "law",
-   "score": 6,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
    "slug": "2026-12-10-加拿大亲属约定全攻略-哪些不用请律师-手把手教你写-gift",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 0
+   "title": "加拿大亲属约定全攻略：哪些不用请律师？手把手教你写 Gift Letter 避开万元遗产费！",
+   "categoryKey": "law",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
-   "videoId": "oej9aFYJP90",
-   "url": "https://www.youtube.com/watch?v=oej9aFYJP90",
-   "title": "训犬高手 91 马犬跳背的训练方法",
-   "channel": "世界真神奇",
-   "duration": 774,
-   "views": 5,
-   "viewsKnown": true,
-   "publishedAt": "20260324",
-   "ageDays": 261,
-   "freshnessTier": "fallback",
-   "fallbackReason": "播放量不足10000",
+   "videoId": "E6zOPgeVAA0",
+   "slug": "2026-12-10-pet-e6zopgev",
+   "title": "训犬高手 63 利用关笼子训练吠叫的方法",
    "categoryKey": "pet",
-   "score": 2,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
-   "slug": "2026-12-10-pet-oej9afyj",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 0
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
-   "videoId": "ea7QFaE_gSY",
-   "url": "https://www.youtube.com/watch?v=ea7QFaE_gSY",
-   "title": "【2026最新】我是如何剪輯影片的？10個從素材到成片的完整剪輯流程核心技巧大公開！如何在完全沒有知識的情況下開始影片剪輯？用什麼剪？剪多久？如何粗剪？如何精剪？剪輯思路、AI自動剪輯工具全部告訴你。",
-   "channel": "孔老師AI研習社",
-   "duration": 881,
-   "views": 17303,
-   "viewsKnown": true,
-   "publishedAt": "20251223",
-   "ageDays": 352,
-   "freshnessTier": "preferred",
-   "fallbackReason": "",
+   "videoId": "NZ_zRWNCWF0",
+   "slug": "2026-12-10-create-nz_zrwnc",
+   "title": "【第2集】剪辑零基础入门教程，一口气学会剪辑，剪映视频剪辑教学2026专业版从入门到精通，零基础电脑版剪映教程",
    "categoryKey": "create",
-   "score": 2,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
-   "slug": "2026-12-10-create-ea7qfae_",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 1
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
    "videoId": "fYEPnE4TAXs",
-   "url": "https://www.youtube.com/watch?v=fYEPnE4TAXs",
-   "title": "We Spent $19260 on our 3 Room BTO Renovation: Cost Breakdown",
-   "channel": "Fellow Neighbour",
-   "duration": 789,
-   "views": 21744,
-   "viewsKnown": true,
-   "publishedAt": "20260117",
-   "ageDays": 327,
-   "freshnessTier": "preferred",
-   "fallbackReason": "",
-   "categoryKey": "home",
-   "score": 2,
-   "hasSubs": false,
-   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
    "slug": "2026-12-10-we-spent-19260-on-our-3-room-b",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
-   "buffer": 1
+   "title": "We Spent $19260 on our 3 Room BTO Renovation: Cost Breakdown",
+   "categoryKey": "home",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
   },
   {
    "videoId": "NVLt3DytSgs",
-   "url": "https://www.youtube.com/watch?v=NVLt3DytSgs",
+   "slug": "2026-12-10-law-nvlt3dyt",
    "title": "二手车合同怎么签？这几个关键点写进去才不会被坑！",
-   "channel": "Old Li",
-   "duration": 1543,
-   "views": 79,
+   "categoryKey": "law",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "-EjyrSg30as",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "259Be8bcca0",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "76agreCO4pc",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "8I1jln0tVk4",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "LJoSJ13AQOE",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "aGFHLCYM_F4",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "azpJtOIj_Ho",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "dJrwRck_610",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "ea7QFaE_gSY",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "oQa13wNuR-I",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "oej9aFYJP90",
+   "reason": "本轮字幕核验无字幕；已弃，避免重复请求"
+  },
+  {
+   "videoId": "2qPRImCv21Y",
+   "slug": "2026-12-10-create-2qprimcv",
+   "title": "（全字幕版）剪映最新版教程，剪辑零基础入门教程，2025最新剪映电脑版教程，全套剪映视频剪辑教学，新手入门剪映电脑专业版！ p12 12. 画面基础界面",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "S18w7FD_Jvg",
+   "slug": "2026-12-10-the-real-cost-of-our-abandoned",
+   "title": "The REAL Cost of Our Abandoned House Renovation",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "OEQFTVoVGHk",
+   "slug": "2026-12-10-law-oeqftvov",
+   "title": "纽约一线| 创业签协议不规范暗藏法律风险| 创业伙伴最好要签署股东协议",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "kcrBaiN2mTc",
+   "slug": "2026-12-10-pet-kcrbain2",
+   "title": "训犬高手 15 室外占有欲望的培养方法",
+   "categoryKey": "pet",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "rd49u3p9PeE",
+   "slug": "2026-12-10-create-rd49u3p9",
+   "title": "（全字幕版）剪映最新版教程，剪辑零基础入门教程，2025最新剪映电脑版教程，全套剪映视频剪辑教学，新手入门剪映电脑专业版！ p10 10. 视频包装-特效",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕；期间出现一次 DNS 解析错误）"
+  },
+  {
+   "videoId": "1Juki56FX44",
+   "slug": "2026-12-10-how-much-does-a-bathroom-remod",
+   "title": "How Much Does a Bathroom Remodel REALLY Cost?",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "aY94j-drdYM",
+   "slug": "2026-12-10-16分钟丨10年外贸经验丨6步从小白到ceo的外贸全流程",
+   "title": "16分钟丨10年外贸经验丨6步从小白到CEO的外贸全流程",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "GmE5oaffo9M",
+   "slug": "2026-12-10-create-gme5oaff",
+   "title": "【剪映教程】时间轴的使用 剪映电脑版剪辑教学（从入门到精通实用版）",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "6_utTsTPk4U",
+   "slug": "2026-12-10-create-6_uttstp",
+   "title": "（全字幕版）剪映最新版教程，剪辑零基础入门教程，2025最新剪映电脑版教程，全套剪映视频剪辑教学，新手入门剪映电脑专业版！ p05 5. 时间线轨道",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "2PXk9oDfoko",
+   "slug": "2026-12-10-全面公开我的-ai-剪辑工作流-codex-从-0-到-1",
+   "title": "全面公开我的 AI 剪辑工作流：Codex 从 0 到 1 剪辑教程｜AI 剪辑提效 3 倍的秘诀｜Codex｜ChatGPT｜AI 视频剪辑",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "K5HtElElT6k",
+   "slug": "2026-12-10-renovation-cost-breakdown-what",
+   "title": "Renovation Cost Breakdown: What I Spent on a Flip!",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "v_xE9ipyZIM",
+   "slug": "2026-12-10-租賃到期沒續簽-當心收不回房子-下-視在哈law-施宇宸律師",
+   "title": "租賃到期沒續簽 當心收不回房子！(下) | 視在哈LAW | 施宇宸律師＆陳宇安律師 x LINE TODAY",
+   "categoryKey": "law",
+   "reason": "字幕列表显示有轨，但 yt-dlp 下载无字幕（五种语言均失败）"
+  },
+  {
+   "videoId": "JAX3vjEpeMs",
+   "slug": "2026-12-10-pet-jax3vjep",
+   "title": "训犬高手 8 训练狗狗进笼子的方法",
+   "categoryKey": "pet",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "D9qJeMp7_-8",
+   "slug": "2026-12-10-create-d9qjemp7",
+   "title": "一周带你学会PR剪辑教程！从零开始学剪辑（2026新手入门实用版）自学强推，带你少走99%的弯路！",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "97JEWmOjW0I",
+   "slug": "2026-12-10-washroom-renovation-costing-20",
+   "title": "Washroom renovation costing 2025 | all rates with details #interiordesign #washroomdesign #washroom",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "EpbunxEWTVY",
+   "slug": "2026-12-10-law-epbunxew",
+   "title": "澳洲找月嫂必看 | 月嫂价格？月嫂工作职责？如何签合同？如何避开雷和坑 | 一篇解决所有问题",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "L81KlhenkeI",
+   "slug": "2026-12-10-create-l81klhen",
+   "title": "视频拍摄剪辑完整教学流程来啦！ 干货满满赶快收藏！#剪辑教程 #拍摄技巧 #拉片教学",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "qdm4s6mpFAM",
+   "slug": "2026-12-10-inside-matt-s-budget-renovatio",
+   "title": "Inside Matt's Budget Renovation of His Victorian Terrace in North London",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "94I2rcCfqzk",
+   "slug": "2026-12-10-law-94i2rccf",
+   "title": "在中国，为博眼球用AI造谣假新闻，骗惨警察，后果非常严重，最高可能判七年，有人已经被抓了。",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "23YUaYjp6i8",
+   "slug": "2026-12-10-pet-23yuayjp",
+   "title": "训犬高手 105 卧的姿势不正确的纠正方法",
+   "categoryKey": "pet",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "ERL0DUKSO9w",
+   "slug": "2026-12-10-create-erl0duks",
+   "title": "20分钟剪辑电影和短剧，全流程教学，电影解说#剪辑教程 #剪辑软件#电影解说 #短剧解说#ai剪辑软件",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "v8NMf_XZqXo",
+   "slug": "2026-12-10-how-to-estimate-renovation-cos",
+   "title": "How to Estimate Renovation Costs (2025 Formula)",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "XTP4afaJdAc",
+   "slug": "2026-12-10-law-xtp4afaj",
+   "title": "离谱！100份劳动合同没有1份合规！这8个坑你遇到过吗？【Bigger研究所】",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "L8PveZ5qEwg",
+   "slug": "2026-12-10-create-l8pvez5q",
+   "title": "2025年，到底用什么剪辑软件？",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "AyK_Z0xM0A8",
+   "slug": "2026-12-10-transforming-renovating-an-old",
+   "title": "Transforming & Renovating an Old London Victorian House into a Dream Home",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "d-DRcgTwyog",
+   "slug": "2026-12-10-law-d-drcgtw",
+   "title": "盖房子吗？签建筑合同，千万要避开这15个坑！【凯文房观032】",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "kctKV8H9p4Q",
+   "slug": "2026-12-10-pet-kctkv8h9",
+   "title": "训犬高手 4 训犬的基本方法",
+   "categoryKey": "pet",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "ox9adlGMdv4",
+   "slug": "2026-12-10-create-ox9adlgm",
+   "title": "卸载剪映后，我用这款AI剪辑软件，从爆肝“周更”卷到“日更”！剪映替代|文字转语音|文字转语音|语音转文 字| AI剪辑软件  |Filmora教学",
+   "categoryKey": "create",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "UR5lc_MwJy0",
+   "slug": "2026-12-10-how-much-does-a-full-gut-renov",
+   "title": "How Much Does a Full Gut Renovation Really Cost? Full Breakdown",
+   "categoryKey": "home",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "6OQRhTLxtKY",
+   "slug": "2026-12-10-law-6oqrhtlx",
+   "title": "李律师在你身边（82）美国购房法律常识第二讲-定金",
+   "categoryKey": "law",
+   "reason": "无字幕轨（五种语言均未取得字幕）"
+  },
+  {
+   "videoId": "SE3f2ztonPE",
+   "slug": "2026-12-10-create-se3f2zto",
+   "title": "【AI剪辑】AI时代如何高效剪辑？给初学者的视频剪辑指南，5个AI技巧彻底掌握剪辑 | 剪辑软件 | Filmora",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "u3hWZpq36C4",
+   "slug": "2026-12-10-melbourne-reno-in-30-days-in-2",
+   "title": "Melbourne Reno in 30 days in 2025! Complete behind the scenes - With Todd & Bianca Sloan & Freddy",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "myHl69F3K94",
+   "slug": "2026-12-10-law-myhl69f3",
+   "title": "别被忽悠了！深扒德国HR“体面黑话”，入职秒变绝望牛马！",
+   "categoryKey": "law",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "cBUk-UTLVEo",
+   "slug": "2026-12-10-pet-cbuk-utl",
+   "title": "主人每天餵狗50次，活生生把柴犬養成了豬，誰知訓犬師得知真相後，竟把主人訓哭了",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "VyLX5HkHEls",
+   "slug": "2026-12-10-我是如何剪輯vlog的-影片調色技巧-bgm哪裡找-快速上字",
+   "title": "我是如何剪輯VLOG的？💻✨｜影片調色技巧、BGM哪裡找、快速上字幕的方法｜後期過程全公開 ｜How I edit my videos",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "8Uq2_YeFlaI",
+   "slug": "2026-12-10-bathroom-renovation-costs-2025",
+   "title": "Bathroom Renovation Costs 2025: How Much Should You Budget?",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "qMQH-3_8qwY",
+   "slug": "2026-12-10-law-qmqh-3_8",
+   "title": "李律师在你身边（83）美国购房法律常识第三讲 - 房屋检查",
+   "categoryKey": "law",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "5RO6VvwrmlA",
+   "slug": "2026-12-10-create-5ro6vvwr",
+   "title": "必會的剪輯手法！學習奧斯卡最佳剪輯作品的技巧和思路，乾貨滿滿！｜HusseinsDrama",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "pjzOCDsCXN8",
+   "slug": "2026-12-10-how-much-does-a-full-house-ren",
+   "title": "How Much Does a Full House Renovation Really Cost in the UK?",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "pKANyOyZVG4",
+   "slug": "2026-12-10-law-pkanyoyz",
+   "title": "李律师在你身边（81）美国购房法律常识第一讲关于合同的成立",
+   "categoryKey": "law",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "GLtdnCt10Uc",
+   "slug": "2026-12-10-pet-gltdnct1",
+   "title": "训犬高手 79 后退的第一阶段训练方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "V5BhN90PdTc",
+   "slug": "2026-12-10-create-v5bhn90p",
+   "title": "我如何剪视频？给初学者的视频剪辑指南！剪辑工具推荐｜剪辑思路总结｜视频创作秘诀 by 极地手记",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "IV0EEu4QSvQ",
+   "slug": "2026-12-10-discovering-how-much-my-renova",
+   "title": "Discovering How Much My Renovation Total Cost Adds Up!",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "LkRWxBqZdUE",
+   "slug": "2026-12-10-law-lkrwxbqz",
+   "title": "签署购屋合约注意事项；购屋违约时该怎么办；办理房屋过户注意事项；房屋使用的法律问题；《美国生活实用法律手册》第18期",
+   "categoryKey": "law",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "14XmF5aosjk",
+   "slug": "2026-12-10-create-14xmf5ao",
+   "title": "AI 剪片神器：從素材到上字幕，自動化你的剪輯流程",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "6opYCC6nJqA",
+   "slug": "2026-12-10-avoid-these-5-costly-victorian",
+   "title": "Avoid These 5 Costly Victorian Terrace Renovation Mistakes!",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "m-dhtGEqT6U",
+   "slug": "2026-12-10-law-m-dhtgeq",
+   "title": "北京租房合同范本大修！租期内房东不得任性涨租金",
+   "categoryKey": "law",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "sFNIjQHXNYU",
+   "slug": "2026-12-10-pet-sfnijqhx",
+   "title": "训狗卡壳、总是半途而废？揭秘顶级训犬师的“拆半救场法”与5大破戒禁忌！",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "On1Emt5XQ7o",
+   "slug": "2026-12-10-create-on1emt5x",
+   "title": "如何剪辑 | 视频剪辑秘密大公开 | 剪多久/用什么剪/背景音乐/如何粗剪？",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "O00WAdxGnDc",
+   "slug": "2026-12-10-the-real-cost-of-a-kitchen-ren",
+   "title": "The Real Cost of a Kitchen Renovation in 2024!",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "PYioXSLaZw8",
+   "slug": "2026-12-10-pet-pyioxsla",
+   "title": "训犬高手 6 刺激方法的使用要点",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "J6Tq3hw5SWs",
+   "slug": "2026-12-10-create-j6tq3hw5",
+   "title": "【干货】一小时上手达芬奇剪辑！第一集：入门简介",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "DOavrXkSwuo",
+   "slug": "2026-12-10-how-much-does-a-kitchen-cost-r",
+   "title": "How much does a kitchen cost? Renovation | DIY | Remodel",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "E4EfvcPSems",
+   "slug": "2026-12-10-pet-e4efvcps",
+   "title": "训犬高手 13 占有欲望的提高方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "GhTItlAQd_o",
+   "slug": "2026-12-10-create-ghtitlaq",
+   "title": "[剪辑教程]1.视频剪辑工具的选择和工作流程简介",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "s4OQP_iXOrw",
+   "slug": "2026-12-10-don-t-make-these-20-outdated-i",
+   "title": "Don't make these 20 outdated interior mistakes | Renovate your home with trending design | Decor",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "s2HtF5SqUqw",
+   "slug": "2026-12-10-pet-s2htf5sq",
+   "title": "训犬高手 85 随行中坐的训练训练方法与技巧",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "qnLqVbmYtTY",
+   "slug": "2026-12-10-chatgpt-codex-自動剪片完整教學-從原始素材到成",
+   "title": "ChatGPT Codex 自動剪片完整教學：從原始素材到成片，附上完整剪輯Skill #AI剪輯 #codex",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "V2dhW9PJ9Kw",
+   "slug": "2026-12-10-80-000-kitchen-renovation-pric",
+   "title": "$80,000 Kitchen Renovation - Pricing Breakdown of a Complete Kitchen Remodel | Cabinet Creations",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "c0LRyE-AOg0",
+   "slug": "2026-12-10-pet-c0lrye-a",
+   "title": "训犬高手 98 各种障碍的训练方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "aoeU2Nxg13U",
+   "slug": "2026-12-10-create-aoeu2nxg",
+   "title": "新手影片剪輯軟體教學 | AI字幕 | 剪輯技巧  | 濾鏡 | 綠幕 | 配樂| 後製通通有！",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "TXp3UwUaEFE",
+   "slug": "2026-12-10-how-much-does-it-cost-to-renov",
+   "title": "How Much Does It Cost To Renovate A House? UK Property",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "3_duJucYLSw",
+   "slug": "2026-12-10-pet-3_dujucy",
+   "title": "训犬高手 10 亲和关系的训练方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "wjhr1Znme_A",
+   "slug": "2026-12-10-01fcp教学-剪辑视频全流程",
+   "title": "01FCP教学——剪辑视频全流程",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "YJjKUzeRVWc",
+   "slug": "2026-12-10-how-much-does-a-1970s-full-hou",
+   "title": "How Much Does A 1970s Full House Renovation Cost?",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "ievQYzwBYgE",
+   "slug": "2026-12-10-pet-ievqyzwb",
+   "title": "训犬高手 114 上墙的训练方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "XhJGGdPcNbI",
+   "slug": "2026-12-10-breaking-down-a-60-000-renovat",
+   "title": "Breaking down a $60,000 renovation | Japandi | Singapore HDB Renovation",
+   "categoryKey": "home",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "91aAlxcmqYo",
+   "slug": "2026-12-10-pet-91aalxcm",
+   "title": "训犬高手 116 不同指令连在一起的纠正方法",
+   "categoryKey": "pet",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "ydFvA29KtzE",
+   "slug": "2026-12-10-create-ydfva29k",
+   "title": "有被卷到！剪映——更适合中国人体质的剪辑软件",
+   "categoryKey": "create",
+   "reason": "字幕轨道均不可用，脚本返回无字幕"
+  },
+  {
+   "videoId": "OtxvB-JODB0",
+   "slug": "2026-12-10-home-vlog-ph-renovation-cost-f",
+   "title": "home vlog ph | renovation cost for my house in laguna",
+   "categoryKey": "home",
+   "reason": "当天普通线已有 home 类成稿，按每日四类不重复规则跳过此条"
+  },
+  {
+   "videoId": "EiIASqo018o",
+   "slug": "2026-12-10-vlog教程-五个新手必学的vlog剪辑思路-剪辑技巧-旅拍",
+   "title": "VLOG教程 | 五个新手必学的VLOG剪辑思路+剪辑技巧！旅拍大神都在用！瞬间提升你的视频质量与高级感！",
+   "categoryKey": "create",
+   "reason": "YouTube页面未提供转写文稿，hasCaptions=false；字幕是普通攻略硬条件，退回"
+  },
+  {
+   "videoId": "ItBgqLfhmZk",
+   "slug": "2026-12-10-budget-house-renovation-4-mont",
+   "title": "BUDGET HOUSE RENOVATION 4 MONTHS IN 12 MINUTES | U.K 2025  | BEFORE & AFTER",
+   "categoryKey": "home",
+   "reason": "当天普通线已有 home 类成稿，按每日四类不重复规则跳过此条"
+  },
+  {
+   "videoId": "1BBTiAiSI0c",
+   "slug": "2026-12-10-pet-1bbtiais",
+   "title": "【训犬干货】狗狗定点上厕所学不会？知道这些细节新手小白也可以很快上手—border collie Mia",
+   "categoryKey": "pet",
+   "reason": "当天普通线已有 pet 类成稿，按每日四类不重复规则跳过此条"
+  },
+  {
+   "videoId": "FYEgcLTXRjQ",
+   "slug": "2026-12-10-fcpx-视频剪辑教程之01-界面工作流程",
+   "title": "FCPX 视频剪辑教程之01 界面工作流程",
+   "categoryKey": "create",
+   "reason": "YouTube 页面无 captions 且无转写文稿按钮；没有可引用的带时间戳 transcript，按无字幕硬规则弃稿"
+  },
+  {
+   "videoId": "QB30ItY9xUU",
+   "slug": "2026-12-10-i-spent-38-000-on-my-4-room-hd",
+   "title": "I Spent $38,000 on my 4-Room HDB Renovation. Here’s the Breakdown",
+   "categoryKey": "home",
+   "reason": "与今日已完成的 home 装修预算稿类别重复且题材高度近似；按每日类型不重样规则弃选，避免重复出稿"
+  },
+  {
+   "videoId": "xVAeeqFhrhA",
+   "slug": "2026-12-10-law-xvaeeqfh",
+   "title": "离职到底有多坑？无良公司在你离职后会动这些手脚！亲身经历教你如何避坑！",
+   "categoryKey": "law",
+   "reason": "抽查原片分镜以讲者正脸/口播为主，客观镜头不足8张，且内容偏个人离职经历，不是可复现办事流程"
+  },
+  {
+   "videoId": "Jmk6fdksG4s",
+   "slug": "2026-12-10-money-jmk6fdks",
+   "title": "这8个行业看着无聊，却悄悄诞生了大量的百万富翁。最没有意思，却最赚钱的8个行业，利润高到爆炸，连AI都抢不走的赚钱好行业",
+   "categoryKey": "money",
+   "reason": "分镜以讲者/评论为主，视频主要表达行业观点，无法改写成可复现的步骤指南"
+  },
+  {
+   "videoId": "Xeg6lv0ukxE",
+   "slug": "2026-12-10-life-xeg6lv0u",
+   "title": "北美程序员也顶不住了，从会计转行当程序员，AI时代我后悔了吗？面对北美裁员潮的真心话 ｜FIRE 以退为进",
+   "categoryKey": "life",
+   "reason": "题材为个人转行与裁员经历，属经历叙述/观点表达，不是可复现操作流程"
+  },
+  {
+   "videoId": "4bNHWzSTbDM",
+   "slug": "2026-12-10-real-pediatrician-s-guide-to-y",
+   "title": "Real Pediatrician's Guide to Your 1-Year Old - Milestones, Sleeping, Walking, and More!",
+   "categoryKey": "parenting",
+   "reason": "医疗健康建议风险且镜头为医生讲述，客观可用画面不足；不以专业背书替代可复现教程"
+  },
+  {
+   "videoId": "nYUJkwglHYw",
+   "slug": "2026-12-10-modern-minimalist-4-room-bto-r",
+   "title": "Modern Minimalist 4-Room BTO Renovation Part 1 | From Bare BTO to Dream Home ✨",
+   "categoryKey": "home",
+   "reason": "与今日已完成的 home 装修预算稿类别重复，且分镜为装修房屋巡览；不重复拆解同类题材"
+  },
+  {
+   "videoId": "q2vNzysq7Nk",
+   "slug": "2026-12-10-money-q2vnzysq",
+   "title": "2026年最容易赚钱的8個生意，每个人的一生都有三次机会，可以逆天改命，最好的机会出现了！错过一次要等20年，零成本就能开启的低门槛风口趋势，抓住时代暴利风口，普通人也能翻身！",
+   "categoryKey": "money",
+   "reason": "视频开头把成本10、售价50的毛利率算成88%（正确值为80%）；片子自述使用AI生成素材，内容以未核实商业点子为主，且多数配图是演讲者/文字卡，未达到可执行攻略与客观原片图要求。播放4,385、发布324天仅说明可作热度回退，不作为拒稿理由。",
+   "notes": "视频开头把成本10、售价50的毛利率算成88%（正确值为80%）；片子自述使用AI生成素材，内容以未核实商业点子为主，且多数配图是演讲者/文字卡，未达到可执行攻略与客观原片图要求。播放4,385、发布324天仅说明可作热度回退，不作为拒稿理由。"
+  },
+  {
+   "videoId": "hSXK6Y86fO8",
+   "slug": "2026-12-10-life-hsxk6y86",
+   "title": "轉行猴子的一生【下】 36歲被裁轉行AI黑洞 3萬學費換來送外賣 #wojak #中年危機 #轉行失敗 #裁員潮 #職場盲盒",
+   "categoryKey": "life",
+   "reason": "题材形态不符：戏剧化个人转行故事与观点，缺少可复现步骤"
+  },
+  {
+   "videoId": "azq1h17FzYo",
+   "slug": "2026-12-10-why-good-parenting-creates-cli",
+   "title": "Why “Good Parenting” Creates Clingy Kids",
+   "categoryKey": "parenting",
+   "reason": "抽帧后仅少数可裁出的玩具/环境图；客观现场图不足，最多3张AI示意图仍达不到8张总量"
+  },
+  {
+   "videoId": "MiSASsT_Hy8",
+   "slug": "2026-12-10-4-room-hdb-bto-home-tour-livin",
+   "title": "4-room HDB BTO Home Tour: Living room & Dining room",
+   "categoryKey": "home",
+   "reason": "题材虽可做家居 tour，但普通线当天已有 home 类成稿；同日分类不重复，因此不再拆。"
+  },
+  {
+   "videoId": "AxhDEp6dEc4",
+   "slug": "2026-12-10-money-axhdep6d",
+   "title": "尽量做一个人就能赚钱的小生意~ #自我成長 #赚钱 #生意思维 #财务自由 #强者思维 #创业 #副业",
+   "categoryKey": "money",
+   "reason": "yt-dlp无字幕；YouTube转写面板无转写文稿按钮，无法核验事实与步骤。该片发布399天、4,302播放，虽可作热度回退，但字幕证据缺失，不能成稿。"
+  },
+  {
+   "videoId": "nkYuCBce1n8",
+   "slug": "2026-12-10-全流程教你如何剪bgm-剪辑教程-剪辑-干货分享",
+   "title": "全流程教你如何剪BGM#剪辑教程 #剪辑 #干货分享",
+   "categoryKey": "create",
+   "reason": "选题硬条件不符：发布476天且仅13次播放，未达到热度门槛"
+  },
+  {
+   "videoId": "YUwLS2UIRjo",
+   "slug": "2026-12-10-45k-renovation-i-4-room-bto-i",
+   "title": "$45k Renovation I 4-Room BTO I Home Tour Ep 27",
+   "categoryKey": "home",
+   "reason": "字幕不满足：yt-dlp 五种语言均无字幕，播放器显示无法显示字幕，转写面板无字幕项"
+  },
+  {
+   "videoId": "TWEnFyKmWKI",
+   "slug": "2026-12-10-create-twenfykm",
+   "title": "视频拍摄剪辑完整教学流程来啦！ 干货满满赶快收藏！#剪辑教程 #拍摄技巧 #拉片教学",
+   "categoryKey": "create",
+   "reason": "选题硬条件不符：发布493天且仅1次播放，未达到热度门槛"
+  },
+  {
+   "videoId": "yu-xeLsB9_w",
+   "slug": "2026-12-10-law-yu-xelsb",
+   "title": "刑責壓力下的諒解書 | 首先要分清“債”與“罪” | 🔔 商事交易維權新思路",
+   "categoryKey": "law",
+   "reason": "选题硬条件不符：发布40天且295次播放，未达到热度门槛"
+  },
+  {
+   "videoId": "L9W80Vs8_fA",
+   "slug": "2026-12-10-money-l9w80vs8",
+   "title": "《邊際利潤》：小生意賺大錢 為什么同樣開店有人月入10萬有人卻虧本？《邊際利潤》揭秘：生意成敗的關鍵在于看懂每多賣一單的純利潤！掌握定價策略+成本控制，讓你的利潤翻倍。帶你算清生意中的隱形利潤",
+   "categoryKey": "money",
+   "reason": "选题硬条件不符：发布401天且仅15次播放，未达到热度门槛"
+  },
+  {
+   "videoId": "RkifvPkJFmQ",
+   "slug": "2026-12-10-life-rkifvpkj",
+   "title": "轉行猴子的一生【上】 36歲被裁轉行AI黑洞 3萬學費換來送外賣 #wojak #中年危機 #轉行失敗 #裁員潮 #職場盲盒",
+   "categoryKey": "life",
+   "reason": "故事板几乎全是动漫人物场景，不满足只用客观物件/场景原片镜头的配图规则。"
+  },
+  {
+   "videoId": "UdOx9lAbLvo",
+   "slug": "2026-12-10-how-to-raise-calm-kids-like-th",
+   "title": "How to raise calm kids like the Japanese (without punishment)",
+   "categoryKey": "parenting",
+   "reason": "故事板主要为人物插画与文字卡，缺少8张符合规则的客观原片镜头。"
+  },
+  {
+   "videoId": "KMvOGyZGJt8",
+   "slug": "2026-12-10-pet-kmvogyzg",
+   "title": "訓犬師手提70斤狗震驚主人，他卻說這只是玩耍方法，養金毛就是要粗暴一點",
+   "categoryKey": "pet",
+   "reason": "无字幕轨：yt-dlp 五种语言均未取得，播放器显示无法显示字幕；按事实纪律不据画面写稿"
+  },
+  {
+   "videoId": "8Ux6hrJagt8",
+   "slug": "2026-12-10-a-self-renovated-hdb-home-cost",
+   "title": "A Self-Renovated HDB Home Cost Breakdown | Singapore",
+   "categoryKey": "home",
+   "reason": "YouTube 播放器提示无法显示字幕；展开描述后无字幕轨和转写面板，无法补足逐字稿时间戳。"
+  },
+  {
+   "videoId": "99P7T7175AM",
+   "slug": "2026-12-10-pet-99p7t717",
+   "title": "训犬高手 113 主动追击扑咬的方法",
+   "categoryKey": "pet",
+   "reason": "故事板主要是训犬师与扑咬/追击动作，人物、手部及高风险训练示范占比过高。"
+  },
+  {
+   "videoId": "eo09fnUr8dg",
+   "slug": "2026-12-10-interior-work-labour-rates-202",
+   "title": "Interior Work Labour Rates 2026 | घर के इंटीरियर का सारा लेबर खर्च | Paint, POP, Furniture, Flooring",
+   "categoryKey": "home",
+   "reason": "故事板主要为价目文字卡、演示手部及频道页面；不足8张符合客观镜头规则。"
+  },
+  {
+   "videoId": "3ASuF03L4j4",
+   "slug": "2026-12-10-chatgpt-現在真的能剪片-實測神插件-chatcut",
+   "title": "ChatGPT 現在真的能剪片！實測神插件「ChatCut」，毛片直接丟給 ChatGPT…它竟然連字幕、特效、轉場都剪好了！【欸那個AJ】",
+   "categoryKey": "create",
+   "reason": "字幕轨不可用：yt-dlp五种语言均未取得，播放器也显示无法显示字幕"
+  },
+  {
+   "videoId": "qT9hazOB_aU",
+   "slug": "2026-12-10-pet-qt9hazob",
+   "title": "【训犬系列】想拥有一只聪明听话的边牧幼崽？训狗前注意事项了解一下！—border collie Mia",
+   "categoryKey": "pet",
+   "reason": "违反当日类型不重复规则：pet 类别已完成，不能再占普通攻略名额"
+  },
+  {
+   "videoId": "o2Z2yTrgayk",
+   "slug": "2026-12-10-capcut-教學-2026-新手完整入門指南-從0開始學會",
+   "title": "【CapCut 教學 2026】新手完整入門指南｜從0開始學會影片剪輯",
+   "categoryKey": "create",
+   "reason": "故事板14帧主要为主持人正脸、剪辑软件界面和频道头像，无法提供8张合规客观原片图。"
+  },
+  {
+   "videoId": "nAG_IOSTz2w",
+   "slug": "2026-12-10-our-dream-5-room-bto-house-tou",
+   "title": "Our Dream 5-Room BTO House Tour | Calm, Minimal Home + Reno Cost",
+   "categoryKey": "home",
+   "reason": "故事板21帧以房主出镜讲解为主，画面含清晰正脸；合规空景不足8张。"
+  },
+  {
+   "videoId": "Yg84hD6Az_Q",
+   "slug": "2026-12-10-law-yg84hd6a",
+   "title": "商业与住宅租赁秘密",
+   "categoryKey": "law",
+   "reason": "故事板仅5帧且均为讲者近景，少于8张且含清晰正脸。"
+  },
+  {
+   "videoId": "bM5s5E3YCPQ",
+   "slug": "2026-12-10-money-bm5s5e3y",
+   "title": "2026年8个极具潜力的个人创业方向！想要低成本创业？找准方向很重要！",
+   "categoryKey": "money",
+   "reason": "故事板11帧以讲者正脸和文字卡为主，合规客观镜头不足8张。"
+  },
+  {
+   "videoId": "X6BlVTUqkf4",
+   "slug": "2026-12-10-life-x6blvtuq",
+   "title": "三年前50多岁转行做护理，不喜欢还不能辞职",
+   "categoryKey": "life",
+   "reason": "故事板20帧几乎全为讲者出镜，含清晰正脸，无法满足客观配图要求。"
+  },
+  {
+   "videoId": "mfcpRBtctrk",
+   "slug": "2026-12-10-7-japanese-parenting-secrets-t",
+   "title": "7 Japanese Parenting Secrets That Make Kids Obedient (Works Every Time!)",
+   "categoryKey": "parenting",
+   "reason": "故事板15帧全为卡通人物/文字信息卡，缺少可用的原片客观现场镜头。"
+  },
+  {
+   "videoId": "-KPDLfotzmQ",
+   "slug": "2026-12-10-pet--kpdlfot",
+   "title": "狗與鹿 ｜狗狗定點大小便 簡單六步驟就學會囉！  | 狗狗暖知識",
+   "categoryKey": "pet",
+   "reason": "故事板仅4帧、画面以手部示范和文字卡为主；且今日pet类已完成，不能重复占普通稿名额。"
+  },
+  {
+   "videoId": "IdylAyrQxl0",
+   "slug": "2026-12-10-剪映agent终于来了-ai自动剪辑-小白必备",
+   "title": "剪映Agent终于来了！AI自动剪辑～【小白必备】",
+   "categoryKey": "create",
+   "reason": "故事板12帧主要为讲者出镜和剪映/手机界面，客观无人物实景不足8张。"
+  },
+  {
+   "videoId": "UcG0q9riK_Q",
+   "slug": "2026-12-10-life-ucg0q9ri",
+   "title": "转行容易吗？高手是如何转行的？",
+   "categoryKey": "life",
+   "reason": "故事板14帧大多为讲者正脸，少量工厂/山景/城市空镜不足8张合规客观图。"
+  },
+  {
+   "videoId": "lRXkSn4pUyU",
+   "slug": "2026-12-10-how-to-raise-kids-who-can-hand",
+   "title": "How to Raise Kids Who Can Handle Hard Things | Kathryn Hecht | TED",
+   "categoryKey": "parenting",
+   "reason": "故事板5帧以TED讲者、演讲舞台和大字屏幕为主，含可辨认正脸且少于8张。"
+  },
+  {
+   "videoId": "K3cax7G8cjM",
+   "slug": "2026-12-10-免費剪輯神器-capcut-手機剪輯教學-15分鐘做出高質感",
+   "title": "【免費剪輯神器】CapCut 手機剪輯教學｜15分鐘做出高質感影片",
+   "categoryKey": "create",
+   "reason": "故事板12帧主要为讲者和手机剪辑软件界面，不满足8张客观镜头。"
+  },
+  {
+   "videoId": "adj51Dst6pk",
+   "slug": "2026-12-10-life-adj51dst",
+   "title": "39岁转行后，我开始害怕每一条信息｜我如何慢慢面对焦虑",
+   "categoryKey": "life",
+   "reason": "故事板9帧几乎全为讲者近景/自拍式出镜，含清晰正脸，无足够客观镜头。"
+  },
+  {
+   "videoId": "MH2VLh3r07s",
+   "slug": "2026-12-10-the-japanese-rule-to-obedient",
+   "title": "The Japanese Rule To Obedient Children",
+   "categoryKey": "parenting",
+   "reason": "故事板6帧以讲者出镜和人物演绎为主，含正脸，少于8张客观镜头。"
+  }
+ ],
+ "items": [
+  {
+   "videoId": "QbtON8X9zu0",
+   "url": "https://www.youtube.com/watch?v=QbtON8X9zu0",
+   "title": "手機剪片超簡單！CapCut 20分鐘新手入門教學：粗剪、轉場、配樂一網打盡！ #CapCut教學 #手機剪輯  #手機剪片 #CapCut手機版",
+   "channel": "長青學習讚",
+   "duration": 1447,
+   "views": 5105,
    "viewsKnown": true,
-   "publishedAt": "20260924",
-   "ageDays": 77,
+   "publishedAt": "20260524",
+   "ageDays": 200,
    "freshnessTier": "fallback",
    "fallbackReason": "播放量不足10000",
-   "categoryKey": "law",
+   "categoryKey": "create",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-手機剪片超簡單-capcut-20分鐘新手入門教學-粗剪-轉",
+   "status": "pending",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "SPd9dTcvc_4",
+   "url": "https://www.youtube.com/watch?v=SPd9dTcvc_4",
+   "title": "上班族唯一致富之路？26分鐘看懂股票的驚人真相",
+   "channel": "簡單經濟學",
+   "duration": 1567,
+   "views": 927637,
+   "viewsKnown": true,
+   "publishedAt": "20260110",
+   "ageDays": 334,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "invest",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-invest-spd9dtcv",
+   "status": "pending",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "J1T9RIANruU",
+   "url": "https://www.youtube.com/watch?v=J1T9RIANruU",
+   "title": "赚钱全都是靠作弊的，野路子往往是搞钱最快的方法！很多人看不上，但是真的很赚钱的方法分享，人生可以作弊，而这恰恰是成功的底层逻辑。如何快速赚到很多的钱，感觉就像作弊一样？",
+   "channel": "澳洲Henry",
+   "duration": 1148,
+   "views": 315628,
+   "viewsKnown": true,
+   "publishedAt": "20250802",
+   "ageDays": 495,
+   "freshnessTier": "fallback",
+   "fallbackReason": "超过365天",
+   "categoryKey": "money",
+   "score": 4,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-money-j1t9rian",
+   "status": "pending",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "4gciWspBVHw",
+   "url": "https://www.youtube.com/watch?v=4gciWspBVHw",
+   "title": "Codex (APP) 保姆级全攻略，海量实战教程， 一期精通Codex",
+   "channel": "技术爬爬虾  TechShrimp",
+   "duration": 2292,
+   "views": 429909,
+   "viewsKnown": true,
+   "publishedAt": "20260428",
+   "ageDays": 226,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "study",
+   "score": 4,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-codex-app-保姆级全攻略-海量实战教程-一期精通co",
+   "status": "pending",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "cH7VUOkzf9E",
+   "url": "https://www.youtube.com/watch?v=cH7VUOkzf9E",
+   "title": "42岁转行做蓝领，是不是拿命换钱？",
+   "channel": "加拿大老白",
+   "duration": 1247,
+   "views": 686,
+   "viewsKnown": true,
+   "publishedAt": "20261107",
+   "ageDays": 33,
+   "freshnessTier": "fallback",
+   "fallbackReason": "播放量不足10000",
+   "categoryKey": "life",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-life-ch7vuokz",
+   "status": "pending",
+   "notes": "",
+   "buffer": 1
+  },
+  {
+   "videoId": "gqus-ufaXLI",
+   "url": "https://www.youtube.com/watch?v=gqus-ufaXLI",
+   "title": "Toddler Tantrums SOLVED – Pediatrician Shares Parenting Tips That Actually Work!",
+   "channel": "The Doctors Bjorkman",
+   "duration": 1628,
+   "views": 90970,
+   "viewsKnown": true,
+   "publishedAt": "20250625",
+   "ageDays": 533,
+   "freshnessTier": "fallback",
+   "fallbackReason": "超过365天",
+   "categoryKey": "parenting",
    "score": 2,
    "hasSubs": false,
    "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
-   "slug": "2026-12-10-law-nvlt3dyt",
-   "status": "abandoned",
-   "notes": "字幕脚本未取得 yue/zh-Hans/zh-Hant/zh/en 任一轨；YouTube 返回 no subtitles",
+   "slug": "2026-12-10-toddler-tantrums-solved-pediat",
+   "status": "pending",
+   "notes": "",
+   "buffer": 1
+  },
+  {
+   "videoId": "5n3xDI2C8s8",
+   "url": "https://www.youtube.com/watch?v=5n3xDI2C8s8",
+   "title": "你真的會花錢嗎？省錢必備的金融知識，教你科學節流【從0開始學理財】 |新手小白金融入門知識 #金融 #金融常识 #赚钱#财经 #投资理财",
+   "channel": "小蕾聊財經",
+   "duration": 861,
+   "views": 44,
+   "viewsKnown": true,
+   "publishedAt": "20260305",
+   "ageDays": 280,
+   "freshnessTier": "fallback",
+   "fallbackReason": "播放量不足10000",
+   "categoryKey": "invest",
+   "score": 2,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-10-invest-5n3xdi2c",
+   "status": "pending",
+   "notes": "",
    "buffer": 1
   }
  ]

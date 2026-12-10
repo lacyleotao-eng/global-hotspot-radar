@@ -71,6 +71,17 @@ def main():
                 it["status"] = "abandoned"
                 it["notes"] = args.reason or "未写原因"
                 hit += 1
+                video_id = it.get("videoId")
+                if video_id:
+                    screening_log = plan.setdefault("screeningLog", [])
+                    if not any(entry.get("videoId") == video_id for entry in screening_log):
+                        screening_log.append({
+                            "videoId": video_id,
+                            "slug": it.get("slug", ""),
+                            "title": it.get("title", ""),
+                            "categoryKey": it.get("categoryKey", ""),
+                            "reason": it["notes"],
+                        })
         if not hit:
             # B 站每日选片单独存放在 data/bili-plan/<date>.json；也支持从
             # 同一个 --abandon 入口留痕，匹配 slug 或 bvid。

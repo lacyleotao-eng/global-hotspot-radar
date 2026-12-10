@@ -1,0 +1,7 @@
+[
+ {"src":"t0685.png","out":"01-dogs-at-distance.jpg","crop":[0.05,0.08,0.89,0.85]},
+ {"src":"t0450.png","out":"02-dog-profile.jpg","crop":[0.23,0.15,0.89,0.85]},
+ {"src":"t0746.png","out":"03-dog-at-distance.jpg","crop":[0.02,0.05,0.67,0.84]},
+ {"src":"t0780.png","out":"04-dogs-playing.jpg","crop":[0.24,0.38,0.77,0.82]},
+ {"src":"t0975.png","out":"05-dog-at-doorway.jpg","crop":[0.04,0.18,0.88,0.85]}
+]
