@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "chrome-devtools-mcp-trending",
+  "sourceItemId": "dade50d421e6629c",
+  "sourceTitle": "GitHub Trending：Chrome DevTools MCP登上当日热门榜",
+  "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "sourcePlatform": "GitHub Trending",
+  "verification": "已核实",
+  "verificationNote": "榜页显示当日新增400颗star；排名和新增量会变化，只反映关注度，不代表工具效果或安全性。",
+  "imageNote": "",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Trending repositories on GitHub today",
+      "url": "https://github.com/trending?since=daily",
+      "publisher": "GitHub",
+      "date": "2026-12-08",
+      "relation": "官方"
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "publisher": "GitHub",
+      "date": "2026-12-08",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "热点观察",
+      "title": "400颗Star让DevTools MCP上榜，热度却不是安全评测",
+      "digest": "Chrome DevTools MCP列入GitHub 12月8日日榜，榜页显示当天新增约400颗Star。项目仓库称其服务编程代理；关注热度不等于功能或安全评测。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，翻到GitHub 12月8日日榜，Chrome DevTools MCP那一行标着新增约400颗Star；这是当天热度快照，不是当前实时数。"
+        },
+        {
+          "type": "para",
+          "text": "仓库把它描述为供编程代理使用的Chrome DevTools MCP服务，项目名里的“DevTools”指向浏览器调试工具与代理连接这一方向。上榜能说明关注，不等于功能验证。"
+        },
+        {
+          "type": "para",
+          "text": "Trending展示的是开发者关注变化，Star数量并不直接回答安装是否顺畅、在不同任务里是否稳定，更不能替代安全评估。仓库说明也不是独立测试报告。"
+        },
+        {
+          "type": "para",
+          "text": "这条数字只对应12月8日每日榜，榜单位置和新增Star都会随时间变化；写成“当天新增约400颗”，比把它当成一直有效的总量更准确。"
+        },
+        {
+          "type": "para",
+          "text": "如果想试用，先读仓库文档、看清所需权限，再用可控环境验证任务表现；可先选非敏感页面试跑，确认行为符合预期后，再决定是否接入日常流程。实际部署前，也应结合具体环境确认访问范围和操作记录。"
+        },
+        {
+          "type": "para",
+          "text": "把Trending当成发现项目的入口更合适：仓库自述来自项目方，实际适配仍要结合本机环境、任务需要和权限范围检验。当天热度提供线索，却不能代替这些检查；试用记录才更接近适配结论。"
+        },
+        {
+          "type": "para",
+          "text": "对浏览器自动化工具，你觉得先验证执行效果重要，还是先弄清它能访问哪些页面和数据？"
+        }
+      ],
+      "imageNote": "0 张配图："
+    }
+  ]
+}

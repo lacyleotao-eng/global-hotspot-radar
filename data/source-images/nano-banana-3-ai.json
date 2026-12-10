@@ -1,0 +1,40 @@
+{
+  "slug": "nano-banana-3-ai",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:08+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/nano-banana-3-ai/raw-1.png",
+      "bytes": 1035475,
+      "w": 1440,
+      "h": 810,
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+      "page": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "alt": "",
+      "md5": "888f25467863ed70d1728017137173b2",
+      "status": "approved",
+      "reason": "Google官方前后对比图；保留Google品牌标识和版本标注作为出处，无第三方水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/nano-banana-3-ai/raw-1.png",
+      "bytes": 1035475,
+      "w": 1440,
+      "h": 810,
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+      "page": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "alt": "",
+      "md5": "888f25467863ed70d1728017137173b2",
+      "status": "approved",
+      "reason": "Google官方前后对比图；保留Google品牌标识和版本标注作为出处，无第三方水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-10T04:51:55+08:00"
+}

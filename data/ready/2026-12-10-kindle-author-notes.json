@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "kindle-author-notes",
+  "sourceItemId": "d87be350b7945d8e",
+  "sourceTitle": "Kindle测试Author Notes，让作者在电子书段落旁添加幕后说明",
+  "sourceUrl": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+  "sourcePlatform": "Amazon News",
+  "verification": "已核实",
+  "verificationNote": "目前是美国Kindle iOS beta且仅覆盖已添加说明的书目；Android预计明年扩展。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+      "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+      "publisher": "Amazon",
+      "date": "2026-12-07"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "阅读新知",
+      "title": "Kindle测试段落旁注，但美国iOS首轮只覆盖部分书目？",
+      "digest": "Amazon推出Kindle Author Notes测试，作者可在段落旁添加幕后说明；目前仅限美国iOS和已加入注释的部分书目。",
+      "images": [
+        {
+          "src": "assets/images/kindle-author-notes-db-1.jpeg",
+          "caption": "AI 生成示意图：阅读场景纪实摄影：读者手持电子阅读器阅读小说（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-author-notes-db-2.jpeg",
+          "caption": "AI 生成示意图：阅读场景纪实摄影：读者手持电子阅读器阅读小说（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-author-notes-db-3.jpeg",
+          "caption": "AI 生成示意图：阅读场景纪实摄影：读者手持电子阅读器阅读小说（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-author-notes-db-4.jpeg",
+          "caption": "AI 生成示意图：安静阅读场景摄影：读者手持电子阅读器（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-author-notes-db-5.jpeg",
+          "caption": "AI 生成示意图：安静阅读场景摄影：读者手持电子阅读器（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/kindle-author-notes-db-6.jpeg",
+          "caption": "AI 生成示意图：安静阅读场景摄影：读者手持电子阅读器（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Amazon在12月7日介绍Author Notes功能，目前它正在美国Kindle iOS应用内测试。作者可以把幕后说明放在电子书的具体段落旁，读者不用离开阅读页查找。"
+        },
+        {
+          "type": "para",
+          "text": "使用时，加入说明的段落会出现点状下划线，读者轻触后就能在屏幕下方看到作者注释；也可以从书籍菜单浏览该书全部说明，再跳到对应位置。Amazon称，读者可随时关闭Author Notes，保留原本连续阅读的方式。"
+        },
+        {
+          "type": "para",
+          "text": "内容由作者添加。作者可以在Amazon Author Central里选中一段文字、写下评论，再同步到书中。说明可以谈创作灵感、人物背景、关键情节的写作选择、研究过程，或作品之间的关联。旁注因此不只是读者自己的划线，而是作者主动补充的一层阅读内容。"
+        },
+        {
+          "type": "para",
+          "text": "首批参与者包括作家Colleen Hoover，她为小说《Verity》添加了专属说明；Amazon也提到，功能会在部分书籍中呈现既有的作者注释。读者能否看到，取决于手上的电子书是否已经添加内容，购买或借阅本身并不保证每本书都有旁注。"
+        },
+        {
+          "type": "para",
+          "text": "目前范围仍有限：Author Notes只在美国Kindle iOS应用测试，且仅适用于作者已加入说明的部分购买或借阅书目。Amazon计划明年把功能扩展到Android。它把创作背景放回阅读现场，但能覆盖多少书、作者是否愿意持续维护内容，还要看后续扩展。"
+        }
+      ],
+      "imageNote": "6 张配图：豆包生成6 张"
+    }
+  ]
+}

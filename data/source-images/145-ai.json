@@ -1,0 +1,40 @@
+{
+  "slug": "145-ai",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:08+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/145-ai/raw-1.jpeg",
+      "bytes": 157426,
+      "w": 932,
+      "h": 524,
+      "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932.jpg",
+      "page": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "alt": "",
+      "md5": "7355b2a493503d146d1f01c9aca98452",
+      "status": "approved",
+      "reason": "三星官方并购页面配图，企业总部外景，无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/145-ai/raw-1.jpeg",
+      "bytes": 157426,
+      "w": 932,
+      "h": 524,
+      "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932.jpg",
+      "page": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "alt": "",
+      "md5": "7355b2a493503d146d1f01c9aca98452",
+      "status": "approved",
+      "reason": "三星官方并购页面配图，企业总部外景，无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-10T04:51:55+08:00"
+}

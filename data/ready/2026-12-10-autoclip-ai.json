@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "autoclip-ai",
+  "sourceItemId": "2360fea6b76450bb",
+  "sourceTitle": "开源项目AutoClip定位为本地优先的AI短视频剪辑工具",
+  "sourceUrl": "https://github.com/zhouxiaoka/autoclip",
+  "sourcePlatform": "GitHub",
+  "verification": "部分核实",
+  "verificationNote": "仓库页面显示开源项目及MIT许可证，功能描述为项目方自述；未独立测试安装、隐私和处理效果。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "AutoClip GitHub仓库",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "publisher": "GitHub/项目维护者",
+      "date": ""
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "开源工具",
+      "title": "AutoClip能本地剪片吗？MIT许可只管代码授权",
+      "digest": "AutoClip仓库自述可把长视频剪成短片并生成字幕、封面等；MIT许可针对代码，功能、本地处理与素材授权需分别核验。",
+      "images": [
+        {
+          "src": "assets/images/autoclip-ai-db-1.jpeg",
+          "caption": "AI 生成示意图：创作者工作室纪实摄影：编辑者在桌前浏览一段长视频并整理成多个短片段（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/autoclip-ai-db-2.jpeg",
+          "caption": "AI 生成示意图：创作者工作室纪实摄影：编辑者在桌前浏览一段长视频并整理成多个短片段（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/autoclip-ai-db-3.jpeg",
+          "caption": "AI 生成示意图：创作者工作室纪实摄影：编辑者在桌前浏览一段长视频并整理成多个短片段（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/autoclip-ai-db-4.jpeg",
+          "caption": "AI 生成示意图：视频剪辑工作台纪实摄影：桌面显示器上是一条由多个无文字缩略图组成的视（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，GitHub公开仓库将AutoClip介绍为一款本地优先的开源短视频剪辑工具，面向播客、访谈、课程等长视频素材。"
+        },
+        {
+          "type": "para",
+          "text": "按项目README的描述，素材可以来自本地文件、网络链接或直播回放，工具会把长视频拆成短片段，并生成字幕、封面、标题和发布文案。仓库说明列出抖音、小红书、TikTok、Reels和YouTube Shorts等适配方向；这些是维护者列出的功能与平台支持，尚未经过独立测试。"
+        },
+        {
+          "type": "para",
+          "text": "项目把“本地优先”作为卖点，并称剪辑和渲染在用户设备上完成，同时采用MIT开源许可、没有订阅墙。实际安装后哪些步骤留在本地、是否还会调用云端模型或外部服务，仍要逐项看配置和文档，不能只凭项目标语推断完整的数据流。"
+        },
+        {
+          "type": "para",
+          "text": "MIT许可说明的是仓库代码的使用条件，不代表导入的电影、课程、访谈或直播回放也可以任意剪辑和发布。视频素材本身可能受作者授权、平台规则或合同约束；代码开源与素材权利是两件事，生成的切片、字幕和封面也应回到原素材的授权范围里判断。"
+        },
+        {
+          "type": "para",
+          "text": "因此，AutoClip值得先按工作流评估：它能否读取自己的素材，输出是否需要返工，字幕和封面是否可控，本地处理是否符合团队要求。GitHub页面显示仓库采用MIT许可，但安装、隐私与剪辑效果都还需实际核验；在公开发布前，也要确认素材权利和平台要求。"
+        }
+      ],
+      "imageNote": "4 张配图：豆包生成4 张"
+    }
+  ]
+}

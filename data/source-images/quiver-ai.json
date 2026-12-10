@@ -1,0 +1,24 @@
+{
+  "slug": "quiver-ai",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/quiver-ai/raw-1.jpeg",
+      "bytes": 121468,
+      "w": 1200,
+      "h": 733,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+      "page": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "alt": "",
+      "md5": "e9d06580751a5bf8011e3799612c5282",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "decisionNote": "候选图本轮未人工复核，因此未批准原文图；如需配图，留给08:10段用豆包补。"
+}

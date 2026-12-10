@@ -1,0 +1,54 @@
+{
+  "slug": "wpp-global-ad-growth-forecast",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:09+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/wpp-global-ad-growth-forecast/raw-1.jpeg",
+      "bytes": 120143,
+      "w": 1600,
+      "h": 738,
+      "url": "https://www.datocms-assets.com/153350/1796377760-wpp-media-tyny-26-web-header.webp?ar64=MTQxOjY1&auto=format&crop=focalpoint&fit=crop&fm=webp",
+      "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+      "alt": "Hero image for full year report for global advertising forecast",
+      "md5": "f3a50fe6a188233556c716eefb70c860",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/wpp-global-ad-growth-forecast/raw-2.jpeg",
+      "bytes": 107447,
+      "w": 1040,
+      "h": 1040,
+      "url": "https://www.datocms-assets.com/153350/1781172968-tyny-page-web-hero-2.png?ar64=MTox&auto=format&crop=focalpoint&dpr=2&fit=crop&fm=webp",
+      "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+      "alt": "",
+      "md5": "c12394f145304e94e173325b048453f3",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/wpp-global-ad-growth-forecast/raw-3.jpeg",
+      "bytes": 137390,
+      "w": 1600,
+      "h": 900,
+      "url": "https://www.datocms-assets.com/153350/1796409161-thought-leadership-interactive.png",
+      "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+      "alt": "",
+      "md5": "9120a56c40a1e799e61492fc9b0024cf",
+      "status": "candidate",
+      "reason": "",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "decisionNote": "候选图本轮未人工复核，因此未批准原文图；如需配图，留给08:10段用豆包补。"
+}

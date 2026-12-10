@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "quiver-ai",
+  "sourceItemId": "e97004aff08ad1bd",
+  "sourceTitle": "Quiver推出设备端AI新闻阅读器，可按主题筛选信息流",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "sourcePlatform": "TechCrunch",
+  "verification": "部分核实",
+  "verificationNote": "“本地AI”用于文章主题分类的说法来自开发者介绍；Feed连接器、同步服务和付费功能仍需分别评估。",
+  "imageNote": "",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "publisher": "TechCrunch",
+      "date": "2026-12-08",
+      "relation": "二手/采访"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "热点观察",
+      "title": "12个Feed免费用，Quiver的本地AI其实只做筛选",
+      "digest": "Quiver面向iPhone和iPad整合RSS、视频、播客及社交信息流，开发者称设备端AI只做主题分类。免费版最多支持12个Feed，更多功能订阅开放，Mac版仍在计划中。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，打开TechCrunch报道，屏幕上最醒目的数字是“12个Feed”：Quiver免费版最多支持12个Feed，RSS文章、视频、播客和社交内容都能汇进一条阅读流。"
+        },
+        {
+          "type": "para",
+          "text": "它面向iPhone和iPad，把RSS文章、YouTube/Vimeo视频、播客，以及Bluesky、Mastodon内容放在一个时间线上；Mac版仍在计划中。"
+        },
+        {
+          "type": "para",
+          "text": "Quiver的AI定位也比较窄：开发者向TechCrunch称，小型模型在设备端识别文章主题，用来分类、筛选和提醒，不负责写摘要，也不会把信息发送到云端。"
+        },
+        {
+          "type": "para",
+          "text": "因此，“本地AI”说的是主题分类这一步，不代表接入的每个Feed、同步服务和付费功能都自动获得同等隐私边界。报道提到iCloud同步及第三方RSS服务，仍要分别看它们如何工作。"
+        },
+        {
+          "type": "para",
+          "text": "免费版有12个Feed上限；报道写到，进阶通知、离线支持、静音等功能在订阅版中。信息流能不能省时间，还得看用户接入哪些来源、怎样维护主题过滤。"
+        },
+        {
+          "type": "para",
+          "text": "报道还列出iCloud同步、离线阅读、播客播放进度记录和桌面/锁屏组件，快捷指令也可调用。Quiver+月付1.99美元、年付14.99美元，也可39.99美元一次性购买；使用同步服务器时，Feed数量没有上限。这为不同使用习惯留出选择。"
+        },
+        {
+          "type": "para",
+          "text": "对重度资讯用户，它更像把分散订阅收拢、再按主题做过滤的阅读器，而不是替你写新闻摘要的AI助手。你会愿意为更少的噪音订阅它吗？"
+        }
+      ],
+      "imageNote": "0 张配图："
+    }
+  ]
+}

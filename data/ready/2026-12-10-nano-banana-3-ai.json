@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "nano-banana-3-ai",
+  "sourceItemId": "1d64b60401af06fc",
+  "sourceTitle": "Reddit用户对Google Nano Banana 3的初期评价出现分歧",
+  "sourceUrl": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+  "sourcePlatform": "Reddit",
+  "verification": "部分核实",
+  "verificationNote": "讨论是少量用户的主观体验，未控制模型版本、提示词和任务；不得据此断言模型整体退步。",
+  "imageNote": "原文图优先，已核对无水印/像素达标；原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Nano Banana 3 is horrid...",
+      "url": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+      "publisher": "Reddit r/GoogleFlow",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "publisher": "Google",
+      "date": "2026-12-08"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "AI观察",
+      "title": "Nano Banana 3进入Search，但早期用户反馈为何分歧？",
+      "digest": "Google公布Search中的图片生成与编辑能力，Reddit早期讨论却出现不同体验；小样本反馈不能代表模型整体表现。",
+      "images": [
+        {
+          "src": "assets/source/nano-banana-3-ai/raw-1.png",
+          "caption": "原文刊发的现场画面（图源：Reddit）",
+          "origin": "source"
+        },
+        {
+          "src": "assets/images/nano-banana-3-ai-db-1.jpeg",
+          "caption": "AI 生成示意图：创意工作室的科技纪实摄影：设计师在桌前对平板上的抽象风景图进行局部编（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/nano-banana-3-ai-db-2.jpeg",
+          "caption": "AI 生成示意图：创意工作室的科技纪实摄影：设计师在桌前对平板上的抽象风景图进行局部编（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/nano-banana-3-ai-db-3.jpeg",
+          "caption": "AI 生成示意图：创意工作室的科技纪实摄影：设计师在桌前对平板上的抽象风景图进行局部编（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/nano-banana-3-ai-db-4.jpeg",
+          "caption": "AI 生成示意图：创意工作室的科技纪实摄影：设计师在桌前对平板上的抽象风景图进行局部编（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        },
+        {
+          "src": "assets/images/nano-banana-3-ai-db-5.jpeg",
+          "caption": "AI 生成示意图：创意工作室的科技纪实摄影：设计师在桌前对平板上的抽象风景图进行局部编（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Google在12月8日宣布Nano Banana 3进入Search，用户可在搜索中生成图片，也可上传图片继续编辑。"
+        },
+        {
+          "type": "para",
+          "text": "Google称，新版本强调更精准的编辑控制，并带来指令跟随、角色一致性和真实世界知识方面的改进，还支持透明背景。入口包括搜索框里的加号、AI Mode上传图片，以及Google Lens中的Create选项。这些是官方公布的功能方向，实际效果仍要看具体任务和输出。"
+        },
+        {
+          "type": "para",
+          "text": "发布次日，r/GoogleFlow出现一则公开试用讨论。一些参与者批评写实质感、风格表现和指令执行不如旧版本；也有人提醒体验要看用途，并认为新版本的编辑能力有可取之处。讨论仍处早期，参与者和测试条件都有限，不能代表所有用户。"
+        },
+        {
+          "type": "para",
+          "text": "这场分歧提醒人们把“生成”和“编辑”分开看：同一模型可能在局部修改上有新能力，却未必让每种写实或艺术风格都更合意。Reddit帖子没有控制版本、提示词和任务，也没有提供能代表整体用户的测试数据，不能据此断言Nano Banana 3全面退步。"
+        },
+        {
+          "type": "para",
+          "text": "接下来更有参考价值的，是用相同输入分别测试生成、局部编辑、透明背景和多轮修改，再比较结果是否符合自己的工作需求。Google的功能公告说明了产品方向，社区帖子展示了早期体验差异；两者回答的问题不同，判断模型整体质量还需要更广、更可比的样本。"
+        }
+      ],
+      "imageNote": "6 张配图：原文图1 张、豆包生成5 张"
+    }
+  ]
+}

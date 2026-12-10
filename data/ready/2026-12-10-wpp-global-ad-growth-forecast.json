@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "date": "2026-12-10",
+  "slug": "wpp-global-ad-growth-forecast",
+  "sourceItemId": "aa754594699f6581",
+  "sourceTitle": "WPP将2026全球广告收入增幅预测上调至11%",
+  "sourceUrl": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+  "sourcePlatform": "WPP Media",
+  "verification": "部分核实",
+  "verificationNote": "数字是WPP Media的市场预测而非最终实绩；收入范围不含美国政治广告，零售媒体后续比较为预测。",
+  "imageNote": "",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "This Year Next Year End of Year Forecast, 2026",
+      "url": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+      "publisher": "WPP Media",
+      "date": "2026-12-07",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "热点观察",
+      "title": "11%不是实绩：WPP上调预测，零售媒体却抢镜",
+      "digest": "WPP Media把2026年全球广告收入增长预期上调至11%，金额约1.3万亿美元且不含美国政治广告。零售媒体在2025年超过全球电视，2027年规模比较仍是预测。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "今天点开WPP Media的年末预测页，2026年全球广告收入增幅写着11%，高于年中预测的8.9%；这是机构预测，不是已经实现的收入。"
+        },
+        {
+          "type": "para",
+          "text": "这份12月7日发布的报告预计，全年全球广告收入约1.3万亿美元，统计口径不含美国政治广告。标题里的11%看起来亮眼，先要读清楚范围和预测属性。"
+        },
+        {
+          "type": "para",
+          "text": "报告还说，零售媒体在2025年已经超过全球电视广告规模，并预计2027年会超过电视与音频支出的合计。前半句是回顾，后半句仍是展望。"
+        },
+        {
+          "type": "para",
+          "text": "这组数字呈现出两条线：广告市场总量预期向上，渠道间的份额变化也在继续。对品牌和平台来说，预测能指出关注方向，但不能替代之后的实际账目。"
+        },
+        {
+          "type": "para",
+          "text": "WPP同时预计生成式搜索将快速扩张，2027年规模将增长一倍以上；这也是报告判断，落地结果还要等后续数据。把预测值和实绩分开，才不会把增长预期当成已经到账。"
+        },
+        {
+          "type": "para",
+          "text": "这些比较提醒广告主关注预算迁移，但总收入预测不能推导每个渠道都会同步增长；最终仍要看行业结果和实际投放数据。"
+        },
+        {
+          "type": "para",
+          "text": "接下来最值得观察的，是这些渠道预测能否兑现，特别是零售媒体与电视、音频的关系会怎么变。你会先看总盘增长，还是先看预算往哪里迁移？"
+        }
+      ],
+      "imageNote": "0 张配图："
+    }
+  ]
+}

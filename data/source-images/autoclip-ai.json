@@ -1,0 +1,25 @@
+{
+  "slug": "autoclip-ai",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:08+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/autoclip-ai/raw-1.png",
+      "bytes": 75785,
+      "w": 1200,
+      "h": 630,
+      "url": "https://www.maliradar.cn/og/site.png?v=brand-v1",
+      "page": "https://www.maliradar.cn/trending/weekly",
+      "alt": "",
+      "md5": "1f661bd637741a14fafaf53dba50f50d",
+      "status": "drop",
+      "reason": "人工淘汰：抓到的是Maliradar站点宣传图，与AutoClip无关；原文图不可用，留给08:10段用豆包补",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-10T04:51:55+08:00",
+  "decisionNote": "已人工检查：抓到的Maliradar页面宣传图与AutoClip无关。原文图不可用，留给08:10段用豆包补。"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "google-agent-ai",
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T04:50:08+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/google-agent-ai/raw-1.jpeg",
+      "bytes": 362381,
+      "w": 1600,
+      "h": 900,
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
+      "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
+      "md5": "af2bdc6cdedfeb607d36c82e4996ed18",
+      "status": "approved",
+      "reason": "Google Cloud原文配图：Gemini企业工作界面与发布主视觉，均与报道相关，无明显水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/google-agent-ai/raw-2.jpeg",
+      "bytes": 46380,
+      "w": 1600,
+      "h": 788,
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image_3.max-2100x2100_0CYZWqn.jpg",
+      "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "alt": "",
+      "md5": "6ffd9c8bcc2122e40bf14a29fdb5a86e",
+      "status": "approved",
+      "reason": "Google Cloud原文配图：Gemini企业工作界面与发布主视觉，均与报道相关，无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/google-agent-ai/raw-1.jpeg",
+      "bytes": 362381,
+      "w": 1600,
+      "h": 900,
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
+      "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
+      "md5": "af2bdc6cdedfeb607d36c82e4996ed18",
+      "status": "approved",
+      "reason": "Google Cloud原文配图：Gemini企业工作界面与发布主视觉，均与报道相关，无明显水印",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/google-agent-ai/raw-2.jpeg",
+      "bytes": 46380,
+      "w": 1600,
+      "h": 788,
+      "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image_3.max-2100x2100_0CYZWqn.jpg",
+      "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "alt": "",
+      "md5": "6ffd9c8bcc2122e40bf14a29fdb5a86e",
+      "status": "approved",
+      "reason": "Google Cloud原文配图：Gemini企业工作界面与发布主视觉，均与报道相关，无明显水印",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-10T04:51:55+08:00"
+}

@@ -1,0 +1,795 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T04:40:54+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "145-ai",
+   "sourceItemId": "b58048384acbd91b",
+   "sourceTitle": "Reuters：三星拟以145亿美元收购Modexus扩展数据中心冷却业务",
+   "sourceUrl": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+   "sourcePlatform": "Reuters（Euronext转载）",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "这是待股东和监管审批的协议，不代表交易已经完成；收购后协同和AI数据中心增长预期尚未验证。",
+   "summary": "Reuters报道，三星电子已同意以约145亿美元现金收购美国冷却系统公司Modexus，补强AI数据中心的冷却与暖通业务，并与其2025年收购的FläktGroup形成欧美业务布局。三星官方称交易预计于2027年年中完成，但仍需Modexus股东及监管审批；Reuters指出交易尚未交割，收购价格和AI基建增长预期仍受市场讨论。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Samsung to buy Modexus in record $14.5 billion deal",
+     "url": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+     "publisher": "Reuters via Euronext",
+     "date": "2026-12-09",
+     "relation": "转载"
+    },
+    {
+     "title": "Samsung Electronics To Acquire Modexus Solutions",
+     "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+     "publisher": "Samsung Global Newsroom",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+     "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygcesd/samsung_to_acquire_modexus_solutions_in_145/",
+     "publisher": "Reddit r/wallstreetbets",
+     "date": "2026-12-09",
+     "relation": "社区讨论"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "三星斥资145亿美元收购冷却设备商，AI基建扩展到散热环节",
+   "angle": "从芯片和算力转向机房冷却资产，解释数据中心产业链的资本布局。",
+   "outline": [
+    "三星与Modexus交易金额和现金收购方式",
+    "交易如何补充三星既有FläktGroup业务",
+    "数据中心冷却技术与客户市场的战略价值",
+    "股东及监管审批、预计交割时间与交易不确定性"
+   ],
+   "audience": "科技产业、商业与数据中心读者",
+   "risk": "交易尚未完成，审批和交割条件仍在；不构成投资建议。",
+   "basis": "Reuters报道与Samsung Global Newsroom公告",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-10-145-ai.json",
+   "auditScore": 85.2
+  },
+  {
+   "slug": "google-agent-ai",
+   "sourceItemId": "b6f1a97741f87d94",
+   "sourceTitle": "Google企业Gemini代理将接入OpenAI与Anthropic模型",
+   "sourceUrl": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+   "sourcePlatform": "Axios",
+   "publishedAt": "2026-12-09T14:00:57Z",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "模型开放范围和企业版功能处于分阶段推出阶段，需区分全球推广、预览和未来数周上线的部分。",
+   "summary": "Axios于12月9日报道，Google正在全球推出面向企业的Gemini代理，可在云端执行多步骤任务，并连接Workspace、Microsoft 365、Salesforce和Slack等软件。报道说，OpenAI模型将于下周以预览方式加入，代理可在Google Gemini与Anthropic Claude等模型间按任务选择；Google还将预览可处理重复事务的个人mini代理。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Exclusive: Google's business AI agent can tap OpenAI, Anthropic models",
+     "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+     "publisher": "Axios",
+     "date": "2026-12-09",
+     "relation": "一手采访/独家报道"
+    },
+    {
+     "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+     "publisher": "Google Cloud",
+     "date": "2026-10",
+     "relation": "官方/背景"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "Google企业Agent开放多模型路由，企业AI开始比拼工作流",
+   "angle": "把焦点从单一模型能力转到跨模型调用、企业软件连接和管理边界。",
+   "outline": [
+    "Gemini企业Agent的多步骤云端任务形态",
+    "Workspace及Microsoft 365、Slack等软件连接",
+    "OpenAI模型预览与Gemini、Claude的组合",
+    "预算、权限和模型选择对企业落地的影响"
+   ],
+   "audience": "企业数字化负责人、IT和产品团队",
+   "risk": "关键信息来自Axios独家采访；部分功能仍处预览或分阶段开放。",
+   "basis": "Axios对Google Cloud负责人的采访；Google Cloud产品背景页",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-10-google-agent-ai.json",
+   "auditScore": 85.5
+  },
+  {
+   "slug": "nothing-ai",
+   "sourceItemId": "9bcb8cdc5e2d534f",
+   "sourceTitle": "Nothing发布Ear (note)录音耳机与Essential记录服务",
+   "sourceUrl": "https://nothing.community/d/65479/1",
+   "sourcePlatform": "Nothing Community",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "录音设备的实用性与接受度取决于场景；通话录音提示不能替代各地适用规则或当事人同意。",
+   "summary": "Nothing在官方社区公布Ear (note)及Essential服务：耳机盒可录制现场谈话，配套应用生成可搜索转写、摘要和待办，并可连接日历及其他AI工具。公司称美国售价199美元、英国售价179英镑，购买邀请自12月15日起开放。厂商还称录音时盒体会亮灯、通话开始前会语音提醒。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Introducing the all new Ear (note)",
+     "url": "https://nothing.community/d/65479/1",
+     "publisher": "Nothing Community",
+     "date": "2026-12-08",
+     "relation": "官方"
+    },
+    {
+     "title": "Nothing unveils Nothing Ear (note)",
+     "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+     "publisher": "TechRadar",
+     "date": "2026-12-08",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "耳机开始兼任会议记录器：Nothing把AI笔记装进耳机盒",
+   "angle": "从工作流而非单纯音质切入，观察录音硬件如何把现场信息接到后续任务。",
+   "outline": [
+    "Ear (note)与Essential的产品组合",
+    "录音、转写、摘要、待办和日历简报流程",
+    "录音指示灯与通话语音提醒等隐私设计",
+    "价格、上市节奏与会议场景适配"
+   ],
+   "audience": "经常开会的职场人、销售与内容团队",
+   "risk": "录音同意规则因地区而异；产品功能和效果来自厂商介绍。",
+   "basis": "Nothing Community官方产品公告；TechRadar报道",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-10-nothing-ai.json",
+   "auditScore": 85.3
+  },
+  {
+   "slug": "nano-banana-3-ai",
+   "sourceItemId": "1d64b60401af06fc",
+   "sourceTitle": "Reddit用户对Google Nano Banana 3的初期评价出现分歧",
+   "sourceUrl": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+   "sourcePlatform": "Reddit",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "讨论是少量用户的主观体验，未控制模型版本、提示词和任务；不得据此断言模型整体退步。",
+   "summary": "Google于12月8日宣布推出Nano Banana 3，并将其用于图片生成与编辑；次日，r/GoogleFlow出现一则公开试用讨论，部分参与者认为新版本在写实感、风格控制或指令执行上不如前代，也有人指出体验取决于用途并认可新功能。该串仍处早期、小样本阶段，无法代表整体用户评价。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Nano Banana 3 is horrid...",
+     "url": "https://www.reddit.com/r/GoogleFlow/comments/1yggb4h/nano_banana_3_is_horrid_i_cant_take_anyone_saying/",
+     "publisher": "Reddit r/GoogleFlow",
+     "date": "2026-12-09",
+     "relation": "一手"
+    },
+    {
+     "title": "Create and edit images in Search with Nano Banana 3",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "publisher": "Google",
+     "date": "2026-12-08",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "Nano Banana 3上线：AI修图开始拼“局部可控”",
+   "angle": "从整图生成转向可控编辑，观察新模型怎样进入设计与内容生产流程。",
+   "outline": [
+    "Google公布的局部对象编辑、透明背景和多轮修改能力",
+    "Search、Gemini等产品中的入口与适用人群",
+    "Reddit早期反馈对真实感和指令执行的分歧",
+    "用同一组提示词对比并说明体验样本有限"
+   ],
+   "audience": "平面设计师、内容创作者与AI工具用户",
+   "risk": "社区体验为小样本，不能概括整体模型质量。",
+   "basis": "Google官方公告与r/GoogleFlow公开讨论",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-10-nano-banana-3-ai.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "autoclip-ai",
+   "sourceItemId": "2360fea6b76450bb",
+   "sourceTitle": "开源项目AutoClip定位为本地优先的AI短视频剪辑工具",
+   "sourceUrl": "https://github.com/zhouxiaoka/autoclip",
+   "sourcePlatform": "GitHub",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "仓库页面显示开源项目及MIT许可证，功能描述为项目方自述；未独立测试安装、隐私和处理效果。",
+   "summary": "GitHub公开仓库将AutoClip描述为开源桌面剪辑工具，可从本地视频、链接或直播回放生成短视频片段，并提供字幕、封面和发布文案；仓库标注MIT许可证，项目说明支持抖音、小红书等平台。功能和本地处理方式来自项目自述，仍需实际验证，代码许可不涵盖输入视频版权。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "23.5k stars（仓库页面可见）",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AutoClip GitHub仓库",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "publisher": "GitHub/项目维护者",
+     "date": "",
+     "relation": "一手"
+    },
+    {
+     "title": "GitHub中文周榜：开源项目更新",
+     "url": "https://www.maliradar.cn/trending/weekly",
+     "publisher": "码力雷达",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "AutoClip开源AI剪辑工具：长视频转短片需要关注什么",
+   "angle": "介绍工具工作流，同时说明开源许可证与素材版权是两件事。",
+   "outline": [
+    "梳理链接、文件和直播回放的输入方式",
+    "说明字幕、封面和短片导出的项目功能",
+    "查看MIT代码许可与本地部署说明",
+    "提醒核对源视频授权和生成内容使用权"
+   ],
+   "audience": "播客、课程和短视频内容创作者",
+   "risk": "功能与本地处理能力是项目自述；须自行检查软件安全和授权。MIT许可仅适用于代码，不代表第三方视频可任意剪辑或发布。",
+   "basis": "AutoClip官方GitHub仓库README、许可证和文档。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-10-autoclip-ai.json",
+   "auditScore": 85.9
+  },
+  {
+   "slug": "kindle-author-notes",
+   "sourceItemId": "d87be350b7945d8e",
+   "sourceTitle": "Kindle测试Author Notes，让作者在电子书段落旁添加幕后说明",
+   "sourceUrl": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+   "sourcePlatform": "Amazon News",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "目前是美国Kindle iOS beta且仅覆盖已添加说明的书目；Android预计明年扩展。",
+   "summary": "Amazon于12月7日介绍Kindle Author Notes功能，目前在美国Kindle iOS应用内测试。作者可把创作背景、人物补充或个人说明附在电子书的具体段落旁，读者无需离开阅读页即可查看；功能仅适用于作者已添加说明的部分购买或借阅书目，Android版本计划明年推出。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+     "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+     "publisher": "Amazon",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "Kindle测试段落旁注，作者可在电子书中补充幕后信息",
+   "angle": "用一张功能图说明电子书旁注如何把创作背景放回阅读场景。",
+   "outline": [
+    "介绍Author Notes可附在电子书具体段落旁",
+    "说明内容由作者添加，读者无需离开阅读页",
+    "注明目前仅在美国Kindle iOS测试，且只覆盖已添加说明的书目",
+    "Android版本计划明年推出"
+   ],
+   "audience": "关注阅读产品与电子书功能的普通读者",
+   "risk": "仅按Amazon官方介绍描述功能；明确美国iOS测试范围和内容覆盖限制。",
+   "basis": "Amazon官方产品介绍，发布日期2026-12-07。",
+   "hasLead": true,
+   "score": 45,
+   "readyFile": "2026-12-10-kindle-author-notes.json",
+   "auditScore": 98.8
+  },
+  {
+   "slug": "11-cpi-0-6-ppi-5-3",
+   "sourceItemId": "3ca899113622d552",
+   "sourceTitle": "11月CPI同比上涨0.6%，PPI同比上涨5.3%",
+   "sourceUrl": "https://www.yicai.com/news/103474457.html",
+   "sourcePlatform": "第一财经",
+   "publishedAt": "2026-12-09T11:58:55+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "同比及环比数据与国家统计局发布一致；文中经济解释为受访专家观点。",
+   "summary": "国家统计局12月9日发布数据显示，2026年11月全国CPI同比上涨0.6%、环比下降0.2%；PPI同比上涨5.3%、环比下降0.3%。第一财经报道，食品价格同比下降3.7%，服务价格同比上涨1.0%。本条汇总官方指标，不延伸为消费或投资预测。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "11月物价数据出炉：CPI温和上涨，PPI同比涨幅回落",
+     "url": "https://www.yicai.com/news/103474457.html",
+     "publisher": "第一财经",
+     "date": "2026-12-09",
+     "relation": "一手"
+    },
+    {
+     "title": "2026年11月份居民消费价格主要数据",
+     "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+     "publisher": "国家统计局",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "2026年11月份工业生产者出厂价格数据",
+     "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html",
+     "publisher": "国家统计局",
+     "date": "2026-12-09",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "11月CPI同比上涨0.6%、PPI同比上涨5.3%，结构变化怎么看",
+   "angle": "用官方数据解释消费价格与工业品价格的不同走势。",
+   "outline": [
+    "列出CPI、PPI同比与环比",
+    "拆分食品和服务价格变化",
+    "说明PPI回落的官方解释",
+    "提醒总指数不能代表每个家庭的消费账单"
+   ],
+   "audience": "关注物价和家庭消费的普通读者",
+   "risk": "只做统计数据说明，不作投资建议；明确同比、环比与个体体感的差异。",
+   "basis": "国家统计局11月CPI、PPI官方数据及第一财经报道。",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-10-11-cpi-0-6-ppi-5-3.json",
+   "auditScore": 93.9
+  },
+  {
+   "slug": "2027",
+   "sourceItemId": "e957553bab0fe94b",
+   "sourceTitle": "北京嫣然天使儿童医院称与房东续签一年，2027年继续留在原址",
+   "sourceUrl": "https://m.jiemian.com/article/15428019.html",
+   "sourcePlatform": "界面新闻",
+   "publishedAt": "2026-12-09T19:21:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "页面注明内容转载自大风新闻；尚未取得医院公告或续约合同原文，后续经营和诊疗安排需以院方确认信息为准。",
+   "summary": "界面新闻12月9日转载大风新闻报道，医院运营副院长称院方已与房东续签一年合同，2027年继续在原址提供儿童诊疗服务。文章称双方此前已达成和解。尚未见院方公告或租赁合同文本，续约期限以院方、房东确认文件为准；本条只记录场地与租约消息，不判断医疗效果。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "北京嫣然天使儿童医院：和房东续签了一年合同，2027年不搬家",
+     "url": "https://m.jiemian.com/article/15428019.html",
+     "publisher": "界面新闻（转载大风新闻）",
+     "date": "2026-12-09",
+     "relation": "转载"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "嫣然天使儿童医院称续约一年，2027年将继续在原址运营",
+   "angle": "核实租约消息来源，并说明对医院服务连续性的已知影响。",
+   "outline": [
+    "交代院方负责人披露的续约情况",
+    "区分报道转述与已公开合同文件",
+    "说明医院称将继续提供哪些服务",
+    "跟进院方后续公告"
+   ],
+   "audience": "北京患者家庭及关心公益医疗服务的读者",
+   "risk": "须核实租约文本或院方公告；不推断医疗效果，不披露患者信息或使用未授权患者图片。",
+   "basis": "界面新闻转载报道及其中院方运营副院长表述。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-10-2027.json",
+   "auditScore": 86.7
+  },
+  {
+   "slug": "12-14",
+   "sourceItemId": "b8f71944561361e8",
+   "sourceTitle": "头条热榜出现“未来一周还有两次冷空气影响我国”话题",
+   "sourceUrl": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/",
+   "sourcePlatform": "今日头条热榜",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得原链接。中央气象台预报支持冷空气时段和大致影响范围；具体区域天气和预警以最新预报为准。",
+   "summary": "榜单快照、未取得原链接。今日头条12月9日热榜存档收录“未来一周还有两次冷空气影响我国”，该条当次排第27，显示热度356.1万。中央气象台同日提示12日至14日有冷空气影响中东部，部分地区降温并伴有雨雪。榜单热度不是阅读量，也不表示预报强度。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    },
+    "rank": 27,
+    "listValue": "榜单值：356.1万（头条热度，不是互动量）"
+   },
+   "citations": [
+    {
+     "title": "每日天气提示（2026年12月9日08时）",
+     "url": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2",
+     "publisher": "中央气象台",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "2026年12月9日头条热榜（完整50条）",
+     "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/",
+     "publisher": "okdata热榜存档",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "12日至14日冷空气将影响中东部，未来几天出行留意什么",
+   "angle": "以中央气象台预报为依据，按区域归纳降温、雨雪和出行提示。",
+   "outline": [
+    "说明冷空气主要影响时段",
+    "列出中东部降温和雨雪范围",
+    "区分北方与南方天气差异",
+    "提示关注各地最新预警"
+   ],
+   "audience": "近期有跨城通勤或出行计划的读者",
+   "risk": "天气预报时效短、地区差异大，需引用最新气象台信息；不夸大为全国性极端天气。",
+   "basis": "中央气象台2026年12月9日天气提示。",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-10-12-14.json",
+   "auditScore": 72.5
+  },
+  {
+   "slug": "v2ex-ai",
+   "sourceItemId": "e8fc35c1b6ffe269",
+   "sourceTitle": "V2EX用户分享同时安装多款AI办公与开发工具",
+   "sourceUrl": "https://www.v2ex.com/t/1263335",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "2026-12-09T20:49:51+08:00",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "发帖者的安装清单和主观感受可见但未独立验证；回复中涉及的凭证及权限做法不作为建议，也未在摘要复述。",
+   "summary": "V2EX程序员节点的一名用户列出电脑上安装的WorkBuddy、CodeBuddy、豆包、千问办公、TRAE和Qoder等工具，表达个人使用感受；页面显示29条回复。这是单一用户的主观体验，不能证明工具能力、性能、安全性或普遍使用情况，评论中的账号和凭证内容不在此复述。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "页面显示29条回复",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "电脑装了WorkBuddy、CodeBuddy、豆包、千问办公、TRAE、Qoder的个人分享",
+     "url": "https://www.v2ex.com/t/1263335",
+     "publisher": "V2EX",
+     "date": "2026-12-09",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "V2EX用户分享多款AI工具搭配使用，体验与权限都要看",
+   "angle": "从个人使用清单切入，比较多工具并行时的任务分工和权限边界。",
+   "outline": [
+    "介绍原帖涉及的工具类别",
+    "说明这只是个人体验并非性能评测",
+    "讨论账号权限和敏感文件的最小授权",
+    "给出从低风险任务开始试用的方法"
+   ],
+   "audience": "尝试使用AI办公和开发工具的职场读者",
+   "risk": "不得推广把密钥、账号或公司文件交给未经审查的工具；体验为个人自述，功能、安全与隐私边界需逐项核验。",
+   "basis": "V2EX公开帖子标题、工具清单和回复数；不采用评论中的凭证披露内容。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-10-v2ex-ai.json",
+   "auditScore": 72.5
+  },
+  {
+   "slug": "e11-ecf38b",
+   "sourceItemId": "ecf38b23e4fbd3a7",
+   "sourceTitle": "知乎热榜讨论扩大2027届硕士招生：哪些专业会增加？",
+   "sourceUrl": "https://noobclaw.com/cn/hot-topics/2026-12-09/",
+   "sourcePlatform": "知乎",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得原链接。教育部通知提到扩大硕士研究生招生规模，但未给出专业分配信息；热榜提问中的专业方向判断待核。",
+   "summary": "榜单快照、未取得原链接。知乎12月9日热榜收录“教育部提出将扩大2027届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？”问题，当次列第8位。教育部通知确实提到扩大硕士研究生招生规模，但未列出专业名额分配。原问题与后续答案未取得，不能将网上预测当作政策事实。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    },
+    "rank": 8
+   },
+   "citations": [
+    {
+     "title": "教育部关于做好2027届全国普通高校毕业生就业工作的通知",
+     "url": "https://www.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html",
+     "publisher": "教育部",
+     "date": "2026-12-04",
+     "relation": "官方"
+    },
+    {
+     "title": "2026年12月9日全网热搜榜存档",
+     "url": "https://noobclaw.com/cn/hot-topics/2026-12-09/",
+     "publisher": "NoobClaw",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "教育部通知提及扩大硕士招生，专业分配信息尚未公布",
+   "angle": "把通知明确内容和目前没有公开的专业名额区分开。",
+   "outline": [
+    "引用教育部通知中的招生规模表述",
+    "说明通知未列出具体专业名额",
+    "区分毕业生就业通知和高校招生简章",
+    "提示考生持续查看目标院校正式公告"
+   ],
+   "audience": "2027年考研学生及家长",
+   "risk": "不得猜测扩招专业或名额；需持续核对教育部和高校正式招生信息，不能把知乎提问当政策原文。",
+   "basis": "教育部2027届高校毕业生就业工作通知；知乎热榜问题快照。",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-10-e11-ecf38b.json",
+   "auditScore": 67.4
+  },
+  {
+   "slug": "quiver-ai",
+   "sourceItemId": "e97004aff08ad1bd",
+   "sourceTitle": "Quiver推出设备端AI新闻阅读器，可按主题筛选信息流",
+   "sourceUrl": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-08T10:04:00-08:00",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "“本地AI”用于文章主题分类的说法来自开发者介绍；Feed连接器、同步服务和付费功能仍需分别评估。",
+   "summary": "TechCrunch于12月8日报道，Quiver是一款面向iPhone和iPad的原生阅读器，可汇集RSS文章、YouTube/Vimeo视频、播客以及Bluesky和Mastodon内容。开发者称，小型AI模型在设备端识别文章主题，用于过滤和提醒，不负责生成摘要且不会把内容发送到云端。应用免费版最多支持12个Feed，更多功能通过订阅提供；Mac版本仍在计划中。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+     "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-08",
+     "relation": "二手/采访"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "Quiver推出本地AI新闻阅读器，可按主题筛选多种信息流",
+   "angle": "介绍它如何把RSS、播客和视频集中到一条时间线，再按主题过滤。",
+   "outline": [
+    "支持RSS、YouTube、Vimeo、播客及部分社交来源",
+    "小型AI模型在设备端进行主题分类",
+    "免费Feed数量和付费功能",
+    "Mac版本尚待推出，现阶段以苹果设备为主"
+   ],
+   "audience": "苹果设备用户与资讯整理人群",
+   "risk": "“本地处理”依据开发者向媒体的描述，勿扩大为全链路隐私保证。",
+   "basis": "TechCrunch 2026年12月8日报道",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-10-quiver-ai.json",
+   "auditScore": 67.1
+  },
+  {
+   "slug": "chrome-devtools-mcp-trending",
+   "sourceItemId": "dade50d421e6629c",
+   "sourceTitle": "GitHub Trending：Chrome DevTools MCP登上当日热门榜",
+   "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "已核实",
+   "verificationNote": "榜页显示当日新增400颗star；排名和新增量会变化，只反映关注度，不代表工具效果或安全性。",
+   "summary": "GitHub Trending每日榜12月8日将ChromeDevTools/chrome-devtools-mcp列入当日热门项目，榜页显示新增400颗star。项目仓库将其描述为供编程代理使用的Chrome DevTools MCP服务；榜单热度反映开发者关注，不等于产品质量或安全评估。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "starsToday": 400
+    }
+   },
+   "citations": [
+    {
+     "title": "Trending repositories on GitHub today",
+     "url": "https://github.com/trending?since=daily",
+     "publisher": "GitHub",
+     "date": "2026-12-08",
+     "relation": "官方"
+    },
+    {
+     "title": "ChromeDevTools/chrome-devtools-mcp",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "publisher": "GitHub",
+     "date": "2026-12-08",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "Chrome DevTools MCP登上GitHub日榜，新增约400颗star",
+   "angle": "用一句话报告项目上榜及榜单新增star数，并说明热度不等于质量评测。",
+   "outline": [
+    "GitHub 12月8日日榜收录Chrome DevTools MCP，显示新增约400颗star",
+    "项目仓库称其为供编程代理使用的Chrome DevTools MCP服务",
+    "说明榜单数据仅代表当日关注度"
+   ],
+   "audience": "关注编程代理与开发工具的读者",
+   "risk": "榜单热度不是工具效果或安全性评估；注明数据对应12月8日日榜。",
+   "basis": "GitHub Trending每日榜与ChromeDevTools官方项目仓库。",
+   "hasLead": true,
+   "score": 45,
+   "readyFile": "2026-12-10-chrome-devtools-mcp-trending.json",
+   "auditScore": 67.5
+  },
+  {
+   "slug": "wpp-global-ad-growth-forecast",
+   "sourceItemId": "aa754594699f6581",
+   "sourceTitle": "WPP将2026全球广告收入增幅预测上调至11%",
+   "sourceUrl": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+   "sourcePlatform": "WPP Media",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "数字是WPP Media的市场预测而非最终实绩；收入范围不含美国政治广告，零售媒体后续比较为预测。",
+   "summary": "WPP Media于12月7日发布年度预测，预计2026年全球广告收入（不含美国政治广告）增长11%至约1.3万亿美元，高于年中预测的8.9%；其2027年基准预测为增长8.5%。报告还称零售媒体2025年已超过全球电视广告，并预计2027年将超过电视与音频支出总和。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "This Year Next Year End of Year Forecast, 2026",
+     "url": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026",
+     "publisher": "WPP Media",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "WPP把2026全球广告收入增幅预期上调到11%，零售媒体成看点",
+   "angle": "用清晰数字解释预测变化，并指出广告渠道结构的下一步观察点。",
+   "outline": [
+    "年中预测为8.9%，年末上调至11%",
+    "2026年收入预测约1.3万亿美元",
+    "零售媒体与电视、音频的规模比较",
+    "生成式搜索仍处快速扩张阶段，预测不等于实际结果"
+   ],
+   "audience": "广告营销从业者、品牌主与电商经营者",
+   "risk": "必须注明为WPP预测且排除美国政治广告收入。",
+   "basis": "WPP Media官方年度预测，发布日期为2026-12-07。",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-10-wpp-global-ad-growth-forecast.json",
+   "auditScore": 67.5
+  }
+ ],
+ "syncedAt": "2026-12-10T09:17:52+08:00"
+}
