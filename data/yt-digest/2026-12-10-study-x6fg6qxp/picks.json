@@ -1,0 +1,77 @@
+[
+  {
+    "file": "01-relevant-tools.jpg",
+    "source": "t0180.png",
+    "timestamp": "00:03:00",
+    "crop": [
+      500,
+      0,
+      1600,
+      820
+    ],
+    "type": "original-frame"
+  },
+  {
+    "file": "02-five-principles.jpg",
+    "source": "t0840.png",
+    "timestamp": "00:14:00",
+    "crop": [
+      0,
+      0,
+      960,
+      1080
+    ],
+    "type": "original-frame"
+  },
+  {
+    "file": "03-language-parent-rules.jpg",
+    "source": "t1440.png",
+    "timestamp": "00:24:00",
+    "crop": [
+      460,
+      0,
+      1920,
+      850
+    ],
+    "type": "original-frame"
+  },
+  {
+    "file": "04-principles-recap.jpg",
+    "source": "t1980.png",
+    "timestamp": "00:33:00",
+    "crop": [
+      0,
+      0,
+      960,
+      1080
+    ],
+    "type": "original-frame"
+  },
+  {
+    "file": "05-seven-actions.jpg",
+    "source": "t2040.png",
+    "timestamp": "00:34:00",
+    "crop": [
+      0,
+      0,
+      960,
+      1080
+    ],
+    "type": "original-frame"
+  },
+  {
+    "file": "ai-context-input.jpg",
+    "type": "AI generated schematic",
+    "caption": "AI 生成示意图（非现场）"
+  },
+  {
+    "file": "ai-listen-repeat.jpg",
+    "type": "AI generated schematic",
+    "caption": "AI 生成示意图（非现场）"
+  },
+  {
+    "file": "ai-direct-meaning.jpg",
+    "type": "AI generated schematic",
+    "caption": "AI 生成示意图（非现场）"
+  }
+]
