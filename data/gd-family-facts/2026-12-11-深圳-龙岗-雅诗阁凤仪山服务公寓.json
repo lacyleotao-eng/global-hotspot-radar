@@ -2,7 +2,7 @@
   "slug": "2026-12-11-深圳-龙岗-雅诗阁凤仪山服务公寓",
   "videoId": "U8nDads0eYo",
   "place": "深圳龙岗 · 雅诗阁凤仪山服务公寓",
-  "checkedAt": "2026-12-11T08:03:23+08:00",
+  "checkedAt": "2026-12-11T09:23:00+08:00",
   "tickets": [
     {
       "name": "按入住日期查询的基础房价",
@@ -56,19 +56,22 @@
       "date": "无边泳池（5月至10月）",
       "open": "08:00",
       "close": "22:00",
-      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities",
+      "location": "L30"
     },
     {
       "date": "无边泳池（11月至次年4月）",
       "open": "11:00",
       "close": "20:00",
-      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities",
+      "location": "L30"
     },
     {
       "date": "儿童游乐室",
       "open": "08:00",
       "close": "22:00",
-      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities",
+      "location": "L5"
     }
   ],
   "booking": "住宿可在雅诗阁官网按入住日期查询并预订；儿童游乐室/泳池是否需另行预约未见官方说明。",
@@ -80,7 +83,8 @@
   "sources": [
     "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen",
     "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment",
-    "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities"
+    "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/amenities",
+    "https://www.youtube.com/watch?v=U8nDads0eYo"
   ],
   "conflicts": [
     {
@@ -91,6 +95,51 @@
       ],
       "note": "两项官网文字在恰好2岁处有边界重叠；带2岁儿童入住前向酒店确认适用规则，不自行选边。",
       "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen/apartment"
+    }
+  ],
+  "video": {
+    "id": "U8nDads0eYo",
+    "publishedAt": "2025-12-13",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=U8nDads0eYo",
+    "duration": 450,
+    "views": 157018,
+    "channel": "Coco Make You Fit"
+  },
+  "address": {
+    "text": "深圳市龙岗区文化二路",
+    "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+  },
+  "transport": [
+    {
+      "name": "半山道一号公交站",
+      "route": "B890路",
+      "walkMeters": 200,
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    },
+    {
+      "name": "凤仪山谷公交站",
+      "route": "M388路",
+      "walkMeters": 50,
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    },
+    {
+      "name": "罗湖北地铁站",
+      "line": "14号线",
+      "taxiDistanceKm": 1.6,
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    },
+    {
+      "name": "笋岗地铁站",
+      "line": "7号线",
+      "taxiDistanceKm": 3.4,
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
+    }
+  ],
+  "parking": [
+    {
+      "detail": "官网列有停车场，但收费、车位数和实时余位未公布。",
+      "source": "https://www.discoverasr.com.cn/ascott-the-residence/greater-china/ascott-fengyishan-shenzhen"
     }
   ]
 }

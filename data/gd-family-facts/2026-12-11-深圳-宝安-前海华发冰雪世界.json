@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-11-深圳-宝安-前海华发冰雪世界",
+  "videoId": "S80oXQvgXuM",
+  "place": "深圳宝安 · 前海华发冰雪世界（华发冰雪热雪奇迹）",
+  "checkedAt": "2026-12-11T09:45:00+08:00",
+  "tickets": [
+    {
+      "name": "2小时娱雪票（官方开票时公布起价）",
+      "price": 208,
+      "note": "深圳市文化广电旅游体育局于2025-08-29转发开票信息；这是开票时公布的起价，不代表2026-12-11任何指定日期的实时售价。票价按日期/季节变化，出发前在华发冰雪热雪奇迹官方小程序查询。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "初级道3小时滑雪票（官方开票时公布起价）",
+      "price": 348,
+      "note": "深圳市文化广电旅游体育局于2025-08-29转发开票信息；这是开票时公布的起价，不代表2026-12-11任何指定日期的实时售价。票价按日期/季节变化，出发前在华发冰雪热雪奇迹官方小程序查询。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "初/中级道4小时滑雪票（官方开票时公布起价）",
+      "price": 418,
+      "note": "深圳市文化广电旅游体育局于2025-08-29转发开票信息；这是开票时公布的起价，不代表2026-12-11任何指定日期的实时售价。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "中/高级道4小时滑雪票（官方开票时公布起价）",
+      "price": 498,
+      "note": "深圳市文化广电旅游体育局于2025-08-29转发开票信息；这是开票时公布的起价，不代表2026-12-11任何指定日期的实时售价。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "中/高级道不限时滑雪票（官方开票时公布起价）",
+      "price": 568,
+      "note": "深圳市文化广电旅游体育局于2025-08-29转发开票信息；这是开票时公布的起价，不代表2026-12-11任何指定日期的实时售价。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "date": "每日",
+      "open": "10:00",
+      "close": "22:00",
+      "note": "前海管理局2025-09-29开业信息列出的营业时间；最后入场时间及临时维护状态需出发当天确认。",
+      "source": "https://qh.sz.gov.cn/en/news/content/post_12445452.html"
+    }
+  ],
+  "booking": "官方购票入口为“华发冰雪热雪奇迹”微信公众号/小程序；公开开业攻略要求提前线上购票、实名预订，并携带预订时的有效证件换取雪卡入场。当前票种、余票和日期价格须在官方小程序确认。",
+  "address": {
+    "text": "深圳市宝安区滨江大道666号前海冰雪世界",
+    "source": "https://epaper.nfnews.com/m/ipaper/nfrb/html/202509/30/content_10149267.html"
+  },
+  "transport": [
+    {
+      "name": "会展城站",
+      "line": "20号线",
+      "exit": "B/C口",
+      "walkMinutes": 10,
+      "source": "https://epaper.nfnews.com/m/ipaper/nfrb/html/202509/30/content_10149267.html"
+    },
+    {
+      "name": "海上田园南站",
+      "line": "12号线",
+      "exit": "C口",
+      "walkMinutes": 8,
+      "source": "https://epaper.nfnews.com/m/ipaper/nfrb/html/202509/30/content_10149267.html"
+    }
+  ],
+  "facilities": [
+    {
+      "name": "专业雪道",
+      "count": 5,
+      "note": "5条专业滑道；总长及坡度信息不作为本文行程依据。",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "娱雪项目",
+      "count": 14,
+      "note": "深圳市文广旅体局2026-07公开更新提到14项特色娱雪项目；单项开放情况以当日现场为准。",
+      "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html"
+    }
+  ],
+  "unknown": [
+    "2026-12-11指定日期的实时票价、促销及余票；官方起步价来源是2025年开票信息。",
+    "儿童单独购票、最低年龄/身高、儿童滑雪装备适用规则及陪同要求；未找到运营方现行公开规则。",
+    "每张票所含雪具、娱雪区与滑雪区能否跨区使用、超时计费及是否可离场再进；按具体票种条款确认。",
+    "最后停止入场时间、当天雪道/娱雪设施维护与分时预约场次。",
+    "停车收费与实时余位。"
+  ],
+  "sources": [
+    "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html",
+    "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+    "https://qh.sz.gov.cn/en/news/content/post_12445452.html",
+    "https://epaper.nfnews.com/m/ipaper/nfrb/html/202509/30/content_10149267.html",
+    "https://www.youtube.com/watch?v=S80oXQvgXuM"
+  ],
+  "conflicts": [],
+  "video": {
+    "id": "S80oXQvgXuM",
+    "publishedAt": "2026-01-31",
+    "verifiedOnOriginalPage": true,
+    "source": "https://www.youtube.com/watch?v=S80oXQvgXuM",
+    "duration": 685,
+    "views": 6119,
+    "channel": "肥熊polarbear"
+  }
+}
