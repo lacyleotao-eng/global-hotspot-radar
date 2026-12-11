@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-11",
+ "target": 4,
+ "buffer": 3,
+ "planned": 7,
+ "screeningLog": [
+  {
+   "videoId": "-ibfFLSZSc0",
+   "slug": "2026-12-11-do-ninja-kitchen-gadgets-live",
+   "title": "Do NINJA Kitchen Gadgets Live up to the Hype? (Chef's Honest Review)",
+   "categoryKey": "gadget",
+   "reason": "17帧里厨房实物与产品操作镜头充足；但YouTube播放器字幕控件显示“无法显示字幕”，英语自动轨道的timedtext返回空，无法核实事实并整理5个可执行动作；判死。"
+  },
+  {
+   "videoId": "nZusjkm4Oec",
+   "slug": "2026-12-11-home-nzusjkm4",
+   "title": "別再說一字型廚房沒收納！5招讓你的小廚房坪數直接暴增｜設計喬一喬ep.51｜優尼客設計",
+   "categoryKey": "home",
+   "reason": "10帧中约8帧为讲述者口播，客观厨房镜头少于8张；YouTube页面无字幕轨；无法同时满足配图和写稿条件。"
+  },
+  {
+   "videoId": "jYSBbhU3pQU",
+   "slug": "2026-12-11-etf-vs-指数基金-到底选哪个-2026普通人的投资策略",
+   "title": "ETF vs 指数基金：到底选哪个？| 2026普通人的投资策略",
+   "categoryKey": "invest",
+   "reason": "14帧以口播人脸为主，客观镜头不足8张；虽有简体中文字幕轨，画面素材不足以支撑配图，判死。"
+  },
+  {
+   "videoId": "f_LuN6vl2AU",
+   "slug": "2026-12-11-study-f_lun6vl",
+   "title": "【初心者必見】英語脳を作った方法をすべて公開します",
+   "categoryKey": "study",
+   "reason": "19帧大多为讲述者口播，书店/书本等客观镜头不足8张；不满足配图门槛，判死。"
+  },
+  {
+   "videoId": "c9Qxrf6iiKQ",
+   "slug": "2026-12-11-work-c9qxrf6i",
+   "title": "职场老实人如何升职加薪（不拍马屁版）",
+   "categoryKey": "work",
+   "reason": "17帧主要是访谈人物与黑底文字卡，客观画面不足8张；YouTube页面无字幕轨，判死。"
+  },
+  {
+   "videoId": "kSjrQOMNcLQ",
+   "slug": "2026-12-11-最近的zara好gucci-大牌灵感小预算-几百块穿出复古华",
+   "title": "最近的ZARA好GUCCI ! 🤯｜大牌灵感小预算，几百块穿出复古华丽感｜BAMPO植鞣革包 & 酒红云朵包｜秋冬穿搭｜Gucci-Inspired Fall/Winter Items ✨",
+   "categoryKey": "fashion",
+   "reason": "穿搭与产品镜头可用，但YouTube播放器字幕控件显示“无法显示字幕”，英语自动轨道timedtext返回空，无法核实内容并整理5个可执行动作；判死。"
+  },
+  {
+   "videoId": "HkLRt7BgNIU",
+   "slug": "2026-12-11-pet-hklrt7bg",
+   "title": "新手养猫全攻略｜8个月小猫怎么养？饮食、绝育、健康、行为一次讲清 Kitten Care Guide",
+   "categoryKey": "pet",
+   "reason": "16帧几乎全为文字卡/界面信息图，客观宠物镜头不足8张；即使有简体中文字幕轨也无法满足配图门槛，判死。"
+  },
+  {
+   "videoId": "LXZ-9HUwJqM",
+   "slug": "2026-12-11-how-to-negotiate-a-car-price-c",
+   "title": "How to Negotiate a Car Price: Car Buying Tips and Advice",
+   "categoryKey": "car",
+   "reason": "12帧主要是讲述者口播，汽车/价格实拍与客观镜头少于8张；且字幕探测为空，判死。"
+  },
+  {
+   "videoId": "RVvWF5T79Hc",
+   "slug": "2026-12-11-iphone-18-pro-攝影教學-終極拍攝設定-原生相機",
+   "title": "iPhone 18 Pro 攝影教學｜終極拍攝設定！原生相機拍出完美照片｜手機攝影 iPhone教學｜iPhone 18 Pro Max 廣東話 中字",
+   "categoryKey": "create",
+   "reason": "画面有真实手机操作与拍摄样张，但YouTube页面虽列中文（香港）轨，播放器显示无法显示字幕，timedtext返回空；无法核对并整理动作步骤，判死。"
+  },
+  {
+   "videoId": "WGUDNtreHNc",
+   "slug": "2026-12-11-easy-5-minute-diy-card-wallet",
+   "title": "Easy 5-Minute DIY Card Wallet for Beginners!",
+   "categoryKey": "diy",
+   "reason": "手作画面和步骤素材充足；YouTube页面无字幕轨、播放器显示无法显示字幕，不能满足带字幕的写稿条件，判死。"
+  },
+  {
+   "videoId": "tm4zPGynRKI",
+   "slug": "2026-12-11-八仙-幕后花絮合集-all-wishes-come-true",
+   "title": "《八仙！》幕后花絮合集 | All Wishes Come True - Behind the Scenes 🍿✨",
+   "categoryKey": "film",
+   "reason": "内容是影视幕后花絮合集，素材虽丰富但没有可整理的5个以上可执行动作；字幕探测为空，判死。"
+  },
+  {
+   "videoId": "wroSMijvpEc",
+   "slug": "2026-12-11-food-wrosmijv",
+   "title": "招待贵客上档次的15道家常小炒最后一道真的绝了 #家常小炒菜做法 #家常小炒菜教程 #美食教程",
+   "categoryKey": "food",
+   "reason": "客观菜品与烹饪镜头充足，但YouTube页面没有字幕轨；15道菜压缩在10分51秒，无法可靠核对并整理5个以上可执行步骤，判死。"
+  },
+  {
+   "videoId": "YFQaHBHKI4M",
+   "slug": "2026-12-11-chef-reviews-kitchen-gadgets-b",
+   "title": "Chef Reviews Kitchen Gadgets BUT One is Completely Fake! | Sorted Food",
+   "categoryKey": "gadget",
+   "reason": "厨具实拍充分；YouTube虽列英语自动轨，但播放器显示无法显示字幕且timedtext返回空，无法核实内容形成可执行稿，判死。"
+  },
+  {
+   "videoId": "mB_j0rb31xo",
+   "slug": "2026-12-11-home-mb_j0rb3",
+   "title": "日本小戶型的一個反常識設計，看起來比大房子還舒服？",
+   "categoryKey": "home",
+   "reason": "小户型实景素材充足，播放量仅作排序参考；但YouTube虽列繁体中文字幕轨，播放器显示无法显示字幕且timedtext返回空，视频说明为留白理念讨论而非5个以上可执行改造动作，判死。"
+  },
+  {
+   "videoId": "eddPy4Ff-nU",
+   "slug": "2026-12-11-新手必看-自己换机油全流程教学-lexus-rx450h保养",
+   "title": "【新手必看】自己换机油全流程教学｜Lexus RX450h保养超省钱！| 你知道怎么自己换机油吗？超简单方法！",
+   "categoryKey": "diy",
+   "reason": "维修操作画面充足、流程可执行；YouTube虽列繁体中文字幕轨，播放器显示无法显示字幕且timedtext返回空，字幕硬条件不满足。该条真实回退：超365天且播放不足1万，但不是据此判死。"
+  },
+  {
+   "videoId": "7JbMpl9u_qI",
+   "slug": "2026-12-11-film-7jbmpl9u",
+   "title": "🐴奧德賽竟然全部都是真的!?史詩電影幕後大解析｜連這個都是實拍！諾蘭簡直不要太誇張｜The Odyssey",
+   "categoryKey": "film",
+   "reason": "电影幕后/成片片段解析，画面可用但不属于可执行攻略，无法整理出5个以上具体动作；字幕探测为空，判死。"
+  },
+  {
+   "videoId": "e8dLre9YSO8",
+   "slug": "2026-12-11-food-e8dlre9y",
+   "title": "包菜和西红柿是绝配，教你一个神仙吃法，我家孩子三天两头就要吃，太过瘾了#like #cooking #recipe #delicious",
+   "categoryKey": "food",
+   "reason": "单道菜的备料与烹饪镜头齐全；YouTube虽列简体中文字幕轨，播放器显示无法显示字幕且timedtext返回空，无法核对做法。该条真实回退：上传528天，但不是据此判死。"
+  },
+  {
+   "videoId": "M17cD0GyGgc",
+   "slug": "2026-12-11-i-tested-1-star-art-gadgets",
+   "title": "I Tested 1-Star Art Gadgets",
+   "categoryKey": "gadget",
+   "reason": "产品/测试画面充足；内容为评测挑战而非5个以上可执行步骤，且播放器字幕不可用、英语timedtext为空，判死。"
+  },
+  {
+   "videoId": "-NuBm44MvFU",
+   "slug": "2026-12-11-home--nubm44m",
+   "title": "J人收納，鯨吞萬物！70㎡小戶型憑啥這麼能裝又好看！| 楊六娃本娃",
+   "categoryKey": "home",
+   "reason": "户型实景画面充足，播放量达优先条件；YouTube页面无字幕轨且播放器显示无法显示字幕，不能按事实核对并整理5个以上可执行动作，判死。"
+  }
+ ],
+ "items": [
+  {
+   "videoId": "HPJVT83ie5I",
+   "url": "https://www.youtube.com/watch?v=HPJVT83ie5I",
+   "title": "This Is How To Negotiate THE BEST Deal With The Car Dealer (Step By Step)",
+   "channel": "Car Help Corner",
+   "duration": 958,
+   "views": 67164,
+   "viewsKnown": true,
+   "publishedAt": "20260729",
+   "ageDays": 135,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "car",
+   "score": 2,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-this-is-how-to-negotiate-the-b",
+   "status": "done",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "CLrHJkjBVEY",
+   "url": "https://www.youtube.com/watch?v=CLrHJkjBVEY",
+   "title": "iPhone 18 Pro 相機必學 5 招！新手輕鬆拍出星芒、底片街拍、慢快門、慢動作錄影、可變光圈教學｜塔科女子",
+   "channel": "塔科女子",
+   "duration": 511,
+   "views": 33565,
+   "viewsKnown": true,
+   "publishedAt": "20261019",
+   "ageDays": 53,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "create",
+   "score": 0,
+   "hasSubs": true,
+   "slug": "2026-12-11-iphone-18-pro-相機必學-5-招-新手輕鬆拍出星",
+   "status": "done",
+   "notes": "",
+   "buffer": 0
+  },
+  {
+   "videoId": "eddPy4Ff-nU",
+   "url": "https://www.youtube.com/watch?v=eddPy4Ff-nU",
+   "title": "【新手必看】自己换机油全流程教学｜Lexus RX450h保养超省钱！| 你知道怎么自己换机油吗？超简单方法！",
+   "channel": "DIY海洋流",
+   "duration": 819,
+   "views": 8401,
+   "viewsKnown": true,
+   "publishedAt": "20250511",
+   "ageDays": 579,
+   "freshnessTier": "fallback",
+   "fallbackReason": "超过365天；播放量不足10000",
+   "categoryKey": "diy",
+   "score": 6,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-新手必看-自己换机油全流程教学-lexus-rx450h保养",
+   "status": "abandoned",
+   "notes": "维修操作画面充足、流程可执行；YouTube虽列繁体中文字幕轨，播放器显示无法显示字幕且timedtext返回空，字幕硬条件不满足。该条真实回退：超365天且播放不足1万，但不是据此判死。",
+   "buffer": 0
+  },
+  {
+   "videoId": "7JbMpl9u_qI",
+   "url": "https://www.youtube.com/watch?v=7JbMpl9u_qI",
+   "title": "🐴奧德賽竟然全部都是真的!?史詩電影幕後大解析｜連這個都是實拍！諾蘭簡直不要太誇張｜The Odyssey",
+   "channel": "那些電影教我的事 Lessons from Movies",
+   "duration": 702,
+   "views": 149064,
+   "viewsKnown": true,
+   "publishedAt": "20260726",
+   "ageDays": 138,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "film",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-film-7jbmpl9u",
+   "status": "abandoned",
+   "notes": "电影幕后/成片片段解析，画面可用但不属于可执行攻略，无法整理出5个以上具体动作；字幕探测为空，判死。",
+   "buffer": 0
+  },
+  {
+   "videoId": "e8dLre9YSO8",
+   "url": "https://www.youtube.com/watch?v=e8dLre9YSO8",
+   "title": "包菜和西红柿是绝配，教你一个神仙吃法，我家孩子三天两头就要吃，太过瘾了#like #cooking #recipe #delicious",
+   "channel": "See the kitchen every day_Ajian",
+   "duration": 481,
+   "views": 1342302,
+   "viewsKnown": true,
+   "publishedAt": "20250701",
+   "ageDays": 528,
+   "freshnessTier": "fallback",
+   "fallbackReason": "超过365天",
+   "categoryKey": "food",
+   "score": 2,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-food-e8dlre9y",
+   "status": "abandoned",
+   "notes": "单道菜的备料与烹饪镜头齐全；YouTube虽列简体中文字幕轨，播放器显示无法显示字幕且timedtext返回空，无法核对做法。该条真实回退：上传528天，但不是据此判死。",
+   "buffer": 1
+  },
+  {
+   "videoId": "M17cD0GyGgc",
+   "url": "https://www.youtube.com/watch?v=M17cD0GyGgc",
+   "title": "I Tested 1-Star Art Gadgets",
+   "channel": "ZHC",
+   "duration": 2115,
+   "views": 3591066,
+   "viewsKnown": true,
+   "publishedAt": "20260222",
+   "ageDays": 292,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "gadget",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-i-tested-1-star-art-gadgets",
+   "status": "abandoned",
+   "notes": "产品/测试画面充足；内容为评测挑战而非5个以上可执行步骤，且播放器字幕不可用、英语timedtext为空，判死。",
+   "buffer": 1
+  },
+  {
+   "videoId": "-NuBm44MvFU",
+   "url": "https://www.youtube.com/watch?v=-NuBm44MvFU",
+   "title": "J人收納，鯨吞萬物！70㎡小戶型憑啥這麼能裝又好看！| 楊六娃本娃",
+   "channel": "杨六娃本娃",
+   "duration": 915,
+   "views": 13942,
+   "viewsKnown": true,
+   "publishedAt": "20261101",
+   "ageDays": 40,
+   "freshnessTier": "preferred",
+   "fallbackReason": "",
+   "categoryKey": "home",
+   "score": 0,
+   "hasSubs": false,
+   "transcriptCheck": "yt-dlp字幕列表为空；写稿前核对YouTube转写面板",
+   "slug": "2026-12-11-home--nubm44m",
+   "status": "abandoned",
+   "notes": "户型实景画面充足，播放量达优先条件；YouTube页面无字幕轨且播放器显示无法显示字幕，不能按事实核对并整理5个以上可执行动作，判死。",
+   "buffer": 1
+  }
+ ]
+}

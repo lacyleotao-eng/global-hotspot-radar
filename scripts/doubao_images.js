@@ -81,38 +81,54 @@ async function download(url, outPath) {
 
 try {
   const task = await getSpace();
-  const page = (await task.pages())[0] || await task.adopt((await task.tabs())[0].page);
-  await page.goto("https://www.doubao.com/chat/create-image", { waitUntil: "domcontentloaded", timeout: 45000 });
-  await page.waitForTimeout(12000); // 2026-12-05：冷启动更慢，9 秒仍会误判「无输入框 / 无模式按钮」
+  let page = (await task.pages())[0] || await task.newPage();
 
-  // 专页用「图像 / 视频」标签选择任务；确认图像标签已选中后才提交提示词。
-  let hasEditor = false;
-  let imageModeOn = false;
-  for (let attempt = 0; attempt < 12 && !(hasEditor && imageModeOn); attempt++) {
-    hasEditor = await page.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
-    imageModeOn = await page.evaluate(() =>
-      Array.from(document.querySelectorAll('[role="tab"]')).some((tab) =>
-        tab.textContent.trim() === "图像" && tab.getAttribute("aria-selected") === "true")
-    );
-    if (!imageModeOn) {
-      const hasImageTab = await page.evaluate(() =>
-        Array.from(document.querySelectorAll('[role="tab"]')).some((tab) => tab.textContent.trim() === "图像")
+  async function preparePage(target) {
+    await target.goto("https://www.doubao.com/chat/create-image", { waitUntil: "domcontentloaded", timeout: 45000 });
+    await target.waitForTimeout(12000); // 2026-12-05：冷启动更慢，9 秒仍会误判「无输入框 / 无模式按钮」
+
+    // 专页用「图像 / 视频」标签选择任务；确认图像标签已选中后才提交提示词。
+    let hasEditor = false;
+    let imageModeOn = false;
+    for (let attempt = 0; attempt < 12 && !(hasEditor && imageModeOn); attempt++) {
+      hasEditor = await target.evaluate(() => !!document.querySelector('[contenteditable="true"]'));
+      imageModeOn = await target.evaluate(() =>
+        Array.from(document.querySelectorAll('[role="tab"]')).some((tab) =>
+          tab.textContent.trim() === "图像" && tab.getAttribute("aria-selected") === "true")
       );
-      if (hasImageTab) {
-        await page.click('loc=role:tab[name="图像"]');
-        imageModeOn = true;
+      if (!imageModeOn) {
+        const hasImageTab = await target.evaluate(() =>
+          Array.from(document.querySelectorAll('[role="tab"]')).some((tab) => tab.textContent.trim() === "图像")
+        );
+        if (hasImageTab) {
+          await target.click('loc=role:tab[name="图像"]');
+          imageModeOn = true;
+        }
       }
+      if (!(hasEditor && imageModeOn)) await target.waitForTimeout(1500);
     }
-    if (!(hasEditor && imageModeOn)) await page.waitForTimeout(1500);
+    if (!hasEditor) throw new Error("豆包图像创作页无输入框，可能未登录或页面结构变化");
+    if (!imageModeOn) throw new Error("豆包图像创作页无法确认「图像」模式");
+    console.log("[mode] 图像创作专页已确认", target.label);
+    return target;
   }
-  if (!hasEditor) throw new Error("豆包图像创作页无输入框，可能未登录或页面结构变化");
-  if (!imageModeOn) throw new Error("豆包图像创作页无法确认「图像」模式");
-  console.log("[mode] 图像创作专页已确认");
+
+  async function ensurePage() {
+    const pages = await task.pages();
+    const current = pages.find((p) => p.label === page.label);
+    if (current) return current;
+    console.log("[recover] 任务空间页面已关闭，在原任务空间重开");
+    page = await task.newPage();
+    return await preparePage(page);
+  }
+
+  page = await preparePage(page);
 
   for (const job of jobs) {
     const count = Math.max(1, Math.min(4, job.count || 1));
     const rec = { name: job.name, prompt: job.prompt, outs: [], urls: [], ok: false, error: null };
     try {
+      page = await ensurePage();
       const before = await grabGenUrls(page);
       await page.fill('[contenteditable="true"]', job.prompt);
       await page.press('[contenteditable="true"]', "Enter");
@@ -159,16 +175,21 @@ try {
       console.log("[fail]", job.name, rec.error);
     }
     results.push(rec);
-    await page.waitForTimeout(2000);
+    try { await page.waitForTimeout(2000); } catch (e) {}
   }
 
   // Reuse this same TaskSpace across image batches; keep its managed page
   // available for the next run. The caller closes it after all batches finish.
-  await task.finish({ keep: [page.label] });
+  try { await task.finish({ keep: [page.label] }); } catch (e) {
+    console.log("[warn] 无法保留最后一页：", String((e && e.message) || e));
+  }
 } catch (e) {
   const msg = String((e && e.message) || e);
   console.log("[fatal]", msg);
-  jobs.forEach((j) => results.push({ name: j.name, prompt: j.prompt, outs: [], urls: [], ok: false, error: "fatal: " + msg }));
+  for (let i = results.length; i < jobs.length; i++) {
+    const j = jobs[i];
+    results.push({ name: j.name, prompt: j.prompt, outs: [], urls: [], ok: false, error: "fatal: " + msg });
+  }
 }
 
 await fs.writeFile(JOBS, JSON.stringify({ results }, null, 2));
