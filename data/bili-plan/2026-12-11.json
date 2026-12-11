@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T19:28:09+08:00",
+ "items": [
+  {
+   "bvid": "BV1oAZtYoETL",
+   "aid": 114260524928722,
+   "cid": 29175710445,
+   "title": "全世界最豪华的三层大巴，100元头等舱值不值？没想到竟是废铁改造",
+   "tname": "出行",
+   "pool": "生活经验",
+   "score": 69,
+   "duration": 633,
+   "view": 2455797,
+   "danmaku": 4509,
+   "pubdate": "2025-04-01",
+   "owner": "小钟Johnny",
+   "desc": "大巴我相信大家都坐过，但是三层的大巴你可能不一定坐过，巴基斯坦推出全球首辆三层豪华卧铺巴士，最下层似豪华轿车，设有6个独立门的客舱，每个客舱可容纳两名乘客，配备电视、USB端口、小桌子、迷你冰箱和对讲机。而这样一辆三层卧铺豪华巴士，居然是废",
+   "url": "https://www.bilibili.com/video/BV1oAZtYoETL",
+   "reason": "标题:改造/值不值",
+   "status": "abandoned",
+   "notes": "已复用 2026-12-06 的审片结论：大巴改造/体验展示，缺少可复现操作步骤，且包含目的地安全讨论，不适合拆解"
+  },
+  {
+   "bvid": "BV1N1oXYGE3i",
+   "aid": 114239368857934,
+   "cid": 29111683514,
+   "title": "用液压机压造出一枚硬币",
+   "tname": "野生技能协会",
+   "pool": "生活经验",
+   "score": 60,
+   "duration": 495,
+   "view": 1755366,
+   "danmaku": 1235,
+   "pubdate": "2025-03-30",
+   "owner": "疯狂实验室Hydraulic",
+   "desc": "",
+   "url": "https://www.bilibili.com/video/BV1N1oXYGE3i",
+   "reason": "",
+   "status": "abandoned",
+   "notes": "复用 2026-12-08 本地 faster-whisper-small 结果：ASR segments=0，无法建立事实底稿；本轮最多尝试两条，故不试第 3 条"
+  },
+  {
+   "bvid": "BV1xSZ7Y1Es7",
+   "aid": 114255575647070,
+   "cid": 29161229389,
+   "title": "花1000块，问HR如何找工作？",
+   "tname": "校园学习",
+   "pool": "知识",
+   "score": 59,
+   "duration": 880,
+   "view": 431186,
+   "danmaku": 884,
+   "pubdate": "2025-03-31",
+   "owner": "耿同学讲故事",
+   "desc": "",
+   "url": "https://www.bilibili.com/video/BV1xSZ7Y1Es7",
+   "reason": "标题:如何"
+  }
+ ],
+ "candidates": 654
+}
