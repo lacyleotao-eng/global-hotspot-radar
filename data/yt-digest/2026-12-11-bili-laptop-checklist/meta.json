@@ -1,0 +1,27 @@
+{
+  "id": "BV1C6Z8YgEwW",
+  "bvid": "BV1C6Z8YgEwW",
+  "aid": 114262773076552,
+  "cid": 29184560098,
+  "source": "bilibili",
+  "title": "1.31kg极致便携+70Wh长续航！WiKO Hi MateBook 14评测：OLED百万对比度+多屏协同，年轻人的创作神器",
+  "channel": "茶科技",
+  "duration": 258,
+  "viewCount": 259961,
+  "uploadDate": "20250401",
+  "webpage": "https://www.bilibili.com/video/BV1C6Z8YgEwW",
+  "category": "数码测评 / 选购",
+  "categoryKey": "gadget",
+  "guideTitle": "轻薄本选购先核机身、接口，再测屏幕和性能",
+  "dek": "按机身、接口、屏幕、性能与软件功能逐项核对。原片发布于 2025 年 4 月，文中参数和测试只对应当时的 WIKO Hi MateBook 14 样机。",
+  "steps": 8,
+  "images": 8,
+  "cover": "img/01-cover-outer-shell.jpg",
+  "digestAt": "2026-12-11",
+  "stats": {
+    "view": 259961,
+    "danmaku": 124,
+    "snapshotAt": "2026-12-11T20:18:37+08:00"
+  },
+  "transcriptSource": "local-asr:faster-whisper-small"
+}
