@@ -1,0 +1,36 @@
+{
+  "slug": "2026-12-11-珠海-横琴-创新方-两大室内乐园",
+  "videoId": "yonQuLaJPzU",
+  "place": "珠海横琴 · 创新方（国家地理探险家中心 + 狮门娱乐天地）",
+  "checkedAt": "2026-12-11T08:03:23+08:00",
+  "tickets": [
+    {
+      "name": "两大室内乐园当前官方门票价格",
+      "price": null,
+      "note": "创新方官方主页本轮只返回需 JavaScript 加载的页面壳，未呈现可核验的现行价格；旧资料不作为当前票价。",
+      "source": "https://www.novotown.com.cn/"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "date": "创新方综合体（2024暑期历史口径；非两馆当前运营时间）",
+      "open": "10:00",
+      "close": "22:00",
+      "note": "横琴合作区政府旅游页发布日期为2024-07-31，页面所列为暑期避暑信息；不得当作当前开放时段。",
+      "source": "https://www.hengqin.gov.cn/macao_zh_hans/links/tourism/content/post_3690469.html"
+    }
+  ],
+  "booking": "unknown",
+  "unknown": [
+    "两大场馆当前是否营业、当日开放时段及停止入场时间；官方官网未呈现现行运营信息。",
+    "国家地理探险家中心与狮门娱乐天地当前官方票价、儿童票种及票价包含项目。",
+    "儿童年龄/身高线、陪同要求、预约时段及现场购票规则。"
+  ],
+  "sources": [
+    "https://www.novotown.com.cn/（创新方官方主页；当前内容需 JavaScript 加载，本轮未显示票务/运营信息）",
+    "https://www.hengqin.gov.cn/macao_zh_hans/links/tourism/content/post_3690469.html（横琴合作区政府旅游页；2024暑期历史营业时段）"
+  ],
+  "conflicts": []
+}
