@@ -1,28 +1,34 @@
 {
   "results": [
     {
-      "name": "12-14",
-      "prompt": "冬季通勤纪实摄影：中东部城市街道上行人穿厚外套出行，路面有雨雪后的湿润反光，远处树枝轻晃，阴冷天气但画面安全自然，不出现温度计、地图、数字、预警文字或可读标识。无文字、无字母、无数字、无logo、无水印，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
+      "name": "e9-27298a",
+      "prompt": "新闻配图创意示意图，横版16:9。明亮的机器人实验室里，工作人员用动作捕捉方式向通用人形机器人演示手臂动作，表现机器人训练数据与真实场地测试之间的区别；画面自然可信、专业克制。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "outs": [
+        "assets/images/e9-27298a-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/24a539d3940a4d1984aa79d28f696c40.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMkh4VFVXR3hSUVg=.png?lk3s=8e244e95&rcl=202612110923590C4EC6F3A085E3F10DCE&rrcfp=d623987c&x-expires=2113176239&x-signature=8nvTxlnpTCPUmdATgCVjkqeCikw%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2498792
+      ]
     },
     {
-      "name": "v2ex-ai",
-      "prompt": "科技职场纪实摄影：一位开发者坐在电脑前同时整理多个AI办公与编程任务，桌面有笔记本、耳机和便签，显示器只有抽象色块与模糊界面、不可读文字，突出个人试用工具的工作场景，不出现品牌标志。无文字、无字母、无数字、无logo、无水印，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
-    },
-    {
-      "name": "autoclip-ai",
-      "prompt": "视频剪辑工作室纪实摄影：创作者在桌边将一段长视频整理成多个短片段，显示器上是抽象视频缩略图和清晰但无文字的剪辑时间线，旁边有相机和耳机，体现本地优先的短视频剪辑流程，不显示软件品牌。无文字、无字母、无数字、无logo、无水印，16:9 横构图。",
-      "outs": [],
-      "urls": [],
-      "ok": false,
-      "error": "180 秒内没抓到新生成图"
+      "name": "theta-8-6-2028",
+      "prompt": "新闻配图创意示意图，横版16:9。哥本哈根风格的户外咖啡馆，几位年轻人轻松交谈、用手机联系新朋友，北欧街景与柔和冷色自然光，表达线上社交社区正在形成的感觉，真实、克制、新闻摄影风格。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "outs": [
+        "assets/images/theta-8-6-2028-db-2.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0cce96add00c47aeb2b0ef47bee3027a.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMXk5RkNndXM5YnA=.png?lk3s=8e244e95&rcl=20261211092427A6CBDDE70B7EA86964D3&rrcfp=d623987c&x-expires=2113176268&x-signature=YHuDwXgggMfqIRgY5OTXdPMZ7eM%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3818282
+      ]
     }
   ]
 }

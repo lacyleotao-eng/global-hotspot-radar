@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "name": "e9-27298a",
+      "prompt": "新闻配图创意示意图，横版16:9。现代商场中，一台通用型人形服务机器人在工作人员旁进行整理货架与理解任务的现场测试，真实商业环境，人物自然，科技感克制，清晰专业的新闻摄影风格。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "outs": [
+        "assets/images/e9-27298a-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/1eafb3ead42e44ee8ba7be40e7b607a2.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUZXOXhOcmtSc2s=.png?lk3s=8e244e95&rcl=20261211091433E6543E7F55D41D6195A0&rrcfp=d623987c&x-expires=2113175673&x-signature=ILBLwLTvbJBbkBmwHsVw0qPRBSc%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2453881
+      ]
+    },
+    {
+      "name": "theta-8-6-2028",
+      "prompt": "新闻配图创意示意图，横版16:9。北欧城市的温暖公共空间，几位年轻人面对面交流并用手机联系朋友，窗外是丹麦风格的城市街景，呈现新社交社区正在形成的氛围，真实自然、克制可信的新闻摄影风格。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "outs": [
+        "assets/images/theta-8-6-2028-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/6bb31dac89694bd482fca16f6b5b6351.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNzJtNTVveTgydVo=.png?lk3s=8e244e95&rcl=20261211091742884456D74209558D5815&rrcfp=d623987c&x-expires=2113175862&x-signature=6jkb2BEZSWilVOBvxl3B%2F1%2BcG7E%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2280998
+      ]
+    },
+    {
+      "name": "e12-c7906d",
+      "prompt": "新闻配图创意示意图，横版16:9。咖啡馆里一位音乐听众戴耳机，用通用智能手机查看音乐会员与专辑购买选项，手机屏幕内容虚化不可读，日常消费场景，写实、克制的新闻摄影风格。不要文字、数字、货币符号、品牌标志、图表或信息卡。",
+      "outs": [
+        "assets/images/e12-c7906d-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/accc393f58564e90a36008e4a5c1906d.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOTFYc1ZpcTNXZUQ=.png?lk3s=8e244e95&rcl=20261211092049D5775EAC731D93617EAD&rrcfp=d623987c&x-expires=2113176049&x-signature=CFeJaUKLKvnRiIJXR0AitcieeBA%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        1983440
+      ]
+    },
+    {
+      "name": "broadcom-354-ai-245",
+      "prompt": "新闻配图创意示意图，横版16:9。半导体晶圆与通用AI芯片封装的近景，背景有整齐的数据中心服务器和工程师查看设备，呈现芯片公司财报与AI基础设施需求的主题，专业写实编辑部配图，画面干净。不要文字、数字、货币符号、品牌标志、图表或信息卡。",
+      "outs": [
+        "assets/images/broadcom-354-ai-245-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b6bdd1a13c404e4bbad6e3aa12661de9.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNnpNNHU5VDRiQzE=.png?lk3s=8e244e95&rcl=20261211092129CDB0744811C9A17C0793&rrcfp=d623987c&x-expires=2113176089&x-signature=d6SvxTAgsHo4a7QGF1%2BVXYop4y0%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2808027
+      ]
+    }
+  ]
+}

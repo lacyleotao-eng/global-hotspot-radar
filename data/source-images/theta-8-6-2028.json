@@ -1,0 +1,40 @@
+{
+  "slug": "theta-8-6-2028",
+  "date": "2026-12-11",
+  "builtAt": "2026-12-11T04:57:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/theta-8-6-2028/raw-1.jpeg",
+      "bytes": 226678,
+      "w": 1600,
+      "h": 900,
+      "url": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
+      "page": "https://maccus.fr/en/theta-danish-social-network/",
+      "alt": "",
+      "md5": "06c7b765af8ccca4e5a5bb4663f12509",
+      "status": "drop",
+      "reason": "人工淘汰：两张均为泛社交场景或其他平台画面，与Theta产品无直接关联；原文图不可用，留给08:10豆包补。",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 2,
+      "file": "assets/source/theta-8-6-2028/raw-2.jpeg",
+      "bytes": 100540,
+      "w": 1000,
+      "h": 667,
+      "url": "https://picture.ritzau.dk/ritzau/robpic/20261208091215867_1000.jpg",
+      "page": "https://www.dknyt.dk/ritzau/97b00f11-eed3-4dc5-bbf9-db0f6a080b95",
+      "alt": "",
+      "md5": "ccb03eb3488a07a793b6d0f61b8d0fff",
+      "status": "drop",
+      "reason": "人工淘汰：两张均为泛社交场景或其他平台画面，与Theta产品无直接关联；原文图不可用，留给08:10豆包补。",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [],
+  "approvedAt": "2026-12-11T05:09:08+08:00",
+  "approvalNote": "原文图不可用；两张候选为泛社交场景或其他平台画面，已全部淘汰，留给08:10段用豆包补。"
+}

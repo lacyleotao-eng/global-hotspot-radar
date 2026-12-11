@@ -1,83 +1,91 @@
 {
-  "builtAt": "2026-12-10T04:45:35+08:00",
+  "builtAt": "2026-12-11T04:50:37+08:00",
   "jobs": [
     {
-      "slug": "145-ai",
+      "slug": "spotify-400-ai",
       "urls": [
-        "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
-        "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        "https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm",
+        "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+        "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
       ]
     },
     {
-      "slug": "google-agent-ai",
+      "slug": "ai-exa-5",
       "urls": [
-        "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+        "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "https://exa.ai/blog/announcing-series-d",
+        "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/"
       ]
     },
     {
-      "slug": "nothing-ai",
+      "slug": "openrouter-state-ai-2026",
       "urls": [
-        "https://nothing.community/d/65479/1",
-        "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+        "https://openrouter.ai/state-of-ai/2026",
+        "https://news.ycombinator.com/item?id=50810899"
       ]
     },
     {
-      "slug": "nano-banana-3-ai",
+      "slug": "e2-37e431",
       "urls": [
-        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        "https://www.bjnews.com.cn/detail/1796892769019994.html"
       ]
     },
     {
-      "slug": "autoclip-ai",
+      "slug": "e4-305cea",
       "urls": [
-        "https://www.maliradar.cn/trending/weekly"
+        "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261210_5402084.htm",
+        "https://std.samr.gov.cn/gb/search/gbDetailed?id=61B57DE26D1836BAE06397BE0A0AC607"
       ]
     },
     {
-      "slug": "kindle-author-notes",
+      "slug": "e5-3d5dd1",
       "urls": [
-        "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+        "https://www.thepaper.cn/newsDetail_forward_34667706",
+        "https://www.yzwb.net/news/txs/202612/t20261210_420832.html",
+        "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
       ]
     },
     {
-      "slug": "11-cpi-0-6-ppi-5-3",
+      "slug": "google-gemini-minis",
       "urls": [
-        "https://www.yicai.com/news/103474457.html",
-        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
-        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
+        "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+        "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en",
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
       ]
     },
     {
-      "slug": "2027",
+      "slug": "claude-explore-ai",
       "urls": [
-        "https://m.jiemian.com/article/15428019.html"
+        "https://claude.com/resources/articles/explore-artifacts",
+        "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
       ]
     },
     {
-      "slug": "12-14",
+      "slug": "e9-27298a",
       "urls": [
-        "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2",
-        "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/"
+        "https://www.bjnews.com.cn/detail/1796873608129881.html",
+        "https://galbot.com/et1/"
       ]
     },
     {
-      "slug": "e11-ecf38b",
+      "slug": "theta-8-6-2028",
       "urls": [
-        "https://www.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html",
-        "https://noobclaw.com/cn/hot-topics/2026-12-09/"
+        "https://news.ycombinator.com/item?id=50836606",
+        "https://maccus.fr/en/theta-danish-social-network/",
+        "https://www.dknyt.dk/ritzau/97b00f11-eed3-4dc5-bbf9-db0f6a080b95"
       ]
     },
     {
-      "slug": "quiver-ai",
+      "slug": "e12-c7906d",
       "urls": [
-        "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+        "https://feedmcp.com/zh/tools/hot-search/weibo/2026-12-09/",
+        "https://www.gamersky.com/news/202612/2263651.shtml"
       ]
     },
     {
-      "slug": "wpp-global-ad-growth-forecast",
+      "slug": "broadcom-354-ai-245",
       "urls": [
-        "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
       ]
     }
   ]

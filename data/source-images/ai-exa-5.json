@@ -1,0 +1,100 @@
+{
+  "slug": "ai-exa-5",
+  "date": "2026-12-11",
+  "builtAt": "2026-12-11T04:57:31+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-exa-5/raw-1.jpeg",
+      "bytes": 84960,
+      "w": 1080,
+      "h": 652,
+      "url": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg",
+      "page": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "alt": "Exa founders Jeff Wang, Will Bryk",
+      "md5": "76ceecf254b3d7216d668246f852204a",
+      "status": "approved",
+      "reason": "图1为Exa创始人合影，图3为D轮融资信息卡；图2为近重复图，图4为泛品牌封面。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/ai-exa-5/raw-2.jpeg",
+      "bytes": 145199,
+      "w": 1200,
+      "h": 725,
+      "url": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+      "page": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "alt": "",
+      "md5": "1a723b1d844f2946109921cc8770d74c",
+      "status": "drop",
+      "reason": "与前面近似重复（同一场景）",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 3,
+      "file": "assets/source/ai-exa-5/raw-3.jpeg",
+      "bytes": 128533,
+      "w": 1200,
+      "h": 630,
+      "url": "https://exa.imgix.net/site/blog/announcing-series-d/cover-v2.png?auto=compress&w=1200&h=630&fit=crop&fm=jpg&q=85",
+      "page": "https://exa.ai/blog/announcing-series-d",
+      "alt": "",
+      "md5": "b22384eac39c0467667f166fb5f82195",
+      "status": "approved",
+      "reason": "图1为Exa创始人合影，图3为D轮融资信息卡；图2为近重复图，图4为泛品牌封面。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 4,
+      "file": "assets/source/ai-exa-5/raw-4.jpeg",
+      "bytes": 167303,
+      "w": 1200,
+      "h": 630,
+      "url": "https://exa.imgix.net/site/global/og.png?auto=compress&fm=jpg&q=85",
+      "page": "https://exa.ai/blog/announcing-series-d",
+      "alt": "",
+      "md5": "b15aaa8ee4a89e11f745add6fc139b25",
+      "status": "drop",
+      "reason": "人工淘汰：图1为Exa创始人合影，图3为D轮融资信息卡；图2为近重复图，图4为泛品牌封面。",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/ai-exa-5/raw-1.jpeg",
+      "bytes": 84960,
+      "w": 1080,
+      "h": 652,
+      "url": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg",
+      "page": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "alt": "Exa founders Jeff Wang, Will Bryk",
+      "md5": "76ceecf254b3d7216d668246f852204a",
+      "status": "approved",
+      "reason": "图1为Exa创始人合影，图3为D轮融资信息卡；图2为近重复图，图4为泛品牌封面。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/ai-exa-5/raw-3.jpeg",
+      "bytes": 128533,
+      "w": 1200,
+      "h": 630,
+      "url": "https://exa.imgix.net/site/blog/announcing-series-d/cover-v2.png?auto=compress&w=1200&h=630&fit=crop&fm=jpg&q=85",
+      "page": "https://exa.ai/blog/announcing-series-d",
+      "alt": "",
+      "md5": "b22384eac39c0467667f166fb5f82195",
+      "status": "approved",
+      "reason": "图1为Exa创始人合影，图3为D轮融资信息卡；图2为近重复图，图4为泛品牌封面。",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-11T05:05:29+08:00"
+}

@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "slug": "broadcom-354-ai-245",
+  "sourceItemId": "4d42051ede456313",
+  "sourceTitle": "Broadcom第四财季营收354亿美元，AI半导体收入同比增长245%",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+  "sourcePlatform": "SEC（Broadcom公告）",
+  "verification": "已核实",
+  "verificationNote": "业绩数据按公司披露口径；AI半导体收入和下一季指引为管理层披露及预测，不是独立行业统计。",
+  "imageNote": "原文图不足部分用 AI 生成示意图补足，非新闻现场",
+  "batch": "morning",
+  "citations": [
+    {
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "publisher": "美国SEC / Broadcom",
+      "date": "2026-12-09",
+      "relation": "官方"
+    }
+  ],
+  "pieces": [
+    {
+      "id": "tt-micro",
+      "target": "今日头条",
+      "form": "微头条",
+      "badge": "热点观察",
+      "title": "354亿美元营收背后，AI收入涨245%却不能外推行业",
+      "digest": "Broadcom披露2026财年第四季营收354亿美元，AI半导体收入223亿美元、同比增245%；公司下一季营收指引约387亿美元，指引尚未兑现，不能外推全行业。",
+      "images": [
+        {
+          "src": "assets/images/broadcom-354-ai-245-db-1.jpeg",
+          "caption": "AI 生成示意图：新闻配图创意示意图（豆包 Seedream，非新闻现场）",
+          "origin": "doubao"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Broadcom财报第一页上，两组数字很抢眼：2026财年第四季营收354亿美元，AI半导体收入223亿美元。"
+        },
+        {
+          "type": "para",
+          "text": "公司公告写明，第四季营收同比增长97%，AI半导体收入同比增长245%。这是Broadcom自己的财报口径，能看到这家公司当季收入结构的变化。需要注意，223亿美元属于354亿美元总营收的构成之一，不是可以和总营收再相加的一项额外收入。"
+        },
+        {
+          "type": "para",
+          "text": "公司还给出2027财年第一季约387亿美元的营收指引，并预计AI半导体收入约260亿美元。这里的“预计”是管理层指引，尚未实现，不能当成已经发生的业绩。 后续结果仍需等下一季财报验证。"
+        },
+        {
+          "type": "para",
+          "text": "这组数据确实突出，但它说明的是Broadcom这一家公司的财务表现和管理层预期，不等于全行业的统一统计，也不能据此断定所有AI供应商都在同样增长。同比幅度很大，也要结合上一年基数和业务构成阅读。"
+        },
+        {
+          "type": "para",
+          "text": "读AI产业数据时，实际收入、同比增幅和下一季预测最好分开看：一个是已披露结果，一个是未来指引，统计范围也有边界。所有金额均按公司财报口径；过去一季的实际结果与下一季指引分开，才能避免把预期写成已完成的增长。你更想看营收规模，还是AI业务在公司收入中的占比？"
+        },
+        {
+          "type": "para",
+          "text": "这两项同比增幅的分母也各不相同：97%对应公司总营收，245%对应AI半导体收入。即使两者都来自同一季财报，也不能把它们直接相加成行业增速。下一季公布后，可以再将实际收入与约387亿美元、约260亿美元的指引对照，届时才知道预测兑现到什么程度。"
+        }
+      ],
+      "imageNote": "1 张配图：豆包生成1 张"
+    }
+  ]
+}

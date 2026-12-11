@@ -1,0 +1,15 @@
+{
+ "slug": "claude-explore-ai",
+ "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+ "ok": true,
+ "source": "ego",
+ "cjk": 475,
+ "words": 175,
+ "paras": 64,
+ "subheads": 0,
+ "images": 22,
+ "mdChars": 1958,
+ "title": "(32) Introducing Explore - YouTube",
+ "note": "crawl4ai 失败，ego 兜底成功",
+ "fetchedAt": "2026-12-10T22:52:26.711Z"
+}

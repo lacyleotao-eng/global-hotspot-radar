@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "slug": "claude-explore-ai",
+  "sourceItemId": "06c6051a547f75e0",
+  "sourceTitle": "Claude新增Explore页，团队可发现并复用同事制作的Artifacts",
+  "sourceUrl": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+  "sourcePlatform": "YouTube",
+  "verification": "部分核实",
+  "verificationNote": "视频显示发布日期为12月9日，未显示精确时刻；功能可用范围及样例来自Anthropic。",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-article",
+      "target": "今日头条",
+      "form": "文章",
+      "badge": "团队协作",
+      "title": "Claude Explore开放复用，团队共享前先看3个权限边界",
+      "digest": "Claude Explore把同事分享的Artifacts放进可浏览页面；复用更方便，但公开内容与组织副本的数据权限并不相同。",
+      "images": [
+        {
+          "src": "assets/source/claude-explore-ai/raw-1.jpeg",
+          "caption": "The Explore page in Claude, with Klaviyo’s BFCM 2026 Interface Usage Tracking featured under Picked for you",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/claude-explore-ai/raw-2.jpeg",
+          "caption": "The public Explore page on a laptop, with the heading “I'm in the mood for anything”",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Anthropic在12月9日宣布Claude Explore进入测试，Team与Enterprise组织可浏览同事分享的Artifacts并制作副本。它试图解决一个常见问题：有人已经做出仪表盘或计算器，其他团队却不知道，也只好从头再做。"
+        },
+        {
+          "type": "h2",
+          "text": "一、Explore把已分享的工具放到一个页面"
+        },
+        {
+          "type": "para",
+          "text": "Artifact是用户用Claude做出的交互式内容，可以是仪表盘、价格计算器或工作流程工具。过去，Artifact通常留在作者自己的空间，或只分享给少数同事。Explore让组织成员浏览被设置为可展示的作品，看到合适的工具后可以直接使用，也可以点选“Make your own”生成自己的版本，再让Claude按团队需求调整。"
+        },
+        {
+          "type": "para",
+          "text": "对员工来说，价值在于少重复搭建；对管理者来说，入口集中后，培训模板、常用表格和内部工具更容易被发现。Anthropic举的例子包括任务追踪器、仪表盘和客户升级处理手册。公司还分享客户Klaviyo今年制作超过7000个Artifacts的案例，但这是企业提供的采用数据，不等于其他公司的实际效果。"
+        },
+        {
+          "type": "para",
+          "text": "公开Explore和组织Explore也不是同一份内容。公开页由Anthropic挑选展示，任何人可浏览；组织页则显示本公司已经有权打开、并被分享展示的Artifact。公开副本不会带上原件保存的数据。企业内部副本可能包含作者文件及使用者原本有权限看到的已保存数据，分享前要检查内容和受众。"
+        },
+        {
+          "type": "h2",
+          "text": "二、权限没变，分享范围仍由组织控制公开页不在欧盟和英国提供，跨地区团队需先确认成员实际看到的页面范围。"
+        },
+        {
+          "type": "para",
+          "text": "Anthropic说明，组织Explore不会自动扩大Artifact的可访问范围，成员只会看到自己原本就能打开的内容。员工可以选择把作品展示在Explore，也可以撤下；管理员能精选作品。Enterprise组织默认关闭Explore，需由组织所有者启用；Team方案默认开启。功能目前仍是测试版，是否显示还受地区、角色和组织设置影响。"
+        },
+        {
+          "type": "para",
+          "text": "这项设计降低了“发给一个人以后就找不到”的问题，却把资料治理带到了新的位置。原作者分享一个看似普通的计算器时，里面可能保存了客户数据、个人信息或内部参数；同事复制后，副本可能继续带着其本来有权访问的数据。页面集中展示会提高发现率，也会让原先不显眼的内容被更多同事复用。"
+        },
+        {
+          "type": "para",
+          "text": "公开页的边界不同：Anthropic说其中的作品由官方挑选，用户可以浏览并改编，但不能因此默认它已通过安全或准确性审核。公司明确提醒，连接账号或外部服务前要查看Artifact可以访问什么。对企业内部内容，也应让作品作者确认展示范围，再由使用者检查副本权限。"
+        },
+        {
+          "type": "h2",
+          "text": "三、团队能先从重复任务做起"
+        },
+        {
+          "type": "para",
+          "text": "如果团队已经在用Artifacts，Explore可以先承载重复出现、风险较低的工具，例如新人常用的流程清单、部门周报模板或不含敏感数据的计算器。找到现成作品后，先试用原版，只有当字段、审批节点或口径确实不同，再制作副本调整。这样比每个小组各自建一套更容易统一维护。"
+        },
+        {
+          "type": "para",
+          "text": "但它不会自动把所有同事做过的东西变成公共目录。原作者需要打开“Show on Explore”，组织管理员也能配置展示规则；只对个人或小组分享的作品不会因此面向全组织。若页面看不到，应先确认套餐、组织是否启用、作者是否分享，而不是认为Artifact已经丢失。"
+        },
+        {
+          "type": "para",
+          "text": "对负责人而言，还要想清楚目录由谁维护。若热门工具长期没人更新，员工可能拿旧版本继续工作；如果一个模板被多个团队改出分支，口径也可能再次分散。Explore让发现更容易，却没有替团队决定哪个版本才是标准流程。标注负责人、更新时间和适用范围，才有助于复用不走样。"
+        },
+        {
+          "type": "h2",
+          "text": "四、共享之前先过这几项检查"
+        },
+        {
+          "type": "para",
+          "text": "普通用户可以把Explore理解成内部作品目录，而不是质量认证。组织要把它用起来，最需要处理的不是把页面塞满，而是确保展示内容适合被同事看到、复制和继续编辑。以下几步可以先从一个团队试起："
+        },
+        {
+          "type": "list",
+          "items": [
+            "确认组织类型和地区是否支持，Enterprise还要请管理员开启Explore。",
+            "展示前检查Artifact中的客户资料、个人信息、密码和内部业务数据。",
+            "给作品标清用途、负责人、更新时间，以及能否用于真实业务。",
+            "复制后核对文件和保存数据的权限，不把他人的版本直接当标准答案。"
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Explore解决的是“工具做好了却没人知道”的发现问题，能否产生持续收益还取决于内容是否安全、是否有人维护、使用者能否判断版本。Team用户可以先找一件重复劳动试用；Enterprise用户则先问管理员是否开启，再让作者检查展示设置。复用开始变简单，权限审核就更需要跟上。"
+        }
+      ],
+      "imageNote": "2 张配图：原文图2 张"
+    }
+  ]
+}

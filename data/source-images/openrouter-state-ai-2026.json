@@ -1,0 +1,40 @@
+{
+  "slug": "openrouter-state-ai-2026",
+  "date": "2026-12-11",
+  "builtAt": "2026-12-11T04:57:31+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/openrouter-state-ai-2026/raw-1.png",
+      "bytes": 200964,
+      "w": 1200,
+      "h": 630,
+      "url": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+      "page": "https://openrouter.ai/state-of-ai/2026",
+      "alt": "",
+      "md5": "5bafac4c11195062725d61b7673f33e9",
+      "status": "approved",
+      "reason": "OpenRouter年度报告封面，与报告主题直接相关，无水印。",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/openrouter-state-ai-2026/raw-1.png",
+      "bytes": 200964,
+      "w": 1200,
+      "h": 630,
+      "url": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+      "page": "https://openrouter.ai/state-of-ai/2026",
+      "alt": "",
+      "md5": "5bafac4c11195062725d61b7673f33e9",
+      "status": "approved",
+      "reason": "OpenRouter年度报告封面，与报告主题直接相关，无水印。",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-11T05:05:29+08:00"
+}

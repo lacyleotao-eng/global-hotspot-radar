@@ -1,367 +1,363 @@
 {
-  "updatedAt": "2026-12-09T20:50:06.066Z",
+  "updatedAt": "2026-12-10T20:57:25.069Z",
   "items": {
-    "2027": [],
-    "145-ai": [
+    "spotify-400-ai": [],
+    "ai-exa-5": [
       {
-        "file": "assets/source/145-ai/raw-1.jpeg",
-        "bytes": 157426,
-        "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932.jpg",
+        "file": "assets/source/ai-exa-5/raw-1.jpeg",
+        "bytes": 84960,
+        "url": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg",
+        "w": 1024,
+        "h": 618,
+        "alt": "Exa founders Jeff Wang, Will Bryk",
+        "from": "img",
+        "page": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      },
+      {
+        "file": "assets/source/ai-exa-5/raw-2.jpeg",
+        "bytes": 145199,
+        "url": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
-      }
-    ],
-    "google-agent-ai": [
-      {
-        "file": "assets/source/google-agent-ai/raw-1.jpeg",
-        "bytes": 362381,
-        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
-        "w": 1999,
-        "h": 1125,
-        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Gemini.max-2000x2000.png",
-        "from": "img",
-        "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+        "page": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
       },
       {
-        "file": "assets/source/google-agent-ai/raw-2.jpeg",
-        "bytes": 46775,
-        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image_3.max-2100x2100_0CYZWqn.jpg",
+        "file": "assets/source/ai-exa-5/raw-3.jpeg",
+        "bytes": 128533,
+        "url": "https://exa.imgix.net/site/blog/announcing-series-d/cover-v2.png?auto=compress&w=1200&h=630&fit=crop&fm=jpg&q=85",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
-      }
-    ],
-    "nothing-ai": [
-      {
-        "file": "assets/source/nothing-ai/raw-1.jpeg",
-        "bytes": 42005,
-        "url": "https://cdn.mos.cms.futurecdn.net/XSkN8TdFDNAcCm9ae2Avmi-1200-80.jpg",
-        "w": 970,
-        "h": 545,
-        "alt": "Nothing Ear (Note)",
-        "from": "img",
-        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+        "page": "https://exa.ai/blog/announcing-series-d"
       },
       {
-        "file": "assets/source/nothing-ai/raw-2.jpeg",
-        "bytes": 30501,
-        "url": "https://cdn.mos.cms.futurecdn.net/dJcbv3k9DNueafQBSVdBei-1200-80.jpg",
-        "w": 970,
-        "h": 545,
-        "alt": "Nothing Ear (Note)",
-        "from": "img",
-        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
-      },
-      {
-        "file": "assets/source/nothing-ai/raw-3.jpeg",
-        "bytes": 35074,
-        "url": "https://cdn.mos.cms.futurecdn.net/VEbWS8uQNmLCzADcq5FXji-1200-80.jpg",
-        "w": 970,
-        "h": 545,
-        "alt": "Nothing Ear (Note)",
-        "from": "img",
-        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
-      },
-      {
-        "file": "assets/source/nothing-ai/raw-4.jpeg",
-        "bytes": 63022,
-        "url": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+        "file": "assets/source/ai-exa-5/raw-4.jpeg",
+        "bytes": 167303,
+        "url": "https://exa.imgix.net/site/global/og.png?auto=compress&fm=jpg&q=85",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
-      },
+        "page": "https://exa.ai/blog/announcing-series-d"
+      }
+    ],
+    "openrouter-state-ai-2026": [
       {
-        "file": "assets/source/nothing-ai/raw-5.jpeg",
-        "bytes": 29288,
-        "url": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1200-80.jpg",
+        "file": "assets/source/openrouter-state-ai-2026/raw-1.png",
+        "bytes": 200964,
+        "url": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note"
+        "page": "https://openrouter.ai/state-of-ai/2026"
       }
     ],
-    "nano-banana-3-ai": [
+    "e2-37e431": [],
+    "e4-305cea": [],
+    "e5-3d5dd1": [
       {
-        "file": "assets/source/nano-banana-3-ai/raw-1.png",
-        "bytes": 1035475,
-        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+        "file": "assets/source/e5-3d5dd1/raw-1.jpeg",
+        "bytes": 232153,
+        "url": "https://imgpai.thepaper.cn/newpai/image/media/1796880398872_f4CK31_1796880399102.jpg",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        "page": "https://www.thepaper.cn/newsDetail_forward_34667706"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-2.jpeg",
+        "bytes": 74849,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867543464067327.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 720,
+        "h": 1280,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-3.jpeg",
+        "bytes": 79138,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867543708077709.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 720,
+        "h": 1280,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-4.jpeg",
+        "bytes": 64877,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867543874063192.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 720,
+        "h": 1280,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-5.jpeg",
+        "bytes": 128396,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867297054084096.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-6.jpeg",
+        "bytes": 113430,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867297445045789.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-7.jpeg",
+        "bytes": 139177,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867577904035439.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-8.jpeg",
+        "bytes": 167863,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867578326066549.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-9.jpeg",
+        "bytes": 79348,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796867578485024721.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-10.jpeg",
+        "bytes": 90008,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881538224049997.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-11.jpeg",
+        "bytes": 76306,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881538350047822.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 608,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-12.jpeg",
+        "bytes": 106335,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881536775097822.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 560,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-13.jpeg",
+        "bytes": 94884,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881537071071602.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 560,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-14.jpeg",
+        "bytes": 70310,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881537302089129.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 560,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-15.jpeg",
+        "bytes": 65551,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881537655032588.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 560,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-16.jpeg",
+        "bytes": 126642,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881537165047848.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 558,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
+      },
+      {
+        "file": "assets/source/e5-3d5dd1/raw-17.jpeg",
+        "bytes": 84564,
+        "url": "https://imgcdn.yzwb.net/@/catchimages/20261210/1796881538084060111.jpg?imageMogr2/thumbnail/1080x%3E/strip/ignore-error/1|imageslim",
+        "w": 1080,
+        "h": 558,
+        "alt": "",
+        "from": "img",
+        "page": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html"
       }
     ],
-    "autoclip-ai": [
+    "google-gemini-minis": [
       {
-        "file": "assets/source/autoclip-ai/raw-1.png",
-        "bytes": 75785,
-        "url": "https://www.maliradar.cn/og/site.png?v=brand-v1",
+        "file": "assets/source/google-gemini-minis/raw-1.png",
+        "bytes": 296848,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_Start_on_tasks_from_the_inbox_-_poster.max-2200x2200.png",
+        "w": 2200,
+        "h": 1237,
+        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_Start_on_tasks_from_the_inbox_-_poster.max-2200x2200.png",
+        "from": "img",
+        "page": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en"
+      },
+      {
+        "file": "assets/source/google-gemini-minis/raw-2.png",
+        "bytes": 239440,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster.max-2200x2200.png",
+        "w": 2200,
+        "h": 1237,
+        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster.max-2200x2200.png",
+        "from": "img",
+        "page": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en"
+      },
+      {
+        "file": "assets/source/google-gemini-minis/raw-3.png",
+        "bytes": 464195,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.maliradar.cn/trending/weekly"
-      }
-    ],
-    "kindle-author-notes": [
-      {
-        "file": "assets/source/kindle-author-notes/raw-1.jpeg",
-        "bytes": 223433,
-        "url": "https://assets.aboutamazon.com/dims4/default/df4403f/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fcf%2F9c%2Fa579e23b4083aab91adb7860e2c0%2Faa-032025-kindleaccessibility-standard-hero-v1-600kb-2000x1125-2.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "6 ways Kindle supports readers with disabilities",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+        "page": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en"
       },
       {
-        "file": "assets/source/kindle-author-notes/raw-2.jpeg",
-        "bytes": 348719,
-        "url": "https://assets.aboutamazon.com/dims4/default/3307bec/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fbf%2F2c%2F597681d8494c9e7cb7fd96738268%2Fbotyannouncement-amazonnews-1.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "The best books of 2026, according to the Amazon Editors",
+        "file": "assets/source/google-gemini-minis/raw-4.png",
+        "bytes": 239440,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster_x6S0vbW.max-2200x2200.png",
+        "w": 2200,
+        "h": 1237,
+        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster_x6S0vbW.max-2200x2200.png",
         "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+        "page": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
       },
       {
-        "file": "assets/source/kindle-author-notes/raw-3.jpeg",
-        "bytes": 257909,
-        "url": "https://assets.aboutamazon.com/dims4/default/c179aa7/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F10%2Fc5%2Ffb7283294a309e65c04606173143%2Foct2026-ki-books-hero-lm.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "9 page-turners to discover with Kindle+ right now",
+        "file": "assets/source/google-gemini-minis/raw-5.jpeg",
+        "bytes": 31689,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/yt_W82-tiIofK4_thumbnail.max-1300x1300.jpg",
+        "w": 1280,
+        "h": 720,
+        "alt": "https://storage.googleapis.com/gweb-cloudblog-publish/images/yt_W82-tiIofK4_thumbnail.max-1300x1300.jpg",
         "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
+        "page": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
       },
       {
-        "file": "assets/source/kindle-author-notes/raw-4.png",
-        "bytes": 1407367,
-        "url": "https://assets.aboutamazon.com/dims4/default/8696a8c/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F0e%2Fbe%2F31506f234aaa87a349fbc074208e%2Fprime-reading-hero-amazon-news.png",
-        "w": 1320,
-        "h": 743,
-        "alt": "How to read books for free with Prime: Amazon First Reads and Amazon Original Stories",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
-      },
-      {
-        "file": "assets/source/kindle-author-notes/raw-5.jpeg",
-        "bytes": 144910,
-        "url": "https://assets.aboutamazon.com/dims4/default/57fe512/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F79%2F9d%2Ffb4aae8a454e862b6897fc9966a6%2Fabout-amazon-hero-inline004-aboutamazon-kindlescribe-avaniparakh-msb-1248780mod-copy-9504x5346.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "Amazon expands Kindle Translate, an AI-powered translation service, to six languages for authors to reach global readers",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
-      },
-      {
-        "file": "assets/source/kindle-author-notes/raw-6.jpeg",
-        "bytes": 376888,
-        "url": "https://assets.aboutamazon.com/dims4/default/2bf7bc5/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F08%2Fa1%2F51dc829e431d9789f6876c6ed836%2Fbotysf-aboutamazon.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "The best books of 2026 so far, according to the Amazon Editors",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
-      },
-      {
-        "file": "assets/source/kindle-author-notes/raw-7.jpeg",
-        "bytes": 149458,
-        "url": "https://assets.aboutamazon.com/dims4/default/1d9c797/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F7c%2F3a%2F509c534348c9a8f8a3a2c4537a87%2Fliterarygrants-hero-1.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "A guide to Amazon Literary Partnership grants—what to know and how to apply",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
-      },
-      {
-        "file": "assets/source/kindle-author-notes/raw-8.jpeg",
-        "bytes": 126517,
-        "url": "https://assets.aboutamazon.com/dims4/default/6f3ba49/2147483647/strip/true/crop/2000x1126+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F83%2Fdf%2Fb759860243f4b882acfcc384c794%2Fdigital-arabic-library-hero-2000x1125-2.jpg",
-        "w": 1320,
-        "h": 743,
-        "alt": "Amazon launches the Digital Arabic Library, connecting Arabic speakers with more than 38,000 titles",
-        "from": "img",
-        "page": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"
-      }
-    ],
-    "11-cpi-0-6-ppi-5-3": [
-      {
-        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-1.jpeg",
-        "bytes": 346310,
-        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318300580265_ORIGIN.jpg",
-        "w": 2208,
-        "h": 1060,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
-      },
-      {
-        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-2.jpeg",
-        "bytes": 351938,
-        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318300848809_ORIGIN.jpg",
-        "w": 2208,
-        "h": 1060,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
-      },
-      {
-        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-3.jpeg",
-        "bytes": 349081,
-        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318301131690_ORIGIN.jpg",
-        "w": 2208,
-        "h": 1060,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
-      },
-      {
-        "file": "assets/source/11-cpi-0-6-ppi-5-3/raw-4.jpeg",
-        "bytes": 339281,
-        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/W020261209318301368883_ORIGIN.jpg",
-        "w": 2208,
-        "h": 1060,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html"
-      }
-    ],
-    "12-14": [
-      {
-        "file": "assets/source/12-14/raw-1.png",
-        "bytes": 503901,
-        "url": "https://image.nmc.cn/product/2026/12/09/RDCP/medium/SEVP_AOC_RDCP_SLDAS3_ECREF_ACHN_L88_PI_20261209203000000.PNG?v=1796849006432",
-        "w": 825,
-        "h": 739,
-        "alt": "全国雷达拼图",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-2.jpeg",
-        "bytes": 281960,
-        "url": "https://image.nmc.cn/product/2026/12/09/STFC/medium/SEVP_NMC_STFC_SFER_ER24_ACHN_L88_P9_20261209130002400.JPG?v=1796810404713",
-        "w": 849,
-        "h": 718,
-        "alt": "24小时降水量预报",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-3.jpeg",
-        "bytes": 121732,
-        "url": "https://image.nmc.cn/product/2026/12/09/RFFC/medium/SEVP_NMC_RFFC_SNWFD_ETM_ACHN_L88_P9_20261209200002412.jpg?v=1796821303043",
-        "w": 849,
-        "h": 718,
-        "alt": "24小时最高气温预报",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-4.jpeg",
-        "bytes": 98079,
-        "url": "https://image.nmc.cn/product/2026/12/09/STFC/medium/SEVP_NMC_STFC_SFER_ER1_ACHN_L88_PB_20261209200000000.jpg?v=1796848442231",
-        "w": 849,
-        "h": 718,
-        "alt": "1小时降水量实况",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-5.png",
-        "bytes": 227397,
-        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_1.png?v=1796777129841",
-        "w": 831,
-        "h": 703,
-        "alt": "",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-6.png",
-        "bytes": 226576,
-        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_2.png?v=1796777130283",
-        "w": 831,
-        "h": 703,
-        "alt": "",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-7.png",
-        "bytes": 233310,
-        "url": "https://image.nmc.cn/product/2026/12/09/CDWP/SEVP_NMC_CDWP_SFER_EME_ACHN_LNO_P9_20261209000000000_base64_3.png?v=1796777130659",
-        "w": 831,
-        "h": 703,
-        "alt": "",
-        "from": "img",
-        "page": "https://m.nmc.cn/publish/weatherperday/index.htm?sid_for_share=80113_2"
-      },
-      {
-        "file": "assets/source/12-14/raw-8.png",
-        "bytes": 252728,
-        "url": "https://okdata.online/og/zh.png",
+        "file": "assets/source/google-gemini-minis/raw-6.png",
+        "bytes": 394593,
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-09/"
+        "page": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
       }
     ],
-    "e11-ecf38b": [],
-    "quiver-ai": [
+    "claude-explore-ai": [
       {
-        "file": "assets/source/quiver-ai/raw-1.jpeg",
-        "bytes": 121468,
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+        "file": "assets/source/claude-explore-ai/raw-1.png",
+        "bytes": 2073141,
+        "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+        "w": 3840,
+        "h": 2550,
+        "alt": "The Explore page in Claude, with Klaviyo’s BFCM 2026 Interface Usage Tracking featured under Picked for you",
+        "from": "img",
+        "page": "https://claude.com/resources/articles/explore-artifacts"
+      },
+      {
+        "file": "assets/source/claude-explore-ai/raw-2.png",
+        "bytes": 1462991,
+        "url": "https://assets.claude.com/956f982a4f47ddefb1f3bafac5d7b3b545625ed4.png",
+        "w": 3840,
+        "h": 2160,
+        "alt": "The public Explore page on a laptop, with the heading “I'm in the mood for anything”",
+        "from": "img",
+        "page": "https://claude.com/resources/articles/explore-artifacts"
+      },
+      {
+        "file": "assets/source/claude-explore-ai/raw-3.png",
+        "bytes": 64812,
+        "url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
-      }
-    ],
-    "wpp-global-ad-growth-forecast": [
-      {
-        "file": "assets/source/wpp-global-ad-growth-forecast/raw-1.jpeg",
-        "bytes": 87066,
-        "url": "https://www.datocms-assets.com/153350/1796377760-wpp-media-tyny-26-web-header.webp?ar64=MTQxOjY1&auto=format&crop=focalpoint&fit=crop&fm=webp",
-        "w": 1408,
-        "h": 649,
-        "alt": "Hero image for full year report for global advertising forecast",
-        "from": "img",
-        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
+        "page": "https://claude.com/resources/articles/explore-artifacts"
       },
       {
-        "file": "assets/source/wpp-global-ad-growth-forecast/raw-2.jpeg",
-        "bytes": 107447,
-        "url": "https://www.datocms-assets.com/153350/1781172968-tyny-page-web-hero-2.png?ar64=MTox&auto=format&crop=focalpoint&dpr=2&fit=crop&fm=webp",
-        "w": 735,
-        "h": 735,
-        "alt": "",
-        "from": "img",
-        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
-      },
-      {
-        "file": "assets/source/wpp-global-ad-growth-forecast/raw-3.jpeg",
-        "bytes": 164030,
-        "url": "https://www.datocms-assets.com/153350/1796409161-thought-leadership-interactive.png",
+        "file": "assets/source/claude-explore-ai/raw-4.jpeg",
+        "bytes": 102176,
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
         "w": 0,
         "h": 0,
         "alt": "",
         "from": "meta",
-        "page": "https://www.wppmedia.com/thought-leadership/this-year-next-year/end-of-year-december-2026"
+        "page": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
       }
-    ]
+    ],
+    "e9-27298a": [],
+    "theta-8-6-2028": [
+      {
+        "file": "assets/source/theta-8-6-2028/raw-1.jpeg",
+        "bytes": 226678,
+        "url": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://maccus.fr/en/theta-danish-social-network/"
+      },
+      {
+        "file": "assets/source/theta-8-6-2028/raw-2.jpeg",
+        "bytes": 100540,
+        "url": "https://picture.ritzau.dk/ritzau/robpic/20261208091215867_1000.jpg",
+        "w": 0,
+        "h": 0,
+        "alt": "",
+        "from": "meta",
+        "page": "https://www.dknyt.dk/ritzau/97b00f11-eed3-4dc5-bbf9-db0f6a080b95"
+      }
+    ],
+    "e12-c7906d": [],
+    "broadcom-354-ai-245": []
   }
 }

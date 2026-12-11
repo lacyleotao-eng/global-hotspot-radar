@@ -1,0 +1,100 @@
+{
+  "slug": "claude-explore-ai",
+  "date": "2026-12-11",
+  "builtAt": "2026-12-11T04:57:32+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/claude-explore-ai/raw-1.jpeg",
+      "bytes": 2073141,
+      "w": 1600,
+      "h": 1063,
+      "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+      "page": "https://claude.com/resources/articles/explore-artifacts",
+      "alt": "The Explore page in Claude, with Klaviyo’s BFCM 2026 Interface Usage Tracking featured under Picked for you",
+      "md5": "46d33cf00eeb056be4d5a34c31dba383",
+      "status": "approved",
+      "reason": "Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/claude-explore-ai/raw-2.jpeg",
+      "bytes": 1462991,
+      "w": 1600,
+      "h": 900,
+      "url": "https://assets.claude.com/956f982a4f47ddefb1f3bafac5d7b3b545625ed4.png",
+      "page": "https://claude.com/resources/articles/explore-artifacts",
+      "alt": "The public Explore page on a laptop, with the heading “I'm in the mood for anything”",
+      "md5": "823cca9395417da7bd0e17f0de9c1800",
+      "status": "approved",
+      "reason": "Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/claude-explore-ai/raw-3.jpeg",
+      "bytes": 64812,
+      "w": 1600,
+      "h": 840,
+      "url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "page": "https://claude.com/resources/articles/explore-artifacts",
+      "alt": "",
+      "md5": "419943604fceb884c0a8d5d011196d6f",
+      "status": "drop",
+      "reason": "人工淘汰：Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": false
+    },
+    {
+      "index": 4,
+      "file": "assets/source/claude-explore-ai/raw-4.jpeg",
+      "bytes": 102176,
+      "w": 1200,
+      "h": 675,
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+      "page": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "alt": "",
+      "md5": "1d382c315c5f538cd3328a4e525dc692",
+      "status": "drop",
+      "reason": "人工淘汰：Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": false
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/claude-explore-ai/raw-1.jpeg",
+      "bytes": 2073141,
+      "w": 1600,
+      "h": 1063,
+      "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+      "page": "https://claude.com/resources/articles/explore-artifacts",
+      "alt": "The Explore page in Claude, with Klaviyo’s BFCM 2026 Interface Usage Tracking featured under Picked for you",
+      "md5": "46d33cf00eeb056be4d5a34c31dba383",
+      "status": "approved",
+      "reason": "Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/claude-explore-ai/raw-2.jpeg",
+      "bytes": 1462991,
+      "w": 1600,
+      "h": 900,
+      "url": "https://assets.claude.com/956f982a4f47ddefb1f3bafac5d7b3b545625ed4.png",
+      "page": "https://claude.com/resources/articles/explore-artifacts",
+      "alt": "The public Explore page on a laptop, with the heading “I'm in the mood for anything”",
+      "md5": "823cca9395417da7bd0e17f0de9c1800",
+      "status": "approved",
+      "reason": "Anthropic官方Explore截图，相关且无水印；装饰图及近似重复图剔除。",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-11T05:05:30+08:00"
+}

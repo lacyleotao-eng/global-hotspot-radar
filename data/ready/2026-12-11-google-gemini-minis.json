@@ -1,0 +1,120 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "slug": "google-gemini-minis",
+  "sourceItemId": "e69fbc2d7418734b",
+  "sourceTitle": "Google将Gemini工作代理与“Minis”推向全球企业",
+  "sourceUrl": "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+  "sourcePlatform": "LinkedIn",
+  "verification": "部分核实",
+  "verificationNote": "LinkedIn显示相对发布时间但未给精确时间；Minis及企业代理按官方公告分阶段开放，具体账号和计划条件以Google说明为准。",
+  "imageNote": "原文图优先，已核对无水印/像素达标",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "tt-article",
+      "target": "今日头条",
+      "form": "文章",
+      "badge": "办公AI",
+      "title": "Google推出Gemini代理，但普通员工先看3个门槛",
+      "digest": "Gemini代理和Minis进入Workspace，跨应用任务开始分阶段开放；实际能否使用，取决于套餐、账号开放进度和管理员权限。",
+      "images": [
+        {
+          "src": "assets/source/google-gemini-minis/raw-1.jpeg",
+          "caption": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_Start_on_tasks_from_the_inbox_-_poster.max-2200x2200.png",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/google-gemini-minis/raw-2.jpeg",
+          "caption": "https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster.max-2200x2200.png",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/google-gemini-minis/raw-3.jpeg",
+          "caption": "原文刊发的现场画面（图源：LinkedIn）",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Google在12月9日公布Gemini代理进入Workspace并推出专用Minis，首批账号分阶段开放。对每天在邮件、文档和表格间来回切换的人来说，变化在于可以把一项多步骤任务交给代理继续处理。"
+        },
+        {
+          "type": "h2",
+          "text": "一、从回答问题转向跨应用办事"
+        },
+        {
+          "type": "para",
+          "text": "Google把Gemini代理描述为跨应用执行工具：用户给出目标，它可以结合Workspace里的上下文，在Gmail、Chat、Docs、Sheets、Slides和Drive之间推进多个步骤。实际工作中，这意味着先从邮件里识别待办，再整理资料、起草文档或安排沟通，不必每一步都重新复制背景。"
+        },
+        {
+          "type": "para",
+          "text": "公告举的例子是安排客户拜访。代理可以根据过往邮件和会议找到相关联系人，准备联络邮件，等用户确认后再发出；之后跟踪回复、协调时间，并在发送日历邀请前再次确认。这个例子说明自动化的重点是接手流程，但对外发送仍保留人工确认节点。"
+        },
+        {
+          "type": "para",
+          "text": "对普通员工，最直接的收益可能不是少写一封邮件，而是减少跨工具交接。现在要自己找文件、核对人员、更新表格，再把结果抄进日历；如果代理能沿用已有工作上下文，重复操作可能缩短。不过具体能省多少时间，Google没有提供可独立核验的量化数据，不能把产品演示当成效率承诺。"
+        },
+        {
+          "type": "h2",
+          "text": "二、Minis按任务分工，权限边界不同"
+        },
+        {
+          "type": "para",
+          "text": "Minis是更专门的代理，可以围绕某个岗位、职能或持续项目工作。Google举例包括品牌语气助手，也就是在用户授予的风格指南和既有活动资料范围内提供帮助。它更像是反复使用的岗位助手，不是一个什么资料都能看的万能账号。"
+        },
+        {
+          "type": "para",
+          "text": "个人Mini沿用个人Workspace身份，只能访问用户授权的工具和文件；公告还称，它不能在没有明确批准的情况下向外发送信息。团队Mini则作为协作对象，有独立的Workspace账号、邮箱、Drive和日历。它刚创建时没有权限访问员工的私人数据，团队要把具体资料或对话逐项分享给它。"
+        },
+        {
+          "type": "para",
+          "text": "这一区分关系到公司内部怎么落地：如果把团队Mini当成普通聊天窗口，员工可能不知道它看到什么、以谁的身份工作。独立账号让记录和权限更容易对应到一个代理，但组织仍要先决定谁能创建、哪些文件可以共享、对外动作由谁审核。公告称管理控制台可集中管理代理、权限、合规、使用量和支出。"
+        },
+        {
+          "type": "para",
+          "text": "功能也不是一次性全部到齐。Google说Minis先以预览方式推出团队Mini；个人Mini，以及团队Mini在Chat、Docs和邮件里的多人协作，将在接下来几周分批开放。因此，今天看见产品介绍，不代表每个账号都能马上创建所有类型的Mini。"
+        },
+        {
+          "type": "h2",
+          "text": "三、先核对套餐和组织开关"
+        },
+        {
+          "type": "para",
+          "text": "Google公告给出的首轮范围有区别：新开通的Workspace Business Standard和Business Plus用户，Gemini代理可逐步进入Workspace应用，也可通过网页和移动端独立使用；Business Starter用户先在网页和移动端使用独立代理，不包含应用内入口。现有符合条件的Business和Enterprise客户则在未来几周分批开放。"
+        },
+        {
+          "type": "para",
+          "text": "公告还列出当前不在首轮范围内的账号：Enterprise Starter、Workspace教育版和个人Google One账号。符合条件的老客户可以等待分批开放，或查看是否能参加Beta计划。每个账号的开通日期和实际入口不可见，最终仍要以控制台和管理员通知为准，不能仅凭地区或别人截图判断自己已经有权限。"
+        },
+        {
+          "type": "para",
+          "text": "企业管理员还需要留意，Enterprise组织默认关闭用户创建团队Mini的能力，管理员可以针对特定群组打开。这个默认设置意味着公司可以先限定试点人员，而不是让全员同时建立代理。对员工来说，若入口没有出现，先确认套餐和管理员配置，比反复刷新页面更有效。"
+        },
+        {
+          "type": "h2",
+          "text": "四、试用前把任务边界写清楚"
+        },
+        {
+          "type": "para",
+          "text": "对个人用户，适合先找一类高频、结果容易检查的重复工作试用，例如从已有邮件和文件中整理材料，再由本人核对后发出。对团队，先选小范围流程比直接交出所有资料稳妥：任务描述写清楚，资料授权按需开放，输出由具体同事负责验收。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "先查账号套餐、开放进度和管理员是否启用相关功能。",
+            "给Mini限定用途，只分享完成任务必须的文件夹、邮件或Chat空间。",
+            "把发邮件、对外承诺等动作设置人工确认，保留最终审批人。",
+            "由管理员观察使用量与支出，试点后再决定是否扩展到更多团队。"
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Gemini代理和Minis真正影响用户的地方，是工作流开始从“问一个答案”转为“交付一个结果”。但代理能拿到哪些上下文、能以什么身份操作、在哪一步必须停下来，都取决于套餐、权限和组织设置。先把这三件事问清楚，才能判断它是否真的能接住自己手上的工作，入口以账号开放为准。"
+        }
+      ],
+      "imageNote": "3 张配图：原文图3 张"
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T04:44:52+08:00",
+ "windowHours": 40,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "spotify-400-ai",
+   "sourceItemId": "f5442f7b29c46ab5",
+   "sourceTitle": "Spotify计划裁撤约400人，另有约250个岗位面临2027年调整",
+   "sourceUrl": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "sourcePlatform": "Spotify Newsroom",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "公司确认约400人调整；额外约250个岗位仍受部分国家员工委员会协商影响，尚非已完成裁员。公告未称裁员由AI直接导致。",
+   "summary": "Spotify于12月9日在Newsroom公布组织调整，拟裁撤约400名员工、约占员工总数5%；部分国家另有咨询中的变动，可能影响2027年约250个岗位。公司称调整服务于战略重点和工作简化；官方公告没有将裁员直接归因于AI。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "An Update on December 2026 Organizational Changes",
+     "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+     "publisher": "Spotify Newsroom",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Spotify Technology S.A. Form 6-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm",
+     "publisher": "美国SEC / Spotify",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+     "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-09",
+     "relation": "二手"
+    },
+    {
+     "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+     "publisher": "The Guardian",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "Spotify裁员约400人：公司称要简化组织，AI不是官方解释",
+   "angle": "从公司组织调整和音乐业务变化切入，区分官方说明与外界归因。",
+   "outline": [
+    "约400人及约5%的规模",
+    "另有约250个岗位受2027年协商安排影响",
+    "Spotify对本轮调整的官方解释",
+    "行业报道提到的AI背景与公司原文之间的区别"
+   ],
+   "audience": "互联网从业者、职场读者与音乐产业关注者",
+   "risk": "不要把裁员直接写成AI替代岗位；部分变动尚在协商。",
+   "basis": "Spotify Newsroom公告、SEC 6-K及媒体报道",
+   "hasLead": true,
+   "score": 83,
+   "readyFile": "2026-12-11-spotify-400-ai.json",
+   "auditScore": 86.8
+  },
+  {
+   "slug": "ai-exa-5",
+   "sourceItemId": "a0d63d366f8d5c4b",
+   "sourceTitle": "AI搜索初创Exa完成5亿美元D轮融资，估值达70亿美元",
+   "sourceUrl": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "sourcePlatform": "TechCrunch",
+   "publishedAt": "2026-12-09T11:11:00-08:00",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "融资金额和估值由公司及投资方披露；收入、客户数等运营指标为自述，未独立审计。",
+   "summary": "TechCrunch于12月9日报道，面向AI代理的搜索服务Exa宣布完成5亿美元D轮融资，由Menlo Ventures领投，估值70亿美元；今年5月该公司曾以22亿美元估值完成2.5亿美元C轮。Exa称其API可检索网页及其他数据源；融资与业务规模数字来自公司和投资方披露。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-09",
+     "relation": "二手/采访"
+    },
+    {
+     "title": "Announcing our Series D",
+     "url": "https://exa.ai/blog/announcing-series-d",
+     "publisher": "Exa",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Search Is Different in the AI Era: Our Investment in Exa",
+     "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+     "publisher": "Menlo Ventures",
+     "date": "2026-12-09",
+     "relation": "官方/投资方"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "AI代理搜索公司Exa获5亿美元融资，估值升至70亿美元",
+   "angle": "从模型能力转向代理获取可信资料的基础设施，拆解AI搜索的商业位置。",
+   "outline": [
+    "Exa本轮5亿美元融资及估值变化",
+    "代理检索与传统网页搜索在使用场景上的差别",
+    "Exa把网页与其他数据源通过API提供给代理",
+    "融资方自述数据与市场验证之间仍有距离"
+   ],
+   "audience": "AI产品经理、开发者与科技行业读者",
+   "risk": "融资估值和客户、收入指标须注明来源，不构成投资建议。",
+   "basis": "TechCrunch报道、Exa公告与Menlo Ventures投资说明",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-11-ai-exa-5.json",
+   "auditScore": 86.9
+  },
+  {
+   "slug": "openrouter-state-ai-2026",
+   "sourceItemId": "4cc716ea3a80250e",
+   "sourceTitle": "OpenRouter年度报告统计其平台3.13千万亿Token与2090亿次请求",
+   "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
+   "sourcePlatform": "OpenRouter年度报告",
+   "publishedAt": "2026-12-08",
+   "region": "海外",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "报告覆盖OpenRouter平台自身流量，使用者和渠道结构影响样本代表性；不能写成全球AI市场份额。",
+   "summary": "OpenRouter发布《State of AI 2026》，统计其平台在2025年12月至2026年11月处理的3.13千万亿个Token与2090亿次请求，并讨论模型选择、代理使用、缓存、价格及开源权重模型变化。报告称2026年11月代理API密钥贡献平台79%的Token；这些平台数据不能直接代表整个AI市场。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": 521,
+     "comments": 173,
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "State of AI, 2026",
+     "url": "https://openrouter.ai/state-of-ai/2026",
+     "publisher": "OpenRouter",
+     "date": "2026-12-08",
+     "relation": "官方/平台数据"
+    },
+    {
+     "title": "State of AI, 2026 | Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50810899",
+     "publisher": "Hacker News",
+     "date": "2026-12-08",
+     "relation": "一手讨论"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "done",
+   "leadHeadline": "OpenRouter年报：代理API密钥贡献了平台79%的Token",
+   "angle": "从全年Token、请求量、代理使用和开源模型占比梳理平台变化，并明确样本只覆盖OpenRouter。",
+   "outline": [
+    "2025年12月至2026年11月的平台Token与请求量",
+    "报告称代理API密钥在2026年11月贡献79%的Token",
+    "开源权重模型的Token占比与费用占比变化",
+    "平台样本边界及其不能代表全球市场的限制"
+   ],
+   "audience": "AI产品、开发者与企业技术决策者",
+   "risk": "全部数据属于OpenRouter平台口径；报告中的代理分类是行为分类，不能外推为整个行业或独立用户数。",
+   "basis": "OpenRouter《State of AI 2026》原始年度报告；Hacker News讨论仅作读者关注度背景。",
+   "hasLead": true,
+   "score": 49,
+   "readyFile": "2026-12-11-openrouter-state-ai-2026.json",
+   "auditScore": 85.7
+  },
+  {
+   "slug": "e2-37e431",
+   "sourceItemId": "37e4314247821077",
+   "sourceTitle": "雄安社保卡可用于京雄城际刷卡乘车",
+   "sourceUrl": "https://www.bjnews.com.cn/detail/1796892769019994.html",
+   "sourcePlatform": "新京报",
+   "publishedAt": "2026-12-10T16:52:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "当前报道范围为北京西至雄安城际相关六站；具体社保卡开通条件、实名规则及运营方后续安排需进一步确认。",
+   "summary": "新京报12月10日报道，带有“中铁银通”标识的雄安社保卡加载相关乘车功能后，可在北京西至雄安城际铁路刷卡乘车，报道列出北京西、北京大兴、固安东、霸州北、雄安等沿线车站，共涉及六站。该服务的适用卡种、开通方式及后续扩围仍应以运营方说明为准，不能概括为全国铁路通用。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "雄安社保卡可刷卡乘坐京雄城际铁路",
+     "url": "https://www.bjnews.com.cn/detail/1796892769019994.html",
+     "publisher": "新京报",
+     "date": "2026-12-10",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "雄安社保卡可刷京雄城际，适用线路和卡片条件先看清",
+   "angle": "用一张信息图说明报道所述线路、站点与卡片条件，明确不能外推为全国铁路通用。",
+   "outline": [
+    "北京西至雄安城际相关站点",
+    "社保卡需具备中铁银通标识并加载功能",
+    "卡片开通条件需向运营方核对"
+   ],
+   "audience": "京津冀通勤者、雄安居民",
+   "risk": "服务范围与开通规则来自媒体转述，需以铁路运营方最终公告为准；不要写成全国铁路通用。",
+   "basis": "新京报2026年12月10日报道",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-11-e2-37e431.json",
+   "auditScore": 69.0
+  },
+  {
+   "slug": "e4-305cea",
+   "sourceItemId": "305ceaa9abc5b7e9",
+   "sourceTitle": "元宇宙数字人身份标识强制性国标计划立项",
+   "sourceUrl": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261210_5402084.htm",
+   "sourcePlatform": "微信公众号来源（央视新闻；数字中国转载页）",
+   "publishedAt": "2026-12-10T10:21:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "转载页注明来源为央视新闻微信公众号，但未取得公众号原文直链；标准项目状态为正在起草，具体条文尚待后续研制。",
+   "summary": "数字中国建设峰会网站12月10日刊文援引央视新闻微信公众号称，《元宇宙 分类与标识 数字人身份标识要求》强制性国家标准计划已正式立项，拟建立统一数字人身份标识。国家标准信息平台显示计划编号20266011-Q-339，状态为“正在起草”，研制周期12个月。当前仍处标准起草阶段，并非已经实施的操作规则；央视新闻原公众号链接未取得。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "我国将建立全国统一数字人身份标识体系",
+     "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261210_5402084.htm",
+     "publisher": "数字中国建设峰会（转载央视新闻微信公众号）",
+     "date": "2026-12-10",
+     "relation": "转载"
+    },
+    {
+     "title": "国家标准计划：元宇宙 分类与标识 数字人身份标识要求",
+     "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=61B57DE26D1836BAE06397BE0A0AC607",
+     "publisher": "国家标准信息公共服务平台",
+     "date": "2026-11-30",
+     "relation": "官方"
+    },
+    {
+     "title": "元宇宙首个强制性国标立项，数字人将统一身份标识",
+     "url": "https://weibo.com/2/detail/5374524826846597",
+     "publisher": "微博公开页面",
+     "date": "2026-12-10",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "数字人身份标识国标进入起草，现阶段有哪些边界？",
+   "angle": "从计划立项与起草状态切入，解释身份标识标准正在解决的问题和当前适用边界。",
+   "outline": [
+    "标准计划名称与立项信息",
+    "统一身份标识的拟议方向",
+    "国家标准平台显示的起草状态与周期",
+    "后续关注正式文本及实施时间"
+   ],
+   "audience": "数字内容从业者、平台运营与科技读者",
+   "risk": "标准仍在起草；央视新闻公众号原链未取得，不可写成已经实施或已确定具体编码规则。",
+   "basis": "数字中国转载页与国家标准平台计划编号20266011-Q-339",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-11-e4-305cea.json",
+   "auditScore": 65.0
+  },
+  {
+   "slug": "e5-3d5dd1",
+   "sourceItemId": "3d5dd194de712544",
+   "sourceTitle": "崇太长江隧道盾构段贯通",
+   "sourceUrl": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html",
+   "sourcePlatform": "扬子晚报网",
+   "publishedAt": "2026-12-10T09:41:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "工程节点已由多家媒体报道；设计速度、预计过江时间不代表当前可乘坐或已经通车。",
+   "summary": "扬子晚报网12月10日报道，沪渝蓉沿江高铁崇太长江隧道盾构段实现贯通，隧道工程全线贯通。另一家媒体同日报道介绍，隧道全长约14.25公里，盾构段约13.2公里；线路建成通车后列车将从江底通过，相关通行时间和速度均为设计或规划口径，当前隧道尚未投入运营。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "崇太长江隧道盾构段贯通",
+     "url": "https://www.yzwb.net/news/txs/202612/t20261210_420832.html",
+     "publisher": "扬子晚报网",
+     "date": "2026-12-10",
+     "relation": "二手"
+    },
+    {
+     "title": "崇太长江隧道贯通，未来高铁将穿越长江江底",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34667706",
+     "publisher": "澎湃新闻",
+     "date": "2026-12-10",
+     "relation": "二手"
+    },
+    {
+     "title": "崇太长江隧道工程参数与贯通进展",
+     "url": "https://www.yangtse.com/news/txs/202612/t20261210_420914.html",
+     "publisher": "扬子晚报网",
+     "date": "2026-12-10",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "崇太长江隧道贯通：沿江高铁工程跨过关键节点",
+   "angle": "从工程规模和盾构施工切入，同时区分贯通、建成和运营阶段。",
+   "outline": [
+    "隧道盾构段贯通节点",
+    "隧道总长及盾构段数据",
+    "沿江高铁线路中的工程作用",
+    "距离开通运营仍有哪些步骤"
+   ],
+   "audience": "关注铁路建设与交通工程的读者",
+   "risk": "工程参数应按媒体报道口径引用；隧道尚未运营，不能写成已通车或现可体验。",
+   "basis": "扬子晚报网与澎湃新闻12月10日报道",
+   "hasLead": true,
+   "score": 75,
+   "readyFile": "2026-12-11-e5-3d5dd1.json",
+   "auditScore": 81.9
+  },
+  {
+   "slug": "google-gemini-minis",
+   "sourceItemId": "e69fbc2d7418734b",
+   "sourceTitle": "Google将Gemini工作代理与“Minis”推向全球企业",
+   "sourceUrl": "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+   "sourcePlatform": "LinkedIn",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "LinkedIn显示相对发布时间但未给精确时间；Minis及企业代理按官方公告分阶段开放，具体账号和计划条件以Google说明为准。",
+   "summary": "Google于12月9日宣布Gemini企业代理开始全球分阶段推出，并接入Workspace及多种企业工具；用户可提交目标，由代理执行跨应用多步任务。Google称专用Minis处于预览阶段，团队Mini拥有独立Workspace身份和邮箱，只能访问获授权的资料；各计划的开放节奏仍在分批推进。",
+   "heat": {
+    "stage": "新出现",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "LinkedIn公开帖子：Gemini Agent与Minis功能概述",
+     "url": "https://fr.linkedin.com/posts/fredericboullard_parlez-%C3%A0-mon-agentnon-%C3%A0-mes-agents-activity-7536487417642606592-jlWL",
+     "publisher": "LinkedIn",
+     "date": "2026-12-10",
+     "relation": "一手/讨论"
+    },
+    {
+     "title": "New Gemini agent integrated in Google Workspace apps",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?hl=en",
+     "publisher": "Google Workspace Blog",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Scaling the Gemini agent for every business",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+     "publisher": "Google Cloud Blog",
+     "date": "2026-12-09",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "Google推出Gemini Minis企业智能体，可协作处理多步任务",
+   "angle": "按功能、权限和开放节奏说明普通企业用户需要了解的变化。",
+   "outline": [
+    "Gemini代理开始全球分阶段推出",
+    "Minis可承担专门任务并与团队工具协作",
+    "团队Mini使用独立账号并受权限约束",
+    "预览状态和计划条件需以官方更新为准"
+   ],
+   "audience": "办公软件用户与企业AI关注者",
+   "risk": "不要写成所有用户已可用；账号、地区和管理员设置可能影响开放。",
+   "basis": "Google官方Workspace和Cloud公告",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-11-google-gemini-minis.json",
+   "auditScore": 93.8
+  },
+  {
+   "slug": "claude-explore-ai",
+   "sourceItemId": "06c6051a547f75e0",
+   "sourceTitle": "Claude新增Explore页，团队可发现并复用同事制作的Artifacts",
+   "sourceUrl": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+   "sourcePlatform": "YouTube",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "视频显示发布日期为12月9日，未显示精确时刻；观看和点赞数为本次页面采集时显示值。功能可用范围及样例来自Anthropic。",
+   "summary": "Anthropic于12月9日发布Claude Explore测试版，用户可浏览和改编他人制作的Artifacts；Team与Enterprise组织可建立仅对本组织可见的共享页面，帮助同事复用已开放的工具。官方介绍也提供公开展示页。Claude官方视频页面显示69,921次观看和2,473个赞；功能仍在测试阶段。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "69,921",
+     "likes": "2,473",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Introducing Explore",
+     "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+     "publisher": "Claude / YouTube",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Find and build on artifacts your coworkers share",
+     "url": "https://claude.com/resources/articles/explore-artifacts",
+     "publisher": "Anthropic",
+     "date": "2026-12-09",
+     "relation": "官方"
+    },
+    {
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "Claude新增Explore，团队可搜索并复用同事制作的AI工具",
+   "angle": "用产品功能和适用范围解释Explore能解决的重复搭建问题。",
+   "outline": [
+    "Explore如何展示Artifacts",
+    "Team与Enterprise组织的内部共享页",
+    "公开展示页和改编方式",
+    "Beta状态与数据权限提醒"
+   ],
+   "audience": "Claude用户、企业办公人群与AI工具关注者",
+   "risk": "不要将Anthropic提供的案例当成独立采用效果证明。",
+   "basis": "Anthropic官方文章及Claude官方视频",
+   "hasLead": true,
+   "score": 68,
+   "readyFile": "2026-12-11-claude-explore-ai.json",
+   "auditScore": 86.7
+  },
+  {
+   "slug": "e9-27298a",
+   "sourceItemId": "27298a1164a5c1a0",
+   "sourceTitle": "银河通用发布人形机器人Galbot ET1“银河星仔”",
+   "sourceUrl": "https://www.bjnews.com.cn/detail/1796873608129881.html",
+   "sourcePlatform": "新京报",
+   "publishedAt": "2026-12-10T11:40:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "机器人能力描述及“60座城市、230多个站点”来自企业介绍；缺少独立性能测试与运营数据核验。",
+   "summary": "新京报12月10日11时40分报道，银河通用在前一日举行的发布活动上推出人形机器人Galbot ET1“银河星仔”。报道引述企业负责人介绍机器人可通过视频或动作示范学习并模仿任务，也提及使用自然语言配置任务等能力；企业还称其“太空舱”业务已覆盖60座城市、230多个站点。相关性能和部署数量属于企业披露，尚无独立验证。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "银河通用发布人形机器人“银河星仔”",
+     "url": "https://www.bjnews.com.cn/detail/1796873608129881.html",
+     "publisher": "新京报",
+     "date": "2026-12-10",
+     "relation": "二手"
+    },
+    {
+     "title": "Galbot ET1产品介绍",
+     "url": "https://galbot.com/et1/",
+     "publisher": "银河通用",
+     "date": "未标注",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "银河通用发布人形机器人“银河星仔”，能力说法待实测",
+   "angle": "用发布事实和演示方向介绍新品，明确哪些内容仍属于企业表述。",
+   "outline": [
+    "产品名称与发布时间",
+    "视频或动作示范学习的企业介绍",
+    "任务配置方式的报道内容",
+    "独立评测和实际部署数据待补"
+   ],
+   "audience": "关注机器人产品与人工智能的读者",
+   "risk": "性能描述与站点覆盖数为企业披露，需在稿件中标明来源并等待独立核验。",
+   "basis": "新京报2026年12月10日报道",
+   "hasLead": true,
+   "score": 67,
+   "readyFile": "2026-12-11-e9-27298a.json",
+   "auditScore": 86.7
+  },
+  {
+   "slug": "theta-8-6-2028",
+   "sourceItemId": "408c5b0cecd2a1d2",
+   "sourceTitle": "丹麦非营利社交网络Theta两日注册量超过两年目标",
+   "sourceUrl": "https://news.ycombinator.com/item?id=50836606",
+   "sourcePlatform": "Hacker News",
+   "publishedAt": "2026-12-10T19:14:54+08:00",
+   "region": "海外",
+   "type": "hotspot",
+   "verification": "部分核实",
+   "verificationNote": "86,000和98,000为不同日期经媒体转述的注册量，尚无公开独立审计或留存数据；不能当作活跃用户数。",
+   "summary": "丹麦合作社Os & Data运营的社交网络Theta开放测试两天后，据Ritzau报道已有8.6万名用户注册，超过运营方为2028年底设定的5万人目标；合作社经AFP发布的另一组数字称12月9日约9.8万人。两项均为报道转述的阶段性注册数，不等于活跃用户数。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "370 points",
+     "comments": "175",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+     "url": "https://news.ycombinator.com/item?id=50836606",
+     "publisher": "Hacker News",
+     "date": "2026-12-10",
+     "relation": "一手/讨论"
+    },
+    {
+     "title": "A Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+     "url": "https://maccus.fr/en/theta-danish-social-network/",
+     "publisher": "MACCUS",
+     "date": "2026-12-10",
+     "relation": "二手/转载"
+    },
+    {
+     "title": "Dansk socialt medie overgår toårsambition på to dage",
+     "url": "https://www.dknyt.dk/ritzau/97b00f11-eed3-4dc5-bbf9-db0f6a080b95",
+     "publisher": "DK Nyt / Ritzau",
+     "date": "2026-12-08",
+     "relation": "二手/通讯社"
+    },
+    {
+     "title": "Startskud for Danmarks nye digitale forsamlingshus",
+     "url": "https://www.osogdata.dk/presse/theta",
+     "publisher": "Os & Data",
+     "date": "2026-12-07",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "done",
+   "leadHeadline": "丹麦社交平台Theta两天注册8.6万人，超过2028年目标",
+   "angle": "快速梳理平台增长数字、运营模式和数据口径。",
+   "outline": [
+    "两天注册量及原定两年目标",
+    "合作社运营背景与群组功能",
+    "后续媒体报道出现的另一组人数",
+    "注册数和活跃数的区别"
+   ],
+   "audience": "互联网用户与社交平台观察者",
+   "risk": "注明统计时间及媒体转述来源，不把注册数写成日活。",
+   "basis": "Ritzau/DK Nyt报道及MACCUS对运营方数字的转述",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-11-theta-8-6-2028.json",
+   "auditScore": 86.7
+  },
+  {
+   "slug": "hindsight-agent-memory-trending",
+   "sourceItemId": "5e0e582b6bf8203d",
+   "sourceTitle": "GitHub Trending上Hindsight代理记忆项目当日新增1,573颗星",
+   "sourceUrl": "https://github.com/hindsightai/hindsight",
+   "sourcePlatform": "GitHub Trending",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "1,573为2026年12月10日采集时榜单显示的当日新增星数；项目能力由维护者描述，未独立测评。",
+   "summary": "GitHub Trending页面于12月10日采集时列出Python项目hindsightai/hindsight，页面显示当日新增1,573颗星、累计68,896颗星。README将其定位为可学习的AI代理记忆系统；榜单热度反映GitHub关注，不代表独立性能评测。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "1,573 stars today",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Trending repositories on GitHub today",
+     "url": "https://github.com/trending",
+     "publisher": "GitHub Trending",
+     "date": "2026-12-10",
+     "relation": "官方榜单"
+    },
+    {
+     "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+     "url": "https://github.com/hindsightai/hindsight",
+     "publisher": "GitHub / 项目维护者",
+     "date": "未标注",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "GitHub Trending页面显示，代理记忆项目Hindsight采集时当日新增1,573颗星。",
+   "angle": "用当日榜单星数呈现开发者关注，并说明星数不等于产品效果。",
+   "outline": [],
+   "audience": "关注AI代理与开源工具的开发者",
+   "risk": "榜单值为12月10日采集快照，项目性能与记忆准确性未独立验证。",
+   "basis": "GitHub Trending官方榜单与项目公开仓库说明。",
+   "hasLead": true,
+   "score": 49,
+   "readyFile": "2026-12-11-hindsight-agent-memory-trending.json",
+   "auditScore": 70.0
+  },
+  {
+   "slug": "e12-c7906d",
+   "sourceItemId": "c7906daa9e43b3ce",
+   "sourceTitle": "“音乐平台疯狂收费的代价”进入微博热搜",
+   "sourceUrl": "https://feedmcp.com/zh/tools/hot-search/weibo/2026-12-09/",
+   "sourcePlatform": "微博",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得原链接。热搜话题可核；用户流失等第三方统计未取得平台原始披露，不能写成已证实事实。",
+   "summary": "榜单快照、未取得原链接。微博12月9日热搜快照将“音乐平台疯狂收费的代价”列第30位，页面显示热度35.1万（榜单值）。当日媒体围绕会员、专辑等付费方式展开讨论。热搜不能证明行业用户流失规模；媒体转述的用户数据未获平台原始披露支持，本条不将其作为事实。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    },
+    "rank": 30,
+    "listValue": "榜单值：35.1万（微博热度值，不是互动量）"
+   },
+   "citations": [
+    {
+     "title": "2026年12月9日微博热搜榜",
+     "url": "https://feedmcp.com/zh/tools/hot-search/weibo/2026-12-09/",
+     "publisher": "FeedMCP公开榜单存档",
+     "date": "2026-12-09",
+     "relation": "二手"
+    },
+    {
+     "title": "音乐平台收费话题登上微博热搜",
+     "url": "https://www.gamersky.com/news/202612/2263651.shtml",
+     "publisher": "游民星空",
+     "date": "2026-12-09",
+     "relation": "二手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "微博12月9日榜单将音乐平台收费话题列第30位；榜单热度不能证明用户流失规模。",
+   "angle": "适合讨论会员、单曲专辑和广告权益的价格透明度；榜单热度本身不能代表用户实际付费或流失情况。",
+   "outline": [],
+   "audience": "",
+   "risk": "",
+   "basis": "",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-11-e12-c7906d.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "v2ex",
+   "sourceItemId": "ca2479534ca6dec6",
+   "sourceTitle": "V2EX用户求建议：如何把商机、售前、交付和售后串进项目系统",
+   "sourceUrl": "https://www.v2ex.com/t/1263357",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "demand",
+   "verification": "部分核实",
+   "verificationNote": "主题内容和页面回复数可见；发帖者的公司背景、项目规模和内部流程均为自述，未做外部核实。",
+   "summary": "V2EX程序员节点有发帖者求助，称领导希望开发覆盖商机、售前、交付和售后的项目管理系统；页面讨论涉及先梳理流程、控制首版范围、争取业务部门配合和系统推广。内容只反映一名发帖者的需求及匿名回复，不代表企业系统建设的普遍情况。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "页面显示51条回复",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "佬们，领导让我写一个项目管理系统，把商机-售前-交付-售后全串起来",
+     "url": "https://www.v2ex.com/t/1263357",
+     "publisher": "V2EX",
+     "date": "2026-12-09",
+     "relation": "一手"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "V2EX一位开发者求助如何把商机、售前、交付和售后串进项目系统，讨论集中在流程与首版范围。",
+   "angle": "社区回复聚焦业务流程、试点范围和跨部门采用，显示需求不止是软件开发；不能据单帖推断行业普遍状况。",
+   "outline": [],
+   "audience": "",
+   "risk": "",
+   "basis": "",
+   "hasLead": true,
+   "score": 60,
+   "readyFile": "2026-12-11-v2ex.json",
+   "auditScore": 100
+  },
+  {
+   "slug": "broadcom-354-ai-245",
+   "sourceItemId": "4d42051ede456313",
+   "sourceTitle": "Broadcom第四财季营收354亿美元，AI半导体收入同比增长245%",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "sourcePlatform": "SEC（Broadcom公告）",
+   "publishedAt": "",
+   "region": "海外",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "业绩数据按公司披露口径；AI半导体收入和下一季指引为管理层披露及预测，不是独立行业统计。",
+   "summary": "Broadcom向SEC提交的财报显示，2026财年第四季营收354亿美元，同比增97%，其中AI半导体收入223亿美元，同比增245%。公司给出2027财年第一季营收约387亿美元的指引；收入和预测按公司财报口径，指引尚未实现。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "publisher": "美国SEC / Broadcom",
+     "date": "2026-12-09",
+     "relation": "官方"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "done",
+   "leadHeadline": "Broadcom披露2026财年第四季营收354亿美元，其中AI半导体收入223亿美元、同比增长245%。",
+   "angle": "AI半导体收入在Broadcom财报中快速增长，能作为AI基础设施需求的企业案例；单家公司业绩不能直接外推全行业，也不构成投资建议。",
+   "outline": [],
+   "audience": "",
+   "risk": "",
+   "basis": "",
+   "hasLead": true,
+   "score": 45,
+   "readyFile": "2026-12-11-broadcom-354-ai-245.json",
+   "auditScore": 100
+  }
+ ],
+ "syncedAt": "2026-12-11T09:25:21+08:00"
+}
