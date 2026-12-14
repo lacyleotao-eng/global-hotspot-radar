@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-14-深圳-宝安-前海华发冰雪世界",
+  "checkedAt": "2026-12-14T09:23:07+08:00",
+  "tickets": [
+    {
+      "name": "娱雪票（2小时）",
+      "price": 208,
+      "note": "2025-08-29官方开票信息中的历史起价；不代表2026-12现价",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "初级道滑雪票（3小时）",
+      "price": 348,
+      "note": "2025-08-29官方开票信息中的历史起价；不代表2026-12现价",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "初/中级道滑雪票（4小时）",
+      "price": 418,
+      "note": "2025-08-29官方开票信息中的历史起价；不代表2026-12现价",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "中/高级道滑雪票（4小时）",
+      "price": 498,
+      "note": "2025-08-29官方开票信息中的历史起价；不代表2026-12现价",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    },
+    {
+      "name": "中/高级道不限时滑雪票",
+      "price": 568,
+      "note": "2025-08-29官方开票信息中的历史起价；不代表2026-12现价",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html"
+    }
+  ],
+  "heightRules": [],
+  "ageRules": [],
+  "hours": [
+    {
+      "date": "2025年开业公告所列每日运营时段（历史）",
+      "open": "10:00",
+      "close": "22:00",
+      "note": "开业期公告，不作为2026-12当前时段",
+      "source": "https://www.baoan.gov.cn/xxgk/xwzx/tpxw/content/post_12412932.html"
+    }
+  ],
+  "booking": "根据深圳市文化广电旅游体育局2025-08-29开业公告，官方渠道曾指向“华发冰雪热雪奇迹”官方抖音/微信小程序；当前票务与预约流程仍待核实（来源：https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html）",
+  "unknown": [
+    "2026-12当前各票种价格",
+    "各项目当前身高线与儿童年龄规则",
+    "当前营业时间及当日开放雪道/娱雪项目",
+    "当前预约时段与实名入场细则"
+  ],
+  "sources": [
+    "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzly/content/post_12352494.html",
+    "https://www.baoan.gov.cn/xxgk/xwzx/tpxw/content/post_12412932.html",
+    "https://qh.sz.gov.cn/sygnan/qhzx/zthd_1/sghz/hzdt/content/mpost_13109450.html"
+  ],
+  "conflicts": []
+}
