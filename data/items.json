@@ -2,6 +2,1014 @@
   "version": 2,
   "items": [
     {
+      "title": "国盾量子发布国产量子计算操作系统 ez-Q OS",
+      "summary": "在2026量子科技和产业大会上，科大国盾量子发布ez-Q OS。人民网报道其覆盖量子测控、自动校准、实验测量、任务调度和电子学控制等环节，旨在连接用户程序与硬件；报道中的“国际先进”是企业及媒体所述，并非本条独立测试结论。",
+      "type": "news",
+      "subtype": "科技/量子计算",
+      "region": "国内",
+      "platform": "人民网",
+      "url": "https://ah.people.com.cn/n2/2026/1213/c227131-41777889.html",
+      "publishedAt": "2026-12-13T17:44:00+08:00",
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "核对人民网报道和IT之家对系统功能的报道",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "功能清单为公开报道内容；“国际先进”属于来源方表述，未独立评估性能。"
+      },
+      "citations": [
+        {
+          "title": "国盾量子发布国产量子计算操作系统",
+          "url": "https://ah.people.com.cn/n2/2026/1213/c227131-41777889.html",
+          "publisher": "人民网安徽频道",
+          "date": "2026-12-13",
+          "relation": "一手"
+        },
+        {
+          "title": "国盾量子发布国产量子计算操作系统 ez-Q OS",
+          "url": "https://www.ithome.com/1/041/211.htm",
+          "publisher": "IT之家（转引上海证券报）",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "从量子硬件走向软件调度，行业可复用的软件层值得持续观察。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "量子计算",
+        "操作系统",
+        "国盾量子"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "量子计算也需要“操作系统”：ez-Q OS发布后看软件层如何连接硬件",
+          "angle": "用通俗比喻解释量子计算OS承担的协调工作。",
+          "outline": [
+            "用户程序与量子硬件之间的关系",
+            "公开披露的测控、校准和调度功能",
+            "后续观察科研机构和企业的实际采用"
+          ],
+          "audience": "科技与前沿产业读者",
+          "timeliness": "本周",
+          "priority": "高",
+          "risk": "不要把来源方的先进性表述写成独立结论。",
+          "basis": "人民网报道的发布信息与功能范围"
+        }
+      ],
+      "id": "1777cacc009442d5"
+    },
+    {
+      "title": "微信公众号：佛山照明介绍“光小明”桌面AI智能体",
+      "summary": "微信公众号“古镇灯饰传媒”12月13日刊文介绍佛山照明桌面AI智能体“光小明”：产品接入大语言模型，以语音理解用光需求，并称包含AI人机交互、光谱和光影互动能力。信息来自品牌宣传报道，实际效果、隐私处理及健康相关表现未独立验证。",
+      "type": "news",
+      "subtype": "消费科技/智能照明",
+      "region": "国内",
+      "platform": "微信公众号（古镇灯饰传媒）",
+      "url": "https://mp.weixin.qq.com/s/3GCsMQXbAdzWxgxdBzmTug",
+      "publishedAt": "2026-12-13T14:44:00+08:00",
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对公众号原文直链及同一媒体可访问镜像",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "功能与“健康光”描述为品牌报道，未做独立产品测试或健康功效验证。"
+      },
+      "citations": [
+        {
+          "title": "超5亿元照明项目招标；佛山照明等新动态",
+          "url": "https://mp.weixin.qq.com/s/3GCsMQXbAdzWxgxdBzmTug",
+          "publisher": "微信公众号：古镇灯饰传媒",
+          "date": "2026-12-13",
+          "relation": "一手"
+        },
+        {
+          "title": "超5亿元照明项目招标；佛山照明等新动态",
+          "url": "https://gzdsweekly.com/nd.jsp?fromColId=105&id=7017",
+          "publisher": "古镇灯饰传媒网站镜像",
+          "date": "2026-12-13",
+          "relation": "转载"
+        }
+      ],
+      "evaluation": {
+        "editor": "家居AI硬件与场景结合有选题价值，需明确区分产品宣传与实测。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "智能家居",
+        "AI智能体",
+        "照明"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "一句话调灯光，“光小明”智能体想把AI带进家居照明",
+          "angle": "从家居语音交互和灯光场景切入，保留产品宣传属性。",
+          "outline": [
+            "产品如何理解语音用光需求",
+            "报道列出的交互、光谱、光影能力",
+            "实测体验与隐私问题仍待核"
+          ],
+          "audience": "智能家居用户与消费科技读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不得把“健康光”宣传写成医疗或健康结论。",
+          "basis": "古镇灯饰传媒公众号对佛山照明产品的介绍"
+        }
+      ],
+      "id": "3fd824b3b873f2ef"
+    },
+    {
+      "title": "丁禹兮赴联合国总部，连续两年参与“新闻特派员”相关活动",
+      "summary": "头条文章称，演员丁禹兮于12月赴纽约联合国总部参与“新闻特派员”相关活动，并回顾其2025年COP30行程；文中提到联合国世界粮食计划署公开账号发布相关信息。“新闻特派员”属活动身份描述，不能等同联合国雇员或正式任命，需以联合国账号原文为准。",
+      "type": "news",
+      "subtype": "文化娱乐/国际传播",
+      "region": "国内",
+      "platform": "今日头条",
+      "url": "https://www.toutiao.com/article/7717984158680629786/",
+      "publishedAt": "2026-12-13T07:07:00+08:00",
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对头条原文链接和公开转载页对联合国世界粮食计划署账号内容的转述",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "本次未直接读取联合国账号原文；“新闻特派员”不代表联合国正式雇佣或任命。"
+      },
+      "citations": [
+        {
+          "title": "丁禹兮赴联合国总部述职 连续两年任新闻特派员",
+          "url": "https://www.toutiao.com/article/7717984158680629786/",
+          "publisher": "今日头条",
+          "date": "2026-12-13",
+          "relation": "二手"
+        },
+        {
+          "title": "丁禹兮赴联合国总部述职 连续两年任新闻特派员",
+          "url": "https://uos.news/365617.html",
+          "publisher": "UOS News（转载/整理）",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "娱乐人物参与公共议题传播具大众兴趣，标题需准确描述活动身份。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "丁禹兮",
+        "联合国",
+        "新闻特派员"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "丁禹兮连续两年参与联合国“新闻特派员”活动，身份与任务要分清",
+          "angle": "从明星参与公共议题传播切入，厘清活动身份。",
+          "outline": [
+            "本次赴纽约活动的报道内容",
+            "回看2025年COP30相关行程",
+            "区分活动合作身份与联合国正式职位"
+          ],
+          "audience": "娱乐与国际传播读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "发布前补核联合国世界粮食计划署公开账号原文。",
+          "basis": "今日头条文章及其转载页提到的活动信息"
+        }
+      ],
+      "id": "8ef14a27de61e521"
+    },
+    {
+      "title": "Zoox联合创始人推出可变形送餐机器人Roobot",
+      "summary": "TechCrunch报道，Hyprlabs公开展示Roobot送餐机器人，设计目标涵盖道路、人行道和室内环境，并可语音切换紧凑形态。公司称计划2027年试点，耐用版本仍在开发；当前展示不代表已获准在公共道路常态运营。",
+      "type": "news",
+      "subtype": "创业/机器人配送",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "publishedAt": "2026-12-11T16:11:00-08:00",
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对TechCrunch对产品演示和试点计划的报道",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "机器人性能、费用模式和落地时间来自初创公司说法；文章明确称产品还未进入道路常态运营。"
+      },
+      "citations": [
+        {
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-11",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "最后一公里机器人需同时解决跨地形通行和城市部署问题。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "机器人",
+        "最后一公里",
+        "创业"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "41e51e645f30905c"
+    },
+    {
+      "title": "Karman Industries融资3.2亿美元，转向数据中心冷却",
+      "summary": "TechCrunch报道，美国初创公司Karman Industries宣布融资3.2亿美元，估值16亿美元，并从工业用热泵转向数据中心冷却。公司称其系统以二氧化碳为工作介质并可处理10MW热量；相关性能为公司自述，首批商业设备计划2027年夏季生产，尚未形成大规模实地表现数据。",
+      "type": "news",
+      "subtype": "创业/数据中心基础设施",
+      "region": "海外",
+      "platform": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "publishedAt": "2026-12-11T08:10:00-08:00",
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对TechCrunch报道中的融资与产品计划信息",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "融资及设备能力来自媒体转述或公司自述；商业量产计划尚未兑现。"
+      },
+      "citations": [
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-11",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "数据中心冷却正在成为AI基础设施创业方向，性能仍需实测验证。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "AI基础设施",
+        "数据中心",
+        "热泵"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "1c537c42411f1fa2"
+    },
+    {
+      "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+      "summary": "AI之家页面转引MiniMax官方公众号12月13日文章，标题及原文直链显示M Plan已接入DeepSeek Flash。可见资料未说明可用配额、价格、模型版本及接入条件，这些仍需以公众号原文和产品页面为准；本条只记录接入消息，不推断订阅价值。",
+      "type": "news",
+      "subtype": "人工智能/模型服务",
+      "region": "国内",
+      "platform": "微信公众号（MiniMax）",
+      "url": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "通过转载页核对发布日期、题目和MiniMax公众号原文直链",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "公众号原文在本次采集环境无法读取；仅记录模型接入这一事实，配额、价格与可用性待核。"
+      },
+      "citations": [
+        {
+          "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+          "url": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
+          "publisher": "MiniMax微信公众号",
+          "date": "2026-12-13",
+          "relation": "官方"
+        },
+        {
+          "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+          "url": "https://aizj.cn/8954.html",
+          "publisher": "AI之家",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "模型订阅接入的变化值得开发者关注；具体权益须回到官方条款确认。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "MiniMax",
+        "DeepSeek",
+        "模型服务"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "MiniMax M Plan 接入 DeepSeek Flash，模型订阅又多一种选择",
+          "angle": "从模型接入变化切入，说明开发者如何核对实际权益。",
+          "outline": [
+            "MiniMax官方文章确认接入消息",
+            "对照M Plan与模型官方页面列出版本、额度和价格",
+            "提醒用户按自己的调用场景核算"
+          ],
+          "audience": "AI工具使用者与开发者",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "原文未能直接读取，发布前需补核权益细则。",
+          "basis": "MiniMax公众号接入公告；配额和收费以原文为准"
+        }
+      ],
+      "id": "18d35070bb64ab49"
+    },
+    {
+      "title": "中国信通院：2026年11月国内手机出货量同比下降30.7%",
+      "summary": "中国信通院报告称，2026年11月国内市场手机出货量为2090.3万部，同比下降30.7%；5G手机占比92.2%。1—11月累计出货2.39亿部，同比下降15.2%。出货量不等于零售销量，报告数字本身也不能说明单一原因。",
+      "type": "news",
+      "subtype": "消费电子/行业数据",
+      "region": "国内",
+      "platform": "中国信通院",
+      "url": "https://www.caict.ac.cn/kxyj/qwfb/qwsj/202612/P020261213574976114953.pdf#page=1",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "核对中国信通院原始报告并与经济观察网报道交叉确认",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "同比数据按报告口径；出货量不可直接等同终端零售销量。"
+      },
+      "citations": [
+        {
+          "title": "2026年11月国内市场手机运行分析报告",
+          "url": "https://www.caict.ac.cn/kxyj/qwfb/qwsj/202612/P020261213574976114953.pdf#page=1",
+          "publisher": "中国信息通信研究院",
+          "date": "2026-12-13",
+          "relation": "官方"
+        },
+        {
+          "title": "中国信通院：11月国内市场手机出货量2090.3万部，同比下降30.7%",
+          "url": "https://www.eeo.com.cn/2026/1213/1124484.shtml",
+          "publisher": "经济观察网",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "单月降幅与5G占比适合做消费电子行业读数，避免臆测下滑原因。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "手机市场",
+        "中国信通院",
+        "5G"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "11月手机出货量同比下滑三成，5G占比仍超九成",
+          "angle": "把单月出货与累计口径分开解读。",
+          "outline": [
+            "2090.3万部及同比变化",
+            "5G手机占比92.2%",
+            "出货量和零售销量的区别"
+          ],
+          "audience": "手机消费者与行业观察者",
+          "timeliness": "当日",
+          "priority": "高",
+          "risk": "不推断下滑原因或销售表现。",
+          "basis": "中国信通院11月市场运行分析报告"
+        }
+      ],
+      "id": "1820a0af7ab1cd8b"
+    },
+    {
+      "title": "吉木萨尔页岩油示范区累计产油突破700万吨",
+      "summary": "新华财经12月14日报道援引中国石油称，新疆吉木萨尔页岩油示范区累计产油突破700万吨。该数字是历年累计产量而非单日产量；报道将其视为陆相页岩油开发进入稳定规模产出的进展。后续产能和经济性仍需看企业数据，不能由累计里程碑外推。",
+      "type": "news",
+      "subtype": "能源/油气",
+      "region": "国内",
+      "platform": "新华财经",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261214/4508341_1.html",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对新华财经报道中对中国石油消息的转述",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "当前可见来源为媒体转述企业消息，未另找到企业原始公告。"
+      },
+      "citations": [
+        {
+          "title": "新华财经早报：12月14日",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261214/4508341_1.html",
+          "publisher": "中国金融信息网（新华财经）",
+          "date": "2026-12-14",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "累计产量里程碑有产业新闻价值，后续应跟踪产量、成本与持续性。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "页岩油",
+        "能源",
+        "新疆"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "页岩油累计产量突破700万吨，示范区规模化进展怎么看",
+          "angle": "解释累计产量指标及其产业含义。",
+          "outline": [
+            "700万吨为累计口径",
+            "示范区与陆相页岩油概念",
+            "后续产能、成本和商业化数据"
+          ],
+          "audience": "能源与产业读者",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "不要从累计产量推导储量或经济收益。",
+          "basis": "新华财经12月14日报道；消息援引中国石油"
+        }
+      ],
+      "id": "d12b8b83e2d231b8"
+    },
+    {
+      "title": "厦门翔安国际机场计划2027年1月21日零时起投入运营",
+      "summary": "厦门空港披露的转场公告称，翔安国际机场已具备投用条件，正在推进转场，计划2027年1月21日零时起运营。该日期是公告计划；具体航班、旧机场停运时间和旅客衔接安排，还要以机场及航空公司后续通知为准。",
+      "type": "news",
+      "subtype": "交通/机场",
+      "region": "国内",
+      "platform": "澎湃新闻",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34677827",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "核对澎湃报道与上市公司转场公告",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "运营时间为公告计划，航线和具体转场安排待机场、航司更新。"
+      },
+      "citations": [
+        {
+          "title": "厦门翔安国际机场计划明年1月21日零时起投入运营",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34677827",
+          "publisher": "澎湃新闻",
+          "date": "2026-12-12",
+          "relation": "二手"
+        },
+        {
+          "title": "厦门空港：关于翔安机场转场时间的公告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12758006&stockid=600897",
+          "publisher": "厦门空港公告（新浪财经披露）",
+          "date": "2026-12-12",
+          "relation": "官方公告"
+        }
+      ],
+      "evaluation": {
+        "editor": "对旅客有直接提醒价值，适合标清计划时间和待更新事项。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "厦门",
+        "机场",
+        "出行"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "今日头条",
+          "headline": "翔安机场计划明年1月21日启用，厦门出行需留意转场",
+          "angle": "围绕计划启用时间给旅客做信息核对清单。",
+          "outline": [
+            "公告给出的计划时点",
+            "目前处于转场推进阶段",
+            "后续核对航司航班和旧机场安排"
+          ],
+          "audience": "厦门及闽南出行人群",
+          "timeliness": "本周",
+          "priority": "中",
+          "risk": "避免写成机场已正式运营。",
+          "basis": "厦门空港公告及澎湃新闻报道"
+        }
+      ],
+      "id": "ee14f5401a6388c2"
+    },
+    {
+      "title": "低温雨雪期间三省获调拨1.5万件中央救灾物资",
+      "summary": "应急管理部12月13日通报，国家防灾减灾救灾委员会办公室、应急管理部会同国家粮食和物资储备局，向河南、湖北、湖南调拨棉被、棉大衣、温暖包等1.5万件中央救灾物资，支持低温雨雪冰冻灾害救助。该数字为调拨量，不代表各地已完成发放。",
+      "type": "news",
+      "subtype": "社会/应急",
+      "region": "国内",
+      "platform": "应急管理部",
+      "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261213_742476.shtml",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "已核实",
+        "method": "查阅应急管理部公开通报",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "通报说明的是中央物资调拨量，未说明地方实际签收与发放进度。"
+      },
+      "citations": [
+        {
+          "title": "向河南、湖北、湖南调拨1.5万件中央救灾物资",
+          "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261213_742476.shtml",
+          "publisher": "中华人民共和国应急管理部",
+          "date": "2026-12-13",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "体现极端天气应急物资调配，报道需区分调拨与落地发放。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "低温雨雪",
+        "救灾物资",
+        "应急管理"
+      ],
+      "needs": [],
+      "leads": [
+        {
+          "target": "公众号",
+          "headline": "低温雨雪天气里的救灾物资如何调拨？三省获1.5万件中央物资",
+          "angle": "用官方通报解释中央调拨与地方发放的流程差别。",
+          "outline": [
+            "涉及河南、湖北、湖南",
+            "物资种类和调拨数量",
+            "后续看各地接收、发放信息"
+          ],
+          "audience": "关心天气与公共服务的读者",
+          "timeliness": "当日",
+          "priority": "中",
+          "risk": "不将调拨写成已经全部送达居民。",
+          "basis": "应急管理部12月13日通报"
+        }
+      ],
+      "id": "ce6f561b349f8391"
+    },
+    {
+      "title": "SID AI提出“每15天生成相当于公开互联网内容量”的估算",
+      "summary": "Hacker News热帖讨论SID AI一项估算，称AI生成token量约相当于每15天重写一次公开互联网。讨论指出token产量与公开网页内容并非同一指标，估算依赖模型调用量和成本假设；此说法不作为已证实的网络数据结论。",
+      "type": "discussion",
+      "subtype": "人工智能/内容规模",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "324 points（查看快照）",
+          "comments": "227（查看快照）",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "查看Hacker News讨论和被链接的SID AI网站",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "“15天等量”属于估算性标题，token产量与公开网页内容量口径不同；评论对比方法提出质疑。"
+      },
+      "citations": [
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "publisher": "Hacker News",
+          "date": "2026-12-14",
+          "relation": "一手"
+        },
+        {
+          "title": "SID AI",
+          "url": "https://www.sid.ai/",
+          "publisher": "SID AI",
+          "date": "",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "可作为AI内容产量的讨论切口，不应将标题估算当作互联网实际增量统计。",
+        "community": "HN评论围绕token产出是否等同公开网络内容展开质疑。",
+        "sentiment": "争议",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "AI",
+        "内容生成",
+        "数据口径"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "015529505fa65122"
+    },
+    {
+      "title": "Gravity Linux展示Apple Silicon M4的Vulkan支持进展",
+      "summary": "Hacker News讨论了Gravity Linux面向Apple Silicon M4的进展，帖子列出Vulkan 1.4和GPU驱动等项目特性。评论提示M4支持仍处于alpha，并比较Asahi等项目；适合关注实验性驱动和开源协作，不宜视作成熟日用兼容方案。",
+      "type": "resource",
+      "subtype": "开源/操作系统",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50880229",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "核对Hacker News项目贴和讨论中的支持状态",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "帖子评论指出M4支持为alpha阶段；功能成熟度和日常稳定性仍待项目实测。"
+      },
+      "citations": [
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://news.ycombinator.com/item?id=50880229",
+          "publisher": "Hacker News",
+          "date": "2026-12-14",
+          "relation": "一手"
+        },
+        {
+          "title": "Gravity Linux",
+          "url": "https://gravitylinux.org/",
+          "publisher": "Gravity Linux",
+          "date": "",
+          "relation": "官方"
+        }
+      ],
+      "evaluation": {
+        "editor": "Apple Silicon Linux驱动进展值得开发者关注，但需明确其早期状态。",
+        "community": "讨论既肯定驱动进展，也提醒支持仍处于alpha阶段。",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "Linux",
+        "Apple Silicon",
+        "Vulkan",
+        "开源"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "3570ac9636203b96"
+    },
+    {
+      "title": "一名Canonical员工计划年底离职，转向纳米比亚开源项目",
+      "summary": "一篇在Hacker News传播的个人文章写道，作者计划12月31日离开Canonical，并在2027年投入纳米比亚开源软件项目，合作对象包括学校、高校、创业公司和公共部门。内容是作者自己的计划与愿景，项目资源、成果与持续时间尚无独立信息。",
+      "type": "discussion",
+      "subtype": "开源/职业与社区",
+      "region": "海外",
+      "platform": "Hacker News",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取作者个人文章并与Hacker News快照交叉核对",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "离职原因和2027年计划均为作者自述，后续执行与资源未独立确认。"
+      },
+      "citations": [
+        {
+          "title": "Why I Am Leaving Canonical",
+          "url": "https://vurt.org/articles/leaving-canonical/",
+          "publisher": "Vurt.org",
+          "date": "2026-12-14",
+          "relation": "一手"
+        },
+        {
+          "title": "Why I Am Leaving Canonical",
+          "url": "https://yavchn.com/story/hn/50882876",
+          "publisher": "YAVCHN Hacker News快照",
+          "date": "2026-12-14",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "开源社区职业选择和本地化项目计划值得关注，但属于个人案例。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "Canonical",
+        "开源",
+        "纳米比亚"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "4367d6986999badd"
+    },
+    {
+      "title": "Reddit用户讨论AI进步与现实人际互动的关系",
+      "summary": "Reddit r/accelerate有用户发帖讨论AI能力增强后，人际互动是否显得更费力；回复呈现赞同、担忧以及强调现实社交价值等不同态度。该帖可作为AI陪伴与社会关系的个案讨论，互动样本不代表普遍趋势，也不应延伸为心理健康判断。",
+      "type": "discussion",
+      "subtype": "人工智能/社会讨论",
+      "region": "海外",
+      "platform": "Reddit",
+      "url": "https://www.reddit.com/r/accelerate/comments/1yj8mzf/the_better_ai_gets_the_less_i_like_interacting/",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "缓慢起量",
+        "signals": {
+          "views": "不可见",
+          "likes": "131 upvotes（搜索快照）",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "查看公开Reddit帖及评论摘要",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "单一用户帖子和评论不能代表整体人群；不作心理健康或因果判断。"
+      },
+      "citations": [
+        {
+          "title": "The better AI gets, the less I like interacting with other people",
+          "url": "https://www.reddit.com/r/accelerate/comments/1yj8mzf/the_better_ai_gets_the_less_i_like_interacting/",
+          "publisher": "Reddit r/accelerate",
+          "date": "2026-12-12",
+          "relation": "一手"
+        }
+      ],
+      "evaluation": {
+        "editor": "讨论体现部分AI用户对陪伴和现实社交的张力，适合作为社区个案。",
+        "community": "评论包括认同、个人经验以及提醒保持现实社交联系等不同态度。",
+        "sentiment": "争议",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "Reddit",
+        "AI陪伴",
+        "人际互动"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "b4f4e2ab0fcaeacb"
+    },
+    {
+      "title": "context-mode：面向多种编程代理的本地上下文管理插件",
+      "summary": "mksglu/context-mode在GitHub Trending被发现。仓库将其描述为本地上下文管理插件，把工具输出保存在本机SQLite索引并面向多种编程代理；项目README自述benchmark可减少上下文字节，但未独立复测，仍需在真实工作流中验证兼容性、性能和安全边界。",
+      "type": "resource",
+      "subtype": "开源/开发工具",
+      "region": "海外",
+      "platform": "GitHub Trending",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "上升",
+        "signals": {
+          "views": "不可见",
+          "likes": "39.1k stars（仓库快照）",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "检查公开GitHub仓库、README和GitHub Trending快照",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "性能数字来自项目README自述；第三方榜单快照用于确认趋势，不代表独立质量评估。"
+      },
+      "citations": [
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "publisher": "GitHub项目仓库",
+          "date": "",
+          "relation": "官方"
+        },
+        {
+          "title": "GitHub Trending Today: Repos, Stars and Days on List",
+          "url": "https://githubtrending.today/",
+          "publisher": "GitHub Trending快照站",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "本地索引和工具输出管理对应编码代理的上下文成本问题，先验证再用于敏感代码。",
+        "community": "不可见",
+        "sentiment": "中性",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "GitHub",
+        "编码代理",
+        "上下文管理",
+        "SQLite"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "c7b1f5b5b20f9086"
+    },
+    {
+      "title": "X讨论模型能力提升后AI应用层创业机会",
+      "summary": "一条X公开帖子围绕新模型能力提升后，AI应用层功能会否被模型吞并展开个人判断，并提出创业机会可能来自模型之外的业务与渠道。属于行业观察，不是竞争格局实证；可作为AI创业者对模型能力和应用层边界的讨论信号。",
+      "type": "discussion",
+      "subtype": "创业/人工智能应用",
+      "region": "海外",
+      "platform": "X",
+      "url": "https://x.com/lifesinger/status/2131979723467272541",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T09:22:04+08:00",
+      "image": null,
+      "heat": {
+        "stage": "未知",
+        "signals": {
+          "views": "不可见",
+          "likes": "不可见",
+          "comments": "不可见",
+          "shares": "不可见"
+        }
+      },
+      "verification": {
+        "status": "部分核实",
+        "method": "读取公开帖子内容及其聚合页",
+        "verifiedAt": "2026-12-14T09:22:04+08:00",
+        "notes": "帖子表达个人观点，不是对AI应用市场的系统性统计或预测。"
+      },
+      "citations": [
+        {
+          "title": "X公开帖子：模型能力与AI创业机会",
+          "url": "https://x.com/lifesinger/status/2131979723467272541",
+          "publisher": "X公开账号",
+          "date": "2026-12-13",
+          "relation": "一手"
+        },
+        {
+          "title": "AI领域X账号最新资讯",
+          "url": "https://ai-news.wangruofeng007.com/x-news/",
+          "publisher": "公开X帖子聚合页",
+          "date": "2026-12-13",
+          "relation": "二手"
+        }
+      ],
+      "evaluation": {
+        "editor": "模型能力扩展正在引发创业者重新讨论应用层差异化来源。",
+        "community": "不可见",
+        "sentiment": "争议",
+        "source": "编辑判断"
+      },
+      "tags": [
+        "X",
+        "AI创业",
+        "应用层",
+        "模型"
+      ],
+      "needs": [],
+      "leads": [],
+      "id": "6bac5679713c2beb"
+    },
+    {
       "title": "15岁选手周怡竹获单板滑雪世界杯云顶站女子U型场地冠军",
       "summary": "新华社供稿报道，15岁的中国选手周怡竹于12月11日在崇礼举行的单板滑雪世界杯女子U型场地比赛中夺冠，这是她首次获得世界杯冠军。该站比赛在云顶滑雪公园举行。国家体育总局此前发布赛事预告；本条不延伸推断其后续国际赛季成绩。",
       "type": "news",
