@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-14",
+  "slug": "4",
+  "sourceItemId": "5a7c875dd2c356b8",
+  "sourceTitle": "我国新增4个联合国旅游组织最佳旅游乡村",
+  "sourceUrl": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-11/",
+  "sourcePlatform": "今日头条热榜（第三方快照）",
+  "verification": "已核实",
+  "verificationNote": "榜单快照、未取得头条原文链接。快照时间10:04，榜单第50位及14.7万为第三方榜单值，不代表阅读数；入选名单由新华社核实。",
+  "citations": [
+    {
+      "title": "今日头条热搜榜（2026-12-11）",
+      "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-11/",
+      "publisher": "今日头条趋势第三方归档",
+      "date": "2026-12-11",
+      "relation": "榜单快照"
+    },
+    {
+      "title": "我国新增4个联合国旅游组织最佳旅游乡村",
+      "url": "https://www.xinhuanet.com/politics/20261211/33c64db79db747ebb7d83f3fd79597d2/c.html",
+      "publisher": "新华社",
+      "date": "2026-12-11",
+      "relation": "一手"
+    },
+    {
+      "title": "我国新增4个联合国最佳旅游乡村",
+      "url": "https://www.gzstv.cn/a/0138bb3800414d51a9a86ae9becf35a2",
+      "publisher": "贵州广播电视台",
+      "date": "2026-12-11",
+      "relation": "二手"
+    }
+  ],
+  "imageNote": "已绑定审核通过的原文图",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "乡村观察",
+      "title": "4个乡村入选联合国名单，但不等于旅游成绩",
+      "digest": "2026年度“最佳旅游乡村”名单新增浙江径山、安徽西溪南、海南博后、云南芒景4村，中国入选总数达到23个。热榜热度不是阅读量，经营数据不可见。",
+      "images": [
+        {
+          "src": "assets/source/4/raw-2.jpeg",
+          "caption": "原文刊发的现场画面（图源：今日头条热榜（第三方快照））",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/4/raw-3.jpeg",
+          "caption": "原文刊发的现场画面（图源：今日头条热榜（第三方快照））",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/4/raw-4.png",
+          "caption": "原文刊发的现场画面（图源：今日头条热榜（第三方快照））",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/4/raw-5.jpeg",
+          "caption": "原文刊发的现场画面（图源：今日头条热榜（第三方快照））",
+          "origin": "source"
+        },
+        {
+          "src": "assets/source/4/raw-6.png",
+          "caption": "原文刊发的现场画面（图源：今日头条热榜（第三方快照））",
+          "origin": "source"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，联合国旅游组织公布2026年度“最佳旅游乡村”名单，中国新增4个入选村，国内入选总数达到23个。"
+        },
+        {
+          "type": "para",
+          "text": "新增名单分别是浙江径山村、安徽西溪南村、海南博后村和云南芒景村。新华社报道，名单于当地时间12月10日在阿根廷布宜诺斯艾利斯公布。"
+        },
+        {
+          "type": "para",
+          "text": "四个村庄分布在不同省份，入选消息能确认的是它们进入了这份年度名单。它不直接说明当地游客数量、旅游收入、住宿接待能力或项目投资回报；这些经营数据在当前可见报道中不可见。"
+        },
+        {
+          "type": "para",
+          "text": "原始线索来自今日头条趋势榜的第三方快照：快照把话题列在第50位，显示14.7万热度值。这是第三方榜单记录，不是阅读量或互动量，不能拿来推算有多少人看过、点赞或转发。"
+        },
+        {
+          "type": "para",
+          "text": "“最佳旅游乡村”是名单名称，不是对每家商户、每处景点或未来收益的保证。想进一步了解某个村的旅游现状，还需要当地公开的接待、公共服务和经营数据；单凭入选消息无法替代这些资料。"
+        },
+        {
+          "type": "para",
+          "text": "所以，这条消息可以简洁地记为：2026年新增4个中国乡村入选，国内累计23个。名单说明荣誉归属，热榜快照说明话题曾被收录，两种信息都不应越界解释成旅游人数或市场表现。"
+        }
+      ],
+      "imageNote": "5 张配图：原文图5 张"
+    }
+  ]
+}

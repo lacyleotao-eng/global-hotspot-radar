@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "date": "2026-12-14",
+  "slug": "stellantis-2028",
+  "sourceItemId": "f731aae0239b7810",
+  "sourceTitle": "Stellantis公布玛莎拉蒂战略计划，首款全新车型拟于2028年推出",
+  "sourceUrl": "https://www.stellantis.com/en/news/press-releases/2026/december/maserati-unveils-bespoke-strategic-plan-to-accelerate-product-renewal-and-global-growth",
+  "sourcePlatform": "Stellantis官方公告",
+  "verification": "部分核实",
+  "verificationNote": "榜单快照、未取得公众号原链接；第三方榜单为T+1聚合。官方公告确认合作框架和2028年新车计划，尚未确认具体车型以“尊界”品牌上市；相关实施协议仍有待协商。",
+  "citations": [
+    {
+      "title": "微信公众号热文榜聚合页",
+      "url": "https://sa6gd3pz.qwenwork.host/",
+      "publisher": "第三方公众号热文榜",
+      "date": null,
+      "relation": "榜单快照"
+    },
+    {
+      "title": "Maserati unveils bespoke strategic plan to accelerate product renewal and global growth",
+      "url": "https://www.stellantis.com/en/news/press-releases/2026/december/maserati-unveils-bespoke-strategic-plan-to-accelerate-product-renewal-and-global-growth",
+      "publisher": "Stellantis",
+      "date": "2026-12-10",
+      "relation": "官方"
+    },
+    {
+      "title": "玛莎拉蒂中国市场新车品牌安排相关报道",
+      "url": "https://companies.caixin.com/2026-12-11/102514220.html",
+      "publisher": "财新",
+      "date": "2026-12-11",
+      "relation": "二手"
+    }
+  ],
+  "imageNote": "",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "车企合作",
+      "title": "玛莎拉蒂拟2028推出新车，但“尊界”安排尚未确认",
+      "digest": "Stellantis公布玛莎拉蒂合作框架，首款全新车型计划2028年推出。实施细节仍待协商；车型是否以“尊界”品牌上市，尚未得到官方确认。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，Stellantis公布玛莎拉蒂合作计划：首款全新车型拟于2028年推出。这个年份是计划节点，不是已经确认的交付日期。"
+        },
+        {
+          "type": "para",
+          "text": "官方公告把计划分成三部分：产品更新、战略合作和优化全球经销布局，并提到HIMA、江淮汽车与引望等合作方。公司称合作协同有望降低投资和生产成本；这属于公告中的预期，不是已兑现的节省结果。"
+        },
+        {
+          "type": "para",
+          "text": "官方公告还将预期量化：合作协同预计可使投资需求降低50%、生产成本降低20%。这是公司对合作效果的预期值，尚不等于实际财报或项目结算中的降幅；未来是否达成，要看合作落地后的公开数据。"
+        },
+        {
+          "type": "para",
+          "text": "公告还称，合作实施细节仍待进一步协商。也就是说，合作框架和新车计划已经公开，具体协议、车型信息和时间安排仍有后续确认空间。"
+        },
+        {
+          "type": "para",
+          "text": "第三方微信公众号热文榜把玛莎拉蒂纯电车型与“尊界”联系起来，但快照没有提供原公众号链接，具体说法无法核实。官方公告尚未确认相关车型会以“尊界”品牌上市，这一安排尚未得到官方确认。"
+        },
+        {
+          "type": "para",
+          "text": "因此，能稳妥转述的是“合作计划已公布、首款新车计划2028年推出”；品牌归属、具体车型和最终落地进度，仍要等正式公告。不要把计划年份写成确定上市日，也不要把榜单标题当成官方结论。"
+        }
+      ],
+      "imageNote": ""
+    }
+  ]
+}

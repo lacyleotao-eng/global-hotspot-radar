@@ -1,0 +1,100 @@
+{
+  "slug": "02",
+  "date": "2026-12-14",
+  "builtAt": "2026-12-14T09:14:00+08:00",
+  "candidates": [
+    {
+      "index": 1,
+      "file": "assets/source/02/use-1.jpeg",
+      "bytes": 13917,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "aa039b09fdd3c2a0a274a2598cbd2670",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识；新华社发（董萌 摄）",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/02/use-2.jpeg",
+      "bytes": 95361,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "bce6c724de9f18e39a24bb813a1cbfbe",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识；新华社发（董萌 摄）",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/02/use-3.jpeg",
+      "bytes": 144202,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "ed5324b05a27156065736f9cdecab230",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识；新华社发（董萌 摄）",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approved": [
+    {
+      "index": 1,
+      "file": "assets/source/02/use-1.jpeg",
+      "bytes": 13917,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "aa039b09fdd3c2a0a274a2598cbd2670",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 2,
+      "file": "assets/source/02/use-2.jpeg",
+      "bytes": 95361,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "bce6c724de9f18e39a24bb813a1cbfbe",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识",
+      "crop": "",
+      "approved": true
+    },
+    {
+      "index": 3,
+      "file": "assets/source/02/use-3.jpeg",
+      "bytes": 144202,
+      "w": 1024,
+      "h": 683,
+      "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+      "page": "新华网 高分七号02星发射报道",
+      "alt": "新华社发（董萌 摄）",
+      "md5": "ed5324b05a27156065736f9cdecab230",
+      "status": "approved",
+      "reason": "新华社原文发射照片，保留右下角台标作来源标识",
+      "crop": "",
+      "approved": true
+    }
+  ],
+  "approvedAt": "2026-12-14T09:17:47+08:00"
+}

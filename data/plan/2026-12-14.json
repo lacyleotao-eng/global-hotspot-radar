@@ -1,0 +1,672 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T08:58:18+08:00",
+ "windowHours": 72,
+ "rule": "一条情报 = 一篇稿 = 一个平台 = 一种形态；同一 sourceItemId 不得出现第二次",
+ "quota": {
+  "gzh-article": 3,
+  "gzh-poster": 3,
+  "tt-article": 4,
+  "tt-micro": 4
+ },
+ "events": [
+  {
+   "slug": "15",
+   "sourceItemId": "277beb72df5b4097",
+   "sourceTitle": "15岁选手周怡竹获单板滑雪世界杯云顶站女子U型场地冠军",
+   "sourceUrl": "https://www.yangtse.com/news/txs/202612/t20261211_421232.html",
+   "sourcePlatform": "扬子晚报（新华社供稿）",
+   "publishedAt": "2026-12-11T12:22:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "新华社供稿确认首秀夺冠；国家体育总局确认资格赛86.50分；国际雪联赛后报道与成绩单确认决赛91.25分及名次。",
+   "summary": "新华社供稿报道，15岁的中国选手周怡竹于12月11日在崇礼举行的单板滑雪世界杯女子U型场地比赛中夺冠，这是她首次获得世界杯冠军。该站比赛在云顶滑雪公园举行。国家体育总局此前发布赛事预告；本条不延伸推断其后续国际赛季成绩。 国际雪联官方成绩单确认决赛最高分91.25，第二名73.50分、第三名65.50分。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "15岁周怡竹夺得单板滑雪世界杯冠军",
+     "url": "https://www.yangtse.com/news/txs/202612/t20261211_421232.html",
+     "publisher": "扬子晚报（新华社供稿）",
+     "date": "2026-12-11",
+     "relation": "二手/通讯社"
+    },
+    {
+     "title": "国际雪联单板滑雪世界杯云顶站赛事预告",
+     "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30226849/content.html",
+     "publisher": "国家体育总局",
+     "date": "2026-12-10",
+     "relation": "官方"
+    },
+    {
+     "title": "Zhou wins big at Secret Garden World Cup debut as Yamada leads Japanese men’s one-two",
+     "url": "https://beta.fis-ski.com/snowboard-park-and-pipe/news/2026-27/zhou-wins-big-at-secret-garden-world-cup-debut-as-yamada-leads-japanese-one-two",
+     "publisher": "国际雪联 FIS",
+     "date": "2026-12-11",
+     "relation": "官方赛后报道"
+    },
+    {
+     "title": "FIS Snowboard World Cup 2027 Women’s Snowboard Halfpipe Overall Results",
+     "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ebb443d1-d2ad-4392-8fbd-b1abaa316a78.pdf",
+     "publisher": "国际雪联 FIS",
+     "date": "2026-12-11",
+     "relation": "官方成绩单"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "15岁周怡竹首夺单板滑雪世界杯冠军",
+   "angle": "从首次夺冠的赛事节点切入，提供项目和赛场背景。",
+   "outline": [
+    "12月11日女子U型场地赛结果",
+    "周怡竹年龄及首次世界杯夺冠信息",
+    "云顶站赛事背景",
+    "后续成绩以赛事官方结果为准"
+   ],
+   "audience": "体育读者、青少年冰雪运动关注者",
+   "risk": "比赛结果引用通讯社报道，进一步成绩需核对国际雪联；选手图片需确认版权与未成年人使用边界。",
+   "basis": "扬子晚报刊载的新华社供稿及国家体育总局赛前预告。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-14-15.json",
+   "auditScore": 68.0
+  },
+  {
+   "slug": "02",
+   "sourceItemId": "a4893f5ff2ae7bb8",
+   "sourceTitle": "高分七号02星成功发射并进入预定轨道",
+   "sourceUrl": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+   "sourcePlatform": "新华社",
+   "publishedAt": "2026-12-11T11:39:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "新华社和国家航天局确认发射及入轨；国家航天局确认组网、测图与应用方向，未公布02星实际在轨数据。",
+   "summary": "新华社报道，12月11日11时11分，长征四号乙运载火箭在太原卫星发射中心发射高分七号02星，卫星顺利进入预定轨道。该任务是长征系列运载火箭第685次发射。北京日报报道该星将与高分七号组网，服务于测绘及自然资源调查等应用；具体业务效果仍需后续数据验证。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "高分七号02星发射成功",
+     "url": "https://www.news.cn/tech/20261211/7f631a18280e413d93732bccb54b21af/c.html",
+     "publisher": "新华社",
+     "date": "2026-12-11",
+     "relation": "一手"
+    },
+    {
+     "title": "高分七号02星成功发射，将与高分七号组网开展测绘",
+     "url": "https://www.bjnews.com.cn/detail/1796963163129649.html",
+     "publisher": "新京报",
+     "date": "2026-12-11",
+     "relation": "二手"
+    },
+    {
+     "title": "我国成功发射高分七号02卫星",
+     "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html",
+     "publisher": "国家航天局",
+     "date": "2026-12-11",
+     "relation": "官方"
+    },
+    {
+     "title": "2026年第三季度高分卫星运行与数据分发报告",
+     "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10817280/content.html",
+     "publisher": "国家航天局",
+     "date": "2026-11-17",
+     "relation": "官方运行数据"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "高分七号02星进入预定轨道，将与高分七号组网开展测绘",
+   "angle": "从发射事实延伸到遥感卫星如何支持测绘与资源调查。",
+   "outline": [
+    "12月11日发射时间和地点",
+    "火箭型号及卫星入轨情况",
+    "与高分七号组网的任务背景",
+    "测绘和资源调查用途及尚待验证的实际效果"
+   ],
+   "audience": "科技读者、地理信息与自然资源行业从业者",
+   "risk": "应用效果不可写成已完成的具体成果；发射图片和视频需核对新华社版权与转载许可。",
+   "basis": "新华社报道确认发射及入轨，新京报说明组网应用方向。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-14-02.json",
+   "auditScore": 80.5
+  },
+  {
+   "slug": "tga-2026",
+   "sourceItemId": "851638dc47611272",
+   "sourceTitle": "《影之刃零》获TGA 2026最佳动作游戏",
+   "sourceUrl": "https://weibo.8void.com/posts/29827",
+   "sourcePlatform": "微博热榜（第三方快照）",
+   "publishedAt": "2026-12-11T11:00:00+08:00",
+   "region": "国内",
+   "type": "hotspot",
+   "verification": "已核实",
+   "verificationNote": "TGA官方获奖视频和结果页确认《影之刃零》获最佳动作游戏；微博第三方热榜仅确认话题被收录，互动数据不可见。",
+   "summary": "榜单快照、未取得原链接。微博第三方热榜在12月11日11时收录《影之刃零》获得The Game Awards 2026最佳动作游戏的话题。TGA官方获奖视频确认该游戏获得该奖项；颁奖礼于洛杉矶当地12月10日举行，对应北京时间12月11日。热榜互动数据未见，不据此推断讨论规模。",
+   "heat": {
+    "stage": "成熟",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "2026年12月11日微博热榜快照",
+     "url": "https://weibo.8void.com/posts/29827",
+     "publisher": "微博热榜第三方归档",
+     "date": "2026-12-11",
+     "relation": "榜单快照"
+    },
+    {
+     "title": "Phantom Blade Zero wins Best Action Game | The Game Awards 2026",
+     "url": "https://www.youtube.com/watch?v=bVBYD2yJukk",
+     "publisher": "The Game Awards",
+     "date": "2026-12-11",
+     "relation": "官方"
+    },
+    {
+     "title": "TGA 2026完整获奖名单公布：影之刃零获最佳动作游戏",
+     "url": "https://www.gamersky.com/news/202612/2265488.shtml?toutiao=",
+     "publisher": "游民星空",
+     "date": "2026-12-11",
+     "relation": "二手"
+    },
+    {
+     "title": "Best Action Game winner | The Game Awards",
+     "url": "https://thegameawards.com/winners/best-action",
+     "publisher": "The Game Awards",
+     "date": "2026-12-10",
+     "relation": "官方类别及获奖名单"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-article",
+   "formLabel": "公众号文章",
+   "status": "rejected",
+   "leadHeadline": "《影之刃零》获TGA 2026最佳动作游戏",
+   "angle": "从奖项结果切入，梳理官方确认的信息及游戏所处品类。",
+   "outline": [
+    "TGA官方确认的获奖结果",
+    "颁奖礼当地时间与北京时间",
+    "该奖项类别及提名背景（仅使用可核实资料）",
+    "后续关注游戏发行与官方更新"
+   ],
+   "audience": "游戏玩家与主机游戏关注者",
+   "risk": "画面与音乐版权归权利方，使用需取得授权或采用文字信息；不把热榜名次写成玩家投票结果。",
+   "basis": "TGA官方获奖视频确认《影之刃零》获最佳动作游戏。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-14-tga-2026.json",
+   "auditScore": 75.2
+  },
+  {
+   "slug": "4",
+   "sourceItemId": "5a7c875dd2c356b8",
+   "sourceTitle": "我国新增4个联合国旅游组织最佳旅游乡村",
+   "sourceUrl": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-11/",
+   "sourcePlatform": "今日头条热榜（第三方快照）",
+   "publishedAt": "2026-12-11T10:04:00+08:00",
+   "region": "国内",
+   "type": "news",
+   "verification": "已核实",
+   "verificationNote": "榜单快照、未取得头条原文链接。快照时间10:04，榜单第50位及14.7万为第三方榜单值，不代表阅读数；入选名单由新华社核实。",
+   "summary": "榜单快照、未取得头条原文链接。今日头条12月11日公开趋势榜快照在第50位列出我国新增4个联合国旅游组织最佳旅游乡村；榜单热度值为第三方榜单值，不是阅读或互动量。新华社报道确认，浙江荆山、安徽西递、海南博厚、云南芒景入选2026年度名单，中国入选村总数增至23个。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "今日头条热搜榜（2026-12-11）",
+     "url": "https://okdata.online/zh/tools/hot-search/toutiao/2026-12-11/",
+     "publisher": "今日头条趋势第三方归档",
+     "date": "2026-12-11",
+     "relation": "榜单快照"
+    },
+    {
+     "title": "我国新增4个联合国旅游组织最佳旅游乡村",
+     "url": "https://www.xinhuanet.com/politics/20261211/33c64db79db747ebb7d83f3fd79597d2/c.html",
+     "publisher": "新华社",
+     "date": "2026-12-11",
+     "relation": "一手"
+    },
+    {
+     "title": "我国新增4个联合国最佳旅游乡村",
+     "url": "https://www.gzstv.cn/a/0138bb3800414d51a9a86ae9becf35a2",
+     "publisher": "贵州广播电视台",
+     "date": "2026-12-11",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "done",
+   "leadHeadline": "我国新增4个联合国旅游组织最佳旅游乡村，入选地分别在四省份",
+   "angle": "先交代新增名单，再解释称号来源和统计口径。",
+   "outline": [
+    "四个新增村庄及所在省份",
+    "2026年度评选信息",
+    "我国入选村总数增至23个",
+    "入选称号不等于旅游经营数据，后续可观察当地公共服务与接待建设"
+   ],
+   "audience": "文旅从业者、旅行规划者与乡村发展关注者",
+   "risk": "避免把称号解释为联合国对投资回报或景区质量的背书；配图需核对授权。",
+   "basis": "新华社报道确认新增名单与中国入选村总数。",
+   "hasLead": true,
+   "score": 66,
+   "readyFile": "2026-12-14-4.json",
+   "auditScore": 89.8
+  },
+  {
+   "slug": "stellantis-2028",
+   "sourceItemId": "f731aae0239b7810",
+   "sourceTitle": "Stellantis公布玛莎拉蒂战略计划，首款全新车型拟于2028年推出",
+   "sourceUrl": "https://www.stellantis.com/en/news/press-releases/2026/december/maserati-unveils-bespoke-strategic-plan-to-accelerate-product-renewal-and-global-growth",
+   "sourcePlatform": "Stellantis官方公告",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "news",
+   "verification": "部分核实",
+   "verificationNote": "榜单快照、未取得公众号原链接；第三方榜单为T+1聚合。官方公告确认合作框架和2028年新车计划，尚未确认具体车型以“尊界”品牌上市；相关实施协议仍有待协商。",
+   "summary": "Stellantis于12月10日发布玛莎拉蒂产品更新与合作计划，称将与华为引望、江淮汽车推进长期合作，首款全新车型计划于2028年推出；实施细节仍待协商。官方公告未确认具体车型是否使用“尊界”品牌。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "微信公众号热文榜聚合页",
+     "url": "https://sa6gd3pz.qwenwork.host/",
+     "publisher": "第三方公众号热文榜",
+     "date": null,
+     "relation": "榜单快照"
+    },
+    {
+     "title": "Maserati unveils bespoke strategic plan to accelerate product renewal and global growth",
+     "url": "https://www.stellantis.com/en/news/press-releases/2026/december/maserati-unveils-bespoke-strategic-plan-to-accelerate-product-renewal-and-global-growth",
+     "publisher": "Stellantis",
+     "date": "2026-12-10",
+     "relation": "官方"
+    },
+    {
+     "title": "玛莎拉蒂中国市场新车品牌安排相关报道",
+     "url": "https://companies.caixin.com/2026-12-11/102514220.html",
+     "publisher": "财新",
+     "date": "2026-12-11",
+     "relation": "二手"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "Stellantis公布玛莎拉蒂合作计划，首款全新车型拟于2028年推出",
+   "angle": "围绕官方公告梳理合作方、时间表和待落实事项。",
+   "outline": [
+    "Stellantis公布的合作框架",
+    "华为引望与江淮汽车的角色",
+    "首款全新车型计划于2028年推出",
+    "具体合作实施协议仍待协商，品牌安排与车型信息待官方确认"
+   ],
+   "audience": "汽车产业与品牌合作关注者",
+   "risk": "2028年为计划时间，不是确认交付承诺；不把媒体关于尊界品牌的报道写成官方定论；避免投资建议。",
+   "basis": "Stellantis官方公告确认合作框架、首款新车计划和实施条件。",
+   "hasLead": true,
+   "score": 50,
+   "readyFile": "2026-12-14-stellantis-2028.json",
+   "auditScore": 65.0
+  },
+  {
+   "slug": "v2ex-agent",
+   "sourceItemId": "2f9e74d8f7cf5f97",
+   "sourceTitle": "V2EX用户讨论近期常用的Agent工具",
+   "sourceUrl": "https://fast.v2ex.com/t/1263553",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "discussion",
+   "verification": "部分核实",
+   "verificationNote": "页面显示相对发布时间约9小时，publishedAt留空；发帖者对工具的使用体验为自述，未验证其效果或代表性。",
+   "summary": "V2EX一则讨论帖询问用户近期使用哪些Agent工具，发帖者自述使用Claude Code与Hermes，并提及Codex、OpenCode等选项供社区交流。帖子页面采集时显示约1243次浏览；时间标签为相对时间，不能据此确定精确发布时间。工具体验与能力描述均属用户个人陈述，未独立测试。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "1243（页面显示）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "日经贴 大家都用什么 agent 工具呢？",
+     "url": "https://fast.v2ex.com/t/1263553",
+     "publisher": "V2EX",
+     "date": null,
+     "relation": "一手/讨论"
+    }
+   ],
+   "target": "公众号",
+   "form": "gzh-poster",
+   "formLabel": "公众号贴图",
+   "status": "rejected",
+   "leadHeadline": "V2EX开发者分享近期使用的Agent工具",
+   "angle": "只呈现单帖提及的工具和个人使用经验，不推断开发者群体的普遍使用率。",
+   "outline": [
+    "帖子提及Claude Code与Hermes",
+    "作者同时列出Codex、OpenCode等工具",
+    "页面显示的相对发布时间和浏览数需注明采集时间",
+    "单帖经验不代表工具效果或行业选择"
+   ],
+   "audience": "关注AI编程工具的开发者",
+   "risk": "不把单帖列举的工具写成行业排名或普遍趋势；不将个人体验表述为独立测试结论。",
+   "basis": "V2EX原帖可核对标题和发帖内容；工具评价均为发帖者自述。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-v2ex-agent.json",
+   "auditScore": 65.0
+  },
+  {
+   "slug": "v2ex",
+   "sourceItemId": "f992f6245d9c533f",
+   "sourceTitle": "V2EX用户征求在大城市控制生活成本的建议",
+   "sourceUrl": "https://us.v2ex.com/t/1263530",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "demand",
+   "verification": "部分核实",
+   "verificationNote": "页面相对时间约1小时44分钟，publishedAt留空；个人工作与财务处境是发帖者自述，无法核实。",
+   "summary": "V2EX一则求助帖询问如何在大城市维持生活，发帖者自述工作稳定性和生活成本方面有压力，希望获得可执行的建议。页面采集时显示1081次浏览，发布时间只显示相对时间。帖中涉及的个人处境无法独立核验，不应据此推断发帖者身份或当地就业状况。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "1081（页面显示）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "有没有大佬们来点大城市苟住的思路",
+     "url": "https://us.v2ex.com/t/1263530",
+     "publisher": "V2EX",
+     "date": null,
+     "relation": "一手/求助"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "V2EX一则帖子征求大城市生活成本管理建议",
+   "angle": "以公开求助帖本身为对象归纳回帖建议，不把发帖者自述或单帖内容推广成普遍事实。",
+   "outline": [
+    "帖子提出的大城市生活成本问题",
+    "回帖建议仅作为社区意见归纳",
+    "个人工作、收入和财务处境无法独立核实",
+    "单帖不能代表大城市居民整体情况"
+   ],
+   "audience": "关注城市生活与个人预算的读者",
+   "risk": "只能报道公开帖子及其讨论，不把个人工作或财务处境当作已核实事实，不泛化为城市生存结论。",
+   "basis": "V2EX原帖可核对求助主题；个人处境为发帖者自述。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-v2ex.json",
+   "auditScore": 79.4
+  },
+  {
+   "slug": "v2ex-ai",
+   "sourceItemId": "d6f036aa6917be37",
+   "sourceTitle": "V2EX讨论AI编程与传统复制粘贴的评价差异",
+   "sourceUrl": "https://v2ex.com/t/1263592",
+   "sourcePlatform": "V2EX",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "idea",
+   "verification": "部分核实",
+   "verificationNote": "页面仅显示相对发布时间；观点帖反映参与者讨论，不构成对AI编程效率或代码质量的独立结论。",
+   "summary": "V2EX一则观点帖讨论：过去程序员常批评只会复制粘贴代码的做法，如今部分讨论却把大量使用AI生成代码视作能力表现。回帖围绕代码理解、验证和责任归属存在不同看法。页面采集时显示约834次浏览；发布时间为相对时间，帖中观点仅代表参与者意见。",
+   "heat": {
+    "stage": "缓慢起量",
+    "signals": {
+     "views": "834（页面显示）",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "为什么之前程序员鄙视只会 control-c 和 control-v 的人，现在却认为全用 AI 写代码的人很牛",
+     "url": "https://v2ex.com/t/1263592",
+     "publisher": "V2EX",
+     "date": null,
+     "relation": "一手/讨论"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "V2EX帖子讨论AI生成代码与复制粘贴的评价标准",
+   "angle": "整理讨论中关于代码理解、验证和责任的不同观点，不替讨论者作效率或质量结论。",
+   "outline": [
+    "帖子提出的评价差异",
+    "回帖对代码理解和审查的讨论",
+    "生成代码后的验证与责任问题",
+    "单帖观点不代表程序员群体共识"
+   ],
+   "audience": "关注AI编程实践的开发者",
+   "risk": "不将帖子观点泛化为程序员共识，也不据此判断AI代码的总体效率或质量。",
+   "basis": "V2EX原帖可核对讨论主题；回帖仅代表参与者观点。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-v2ex-ai.json",
+   "auditScore": 72.3
+  },
+  {
+   "slug": "langbot-github-trending",
+   "sourceItemId": "c90104bb49ad3e43",
+   "sourceTitle": "LangBot进入GitHub中文语言Trending榜",
+   "sourceUrl": "https://github.com/langbot-app/LangBot",
+   "sourcePlatform": "GitHub Trending（中文语言榜）",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "387为Trending页面显示的当日新增star值；Agent、知识库和多平台支持均来自维护者的仓库自述，未独立测试。",
+   "summary": "GitHub Trending中文语言榜单收录了开源项目LangBot，页面显示当日新增387颗星。项目仓库自述其用于构建并管理多平台即时通信机器人，并提供Agent、知识库等能力。榜单新增星数是Trending页面指标，不等同于用户活跃或实际部署量；项目功能和安全性未独立测试。",
+   "heat": {
+    "stage": "上升",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见",
+     "stars": "387（GitHub Trending今日榜单值）"
+    }
+   },
+   "citations": [
+    {
+     "title": "Trending repositories for Chinese language",
+     "url": "https://github.com/trending?spoken_language_code=zh",
+     "publisher": "GitHub",
+     "date": "2026-12-11",
+     "relation": "一手/榜单"
+    },
+    {
+     "title": "LangBot repository",
+     "url": "https://github.com/langbot-app/LangBot",
+     "publisher": "LangBot维护者",
+     "date": null,
+     "relation": "一手/项目说明"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "LangBot进入GitHub中文语言Trending榜",
+   "angle": "以榜单收录和项目仓库自述为线索，区分热度指标与项目质量。",
+   "outline": [
+    "GitHub中文语言Trending榜收录情况",
+    "当日新增star为榜单时点指标",
+    "LangBot仓库自述的多平台机器人、Agent及知识库功能",
+    "维护情况、权限边界和部署安全需另行核查"
+   ],
+   "audience": "关注开源机器人及Agent项目的开发者",
+   "risk": "star增长不代表用户活跃或部署量；项目功能和安全性未独立测试。",
+   "basis": "GitHub Trending榜单页面与LangBot项目仓库说明。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-langbot-github-trending.json",
+   "auditScore": 72.3
+  },
+  {
+   "slug": "gitee-nexus-nexuserp-ai",
+   "sourceItemId": "aace90973213199f",
+   "sourceTitle": "Gitee组织页介绍Nexus/NexusERP制造业管理与AI功能",
+   "sourceUrl": "https://gitee.com/NexusERP",
+   "sourcePlatform": "Gitee（Nexus组织页）",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "组织页可核对项目及维护者自述；代码质量、许可证、部署可行性、生产效果及12月11日Explore推荐名次未独立核验。",
+   "summary": "Gitee上的Nexus组织页将NexusERP描述为面向制造与贸易型企业的智能管理系统，涵盖ERP、MES、IoT，并介绍AI预测、视觉质检和AI助手等功能。维护者还介绍了Agent、RAG等能力；这些均为项目自述，尚未独立测试。12月11日Explore推荐快照仅作发现线索，不作榜单排名或质量背书。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "Nexus组织主页及置顶NexusERP项目介绍",
+     "url": "https://gitee.com/NexusERP",
+     "publisher": "Gitee / Nexus项目维护者",
+     "date": null,
+     "relation": "一手/项目自述"
+    },
+    {
+     "title": "Gitee Explore 推荐项目快照",
+     "url": "https://gitee.com/explore",
+     "publisher": "Gitee",
+     "date": "2026-12-11",
+     "relation": "推荐线索/快照"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-article",
+   "formLabel": "头条文章",
+   "status": "rejected",
+   "leadHeadline": "Gitee组织页展示Nexus/NexusERP制造业管理系统及AI功能",
+   "angle": "以维护者展示的ERP/MES/IoT及AI功能为线索，清楚标注尚未经独立测试。",
+   "outline": [
+    "Gitee组织主页与项目说明",
+    "维护者公开描述的ERP、MES、IoT场景",
+    "项目自述的Agent、RAG及AI助手功能",
+    "代码、许可证、可运行性和实际效果尚待核验"
+   ],
+   "audience": "关注开源工业软件的读者",
+   "risk": "不写成已验证的生产能力；部署、安全、许可证和实际效果未核验前不作生产使用推荐。",
+   "basis": "Gitee Nexus组织页上的项目描述；项目能力为维护者自述。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-gitee-nexus-nexuserp-ai.json",
+   "auditScore": 72.3
+  },
+  {
+   "slug": "gitread-github",
+   "sourceItemId": "013d3825d3d158f5",
+   "sourceTitle": "GitRead提供GitHub中文社区开源趋势榜",
+   "sourceUrl": "https://gitread.org/trends",
+   "sourcePlatform": "GitRead（GitHub中文社区）",
+   "publishedAt": "",
+   "region": "国内",
+   "type": "resource",
+   "verification": "部分核实",
+   "verificationNote": "页面为第三方GitHub趋势展示；排行算法、采集覆盖和实时性未独立审计，不作为GitHub官方排名。",
+   "summary": "GitRead中文社区趋势页提供GitHub项目的今日、本周和本月榜单，并说明榜单参考star增长、Issue/PR活动及近期提交等信号。网站注明其与GitHub无隶属关系，排行算法及数据完整性未独立审计。页面可作为开源项目发现入口，项目热度不代表质量或安全性。",
+   "heat": {
+    "stage": "未知",
+    "signals": {
+     "views": "不可见",
+     "likes": "不可见",
+     "comments": "不可见",
+     "shares": "不可见"
+    }
+   },
+   "citations": [
+    {
+     "title": "GitRead Trends",
+     "url": "https://gitread.org/trends",
+     "publisher": "GitRead",
+     "date": "2026-12-11",
+     "relation": "一手/第三方工具"
+    }
+   ],
+   "target": "今日头条",
+   "form": "tt-micro",
+   "formLabel": "微头条",
+   "status": "rejected",
+   "leadHeadline": "GitRead提供GitHub中文项目趋势榜",
+   "angle": "一句话介绍它提供的榜单周期和定位，并标明这是第三方发现工具。",
+   "outline": [
+    "页面提供今日、本周和本月榜单",
+    "页面自述参考star、Issue/PR及近期提交等信号",
+    "GitRead说明其与GitHub无隶属关系",
+    "算法和覆盖范围未独立审计"
+   ],
+   "audience": "寻找中文开源项目的开发者",
+   "risk": "不称作GitHub官方榜单；排行方法和数据完整性未审计。",
+   "basis": "GitRead趋势页公开说明。",
+   "hasLead": true,
+   "score": 37,
+   "readyFile": "2026-12-14-gitread-github.json",
+   "auditScore": 67.3
+  }
+ ],
+ "planningNote": "素材断档，用了存量：40小时窗口无候选，data/items.json最新采集到2026-12-11 21:23（+08:00）。按72小时窗口仅排出11条：公众号文章3/3、公众号贴图3/3、头条文章4/4、微头条1/4；缺3条微头条。窗口内没有可替换候补，未编造条目或线索。",
+ "syncedAt": "2026-12-14T09:32:53+08:00"
+}

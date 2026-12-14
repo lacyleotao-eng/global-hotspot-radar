@@ -1,33 +1,78 @@
 {
   "results": [
     {
-      "name": "e9-27298a",
-      "prompt": "新闻配图创意示意图，横版16:9。明亮的机器人实验室里，工作人员用动作捕捉方式向通用人形机器人演示手臂动作，表现机器人训练数据与真实场地测试之间的区别；画面自然可信、专业克制。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "name": "15",
+      "prompt": "新闻纪实摄影风格：崇礼冬季雪场的单板U型场地，一位匿名年轻运动员背影正在雪道边准备起跳，远处看台和雪山虚化，冷冽自然光，真实体育抓拍，不呈现可辨认人物，不暗示真实赛事现场。画面中没有任何文字与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/e9-27298a-db-2.jpeg"
+        "assets/images/15-db-1.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/24a539d3940a4d1984aa79d28f696c40.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMkh4VFVXR3hSUVg=.png?lk3s=8e244e95&rcl=202612110923590C4EC6F3A085E3F10DCE&rrcfp=d623987c&x-expires=2113176239&x-signature=8nvTxlnpTCPUmdATgCVjkqeCikw%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/bd92c41048b841dbbb6682162940def1.png~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMUpjejRnMTk0cHE=.png?lk3s=8e244e95&rcl=20261214091914E909EC7E14BA81A9F8C7&rrcfp=d623987c&x-expires=2113435154&x-signature=h%2Be9TEsidBQ8ppAB6wUEEqPZ5Wc%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        2498792
+        2060086
       ]
     },
     {
-      "name": "theta-8-6-2028",
-      "prompt": "新闻配图创意示意图，横版16:9。哥本哈根风格的户外咖啡馆，几位年轻人轻松交谈、用手机联系新朋友，北欧街景与柔和冷色自然光，表达线上社交社区正在形成的感觉，真实、克制、新闻摄影风格。不要文字、数字、品牌标志、可读屏幕、图表或界面。",
+      "name": "02",
+      "prompt": "科技新闻配图概念摄影：地球弧面上空的一颗小型遥感卫星以简洁太阳能板绕行，蓝色地球与薄云层，清晰克制、真实空间摄影质感，不绘制地图标签或轨道文字。画面中没有任何文字与 logo，16:9 横构图。",
       "outs": [
-        "assets/images/theta-8-6-2028-db-2.jpeg"
+        "assets/images/02-db-1.jpeg",
+        "assets/images/02-db-2.jpeg",
+        "assets/images/02-db-3.jpeg"
       ],
       "urls": [
-        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0cce96add00c47aeb2b0ef47bee3027a.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExMXk5RkNndXM5YnA=.png?lk3s=8e244e95&rcl=20261211092427A6CBDDE70B7EA86964D3&rrcfp=d623987c&x-expires=2113176268&x-signature=YHuDwXgggMfqIRgY5OTXdPMZ7eM%3D"
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b97bfe2930ec480e91261c4c47b71ca2.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExR0hCQm9NNmN3eTk=.png?lk3s=8e244e95&rcl=20261214092204CA36804DCA0DDEADBED1&rrcfp=d623987c&x-expires=2113435324&x-signature=h5GQzSSy8Ro29f9%2BuER4iEkg%2BCY%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/eaad5aa241ec452da4f4244b536a162c.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExR0hCQm9NNmN3eTk=.png?lk3s=8e244e95&rcl=20261214092204CA36804DCA0DDEADBED1&rrcfp=d623987c&x-expires=2113435324&x-signature=NCR2FspS8IR5Qk5KpAtnq9sEDug%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/b86c845c7fb840f2babeee57e180b70b.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExR0hCQm9NNmN3eTk=.png?lk3s=8e244e95&rcl=20261214092204CA36804DCA0DDEADBED1&rrcfp=d623987c&x-expires=2113435324&x-signature=xdvpInfkb6TYJoxS5zmObY9Db0k%3D"
       ],
       "ok": true,
       "error": null,
       "bytes": [
-        3818282
+        2205508,
+        3338081,
+        3431200
+      ]
+    },
+    {
+      "name": "tga-2026",
+      "prompt": "游戏产业新闻概念摄影：暗色工作室桌面上的游戏手柄与一把中式武侠风格的道具剑，屏幕仅有不可读的抽象光影，电影感但不出现任何已知游戏角色或具体游戏画面。画面中没有任何文字与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/tga-2026-db-1.jpeg",
+        "assets/images/tga-2026-db-2.jpeg",
+        "assets/images/tga-2026-db-3.jpeg",
+        "assets/images/tga-2026-db-4.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/f72b97d2bd8746b5bf139152a8875360.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNWI3WmZkZTBDbDE=.png?lk3s=8e244e95&rcl=202612140922492536F52DB5FB516F3E11&rrcfp=d623987c&x-expires=2113435369&x-signature=Q3gQGTjADUTyNQfC3W2Ft75Eexo%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/2220d164c7bb46d5b1a8d751135e5dfc.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNWI3WmZkZTBDbDE=.png?lk3s=8e244e95&rcl=202612140922492536F52DB5FB516F3E11&rrcfp=d623987c&x-expires=2113435369&x-signature=VSqaVqcTJl7otvfhXJYMcsPTNqE%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/56151e0b529f4978a0cc0cb27f2377f8.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNWI3WmZkZTBDbDE=.png?lk3s=8e244e95&rcl=202612140922492536F52DB5FB516F3E11&rrcfp=d623987c&x-expires=2113435369&x-signature=WVMW%2BrmRiP%2B5FDIwfgevqeQIXKs%3D",
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/0b922c9f83e5422d85ca6f13bab1e694.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExNWI3WmZkZTBDbDE=.png?lk3s=8e244e95&rcl=202612140922492536F52DB5FB516F3E11&rrcfp=d623987c&x-expires=2113435369&x-signature=MFyZH6hLggK%2BzH%2B8eBagnX9HvIc%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        2393024,
+        2754389,
+        2751941,
+        2389856
+      ]
+    },
+    {
+      "name": "v2ex",
+      "prompt": "生活纪实摄影：大城市公寓里一位年轻上班族在餐桌旁整理每周伙食和日常开支，桌上有家常食材、手机屏幕模糊不可读，室内自然光，人物不露脸。画面中没有任何文字与 logo，16:9 横构图。",
+      "outs": [
+        "assets/images/v2ex-db-1.jpeg"
+      ],
+      "urls": [
+        "https://p5-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/9b29483be51b42c295b0ea8caed9a9b5.jpeg~tplv-a9rns2rl98-cgen_wm0_hflow:RGIwMjExTkExOE1MUXltWkNSaTQ=.png?lk3s=8e244e95&rcl=20261214092340B1DEF82B58E6905F68D1&rrcfp=d623987c&x-expires=2113435420&x-signature=R0qbwjSoVvuwwXc1FNUrU2iqzuA%3D"
+      ],
+      "ok": true,
+      "error": null,
+      "bytes": [
+        3252462
       ]
     }
   ]

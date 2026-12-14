@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "date": "2026-12-14",
+  "slug": "v2ex-agent",
+  "sourceItemId": "2f9e74d8f7cf5f97",
+  "sourceTitle": "V2EX用户讨论近期常用的Agent工具",
+  "sourceUrl": "https://fast.v2ex.com/t/1263553",
+  "sourcePlatform": "V2EX",
+  "verification": "部分核实",
+  "verificationNote": "页面显示相对发布时间约9小时，publishedAt留空；发帖者对工具的使用体验为自述，未验证其效果或代表性。",
+  "citations": [
+    {
+      "title": "日经贴 大家都用什么 agent 工具呢？",
+      "url": "https://fast.v2ex.com/t/1263553",
+      "publisher": "V2EX",
+      "date": null,
+      "relation": "一手/讨论"
+    }
+  ],
+  "imageNote": "",
+  "batch": "morning",
+  "pieces": [
+    {
+      "id": "gzh-poster",
+      "target": "公众号",
+      "form": "贴图",
+      "badge": "工具讨论",
+      "title": "Agent工具帖获12条回复，但单帖不能代表行业",
+      "digest": "V2EX一帖列出多种Agent工具及个人体验，12条回复也呈现不同使用场景。它没有统一测试条件，不能据此得出行业偏好或性能排名。",
+      "images": [],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "这两天，V2EX一则“大家都用什么Agent工具”的帖子显示12条回复、约2180次浏览。页面标注发帖时间为12月11日14时07分；这只是单帖讨论，不是行业调查。"
+        },
+        {
+          "type": "para",
+          "text": "发帖者自述，自己主要使用Claude Code和DS 4.1 flash，定时任务会用Hermes；也试过OpenCode、Codex CLI、dsh、WorkBuddy和ZCode，并觉得部分工具完成相同任务时更慢。这些都是个人体验，没有独立测试或统一计时。"
+        },
+        {
+          "type": "para",
+          "text": "回帖里还出现Qoder、TaroBird、omp和zerolite等名字，使用场景与评价并不相同。有人提到IDE里的操作方式，有人说自己做的工具能接入多个编码助手，也有人谈自定义Agent。它们说明讨论中存在不同选择，不能整理成社区共识。"
+        },
+        {
+          "type": "para",
+          "text": "原帖还问，自己对工具速度的体感是否符合一个Agent工具对比网站的数据。帖子没有附上可复核的同任务测试过程、完整结果或误差范围，因此这个问题仍是讨论邀请，不是对比结论。网页当前的浏览数也不能替代性能测试。"
+        },
+        {
+          "type": "para",
+          "text": "这条讨论更适合当作开发者使用体验的切片：有人看重代码编辑器里的工作流，有人关心定时任务，也有人在比较响应速度。它无法回答“哪个Agent最好”，更不能代表所有开发者。要得到可比较的结果，还需要公开测试条件、任务和计时方式。"
+        },
+        {
+          "type": "para",
+          "text": "帖子附带了一个Agent工具对比网站，并邀请其他用户交流实际体验是否符合榜单数据。这个问题尚无统一答案，原帖也没有把网站分数和用户体验做成可核对的结论。"
+        }
+      ],
+      "imageNote": ""
+    }
+  ]
+}
