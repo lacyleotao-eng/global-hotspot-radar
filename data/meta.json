@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T09:23:13+08:00",
-  "total": 499,
+  "updatedAt": "2026-12-14T09:26:41+08:00",
+  "total": 509,
   "byType": {
-    "news": 193,
-    "discussion": 82,
-    "resource": 92,
+    "news": 197,
+    "resource": 96,
+    "demand": 28,
+    "discussion": 83,
     "hotspot": 65,
-    "demand": 27,
     "idea": 40
   },
   "sources": [
@@ -43,6 +43,7 @@
     "IT之家（引微信公众号·北京昌平）",
     "InfoHawk",
     "Kimi官方产品页",
+    "Knowable Magazine",
     "Ladybird 官方博客",
     "LinkedIn",
     "LinkedIn（经 Daily 8 报道）",
@@ -76,6 +77,7 @@
     "X / Twitter",
     "X（经 DeAI News 整理）",
     "X（经 Ideas Radar 整理）",
+    "Yonhap News Agency",
     "YouTube",
     "Z.ai 官方博客",
     "ZAKER",
@@ -181,10 +183,10 @@
     "财联社",
     "青浦区政府网（来源“绿色青浦”微信公众号）"
   ],
-  "leadsTotal": 461,
+  "leadsTotal": 471,
   "byTarget": {
-    "公众号": 240,
-    "今日头条": 221
+    "公众号": 245,
+    "今日头条": 226
   },
-  "lastBatch": 16
+  "lastBatch": 10
 }
